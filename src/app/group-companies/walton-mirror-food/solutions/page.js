@@ -42,6 +42,7 @@ const CATEGORIES = [
   "Grains & Flours",
   "Bakery & Snacks",
   "Sauces & Condiments",
+  "Gourmet & Mineral Salts",
   "Private Label OEM",
 ];
 
@@ -51,7 +52,7 @@ const PRODUCT_SUITES = [
     category: "IQF Frozen Foods",
     specs: ["Technology: -38°C Cryogenic Individual Quick Freezing (IQF)", "Range: Shoestring & Crinkle Fries, Sweet Peas, Corn & Parathas", "Packaging: 400g / 1kg Retail Barrier Pouches & 10kg Foodservice"],
     desc: "Flash-frozen at peak harvest to preserve cellular crispness, vibrant natural color, and vitamins with zero added chemical preservatives.",
-    image: "/waltonfood/hero_gourmet_production.jpg",
+    image: "/waltonfood/listing_french_fries.jpg",
     tag: "IQF Frozen Suite",
   },
   {
@@ -59,7 +60,7 @@ const PRODUCT_SUITES = [
     category: "Ready-to-Eat Retort Meals",
     specs: ["Recipes: Authentic Biryani, Nihari, Chicken Karahi & Daal", "Shelf-Life: 12-Month Ambient Storage (No Refrigeration Required)", "Safety: Thermal Autoclave Retort Sterilization (F0 > 6.0)"],
     desc: "Authentic chef-formulated traditional Pakistani and continental meals packaged in shelf-stable multi-barrier retort pouches.",
-    image: "/waltonfood/card_retort_meals.jpg",
+    image: "/waltonfood/listing_retort_biryani.jpg",
     tag: "Retort Ready Meals",
   },
   {
@@ -67,7 +68,7 @@ const PRODUCT_SUITES = [
     category: "Dairy & UHT Line",
     specs: ["Processing: 142°C Direct Steam Injection UHT Pasteurization", "Portfolio: Full-Cream Milk, Cultured Butter, Desi Ghee & Mozzarella", "Packaging: 250ml & 1000ml Aseptic Tetra-Brik Cartons"],
     desc: "Pure, wholesome dairy sourced from disease-free modern farms, processed under sterile conditions for long ambient shelf stability.",
-    image: "/waltonfood/card_dairy_processing.jpg",
+    image: "/waltonfood/listing_uht_milk.jpg",
     tag: "UHT Dairy Suite",
   },
   {
@@ -75,7 +76,7 @@ const PRODUCT_SUITES = [
     category: "Bakery & Snacks",
     specs: ["Products: Whole-Wheat Digestive Biscuits, Honey Rusk & Wafers", "Standards: Non-Hydrogenated Vegetable Fats & Fortified Flour", "Export: Moisture-Proof OPP Flow Wrap & Protective Tins"],
     desc: "Artisanal biscuits, crunchy rusk, and confectionery produced on automated continuous tunnel oven baking lines.",
-    image: "/waltonfood/card_culinary_specialty.jpg",
+    image: "/waltonfood/listing_bakery_cookies.jpg",
     tag: "Bakery & Biscuits",
   },
   {
@@ -83,7 +84,7 @@ const PRODUCT_SUITES = [
     category: "Beverages & Purees",
     specs: ["Varieties: Aseptic Chaunsa Mango Pulp, Kinnow Mandarin & Guava", "Purity: 100% Natural Real Fruit Pulp Sourced From Audited Orchards", "Bottling: 215kg Steel Aseptic Drums & Cold-Aseptic Retail Tetra"],
     desc: "Refreshing, vitamin-rich fruit purees and natural nectars processed with gentle flash pasteurization preserving authentic aromas.",
-    image: "/waltonfood/hero_farm_sourcing.jpg",
+    image: "/waltonfood/listing_fruit_juice.jpg",
     tag: "Orchard Juices & Purees",
   },
   {
@@ -91,8 +92,20 @@ const PRODUCT_SUITES = [
     category: "Sauces & Condiments",
     specs: ["Range: Rich Tomato Ketchup, Chili Garlic, Mustard & Pickles", "Quality: 28-30° Brix Cold-Break Paste with Zero Artificial Dyes", "Form: Ergonomic Squeeze PET Bottles & 4kg Foodservice Tubs"],
     desc: "Gourmet condiments, dipping sauces, and seasonings formulated for retail consumers, restaurant chains, and institutional kitchens.",
-    image: "/waltonfood/card_ready_meals.jpg",
+    image: "/waltonfood/listing_culinary_sauces.jpg",
     tag: "Sauces & Condiments",
+  },
+  {
+    name: "Walton Gourmet Khewra Range Himalayan Pink Rock Salt",
+    category: "Gourmet & Mineral Salts",
+    specs: [
+      "Origin: Khewra Salt Range Concession, Punjab (SIFC Mining Corridor)",
+      "Mineral Profile: 84+ Natural Trace Minerals, 99.2% Pure NaCl Unbleached",
+      "Packaging: Ceramic-Core Grinders, Standup Pouches & 25kg Foodservice Bags",
+    ],
+    desc: "100% natural unrefined pink mineral rock salt harvested from Pakistan's Salt Range concessions. Optical sorted and triple de-dusted for global retail supermarkets and bulk food processors.",
+    image: "/national-mines/mineral-pink-salt.png",
+    tag: "Khewra Mineral Salt",
   },
 ];
 
@@ -118,7 +131,7 @@ export default function WaltonFoodSolutionsPage() {
       <WaltonFoodNavbar onOpenWholesaleModal={() => setIsWholesaleOpen(true)} />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto">
             <SectionLabel center>Product Portfolio &amp; Consumer Brands</SectionLabel>
@@ -175,7 +188,7 @@ export default function WaltonFoodSolutionsPage() {
       </section>
 
       {/* Solutions Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filtered.map((prod) => (
@@ -195,7 +208,7 @@ export default function WaltonFoodSolutionsPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#061022]/80 via-transparent to-transparent" />
                     <div className="absolute top-4 left-4">
-                      <span className="text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1E6B43]" style={{ borderColor: theme.border }}>
+                      <span className="text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1E6B43]" style={{ borderColor: theme.border }}>
                         {prod.tag}
                       </span>
                     </div>

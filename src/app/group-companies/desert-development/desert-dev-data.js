@@ -78,7 +78,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Accelerates Topsoil Formation by 300%",
     capacity: "Liquid Slurry Application: 500 Ha / Week",
     accreditation: "ISO 14001 Ecological Certified",
-    image: "/desertdev/desert_greening.jpg",
+    image: "/desertdev/biological_soil_crust.jpg",
     description: "Laboratory-cultivated indigenous cyanobacteria, micro-fungi, and moss consortia hydro-sprayed over arid sand dunes to form an impermeable living carpet that locks loose sands.",
     features: [
       "Natural nitrogen fixation adding 15-30 kg N/hectare/year to topsoil",
@@ -106,7 +106,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Stops 94% Mobile Sand Incursion",
     capacity: "Custom Linear Kilometers",
     accreditation: "ASTM Heavy Environmental Tested",
-    image: "/desertdev/sand_dune_fixation.jpg",
+    image: "/desertdev/sand_fence_barrier.jpg",
     description: "Perforated UV-stabilized polymer wind-break barrier fencing erected perpendicular to dominant desert gales to force airborne sand deposition safely away from infrastructure.",
     features: [
       "Precision 40% porosity creating controlled leeward sand deposition ridges",
@@ -134,7 +134,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Long-term 100% Dune Fixation",
     capacity: "100,000 Tubestock Saplings / Lot",
     accreditation: "IUCN Native Species Verified",
-    image: "/desertdev/hero_afforestation.jpg",
+    image: "/desertdev/acacia_shelterbelt.jpg",
     description: "Multi-tiered forestry planting combining Calligonum comosum, Haloxylon ammodendron (Saxaul), and Acacia Jacquemontii to form deep taproot underground biological anchors.",
     features: [
       "Taproots penetrating 8-15 meters down to tap deep capillary moisture",
@@ -164,7 +164,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "30% Water Savings via Zero Runoff",
     capacity: "50 Hectares / Day per Fleet",
     accreditation: "Trimble GPS Precision Certified",
-    image: "/desertdev/sustainable_earthworks.jpg",
+    image: "/desertdev/laser_land_grading.jpg",
     description: "High-precision dual-axis laser and GNSS-guided heavy earthmoving fleets leveling undulating barren terrain to a precise ±1cm grade for optimal water retention and agro-forestry.",
     features: [
       "Eliminates uneven water pooling and soil erosion during flash rain events",
@@ -192,7 +192,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "EC Reduction from 45 dS/m to <4 dS/m",
     capacity: "Turnkey 1,000 Hectare Treatment Blocks",
     accreditation: "FAO Soil Reclamation Benchmark",
-    image: "/desertdev/arid_agriculture.jpg",
+    image: "/desertdev/saline_soil_desalting.jpg",
     description: "Multi-stage biochemical soil rehabilitation replacing toxic exchangeable sodium ions with agricultural-grade calcium sulfate, paired with deep subsoil drainage flushing.",
     features: [
       "Transforms completely barren salt flats into high-yield arable agricultural fields",
@@ -220,7 +220,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Harvests 85% Torrential Flood Volumes",
     capacity: "500,000 m³ Water Catchment / Valley",
     accreditation: "Civil Water Resource Standard",
-    image: "/desertdev/sustainable_earthworks.jpg",
+    image: "/desertdev/wadi_check_dam.jpg",
     description: "Heavy civil stepped gabion and reinforced masonry check dams constructed across desert wadi gorges to slow raging flash floods, recharge groundwater aquifers, and divert spate water.",
     features: [
       "Prevents catastrophic downstream road and village flash flood washouts",
@@ -248,7 +248,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Triples Soil Water Retention Capacity",
     capacity: "Industrial Application: 20 Tons / Day",
     accreditation: "IBI Certified High-Carbon Biochar",
-    image: "/desertdev/desert_greening.jpg",
+    image: "/desertdev/biochar_subsoil_matrix.jpg",
     description: "Pyrolyzed agricultural biomass biochar blended with mycorrhizal fungi and humates, mechanically injected 40cm beneath the sand surface to form an underground water reservoir sponge.",
     features: [
       "Permalocks plant-available moisture in the root zone, slashing irrigation needs by 45%",
@@ -278,7 +278,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "100% Zero-Fuel Solar Electric Operation",
     capacity: "50 - 300 m³ / Hour Flow Capacity",
     accreditation: "Grundfos & Lorentz Certified Partner",
-    image: "/desertdev/solar_irrigation.jpg",
+    image: "/desertdev/solar_deep_well.jpg",
     description: "Turnkey deep well borehole drilling, casing, and multi-stage stainless steel solar submersible pumping stations operating reliably in remote off-grid desert locations without diesel fuel.",
     features: [
       "Direct PV-to-pump MPPT variable frequency drives maximizing early morning and late afternoon yield",
@@ -306,7 +306,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "99.4% Total Dissolved Solids Removal",
     capacity: "500 - 2,500 m³ / Day Potable Water",
     accreditation: "WHO Drinking Water Standard Compliant",
-    image: "/desertdev/water_hydrology.jpg",
+    image: "/desertdev/containerized_desalination.jpg",
     description: "Fully plug-and-play ISO 40ft containerized thermal-insulated reverse osmosis plant converting high-salinity groundwater into WHO-standard potable drinking and irrigation water.",
     features: [
       "Energy Recovery Devices (ERD) slashing operating power consumption by 38%",
@@ -334,7 +334,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "98% Water Delivery directly to Root Zone",
     capacity: "Scalable: 10 to 10,000 Hectares",
     accreditation: "Netafim Precision Certified",
-    image: "/desertdev/solar_irrigation.jpg",
+    image: "/desertdev/subsurface_drip_irrigation.jpg",
     description: "Underground dripline burial system delivering micro-dosed water and bio-nutrients directly to root depths with zero surface evaporation, zero weed germination, and zero wind drift.",
     features: [
       "Anti-siphon, anti-root intrusion copper oxide emitter technology preventing blockages",
@@ -362,7 +362,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Zero Seepage Loss in Storage Mode",
     capacity: "100,000 m³ Holding Reservoir",
     accreditation: "GRI Geosynthetic Standard",
-    image: "/desertdev/water_hydrology.jpg",
+    image: "/desertdev/stormwater_storage_basin.jpg",
     description: "Heavy earth-bermed open reservoirs lined with 2.0mm high-density geomembrane, covered with floating modular shade hex-covers to eliminate 90% of open water evaporative losses.",
     features: [
       "Impermeable containment of intermittent floodwaters for year-round agricultural use",
@@ -420,7 +420,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "10x Faster Growth than Traditional Plantations",
     capacity: "30,000 Trees / Pocket Unit",
     accreditation: "Miyawaki Ecological Protocol Approved",
-    image: "/desertdev/desert_greening.jpg",
+    image: "/desertdev/biological_soil_crust.jpg",
     description: "Ultra-dense botanical planting of 30+ native arid species packed 3 trees per square meter, forming self-sustaining, biodiversity-rich micro-jungles within 24 months.",
     features: [
       "Drops localized ambient air temperature by 4°C to 7°C through intense evapotranspiration",

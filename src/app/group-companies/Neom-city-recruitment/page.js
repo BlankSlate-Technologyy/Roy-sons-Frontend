@@ -54,6 +54,7 @@ import {
   AnimatedCounter,
   JobDetailAndApplyModal,
   EmployerInquiryModal,
+  NeomRecruitmentTeamSection,
 } from "./components/NeomRecruitmentShared";
 import {
   COMPANY_INFO,
@@ -99,16 +100,21 @@ export default function NeomRecruitmentHomePage() {
     setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
   };
 
-  // Filtered job vacancies
+  // Filtered job vacancies with comprehensive smart search
   const filteredJobs = JOB_VACANCIES.filter((job) => {
     const matchesCategory = selectedCategory === "All" || job.category === selectedCategory;
     const matchesCountry = selectedCountry === "All" || job.country.toLowerCase().includes(selectedCountry.toLowerCase());
+    const q = searchQuery.toLowerCase().trim();
     const matchesSearch =
-      searchQuery === "" ||
-      job.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      job.department.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      job.city.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      job.category.toLowerCase().includes(searchQuery.toLowerCase());
+      !q ||
+      job.title.toLowerCase().includes(q) ||
+      job.department.toLowerCase().includes(q) ||
+      job.city.toLowerCase().includes(q) ||
+      job.country.toLowerCase().includes(q) ||
+      job.category.toLowerCase().includes(q) ||
+      (job.qualifications && job.qualifications.toLowerCase().includes(q)) ||
+      (job.responsibilities && job.responsibilities.some((r) => r.toLowerCase().includes(q))) ||
+      (job.requirements && job.requirements.some((rq) => rq.toLowerCase().includes(q)));
     return matchesCategory && matchesCountry && matchesSearch;
   });
 
@@ -273,7 +279,7 @@ export default function NeomRecruitmentHomePage() {
       </section>
 
       {/* ─── 3. EXTENSIVE JOB LISTINGS SECTION OF EACH & EVERY TYPE ─── */}
-      <section id="job-listings" className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#F8FAFC] border-b" style={{ borderColor: theme.border }}>
+      <section id="job-listings" className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-[#F8FAFC] border-b" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-7xl">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-10">
@@ -408,20 +414,20 @@ export default function NeomRecruitmentHomePage() {
                   {/* Card Header */}
                   <div className="p-5 border-b bg-slate-50/50" style={{ borderColor: theme.border }}>
                     <div className="flex items-center justify-between gap-2 mb-2.5">
-                      <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-sky-100 text-[#0F2B5B]">
+                      <span className="px-2.5 py-0.5 rounded-full text-xs font-black uppercase tracking-wider bg-sky-100 text-[#0F2B5B]">
                         {job.category}
                       </span>
                       {job.urgentBadge && (
-                        <span className="px-2 py-0.5 rounded-full text-[9.5px] font-black uppercase tracking-wider bg-red-100 text-red-700 animate-pulse">
+                        <span className="px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-red-100 text-red-700 animate-pulse">
                           Urgent
                         </span>
                       )}
                     </div>
-                    <h3 className="text-base font-black uppercase text-[#07152B] group-hover:text-[#0072CE] transition-colors line-clamp-2">
+                    <h3 className="text-base sm:text-lg font-black uppercase text-[#07152B] group-hover:text-[#0072CE] transition-colors line-clamp-2">
                       {job.title}
                     </h3>
-                    <p className="text-xs text-slate-500 flex items-center gap-1.5 mt-1.5">
-                      <MapPin size={13} className="text-[#0072CE] flex-shrink-0" />
+                    <p className="text-xs sm:text-sm text-slate-500 flex items-center gap-1.5 mt-1.5">
+                      <MapPin size={14} className="text-[#0072CE] flex-shrink-0" />
                       <span>{job.country} ({job.city})</span>
                     </p>
                   </div>
@@ -430,10 +436,10 @@ export default function NeomRecruitmentHomePage() {
                   <div className="p-5 space-y-3.5 flex-1">
                     {/* Salary Highlight */}
                     <div className="p-2.5 rounded-xl bg-emerald-50/70 border border-emerald-100 flex items-center justify-between">
-                      <span className="text-[10.5px] font-bold uppercase tracking-wider text-emerald-800">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-800">
                         Monthly Salary
                       </span>
-                      <span className="text-xs sm:text-[13px] font-black text-emerald-950">
+                      <span className="text-sm sm:text-base font-black text-emerald-950">
                         {job.salary}
                       </span>
                     </div>
@@ -441,29 +447,29 @@ export default function NeomRecruitmentHomePage() {
                     {/* Metadata Grid */}
                     <div className="grid grid-cols-2 gap-2 text-xs text-slate-600">
                       <div>
-                        <span className="text-[10px] uppercase font-bold text-slate-400 block">Experience</span>
-                        <span className="font-semibold text-slate-800">{job.experience}</span>
+                        <span className="text-[11px] uppercase font-bold text-slate-400 block">Experience</span>
+                        <span className="text-xs sm:text-[13px] font-bold text-slate-800">{job.experience}</span>
                       </div>
                       <div>
-                        <span className="text-[10px] uppercase font-bold text-slate-400 block">Positions Open</span>
-                        <span className="font-semibold text-[#0072CE]">{job.vacancies} Openings</span>
+                        <span className="text-[11px] uppercase font-bold text-slate-400 block">Positions Open</span>
+                        <span className="text-xs sm:text-[13px] font-bold text-[#0072CE]">{job.vacancies} Openings</span>
                       </div>
                       <div>
-                        <span className="text-[10px] uppercase font-bold text-slate-400 block">Contract</span>
-                        <span className="font-semibold text-slate-800">{job.contractDuration}</span>
+                        <span className="text-[11px] uppercase font-bold text-slate-400 block">Contract</span>
+                        <span className="text-xs sm:text-[13px] font-bold text-slate-800">{job.contractDuration}</span>
                       </div>
                       <div>
-                        <span className="text-[10px] uppercase font-bold text-slate-400 block">Apply By</span>
-                        <span className="font-semibold text-red-600">{job.deadline}</span>
+                        <span className="text-[11px] uppercase font-bold text-slate-400 block">Apply By</span>
+                        <span className="text-xs sm:text-[13px] font-bold text-red-600">{job.deadline}</span>
                       </div>
                     </div>
 
                     {/* Benefits Preview */}
                     <div className="pt-2 border-t" style={{ borderColor: theme.border }}>
-                      <p className="text-[10.5px] uppercase font-bold text-slate-400 mb-1.5">Provided Perks</p>
+                      <p className="text-[11px] uppercase font-bold text-slate-400 mb-1.5">Provided Perks</p>
                       <div className="flex flex-wrap gap-1.5">
                         {job.benefits?.slice(0, 3).map((b, idx) => (
-                          <span key={idx} className="text-[10.5px] font-medium bg-slate-100 px-2 py-0.5 rounded-md text-slate-700">
+                          <span key={idx} className="text-xs font-semibold bg-slate-100 px-2 py-0.5 rounded-md text-slate-700">
                             ✓ {b.split(" ")[0]} {b.split(" ")[1]}
                           </span>
                         ))}
@@ -476,7 +482,7 @@ export default function NeomRecruitmentHomePage() {
                     <button
                       type="button"
                       onClick={() => handleOpenJobModal(job)}
-                      className="w-full py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-white bg-[#0072CE] hover:bg-[#005BB5] shadow-xs transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                      className="w-full py-3 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider text-white bg-[#0072CE] hover:bg-[#005BB5] shadow-xs transition-all flex items-center justify-center gap-1.5 cursor-pointer"
                     >
                       <span>Apply Now</span>
                       <ArrowRight size={14} />
@@ -508,7 +514,7 @@ export default function NeomRecruitmentHomePage() {
       </section>
 
       {/* ─── 4. CORPORATE RECRUITMENT SERVICES GRID (REALISTIC IMAGES) ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-7xl">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <SectionLabel center>Turnkey Workforce Capabilities</SectionLabel>
@@ -577,14 +583,14 @@ export default function NeomRecruitmentHomePage() {
       </section>
 
       {/* ─── 5. TECHNICAL TRADE TESTING & PRACTICAL VERIFICATION (FEATURED PHOTO) ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-sky-50/40 border-b" style={{ borderColor: theme.border }}>
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-sky-50/40 border-b" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-7xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left Realistic Photography */}
             <div className="lg:col-span-6">
               <div className="relative w-full h-[360px] sm:h-[440px] rounded-3xl overflow-hidden shadow-2xl border" style={{ borderColor: theme.border }}>
                 <Image
-                  src="/neomrecruitment/hero_trades.jpg"
+                  src="/neomrecruitment/trade_testing_workshop_active.jpg"
                   alt="Neom City Recruitment Vocational Trade Testing Workshop"
                   fill
                   className="object-cover"
@@ -668,7 +674,7 @@ export default function NeomRecruitmentHomePage() {
       </section>
 
       {/* ─── 6. INDUSTRY SECTOR SOLUTIONS (REALISTIC CARDS) ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-7xl">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <SectionLabel center>Targeted Manpower Disciplines</SectionLabel>
@@ -718,7 +724,7 @@ export default function NeomRecruitmentHomePage() {
       </section>
 
       {/* ─── 7. RECRUITMENT & MOBILIZATION PROCESS ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b" style={{ borderColor: theme.border }}>
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-7xl">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <SectionLabel center>Step-by-Step Excellence</SectionLabel>
@@ -752,8 +758,11 @@ export default function NeomRecruitmentHomePage() {
         </div>
       </section>
 
-      {/* ─── 8. FREQUENTLY ASKED QUESTIONS ACCORDION ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
+      {/* ─── 8. EXECUTIVE GOVERNANCE & TEAM SECTION ─── */}
+      <NeomRecruitmentTeamSection bg="bg-[#F8FAFC]" />
+
+      {/* ─── 9. FREQUENTLY ASKED QUESTIONS ACCORDION ─── */}
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-4xl">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <SectionLabel center>Clarity &amp; Transparency</SectionLabel>

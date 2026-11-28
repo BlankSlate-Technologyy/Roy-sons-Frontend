@@ -148,7 +148,7 @@ export default function WaltonFoodServicesPage() {
       <WaltonFoodNavbar onOpenWholesaleModal={() => setIsWholesaleOpen(true)} />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
@@ -188,7 +188,7 @@ export default function WaltonFoodServicesPage() {
             <div className="lg:col-span-5 w-full flex justify-center">
               <div className="relative w-full max-w-[480px] h-[360px] sm:h-[400px] rounded-3xl overflow-hidden border shadow-xl group bg-slate-900" style={{ borderColor: theme.border }}>
                 <Image
-                  src="/waltonfood/hero_food_processing.jpg"
+                  src="/waltonfood/hero_automated_processing.jpg"
                   alt="Industrial Food Processing Line"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -242,7 +242,7 @@ export default function WaltonFoodServicesPage() {
       </section>
 
       {/* Services Catalog */}
-      <section id="services-catalog" className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section id="services-catalog" className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div>
@@ -283,7 +283,7 @@ export default function WaltonFoodServicesPage() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#061022]/85 via-transparent to-transparent" />
                       <div className="absolute top-4 left-4">
-                        <span className="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1E6B43]" style={{ borderColor: theme.border }}>
+                        <span className="text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1E6B43]" style={{ borderColor: theme.border }}>
                           {svc.tag}
                         </span>
                       </div>

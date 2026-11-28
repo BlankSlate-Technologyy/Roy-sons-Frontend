@@ -25,6 +25,7 @@ import {
   theme,
   MaxWoodNavbar,
   MaxWoodFooter,
+  MaxWoodTeamSection,
   SectionLabel,
   SectionHeading,
   AnimatedCounter,
@@ -67,7 +68,7 @@ export default function MaxWoodAboutPage() {
       <MaxWoodNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
@@ -106,7 +107,7 @@ export default function MaxWoodAboutPage() {
             <div className="lg:col-span-5 w-full flex justify-center">
               <div className="relative w-full max-w-[500px] h-[360px] sm:h-[420px] rounded-3xl overflow-hidden shadow-xl border group bg-amber-50/50" style={{ borderColor: theme.border }}>
                 <Image
-                  src="/maxwood/wood_craft.jpg"
+                  src="/maxwood/about_craftsmanship.jpg"
                   alt="MAX Wood Corporation Precision Woodcraft Studio"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -129,7 +130,7 @@ export default function MaxWoodAboutPage() {
       </section>
 
       {/* Animated Number Counters */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
             {ABOUT_STATS.map((stat, idx) => {
@@ -146,7 +147,7 @@ export default function MaxWoodAboutPage() {
                   <div className="mb-2" style={{ color: theme.darkWood }}>
                     <AnimatedCounter targetValue={stat.value} duration={1400 + idx * 100} />
                   </div>
-                  <p className="text-[11px] font-bold uppercase tracking-wider whitespace-pre-line" style={{ color: theme.textMuted }}>
+                  <p className="text-xs font-bold uppercase tracking-wider whitespace-pre-line" style={{ color: theme.textMuted }}>
                     {stat.label}
                   </p>
                 </div>
@@ -157,14 +158,14 @@ export default function MaxWoodAboutPage() {
       </section>
 
       {/* Mission & Vision Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Left Graphic */}
             <div className="relative w-full h-[380px] rounded-3xl overflow-hidden border shadow-lg group bg-amber-50/50" style={{ borderColor: theme.border }}>
               <Image
-                src="/maxwood/dining_suite.jpg"
-                alt="Bespoke Luxury Furniture Workshop & Dining Suite"
+                src="/maxwood/about_kiln_drying.jpg"
+                alt="Bespoke Luxury Furniture Workshop & Seasoned Timber"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -201,9 +202,9 @@ export default function MaxWoodAboutPage() {
       </section>
 
       {/* Core Values Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
             <SectionLabel center>Guiding Principles</SectionLabel>
             <SectionHeading center className="mb-4">Our Core Values</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
@@ -234,7 +235,7 @@ export default function MaxWoodAboutPage() {
 
                   <div className="mt-6 pt-4 border-t flex items-center gap-2" style={{ borderColor: theme.border }}>
                     <CheckCircle2 size={15} style={{ color: theme.gold }} />
-                    <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.primary }}>
+                    <span className="text-xs font-bold uppercase tracking-wider" style={{ color: theme.primary }}>
                       Heirloom Quality
                     </span>
                   </div>
@@ -245,8 +246,11 @@ export default function MaxWoodAboutPage() {
         </div>
       </section>
 
+      {/* Leadership & Master Craftsmanship Section */}
+      <MaxWoodTeamSection />
+
       {/* CTA Section */}
-      <section className="py-14 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-12 sm:py-14 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-screen-xl">
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>

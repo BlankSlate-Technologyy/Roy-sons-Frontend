@@ -4,29 +4,33 @@
 ───────────────────────────────────────────────────────────── */
 
 :root {
-  --swiss-huts-slate: #2A323D;       /* Dark Charcoal Slate from Logo */
-  --swiss-huts-dark: #1A202C;
-  --swiss-huts-gold: #C5A059;        /* Warm Gold Luxury Accent */
+  --swiss-huts-slate: #1E293B;       /* Deep Alpine Slate */
+  --swiss-huts-dark: #0F172A;
+  --swiss-huts-gold: #C5A059;        /* Warm Alpine Gold */
+  --swiss-huts-gold-dark: #A6823D;
   --swiss-huts-wood: #8B5A2B;
-  --swiss-huts-white: #ffffff;
+  --swiss-huts-pine: #1B4D3E;
+  --swiss-huts-white: #FFFFFF;
   --swiss-huts-offwhite: #F8FAFC;
-  --swiss-huts-border: #CBD5E0;
-  --swiss-huts-text-muted: #4A5568;
-  --swiss-huts-text-light: #718096;
+  --swiss-huts-border: #D9E2EC;
+  --swiss-huts-text-muted: #475569;
+  --swiss-huts-text-light: #64748B;
 }
 
 body.swiss-huts-theme,
-.swiss-huts-theme,
-body.swiss-hut-theme,
-.swiss-hut-theme,
+.swiss-huts-theme {
+  background-color: #ffffff;
+  color: #1E293B;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
 body.swiss-huts-theme main,
-body.swiss-huts-theme section,
-body.swiss-huts-theme header,
-.swiss-huts-theme main,
-.swiss-huts-theme section,
-.swiss-huts-theme header {
-  background-color: #ffffff !important;
-  color: #2A323D;
+.swiss-huts-theme main {
+  background-color: #ffffff;
+  color: #1E293B;
 }
 
 body.swiss-huts-theme .cursor-pointer,
@@ -36,25 +40,52 @@ body.swiss-huts-theme .cursor-pointer,
 
 /* Card hover animation */
 .swiss-huts-card-hover {
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease !important;
 }
+
 .swiss-huts-card-hover:hover {
   transform: translateY(-5px) !important;
   border-color: #C5A059 !important;
-  box-shadow: 0 16px 32px -8px rgba(42, 50, 61, 0.12), 0 0 0 1px rgba(197, 160, 89, 0.3) !important;
+  box-shadow: 0 18px 34px -10px rgba(30, 41, 59, 0.16), 0 0 0 1px rgba(197, 160, 89, 0.35) !important;
+}
+
+/* Image zoom hover inside cards */
+.swiss-huts-img-wrapper {
+  overflow: hidden;
+}
+
+.swiss-huts-img-wrapper img {
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.swiss-huts-card-hover:hover .swiss-huts-img-wrapper img,
+.swiss-huts-img-wrapper:hover img {
+  transform: scale(1.06);
 }
 
 /* Counter box */
 .swiss-huts-counter-box {
-  transition: all 0.3s ease !important;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease !important;
 }
+
 .swiss-huts-counter-box:hover {
   transform: translateY(-4px) !important;
   border-color: #C5A059 !important;
-  box-shadow: 0 10px 25px rgba(42, 50, 61, 0.08) !important;
+  box-shadow: 0 12px 26px rgba(30, 41, 59, 0.1) !important;
 }
 
-/* Reset for Swiss Huts components */
+/* Smooth link arrow transition */
+.swiss-huts-link-arrow svg {
+  transition: transform 0.25s ease;
+}
+
+.swiss-huts-link-arrow:hover svg {
+  transform: translateX(4px);
+}
+
+/* Reset inherited styles safely without destroying dark banners or gradients */
 body.swiss-huts-theme a,
 body.swiss-huts-theme button,
 body.swiss-huts-theme label,
@@ -68,10 +99,7 @@ body.swiss-huts-theme p,
 body.swiss-huts-theme span,
 body.swiss-huts-theme li {
   -webkit-text-fill-color: inherit;
-  text-shadow: none !important;
-  background-image: none !important;
-  background-clip: unset !important;
-  -webkit-background-clip: unset !important;
+  text-shadow: none;
 }
 
 body.swiss-huts-theme svg:not([fill="currentColor"]) {

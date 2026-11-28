@@ -39,6 +39,7 @@ import {
   theme,
   MaxWoodNavbar,
   MaxWoodFooter,
+  MaxWoodTeamSection,
   SectionLabel,
   SectionHeading,
   AnimatedCounter,
@@ -55,35 +56,35 @@ import {
 
 const HERO_SLIDES = [
   {
-    image: "/maxwood/hero_living.jpg",
+    image: "/maxwood/hero_slide_living.jpg",
     tag: "Signature Living Room Suite",
     title: "Solid American Walnut · 3D Fluted Wall Slats · Italian PU",
     metric: "1,500+ Projects Completed",
     href: "/group-companies/max-wood/solutions",
   },
   {
-    image: "/maxwood/executive_boardroom.jpg",
+    image: "/maxwood/hero_slide_boardroom.jpg",
     tag: "Corporate Executive Boardroom",
     title: "20-Seater Burl Walnut Table · Inductive Wireless Charging",
     metric: "450+ Corporate Fitouts",
     href: "/group-companies/max-wood/solutions",
   },
   {
-    image: "/maxwood/modular_kitchen.jpg",
+    image: "/maxwood/hero_slide_kitchen.jpg",
     tag: "Haute Modular Kitchen",
     title: "Smoked European Oak · Calacatta Marble Waterfall Island",
     metric: "German Blum Dynamic Motion",
     href: "/group-companies/max-wood/solutions",
   },
   {
-    image: "/maxwood/dining_suite.jpg",
+    image: "/maxwood/hero_slide_dining.jpg",
     tag: "Bespoke Dining Architecture",
     title: "12-Seater Solid Oak Suite · Hand-Carved Artisan Joinery",
     metric: "10-Year Structural Warranty",
     href: "/group-companies/max-wood/solutions",
   },
   {
-    image: "/maxwood/hospitality_lounge.jpg",
+    image: "/maxwood/hero_slide_hospitality.jpg",
     tag: "Luxury Hospitality Suite",
     title: "Curved Banquettes · Perimeter LED Acoustic Cladding",
     metric: "5-Star Hotel Fitouts",
@@ -168,7 +169,7 @@ export default function MaxWoodHomePage() {
 
       {/* ─── 1. HERO SECTION (LUXURY ARCHITECTURAL TIMBER RESIDENCE) ─── */}
       <section
-        className="relative py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        className="relative py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -218,7 +219,7 @@ export default function MaxWoodHomePage() {
                   <span className="text-xl sm:text-2xl font-black block" style={{ color: theme.darkWood }}>
                     8% MC
                   </span>
-                  <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
+                  <span className="text-xs sm:text-sm font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
                     Kiln-Dried Hardwood
                   </span>
                 </div>
@@ -226,7 +227,7 @@ export default function MaxWoodHomePage() {
                   <span className="text-xl sm:text-2xl font-black block" style={{ color: theme.darkWood }}>
                     5-Axis CNC
                   </span>
-                  <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
+                  <span className="text-xs sm:text-sm font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
                     German Precision
                   </span>
                 </div>
@@ -234,7 +235,7 @@ export default function MaxWoodHomePage() {
                   <span className="text-xl sm:text-2xl font-black block" style={{ color: theme.darkWood }}>
                     10-Year
                   </span>
-                  <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
+                  <span className="text-xs sm:text-sm font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
                     Structural Warranty
                   </span>
                 </div>
@@ -373,7 +374,7 @@ export default function MaxWoodHomePage() {
                       <AnimatedCounter targetValue={stat.value} />
                     </div>
                     <p
-                      className="text-[11px] font-bold uppercase tracking-wider whitespace-pre-line leading-tight mt-0.5"
+                      className="text-xs sm:text-sm font-bold uppercase tracking-wider whitespace-pre-line leading-tight mt-0.5"
                       style={{ color: theme.textLight }}
                     >
                       {stat.label}
@@ -389,7 +390,7 @@ export default function MaxWoodHomePage() {
       {/* ─── 3. CORE SERVICES VERTICALS (6 CARDS WITH REALISTIC IMAGES) ─── */}
       <section
         id="services"
-        className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -481,7 +482,7 @@ export default function MaxWoodHomePage() {
 
       {/* ─── 4. INTERACTIVE LISTINGS CATALOG SHOWCASE ─── */}
       <section
-        className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -548,10 +549,10 @@ export default function MaxWoodHomePage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#21140A]/80 via-transparent to-transparent" />
                     <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between">
-                      <span className="text-[10px] font-black uppercase tracking-widest bg-white/95 px-2.5 py-1 rounded-full text-[#5C3A21] shadow-xs">
+                      <span className="text-xs font-black uppercase tracking-widest bg-white/95 px-2.5 py-1 rounded-full text-[#5C3A21] shadow-xs">
                         {item.tag}
                       </span>
-                      <span className="text-[10px] font-mono font-bold bg-[#21140A]/80 text-amber-200 px-2.5 py-0.5 rounded-full">
+                      <span className="text-xs font-mono font-bold bg-[#21140A]/80 text-amber-200 px-2.5 py-0.5 rounded-full">
                         {item.sku}
                       </span>
                     </div>
@@ -571,11 +572,11 @@ export default function MaxWoodHomePage() {
 
                     <div className="space-y-1.5 pt-3 border-t text-xs" style={{ borderColor: theme.border }}>
                       <div className="flex items-center justify-between">
-                        <span className="text-slate-400 font-bold uppercase tracking-wider text-[10px]">Timber:</span>
+                        <span className="text-slate-500 font-bold uppercase tracking-wider text-xs">Timber:</span>
                         <span className="font-semibold text-slate-800 text-right truncate max-w-[200px]">{item.timber}</span>
                       </div>
                       <div className="flex items-center justify-between">
-                        <span className="text-slate-400 font-bold uppercase tracking-wider text-[10px]">Warranty:</span>
+                        <span className="text-slate-500 font-bold uppercase tracking-wider text-xs">Warranty:</span>
                         <span className="font-bold text-emerald-700">{item.warranty}</span>
                       </div>
                     </div>
@@ -600,7 +601,7 @@ export default function MaxWoodHomePage() {
 
       {/* ─── 5. TIMBER & MATERIAL LABORATORY (INTERACTIVE GUIDE) ─── */}
       <section
-        className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -704,7 +705,7 @@ export default function MaxWoodHomePage() {
 
       {/* ─── 6. 6-STEP PROVEN TURNKEY PROCESS ─── */}
       <section
-        className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -755,7 +756,7 @@ export default function MaxWoodHomePage() {
 
       {/* ─── 7. SIGNATURE PROJECTS SHOWCASE ─── */}
       <section
-        className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -796,7 +797,7 @@ export default function MaxWoodHomePage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#21140A]/85 via-transparent to-transparent" />
                     <div className="absolute top-4 left-4">
-                      <span className="text-[10px] font-black uppercase tracking-widest bg-white/95 px-3 py-1 rounded-full text-[#5C3A21]">
+                      <span className="text-xs font-black uppercase tracking-widest bg-white/95 px-3 py-1 rounded-full text-[#5C3A21]">
                         {proj.tag}
                       </span>
                     </div>
@@ -836,9 +837,12 @@ export default function MaxWoodHomePage() {
         </div>
       </section>
 
+      {/* ─── 7B. EXECUTIVE LEADERSHIP TEAM SECTION ─── */}
+      <MaxWoodTeamSection />
+
       {/* ─── 8. INTERACTIVE PROJECT ESTIMATOR & INQUIRY FORM ─── */}
       <section
-        className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -1034,7 +1038,7 @@ export default function MaxWoodHomePage() {
 
       {/* ─── 9. FREQUENTLY ASKED QUESTIONS (ACCORDION) ─── */}
       <section
-        className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -1106,7 +1110,7 @@ export default function MaxWoodHomePage() {
                 fill
                 className="object-cover"
               />
-              <div className="absolute top-3 left-3 bg-[#21140A]/85 text-amber-200 text-[10px] font-mono px-3 py-1 rounded-full">
+              <div className="absolute top-3 left-3 bg-[#21140A]/85 text-amber-200 text-xs font-mono px-3 py-1 rounded-full">
                 {activeModalItem.sku}
               </div>
             </div>
@@ -1125,27 +1129,27 @@ export default function MaxWoodHomePage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 p-4 rounded-2xl bg-[#FDFBF7] border text-xs mb-5" style={{ borderColor: theme.border }}>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Timber Species</strong>
+                <strong className="text-slate-500 uppercase tracking-wider block text-xs">Timber Species</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.timber}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Surface Finish</strong>
+                <strong className="text-slate-500 uppercase tracking-wider block text-xs">Surface Finish</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.finish}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Dimensions</strong>
+                <strong className="text-slate-500 uppercase tracking-wider block text-xs">Dimensions</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.dimensions}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Hardware &amp; Joinery</strong>
+                <strong className="text-slate-500 uppercase tracking-wider block text-xs">Hardware &amp; Joinery</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.hardware}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Structural Warranty</strong>
+                <strong className="text-slate-500 uppercase tracking-wider block text-xs">Structural Warranty</strong>
                 <span className="font-bold text-emerald-700">{activeModalItem.warranty}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Production Lead Time</strong>
+                <strong className="text-slate-500 uppercase tracking-wider block text-xs">Production Lead Time</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.leadTime}</span>
               </div>
             </div>

@@ -415,3 +415,108 @@ export function MaxWoodFooter() {
     </footer>
   );
 }
+
+// ─── Executive Leadership Team Section ──────────────────────────────
+export function MaxWoodTeamSection({ className = "" }) {
+  const teamMembers = [
+    {
+      name: "Ahsan Sardar",
+      role: "Chairman & Group Patron",
+      affiliation: "Roysons Group of Companies",
+      image: "/logos/chairman.jpeg",
+      experience: "30+ Years",
+      specialization: "Corporate Governance, Industrial Expansion & Forestry Stewardship",
+      quote: "Transforming raw sustainably sourced timber into architectural landmarks across the globe.",
+    },
+    {
+      name: "Hesham Sultan Ijaz",
+      role: "Chief Executive Officer & MD",
+      affiliation: "MAX Wood Corporation Pvt. Ltd.",
+      image: "/Hesham Sultan Ijaz.jpg.jpeg",
+      experience: "15+ Years",
+      specialization: "Bespoke Luxury Fitouts, Strategic Alliances & German Millwork Technology",
+      quote: "Every contour and joint we craft represents an uncompromising pledge to timeless design and structural excellence.",
+    },
+    {
+      name: "Engr. Tariq Mehmood",
+      role: "Director of Joinery & Factory Operations",
+      affiliation: "MAX Wood Production Facility",
+      image: "/images/walton/team_01_tariq.jpg",
+      experience: "22+ Years",
+      specialization: "5-Axis CNC Precision Milling, Kiln Dehumidification & Structural Hardwoods",
+      quote: "Achieving true millimeter joinery precision requires seasoned artisan patience alongside cutting-edge computer engineering.",
+    },
+    {
+      name: "Ar. Sara Khan",
+      role: "Principal Architectural Interior Designer",
+      affiliation: "Design Studio & 3D Visualization",
+      image: "/images/walton/team_03_sara.jpg",
+      experience: "12+ Years",
+      specialization: "LOD 400 Spatial Modeling, Turnkey Luxury Interiors & Fluted Cladding",
+      quote: "We don't just supply furniture — we architect harmonious living environments that uplift human well-being.",
+    },
+  ];
+
+  return (
+    <section className={`py-12 sm:py-16 bg-white border-y ${className}`} style={{ borderColor: theme.border }}>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+          <SectionLabel center>Master Leadership &amp; Artisans</SectionLabel>
+          <SectionHeading center className="mt-2 mb-3">
+            Executive Leadership &amp; Master Craftsmanship
+          </SectionHeading>
+          <p className="text-sm sm:text-base leading-relaxed" style={{ color: theme.textMuted }}>
+            Guided by visionary corporate stewards, master joinery directors, and licensed architectural interior designers with over two decades of excellence.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7">
+          {teamMembers.map((member, idx) => (
+            <div
+              key={idx}
+              className="group rounded-2xl border bg-white overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col hover:-translate-y-1"
+              style={{ borderColor: theme.border }}
+            >
+              <div className="relative aspect-[4/4.5] w-full overflow-hidden bg-amber-50">
+                <Image
+                  src={member.image}
+                  alt={member.name}
+                  fill
+                  className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3 text-white">
+                  <span className="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider mb-1 bg-amber-500/90 text-white backdrop-blur-xs">
+                    {member.experience}
+                  </span>
+                  <h3 className="text-base sm:text-lg font-bold tracking-tight text-white leading-snug drop-shadow-xs">
+                    {member.name}
+                  </h3>
+                  <p className="text-xs font-semibold text-amber-200 tracking-wide">
+                    {member.role}
+                  </p>
+                </div>
+              </div>
+
+              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-wider mb-1.5" style={{ color: theme.primary }}>
+                    {member.affiliation}
+                  </p>
+                  <p className="text-xs sm:text-sm font-medium leading-relaxed mb-3" style={{ color: theme.textMuted }}>
+                    {member.specialization}
+                  </p>
+                </div>
+                <div className="pt-3 border-t italic text-xs leading-normal" style={{ borderColor: theme.border, color: theme.textLight }}>
+                  &ldquo;{member.quote}&rdquo;
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+

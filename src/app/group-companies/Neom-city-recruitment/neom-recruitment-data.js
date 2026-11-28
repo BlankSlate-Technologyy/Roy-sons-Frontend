@@ -114,7 +114,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years (Renewable)",
     type: "Full Time (Expatriate)",
     urgentBadge: true,
-    image: "/neomrecruitment/hero_mega_infra.jpg",
+    image: "/neomrecruitment/job_civ_01_structural.jpg",
     benefits: [
       "Furnished family accommodation or high-grade housing allowance",
       "Comprehensive medical insurance for employee and dependents",
@@ -151,7 +151,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: false,
-    image: "/neomrecruitment/hero_mega_infra.jpg",
+    image: "/neomrecruitment/job_civ_02_surveyor.jpg",
     benefits: [
       "Free premium company bachelor camp accommodation",
       "Comprehensive BUPA healthcare coverage",
@@ -185,7 +185,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: true,
-    image: "/neomrecruitment/hero_mega_infra.jpg",
+    image: "/neomrecruitment/job_civ_03_mep.jpg",
     benefits: [
       "Comprehensive medical coverage (Tier 1 Hospital Network)",
       "Annual economy roundtrip air ticket",
@@ -220,7 +220,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years (Renewable)",
     type: "Full Time",
     urgentBadge: true,
-    image: "/neomrecruitment/hero_healthcare.jpg",
+    image: "/neomrecruitment/job_med_01_cardiologist.jpg",
     benefits: [
       "Luxury executive villa in private hospital residential compound",
       "Private school fee subsidy for up to 3 dependent children",
@@ -255,7 +255,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time (Rotational Shifts)",
     urgentBadge: true,
-    image: "/neomrecruitment/hero_healthcare.jpg",
+    image: "/neomrecruitment/job_med_02_icu_nurse.jpg",
     benefits: [
       "Free furnished air-conditioned hospital nursing compound housing",
       "Free transportation between residence and hospital campus",
@@ -290,7 +290,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: false,
-    image: "/neomrecruitment/hero_healthcare.jpg",
+    image: "/neomrecruitment/job_med_03_biomedical.jpg",
     benefits: [
       "Accommodation allowance or provided housing",
       "Comprehensive Hamad health card and private insurance",
@@ -323,7 +323,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time (Site Operations)",
     urgentBadge: true,
-    image: "/neomrecruitment/hero_trades.jpg",
+    image: "/neomrecruitment/job_tra_01_welder.jpg",
     benefits: [
       "Free air-conditioned camp accommodation with laundry services",
       "Free 3-time hot meals catering in dining mess",
@@ -358,7 +358,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: true,
-    image: "/neomrecruitment/hero_trades.jpg",
+    image: "/neomrecruitment/job_tra_02_electrician.jpg",
     benefits: [
       "Company camp accommodation + food provided",
       "Medical insurance and work injury compensation",
@@ -390,7 +390,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: false,
-    image: "/neomrecruitment/hero_trades.jpg",
+    image: "/neomrecruitment/job_tra_03_mechanic.jpg",
     benefits: [
       "Free accommodation, food allowance, and medical coverage",
       "Roundtrip air travel every 2 years",
@@ -422,7 +422,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years (Renewable)",
     type: "Full Time",
     urgentBadge: true,
-    image: "/neomrecruitment/card_oilfield.jpg",
+    image: "/neomrecruitment/job_oil_01_petrochem.jpg",
     benefits: [
       "Furnished housing in private refinery residential village",
       "Family visa status with schooling support allowance",
@@ -456,7 +456,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: true,
-    image: "/neomrecruitment/card_oilfield.jpg",
+    image: "/neomrecruitment/job_oil_02_hse.jpg",
     benefits: [
       "Executive family housing allowance + transport vehicle",
       "Full private medical insurance",
@@ -489,7 +489,7 @@ export const JOB_VACANCIES = [
     contractDuration: "Permanent / Open-Ended",
     type: "Full Time (Hybrid Options)",
     urgentBadge: true,
-    image: "/neomrecruitment/card_tech.jpg",
+    image: "/neomrecruitment/job_tech_01_cloud.jpg",
     benefits: [
       "Relocation package including 30 days initial hotel stay and flight tickets",
       "Comprehensive family health insurance (Globality Health)",
@@ -522,7 +522,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: false,
-    image: "/neomrecruitment/card_tech.jpg",
+    image: "/neomrecruitment/job_tech_02_cybersecurity.jpg",
     benefits: [
       "Housing and transport allowance",
       "Premium health insurance",
@@ -554,7 +554,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: true,
-    image: "/neomrecruitment/card_hospitality.jpg",
+    image: "/neomrecruitment/job_hsp_01_chef.jpg",
     benefits: [
       "Luxury island resort private accommodation",
       "Full food and culinary amenities provided",
@@ -586,7 +586,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: false,
-    image: "/neomrecruitment/card_hospitality.jpg",
+    image: "/neomrecruitment/job_hsp_02_frontoffice.jpg",
     benefits: [
       "Accommodation provided or housing allowance",
       "Duty meals provided in staff restaurant",
@@ -618,7 +618,7 @@ export const JOB_VACANCIES = [
     contractDuration: "2 Years",
     type: "Full Time",
     urgentBadge: false,
-    image: "/neomrecruitment/card_mobilize.jpg",
+    image: "/neomrecruitment/job_log_01_aviation.jpg",
     benefits: [
       "Airport apron housing allowance or company compound accommodation",
       "Private medical insurance",
@@ -651,7 +651,7 @@ export const JOB_VACANCIES = [
     contractDuration: "3 Years (Renewable)",
     type: "Executive Placement",
     urgentBadge: true,
-    image: "/neomrecruitment/hero_executive_search.jpg",
+    image: "/neomrecruitment/job_exec_01_director.jpg",
     benefits: [
       "Executive family villa in premium Riyadh compound",
       "Full family private medical and life insurance",
@@ -676,7 +676,7 @@ export const RECRUITMENT_SERVICES = [
     icon: "UserSearch",
     title: "Executive Search & C-Suite Headhunting",
     desc: "Discreet, high-impact identification and recruitment of Managing Directors, Chief Engineers, Medical Directors, and senior executives worldwide.",
-    image: "/neomrecruitment/hero_executive_search.jpg",
+    image: "/neomrecruitment/service_executive_search.jpg",
     features: [
       "Direct confidential boardroom approach and talent mapping",
       "Psychometric profiling and leadership aptitude evaluation",
@@ -689,7 +689,7 @@ export const RECRUITMENT_SERVICES = [
     icon: "Globe2",
     title: "Mass Overseas Workforce Deployment",
     desc: "Licensed Overseas Employment Promoter (OEP) mobilizing hundreds to thousands of verified professionals, engineers, and technicians for giga-projects.",
-    image: "/neomrecruitment/hero_mega_infra.jpg",
+    image: "/neomrecruitment/service_mass_deployment.jpg",
     features: [
       "Turnkey mobilization of 500 to 5,000 workers per assignment",
       "Bureau of Emigration certified fast-track visa processing",
@@ -702,7 +702,7 @@ export const RECRUITMENT_SERVICES = [
     icon: "HeartPulse",
     title: "Tertiary Healthcare & Medical Staffing",
     desc: "Recruitment of board-certified clinical doctors, intensive care nurses, and biomedical technologists for premier Middle Eastern hospital networks.",
-    image: "/neomrecruitment/hero_healthcare.jpg",
+    image: "/neomrecruitment/service_healthcare.jpg",
     features: [
       "Primary source DataFlow credential verification",
       "SCFHS / MOPH / DOH professional licensing assistance",
@@ -715,7 +715,7 @@ export const RECRUITMENT_SERVICES = [
     icon: "HardHat",
     title: "Technical Skill Verification & Trade Testing",
     desc: "Rigorous hands-on skill verification in our accredited trade testing centers, ensuring candidates meet exact international engineering standards.",
-    image: "/neomrecruitment/hero_trades.jpg",
+    image: "/neomrecruitment/service_trade_testing.jpg",
     features: [
       "Practical 6G pipe welding, electrical, and HVAC test bays",
       "Heavy earthmoving machinery simulator testing",
@@ -728,7 +728,7 @@ export const RECRUITMENT_SERVICES = [
     icon: "Fuel",
     title: "Petrochemical & Energy Sector Staffing",
     desc: "Supplying certified operational engineers, shutdown turnaround technicians, and NEBOSH safety officers for refineries and offshore facilities.",
-    image: "/neomrecruitment/card_oilfield.jpg",
+    image: "/neomrecruitment/service_energy.jpg",
     features: [
       "Turnaround & emergency shutdown specialist squads",
       "H2S safety awareness and offshore survival certified",
@@ -741,7 +741,7 @@ export const RECRUITMENT_SERVICES = [
     icon: "FileCheck",
     title: "Turnkey Visa, GAMCA & Emigration Processing",
     desc: "Flawless government liaison and consular desk managing embassy visa endorsements, biometric attestations, and protex legal clearance.",
-    image: "/neomrecruitment/card_mobilize.jpg",
+    image: "/neomrecruitment/service_visa_mobilization.jpg",
     features: [
       "Direct Saudi Enjaz, E-Wakalah, and MOFA portal integrations",
       "Guaranteed zero documentation rejection protocol",
@@ -756,42 +756,42 @@ export const SECTOR_SOLUTIONS = [
     title: "Construction & Smart Cities",
     tag: "Civil Infrastructure",
     desc: "Turnkey supply of 20,000+ engineers, surveyors, crane operators, and construction supervisors for visionary smart cities including NEOM and The Line.",
-    image: "/neomrecruitment/hero_mega_infra.jpg",
+    image: "/neomrecruitment/sector_smart_cities.jpg",
     metric: "25,000+ Workers Mobilized",
   },
   {
     title: "Healthcare & Medical Cities",
     tag: "Clinical Excellence",
     desc: "Supplying certified medical clinicians, ICU/ER nursing teams, and lab technologists to accredited tertiary medical complexes across KSA and UAE.",
-    image: "/neomrecruitment/hero_healthcare.jpg",
+    image: "/neomrecruitment/sector_medical_cities.jpg",
     metric: "4,500+ Medical Staff",
   },
   {
     title: "Oil, Gas & Petrochemicals",
     tag: "Energy Infrastructure",
     desc: "Certified process engineers, 6G pipe fabricators, instrumentation technicians, and refinery operators for major Gulf oil companies.",
-    image: "/neomrecruitment/card_oilfield.jpg",
+    image: "/neomrecruitment/sector_oil_gas.jpg",
     metric: "12,000+ Plant Technicians",
   },
   {
     title: "Luxury 5-Star Hospitality",
     tag: "Tourism & Culinary",
     desc: "Recruiting world-class executive chefs, food & beverage directors, front office managers, and resort service teams for Red Sea islands.",
-    image: "/neomrecruitment/card_hospitality.jpg",
+    image: "/neomrecruitment/sector_hospitality.jpg",
     metric: "3,800+ Hospitality Staff",
   },
   {
     title: "Information Technology & AI",
     tag: "Digital Innovation",
     desc: "Placing cloud architects, cybersecurity specialists, DevOps leads, and full-stack software engineers in enterprise tech hubs.",
-    image: "/neomrecruitment/card_tech.jpg",
+    image: "/neomrecruitment/sector_tech_ai.jpg",
     metric: "1,500+ Tech Specialists",
   },
   {
     title: "Aviation, Ports & Logistics",
     tag: "Global Supply Chain",
     desc: "Mobilizing airport ground handlers, air cargo logistics specialists, gantry crane operators, and fleet transport coordinators.",
-    image: "/neomrecruitment/card_mobilize.jpg",
+    image: "/neomrecruitment/sector_aviation_logistics.jpg",
     metric: "6,200+ Logistics Staff",
   },
 ];

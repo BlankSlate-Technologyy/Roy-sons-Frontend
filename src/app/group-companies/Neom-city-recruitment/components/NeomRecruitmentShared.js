@@ -1038,3 +1038,116 @@ export function NeomRecruitmentFooter() {
     </footer>
   );
 }
+
+// ─── Executive Leadership & Team Section ─────────────────────────────
+import { NEOM_RECRUITMENT_TEAM } from "../team-data";
+
+export function NeomRecruitmentTeamSection({ bg = "bg-white", showHeader = true }) {
+  return (
+    <section className={`py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b ${bg}`} style={{ borderColor: theme.border }}>
+      <div className="mx-auto max-w-7xl">
+        {showHeader && (
+          <div className="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
+            <SectionLabel center>Executive Governance &amp; Global Mobility</SectionLabel>
+            <SectionHeading center className="mb-3">
+              Executive Directorate &amp; Senior Leadership
+            </SectionHeading>
+            <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
+              Spearheaded by licensed overseas employment promoters, certified trade assessors, and healthcare credentialing specialists with over two decades of global deployment integrity.
+            </p>
+          </div>
+        )}
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {NEOM_RECRUITMENT_TEAM.map((member) => (
+            <div
+              key={member.id}
+              className="group rounded-2xl border bg-white overflow-hidden shadow-xs hover:shadow-xl hover:border-[#0072CE] transition-all duration-300 flex flex-col justify-between"
+              style={{ borderColor: theme.border }}
+            >
+              <div>
+                {/* Executive Headshot */}
+                <div className="relative w-full h-64 bg-slate-100 overflow-hidden">
+                  <Image
+                    src={member.image}
+                    alt={member.name}
+                    fill
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#07152B]/90 via-transparent to-transparent" />
+                  <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#07152B]/90 text-white backdrop-blur-xs border border-white/20">
+                      {member.experience}
+                    </span>
+                  </div>
+                  <div className="absolute bottom-3 left-4 right-4 text-white">
+                    <p className="text-[11px] font-bold text-[#00A896] uppercase tracking-wider mb-0.5">
+                      {member.division}
+                    </p>
+                    <h3 className="text-base sm:text-lg font-black uppercase tracking-tight leading-snug">
+                      {member.name}
+                    </h3>
+                  </div>
+                </div>
+
+                {/* Profile Details */}
+                <div className="p-5 space-y-3">
+                  <div>
+                    <span className="text-xs sm:text-[13px] font-bold text-[#0F2B5B] block leading-snug">
+                      {member.role}
+                    </span>
+                    <span className="text-[11px] font-semibold text-slate-500 block mt-0.5">
+                      {member.credentials}
+                    </span>
+                  </div>
+
+                  <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
+                    {member.bio}
+                  </p>
+
+                  <div className="p-2.5 rounded-xl bg-sky-50/70 border border-sky-100">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#0072CE] block mb-0.5">
+                      Track Record &amp; Impact
+                    </span>
+                    <span className="text-xs font-bold text-slate-800">
+                      {member.achievements}
+                    </span>
+                  </div>
+
+                  {/* Core Expertise Tags */}
+                  <div className="pt-2 border-t" style={{ borderColor: theme.border }}>
+                    <p className="text-[10.5px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">
+                      Key Competencies:
+                    </p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {member.expertise.map((exp, idx) => (
+                        <span
+                          key={idx}
+                          className="text-[10.5px] font-medium bg-slate-100 text-slate-700 px-2 py-0.5 rounded-md"
+                        >
+                          • {exp}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="p-5 pt-0">
+                <Link
+                  href="/group-companies/Neom-city-recruitment/contact"
+                  className="w-full py-2.5 rounded-xl bg-slate-50 hover:bg-[#0072CE] hover:text-white border border-slate-200 hover:border-[#0072CE] text-xs font-black uppercase tracking-wider text-[#07152B] flex items-center justify-center gap-1.5 transition-all cursor-pointer"
+                >
+                  <span>Connect With Directorate</span>
+                  <ArrowRight size={13} />
+                </Link>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+

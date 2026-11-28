@@ -89,7 +89,7 @@ export const SERVICES_LIST = [
     subtitle: "Solid Walnut, Teak & Sheesham Handcrafted Masterpieces",
     tag: "Residential Furniture",
     icon: Sofa,
-    image: "/maxwood/hero_living.jpg",
+    image: "/maxwood/service_residential_furniture.jpg",
     desc: "Custom-designed and precision-crafted residential furniture tailored to distinct architectural spaces, combining kiln-dried natural hardwoods with luxury imported upholstery and brass details.",
     deliverables: [
       "Solid American walnut and Burma teak dining suites with bookmatched grain tops",
@@ -105,7 +105,7 @@ export const SERVICES_LIST = [
     subtitle: "Boardroom Tables, Ergonomic Workstations & CEO Suites",
     tag: "Corporate Fitouts",
     icon: Briefcase,
-    image: "/maxwood/executive_boardroom.jpg",
+    image: "/maxwood/service_corporate_fitouts.jpg",
     desc: "High-performance commercial office furniture and executive millwork designed to inspire productivity, foster collaboration, and reflect corporate prestige.",
     deliverables: [
       "Grand 20+ seater executive boardroom tables with integrated wire management",
@@ -121,7 +121,7 @@ export const SERVICES_LIST = [
     subtitle: "Photorealistic 3D Concept, Material Curation & Site Execution",
     tag: "Interior Architecture",
     icon: Palette,
-    image: "/maxwood/architectural_paneling.jpg",
+    image: "/maxwood/service_interior_architecture.jpg",
     desc: "Full-service interior architecture and project management covering conceptual design, 3D visualization, material selection, custom fabrication, and white-glove site delivery.",
     deliverables: [
       "Photorealistic 3D spatial renderings, material boards, and lighting layouts",
@@ -137,7 +137,7 @@ export const SERVICES_LIST = [
     subtitle: "Resort Guestrooms, Fine-Dining Seating & Lobby Millwork",
     tag: "Hospitality Millwork",
     icon: Home,
-    image: "/maxwood/hospitality_lounge.jpg",
+    image: "/maxwood/service_hospitality_millwork.jpg",
     desc: "High-durability commercial contract furniture engineered for luxury hotels, boutique resorts, fine-dining restaurants, and corporate banquet halls.",
     deliverables: [
       "Complete hotel guestroom packages: bed frames, vanity counters, luggage benches",
@@ -153,7 +153,7 @@ export const SERVICES_LIST = [
     subtitle: "Acoustic Fluted Wall Slats, Concealed Doors & Coffered Ceilings",
     tag: "Architectural Millwork",
     icon: Hammer,
-    image: "/maxwood/architectural_paneling.jpg",
+    image: "/maxwood/service_architectural_paneling.jpg",
     desc: "Custom architectural millwork and wood cladding systems that add warmth, acoustic absorption, and spatial grandeur to interior spaces.",
     deliverables: [
       "Acoustic fluted and ribbed wall paneling with sound-absorbing felt backings",
@@ -169,7 +169,7 @@ export const SERVICES_LIST = [
     subtitle: "German Hardware, Smoked Oak & Walk-in Dressing Suites",
     tag: "Modular Millwork",
     icon: Utensils,
-    image: "/maxwood/modular_kitchen.jpg",
+    image: "/maxwood/service_modular_kitchens.jpg",
     desc: "Precision modular kitchen cabinetry and custom walk-in dressing suites designed with German Blum fittings, quartz islands, and motorized accessories.",
     deliverables: [
       "Modular kitchen cabinets with soft-close Blum hinges and motorized lift systems",
@@ -195,7 +195,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "360cm (W) x 240cm (D) x 82cm (H)",
     warranty: "10-Year Structural Frame Warranty",
     leadTime: "3-4 Weeks Custom Production",
-    image: "/maxwood/hero_living.jpg",
+    image: "/maxwood/catalog_living_sectional.jpg",
     desc: "Expansive sculptural L-shaped sectional sofa designed for grand open-concept living rooms. Features an exposed solid American walnut perimeter ledge that doubles as a built-in side table.",
     features: [
       "Feather-down pillow top over high-resilience 45-density foam core",
@@ -216,7 +216,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "84cm (W) x 88cm (D) x 76cm (H)",
     warranty: "10-Year Structural Warranty",
     leadTime: "2-3 Weeks",
-    image: "/maxwood/bespoke_chair.jpg",
+    image: "/maxwood/catalog_living_armchair.jpg",
     desc: "A timeless mid-century inspired lounge chair showcasing continuous curved wooden armrests sculpted by hand from single blocks of walnut.",
     features: [
       "Hand-shaped sculptural armrests with seamless finger-joint detailing",
@@ -237,7 +237,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "160cm (L) x 85cm (W) x 38cm (H)",
     warranty: "5-Year Surface & Structure Warranty",
     leadTime: "2-3 Weeks",
-    image: "/maxwood/hero_living.jpg",
+    image: "/maxwood/catalog_living_live_edge_table.jpg",
     desc: "Low-profile architectural coffee table highlighting the raw organic beauty of two bookmatched walnut slabs joined with solid brass butterfly bowties.",
     features: [
       "Continuous butterfly joint inlays in solid brushed brass",
@@ -258,7 +258,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "260cm (L) x 50cm (D) x 55cm (H)",
     warranty: "7-Year Mechanical & Structural Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/architectural_paneling.jpg",
+    image: "/maxwood/catalog_living_fluted_credenza.jpg",
     desc: "Contemporary lowboard media unit characterized by precision 3D CNC fluted wooden tambours, acoustic speaker fabric compartments, and smart wire management.",
     features: [
       "Acoustic perforated slats allowing infrared remote signals to pass through",
@@ -281,7 +281,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "720cm (L) x 180cm (W) x 75cm (H)",
     warranty: "10-Year Commercial Warranty",
     leadTime: "4-5 Weeks Custom Fabrication",
-    image: "/maxwood/executive_boardroom.jpg",
+    image: "/maxwood/catalog_office_boardroom_table.jpg",
     desc: "Monumental executive boardroom table designed for corporate headquarters, banks, and diplomatic institutions. Engineered with internal steel backbone for zero mid-span sagging.",
     features: [
       "Custom central resin river or solid bookmatched grain configuration",
@@ -302,7 +302,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "280cm (L) x 110cm (W) x 76cm (H)",
     warranty: "10-Year Structural Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/office_desk.jpg",
+    image: "/maxwood/catalog_office_ceo_desk.jpg",
     desc: "Commanding executive workstation featuring an asymmetric cantilevering desktop, integrated modesty panel, and credenza storage with secret biometric security compartment.",
     features: [
       "Inlaid hand-stitched Italian saddle leather writing blotter pad",
@@ -323,7 +323,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "280cm (L) x 140cm (W) x 65-130cm (Adjustable H)",
     warranty: "7-Year Commercial & Motor Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/executive_boardroom.jpg",
+    image: "/maxwood/catalog_office_agile_workstations.jpg",
     desc: "Motorized height-adjustable ergonomic workstations designed for modern corporate offices, featuring acoustic fabric dividers and central cable trays.",
     features: [
       "Whisper-quiet dual electric motors with 4 digital height presets",
@@ -344,7 +344,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "420cm (L) x 90cm (D) x 110cm (H)",
     warranty: "10-Year Structural Warranty",
     leadTime: "4 Weeks",
-    image: "/maxwood/office_desk.jpg",
+    image: "/maxwood/catalog_office_reception_counter.jpg",
     desc: "Monumental curved corporate reception desk combining parametric wooden flutes, illuminated natural stone facade, and dual ergonomic receptionist workstations.",
     features: [
       "Dual ADA-compliant transaction counter and wheelchair check-in zone",
@@ -367,7 +367,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "380cm (L) x 120cm (W) x 76cm (H)",
     warranty: "10-Year Structural Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/dining_suite.jpg",
+    image: "/maxwood/catalog_dining_royal_suite.jpg",
     desc: "A majestic centerpiece dining table engineered for formal entertaining. Features a seamless bookmatched tabletop supported by sculptural double-V wooden trestles.",
     features: [
       "Includes 12 master dining chairs with sculpted lumbar support",
@@ -388,7 +388,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "240cm (Radius) x 70cm (D) x 95cm (H)",
     warranty: "5-Year Commercial High-Traffic Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/hospitality_lounge.jpg",
+    image: "/maxwood/catalog_dining_restaurant_booth.jpg",
     desc: "Semi-circular plush upholstered dining booth developed for luxury boutique restaurants, private dining clubs, and hotel breakfast lounges.",
     features: [
       "Fluted vertical channel-tufted backrest in commercial velvet",
@@ -409,7 +409,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "80cm (Diameter) x 76cm (H)",
     warranty: "5-Year Structural Warranty",
     leadTime: "2-3 Weeks",
-    image: "/maxwood/dining_detail.jpg",
+    image: "/maxwood/catalog_dining_marble_bistro.jpg",
     desc: "Elegant cafe and terrace table combining durable natural Burma teak with a precision waterjet-cut circular marble center.",
     features: [
       "Solid 32mm thick teak perimeter rim with seamless brass rim inlay",
@@ -430,7 +430,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "220cm (L) x 52cm (D) x 85cm (H)",
     warranty: "10-Year Structural Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/dining_detail.jpg",
+    image: "/maxwood/catalog_dining_buffet_credenza.jpg",
     desc: "Sophisticated dining room side credenza featuring rare walnut burl veneer doors, velvet-lined silverware organizer drawers, and a spill-proof serving top.",
     features: [
       "Felt-lined cutlery drawers with customizable cedar dividers",
@@ -453,7 +453,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "320cm (Total Headboard W) x 220cm (L) x 135cm (H)",
     warranty: "10-Year Structural Frame Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/hero_living.jpg",
+    image: "/maxwood/catalog_bed_platform_suite.jpg",
     desc: "Architectural master bed featuring an expansive 3.2-meter fluted timber headboard with integrated floating nightstands, touch sensor bedside reading lights, and upholstered headrests.",
     features: [
       "Solid walnut floating nightstands with concealed drawer glides",
@@ -474,7 +474,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "Custom Scaled to Room (Floor-to-Ceiling up to 3.5m)",
     warranty: "10-Year Cabinetry & Hardware Warranty",
     leadTime: "4-5 Weeks Custom Fabrication",
-    image: "/maxwood/architectural_paneling.jpg",
+    image: "/maxwood/catalog_bed_walkin_closet.jpg",
     desc: "Ultra-luxury walk-in wardrobe system equipped with bronze-tinted smoked glass doors, automatic proximity LED lighting, velvet watch organizers, and climate-controlled shoe storage.",
     features: [
       "Sensored 3000K warm LED vertical strip channels inside every cabinet upright",
@@ -495,7 +495,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "165cm (W) x 52cm (D) x 88cm (H)",
     warranty: "10-Year Structural Warranty",
     leadTime: "2-3 Weeks",
-    image: "/maxwood/bespoke_chair.jpg",
+    image: "/maxwood/catalog_bed_sculpted_dresser.jpg",
     desc: "Artisanal bedroom dresser with curved perimeter edges, recessed handle channel grips, and dovetail drawer boxes crafted from solid English oak.",
     features: [
       "Authentic English dovetail joinery visible on drawer fronts",
@@ -518,7 +518,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "Modules: 60cm (W) x 280cm / 320cm (H) x 22mm (D)",
     warranty: "10-Year Performance & Colorfast Warranty",
     leadTime: "2-3 Weeks per 1,000 sq ft",
-    image: "/maxwood/architectural_paneling.jpg",
+    image: "/maxwood/catalog_millwork_acoustic_slats.jpg",
     desc: "State-of-the-art acoustic timber paneling engineered for boardrooms, luxury villas, auditoriums, and private home cinemas. Dramatically absorbs sound reverberation while providing warm Scandinavian luxury.",
     features: [
       "Certified NRC 0.85 sound absorption coefficient for crystal-clear acoustics",
@@ -539,7 +539,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "Up to 360cm (H) x 140cm (W) x 65mm (Thickness)",
     warranty: "10-Year Mechanical Pivot Warranty",
     leadTime: "3-4 Weeks",
-    image: "/maxwood/architectural_paneling.jpg",
+    image: "/maxwood/catalog_millwork_pivot_door.jpg",
     desc: "Monumental flush pivot door that vanishes into adjoining acoustic fluted wood walls. Engineered to rotate effortlessly with fingertip touch despite weighing up to 250 kg.",
     features: [
       "FritsJurgens System M+ hydraulic hinge with adjustable closing dampers",
@@ -560,7 +560,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "Custom Grids: 60x60cm, 90x90cm, or 120x120cm Coffers",
     warranty: "10-Year Sag-Free Guarantee",
     leadTime: "4 Weeks",
-    image: "/maxwood/architectural_paneling.jpg",
+    image: "/maxwood/catalog_millwork_coffered_ceiling.jpg",
     desc: "Geometric coffered ceiling grid adding classical architectural depth and acoustic management to executive boardrooms, hotel lobbies, and formal residential drawing rooms.",
     features: [
       "Concealed cove channels for indirect warm LED perimeter lighting",
@@ -583,7 +583,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "Island: 360cm x 120cm | Wall Run: 480cm x 260cm (H)",
     warranty: "10-Year Comprehensive Kitchen Warranty",
     leadTime: "4-5 Weeks",
-    image: "/maxwood/modular_kitchen.jpg",
+    image: "/maxwood/catalog_kitchen_island.jpg",
     desc: "A masterpiece of German-standard kitchen engineering. Seamlessly pairs warm smoked oak wood grain with monolithic Calacatta quartz waterfall countertops and motorized touch drawers.",
     features: [
       "100% waterproof 18mm marine plywood carcasses resistant to boiling water",
@@ -604,7 +604,7 @@ export const FULL_CATALOG_LISTINGS = [
     dimensions: "240cm (L) x 90cm (W) x 6.5cm (Thickness)",
     warranty: "10-Year Structural Deflection Guarantee",
     leadTime: "2-3 Weeks",
-    image: "/maxwood/kitchen_island.jpg",
+    image: "/maxwood/catalog_kitchen_breakfast_bar.jpg",
     desc: "Dramatic cantilevered solid walnut dining bar extending gracefully from the kitchen marble island, creating an inviting space for casual family dining and morning coffee.",
     features: [
       "Solid end-grain edge detail showcasing organic timber rings",
@@ -625,7 +625,7 @@ export const SIGNATURE_PROJECTS = [
     scale: "120 Luxury Guest Suites, 4 Presidential Chalets, 3 Restaurants",
     scope: "Complete turnkey architectural millwork, guestroom furniture packages, fluted lobby paneling, and bespoke dining chairs.",
     specs: ["120 Guestroom Furniture Packages", "Solid Burma Teak & Kiln-Dried Walnut", "100% Fire-Retardant Fabric Upholstery"],
-    image: "/maxwood/hospitality_lounge.jpg",
+    image: "/maxwood/project_mountain_resort.jpg",
     tag: "Hospitality Resort",
     duration: "6 Months",
     outcome: "Delivered 3 weeks ahead of resort soft launch; praised as the premier mountain luxury retreat in Pakistan.",
@@ -639,7 +639,7 @@ export const SIGNATURE_PROJECTS = [
     scale: "6 Floors Executive Fitout, 24-Seater Boardroom, 18 Director Suites",
     scope: "Architectural AcoustiFlute acoustic wall cladding, monumental 24-seater conference table with pop-up monitors, and custom leather desks.",
     specs: ["2,400 Sq Meters Acoustic Wall Cladding", "7.2m Solid American Walnut Boardroom Table", "Hafele Biometric Locking Credenzas"],
-    image: "/maxwood/executive_boardroom.jpg",
+    image: "/maxwood/project_commercial_bank_hq.jpg",
     tag: "Corporate Headquarters",
     duration: "4 Months",
     outcome: "Reduced boardroom acoustic reverberation by 68%; established a commanding corporate design language for executive leadership.",
@@ -653,7 +653,7 @@ export const SIGNATURE_PROJECTS = [
     scale: "18,000 Sq Ft Luxury Contemporary Villa",
     scope: "Bespoke architectural woodwork: 14 floor-to-ceiling concealed pivot doors, 3 master dressing suites, modular chef kitchen, and formal dining suite.",
     specs: ["14 Concealed FritsJurgens Pivot Doors", "Smoked Glass Walk-In Wardrobes with Sensor LEDs", "12-Seater Solid Walnut Dining Suite"],
-    image: "/maxwood/hero_living.jpg",
+    image: "/maxwood/project_royal_palm_villa.jpg",
     tag: "Luxury Mega-Villa",
     duration: "5 Months",
     outcome: "Won Best Residential Interior Architecture Award; seamless alignment between architectural millwork and custom furniture.",
@@ -667,7 +667,7 @@ export const SIGNATURE_PROJECTS = [
     scale: "450 Agile Height-Adjustable Workstations & 18 Meeting Pods",
     scope: "Turnkey manufacturing and deployment of ergonomic sit-stand desks, acoustic felt meeting booths, cafeteria booth seating, and CEO suite.",
     specs: ["450 Motorized Linak Sit-Stand Desks", "18 Solid Oak Acoustic Privacy Pods", "5-Axis CNC Precision Fabricated Oak"],
-    image: "/maxwood/office_desk.jpg",
+    image: "/maxwood/project_fintech_campus.jpg",
     tag: "Tech Office Campus",
     duration: "3 Months",
     outcome: "Enabled 40% higher collaborative efficiency and earned top corporate wellness rating for ergonomic physical infrastructure.",
@@ -681,7 +681,7 @@ export const SIGNATURE_PROJECTS = [
     scale: "150-Cover Fine-Dining Restaurant & Private Cocktail Club",
     scope: "Custom curved velvet dining booths, 12-meter backlit onyx & walnut cocktail counter, temperature-controlled wine cabinetry, and fluted ceiling baffles.",
     specs: ["150 High-Traffic Commercial Velvet Booths", "12-Meter Backlit Onyx & Walnut Bar", "Curved Acoustic Ceiling Baffles"],
-    image: "/maxwood/dining_suite.jpg",
+    image: "/maxwood/project_rooftop_lounge.jpg",
     tag: "Fine-Dining Lounge",
     duration: "2.5 Months",
     outcome: "Iconic culinary landmark in Islamabad; woodwork withstands heavy 1,000+ daily guest turnover with zero finish degradation.",
@@ -695,7 +695,7 @@ export const SIGNATURE_PROJECTS = [
     scale: "6 Master Bedroom Suites & State Banquet Dining Room",
     scope: "Heirloom handcrafted furniture suites in seasoned Sheesham rosewood and Burma teak with mother-of-pearl inlay detailing, master bedroom suites, and formal credenzas.",
     specs: ["Traditional Mortise Joinery with MOP Inlays", "6 Master Bedroom Suites with Upholstered Beds", "100% FSC-Certified Seasoned Hardwoods"],
-    image: "/maxwood/kitchen_island.jpg",
+    image: "/maxwood/project_diplomatic_residence.jpg",
     tag: "Presidential Protocol",
     duration: "4 Months",
     outcome: "Flawless state-level delivery satisfying rigorous protocol and security standards.",

@@ -34,6 +34,7 @@ const CATEGORIES = [
   "Dairy Products",
   "Bakery & Confectionery",
   "Beverages & Juices",
+  "Mineral Salt Processing",
 ];
 
 const SIGNATURE_PROJECTS = [
@@ -44,7 +45,7 @@ const SIGNATURE_PROJECTS = [
     status: "Operational – 45,000 Tons Annual Capacity",
     desc: "Turnkey automated industrial freezing plant featuring European fluid-bed IQF cryogenic tunnels, optical color sorting, and automated form-fill-seal packaging for export.",
     specs: ["Capacity: 45,000 Tons/Year Cryogenic Flash-Frozen Capacity", "Technology: -38°C Individual Quick Freezing (IQF) Tunnel Line", "Certifications: ISO 22000, HACCP, BRCGS & Halal Certified"],
-    image: "/waltonfood/hero_gourmet_production.jpg",
+    image: "/waltonfood/hero_iqf_freezing.jpg",
     tag: "IQF Mega-Plant",
   },
   {
@@ -54,7 +55,7 @@ const SIGNATURE_PROJECTS = [
     status: "Operational – 30,000 Liters Per Hour",
     desc: "Advanced dairy and natural fruit beverage processing plant equipped with direct steam injection UHT pasteurization and high-speed aseptic carton packaging lines.",
     specs: ["Throughput: 30,000 Liters/Hour Automated Processing Speed", "Packaging: 250ml / 1-Liter Aseptic Tetra-Brik & PET Bottle Lines", "Hygiene: Automated Clean-in-Place (CIP) Sterile Sanitation"],
-    image: "/waltonfood/card_dairy_processing.jpg",
+    image: "/waltonfood/hero_dairy_beverage.jpg",
     tag: "Aseptic Dairy Facility",
   },
   {
@@ -64,7 +65,7 @@ const SIGNATURE_PROJECTS = [
     status: "Operational – 15 Million Pouches Annual Output",
     desc: "Manufacturing ambient shelf-stable traditional and continental ready meals utilizing computer-controlled industrial autoclave retort sterilizers.",
     specs: ["Volume: 15,000,000 Shelf-Stable Retort Meal Pouches Annually", "Shelf-Life: 12-Month Ambient Temperature Storage Stability", "Export Reach: Shipped to Retail Supermarkets in UK, UAE & US"],
-    image: "/waltonfood/card_retort_meals.jpg",
+    image: "/waltonfood/hero_canning_retort.jpg",
     tag: "Retort Meal Plant",
   },
   {
@@ -74,7 +75,7 @@ const SIGNATURE_PROJECTS = [
     status: "Operational – 25 Million Retail Packs Annually",
     desc: "Turnkey contract manufacturing and private label co-packing of savory snacks, biscuits, and extruded snacks for national supermarket chains.",
     specs: ["Capabilities: Nitrogen-Flushed Multi-Layer Barrier Pillow Packs", "Customization: Tailored Flavor Seasonings & Packaging Designs", "Logistics: Weekly 40ft Export Container Consolidated Stuffing"],
-    image: "/waltonfood/hero_mega_plant.jpg",
+    image: "/waltonfood/hero_bakery_line.jpg",
     tag: "Private Label Hub",
   },
   {
@@ -84,7 +85,7 @@ const SIGNATURE_PROJECTS = [
     status: "Operational – 20,000 Tons Annual Capacity",
     desc: "High-volume tomato processing and sauce formulation plant with vacuum concentration evaporators and sterile 220-liter bag-in-drum packaging for foodservice.",
     specs: ["Evaporation: Triple-Effect Falling Film Vacuum Concentrator", "Packaging: Aseptic 220-Liter Industrial Drums & Retail Pouches", "Sourcing: Contract Farming with 500+ Local Tomato Growers"],
-    image: "/waltonfood/card_ready_meals.jpg",
+    image: "/waltonfood/plant_cold_storage.jpg",
     tag: "Aseptic Condiment Plant",
   },
   {
@@ -96,6 +97,20 @@ const SIGNATURE_PROJECTS = [
     specs: ["Processing: Automated Patty Forming, Breading & Frying Lines", "Freezing: Cryogenic Spiral Freezing Locking in Fresh Texture", "Compliance: 100% Hand-Slaughtered Halal Certified Batch Audit"],
     image: "/waltonfood/hero_food_processing.jpg",
     tag: "Halal Meat Processing",
+  },
+  {
+    name: "Khewra Range Gourmet Mineral Rock Salt Crushing & Export Facility",
+    category: "Mineral Salt Processing",
+    location: "Khewra Salt Range, Jhelum, Punjab",
+    status: "Operational – 60,000 MT Annual Export Throughput",
+    desc: "Turnkey optical sorting, food-grade stainless crushing, triple de-dusting, and automatic grinder packaging plant processing 100% pure Himalayan pink rock salt from Pakistan's prime salt concessions.",
+    specs: [
+      "Capacity: 60,000 MT/Year Optical Sorted Edible Salt",
+      "Purity: 84+ Trace Minerals, Zero Chemical Bleaches/Additives",
+      "Packaging: Ceramic Grinders, Standup Retail Pouches & 25kg Bags",
+    ],
+    image: "/national-mines/mineral-pink-salt.png",
+    tag: "Khewra Mineral Concessions",
   },
 ];
 
@@ -120,7 +135,7 @@ export default function WaltonFoodProjectsPage() {
       <WaltonFoodNavbar onOpenWholesaleModal={() => setIsWholesaleOpen(true)} />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto">
             <SectionLabel center>Industrial Processing Facilities</SectionLabel>
@@ -177,7 +192,7 @@ export default function WaltonFoodProjectsPage() {
       </section>
 
       {/* Projects Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filtered.map((proj) => (
@@ -197,7 +212,7 @@ export default function WaltonFoodProjectsPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#061022]/85 via-transparent to-transparent" />
                     <div className="absolute top-4 left-4">
-                      <span className="text-[10.5px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1E6B43]" style={{ borderColor: theme.border }}>
+                      <span className="text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1E6B43]" style={{ borderColor: theme.border }}>
                         {proj.category}
                       </span>
                     </div>

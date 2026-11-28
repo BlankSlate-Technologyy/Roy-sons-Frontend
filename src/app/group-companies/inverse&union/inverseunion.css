@@ -8,26 +8,38 @@
   --iu-navy-dark: #071A33;
   --iu-blue: #0080FF;          /* Electric Blue Accent */
   --iu-blue-hover: #0066CC;
-  --iu-cyan: #00D2C8;          /* Cyan Teal Highlight */
+  --iu-cyan: #00A8A8;          /* High-Contrast Cyan Teal */
+  --iu-cyan-bright: #00D2C8;
   --iu-white: #ffffff;
-  --iu-off-white: #F8FAFC;     /* Soft slate/off-white background */
+  --iu-off-white: #F8FAFC;
   --iu-border: #E2E8F0;
-  --iu-text-muted: #4A5568;
-  --iu-text-light: #718096;
+  --iu-border-light: #EDF2F7;
+  --iu-text-muted: #475569;
+  --iu-text-light: #64748B;
 }
 
+/* Base light canvas without overriding alternating #F8FAFC or gradient sections */
 body.inverse-union-theme,
 body.inverse-theme,
 .inverse-union-theme,
-.inverse-theme,
+.inverse-theme {
+  background-color: #ffffff;
+  color: var(--iu-navy-dark);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
 body.inverse-union-theme main,
-body.inverse-union-theme section,
+.inverse-union-theme main {
+  background-color: #ffffff;
+  color: var(--iu-navy-dark);
+}
+
 body.inverse-union-theme header,
-.inverse-union-theme main,
-.inverse-union-theme section,
 .inverse-union-theme header {
   background-color: #ffffff !important;
-  color: #4A5568;
+  border-bottom: 1px solid var(--iu-border) !important;
+  color: var(--iu-navy-dark);
 }
 
 body.inverse-union-theme .cursor-pointer,
@@ -35,27 +47,63 @@ body.inverse-union-theme .cursor-pointer,
   cursor: pointer !important;
 }
 
-/* Card hover animation */
+/* Refined Card Elevation & Hover */
+.iu-card,
 .iu-card-hover {
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  background-color: #ffffff;
+  border: 1px solid var(--iu-border);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease !important;
 }
+
+.iu-card:hover,
 .iu-card-hover:hover {
-  transform: translateY(-5px) !important;
-  border-color: #0080FF !important;
-  box-shadow: 0 16px 32px -8px rgba(11, 37, 69, 0.16), 0 0 0 1px rgba(0, 210, 200, 0.25) !important;
+  transform: translateY(-4px) !important;
+  border-color: rgba(0, 128, 255, 0.55) !important;
+  box-shadow: 0 14px 30px -6px rgba(11, 37, 69, 0.12), 0 4px 12px -2px rgba(0, 128, 255, 0.1) !important;
+}
+
+/* Smooth Image Hover Zoom */
+.iu-img-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.iu-img-wrapper img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.iu-card:hover .iu-img-wrapper img,
+.iu-card-hover:hover .iu-img-wrapper img {
+  transform: scale(1.06) !important;
 }
 
 /* Counter box */
 .iu-counter-box {
-  transition: all 0.3s ease !important;
-}
-.iu-counter-box:hover {
-  transform: translateY(-4px) !important;
-  border-color: #0080FF !important;
-  box-shadow: 0 10px 25px rgba(11, 37, 69, 0.1) !important;
+  background-color: #ffffff;
+  border: 1px solid var(--iu-border);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
 }
 
-/* Reset for Inverse & Union Corporation components */
+.iu-counter-box:hover {
+  transform: translateY(-3px) !important;
+  border-color: rgba(0, 128, 255, 0.5) !important;
+  box-shadow: 0 10px 22px rgba(11, 37, 69, 0.08) !important;
+}
+
+/* Clean Scrollbar Hiding for Filter Bars */
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe Typography Reset */
 body.inverse-union-theme a,
 body.inverse-union-theme button,
 body.inverse-union-theme label,
@@ -70,9 +118,6 @@ body.inverse-union-theme span,
 body.inverse-union-theme li {
   -webkit-text-fill-color: inherit;
   text-shadow: none !important;
-  background-image: none !important;
-  background-clip: unset !important;
-  -webkit-background-clip: unset !important;
 }
 
 body.inverse-union-theme svg:not([fill="currentColor"]) {
@@ -87,14 +132,14 @@ body.inverse-union-theme header nav a,
 .inverse-union-theme header nav a {
   font-size: 16px !important;
   font-weight: 700 !important;
-  letter-spacing: 0.01em !important;
+  letter-spacing: 0.015em !important;
+  text-decoration: none !important;
 }
 
-@media (max-width: 1280px) {
+@media (max-width: 1279px) {
   .inverse-union-nav-link,
   body.inverse-union-theme header nav a,
   .inverse-union-theme header nav a {
     font-size: 14.5px !important;
   }
 }
-

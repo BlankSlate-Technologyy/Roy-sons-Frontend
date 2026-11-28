@@ -138,7 +138,7 @@ export default function WaltonFoodContactPage() {
       <WaltonFoodNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto">
             <SectionLabel center>Commercial &amp; Private Label Quotation Desk</SectionLabel>
@@ -173,7 +173,7 @@ export default function WaltonFoodContactPage() {
       </section>
 
       {/* Main Quotation & Office Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Contact Information */}
@@ -197,7 +197,7 @@ export default function WaltonFoodContactPage() {
                       <h4 className="text-base font-black" style={{ color: theme.greenDark }}>
                         {office.city}
                       </h4>
-                      <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-50 border text-[#2D7A4D]" style={{ borderColor: theme.border }}>
+                      <span className="text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-50 border text-[#2D7A4D]" style={{ borderColor: theme.border }}>
                         {office.tag}
                       </span>
                     </div>

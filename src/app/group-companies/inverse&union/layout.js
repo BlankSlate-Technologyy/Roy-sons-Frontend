@@ -12,7 +12,7 @@ export default function InverseUnionLayout({ children }) {
   }, []);
 
   return (
-    <div className="inverse-union-theme inverse-theme min-h-screen bg-white text-[#4A5568]">
+    <div className="inverse-union-theme inverse-theme min-h-screen bg-white text-[#071A33]">
       {children}
     </div>
   );

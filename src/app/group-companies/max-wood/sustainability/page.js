@@ -87,7 +87,7 @@ export default function MaxWoodSustainabilityPage() {
       <MaxWoodNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
@@ -126,7 +126,7 @@ export default function MaxWoodSustainabilityPage() {
             <div className="lg:col-span-5 w-full flex justify-center">
               <div className="relative w-full max-w-[500px] h-[360px] sm:h-[420px] rounded-3xl overflow-hidden shadow-xl border group bg-amber-50/50" style={{ borderColor: theme.border }}>
                 <Image
-                  src="/maxwood/wood_craft.jpg"
+                  src="/maxwood/sustainability_timber.jpg"
                   alt="Sustainable Timber Forestry and Master Joinery"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -177,7 +177,7 @@ export default function MaxWoodSustainabilityPage() {
       </section>
 
       {/* Sustainability Pillars Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Sustainable Craftsmanship Framework</SectionLabel>

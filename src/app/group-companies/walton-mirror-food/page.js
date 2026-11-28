@@ -151,11 +151,11 @@ export default function WaltonFoodHomePage() {
           <div className="relative z-20 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
             <div className="max-w-3xl pt-8 sm:pt-0">
               <div className="flex flex-wrap items-center gap-2.5 mb-4">
-                <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-black uppercase tracking-widest bg-[#1E6B43] text-white shadow-md">
+                <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-widest bg-[#1E6B43] text-white shadow-md">
                   <Factory size={13} className="text-[#F3C677]" />
                   <span>{activeSlideData.tag}</span>
                 </span>
-                <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-white/15 backdrop-blur-md text-[#F3C677] border border-white/20">
+                <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-white/15 backdrop-blur-md text-[#F3C677] border border-white/20">
                   <span className="w-2 h-2 rounded-full bg-[#10B981] animate-ping" />
                   <span>{activeSlideData.statsBadge}</span>
                 </span>
@@ -241,7 +241,7 @@ export default function WaltonFoodHomePage() {
                 }`}
               />
             ))}
-            <span className="text-[11px] font-mono font-bold text-white/80 ml-2">
+            <span className="text-xs font-mono font-bold text-white/80 ml-2">
               0{currentSlide + 1} / 0{HERO_SLIDES.length}
             </span>
           </div>

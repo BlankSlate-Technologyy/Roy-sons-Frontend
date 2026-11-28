@@ -6,7 +6,9 @@
 :root {
   --nc-navy: #0A2540;          /* Deep Smart Navy */
   --nc-navy-dark: #05172A;
+  --nc-navy-card: #102F52;     /* Elevated Dark Navy Card Surface */
   --nc-teal: #008080;          /* Modern Teal / Cyan */
+  --nc-teal-bright: #2DD4BF;   /* Luminous Teal on Dark Surfaces */
   --nc-teal-hover: #006666;
   --nc-emerald: #10B981;       /* Clean Emerald Green */
   --nc-white: #ffffff;
@@ -19,15 +21,9 @@
 body.neom-city-theme,
 body.neom-city-corp-theme,
 .neom-city-theme,
-.neom-city-corp-theme,
-body.neom-city-theme main,
-body.neom-city-theme section,
-body.neom-city-theme header,
-.neom-city-theme main,
-.neom-city-theme section,
-.neom-city-theme header {
-  background-color: #ffffff !important;
-  color: #475569;
+.neom-city-corp-theme {
+  background-color: #ffffff;
+  color: #334155;
 }
 
 body.neom-city-theme .cursor-pointer,
@@ -37,25 +33,27 @@ body.neom-city-theme .cursor-pointer,
 
 /* Card hover animation */
 .neom-card-hover {
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease !important;
 }
 .neom-card-hover:hover {
-  transform: translateY(-5px) !important;
+  transform: translateY(-4px) !important;
   border-color: #008080 !important;
-  box-shadow: 0 16px 32px -8px rgba(10, 37, 64, 0.16), 0 0 0 1px rgba(0, 128, 128, 0.25) !important;
+  box-shadow: 0 16px 32px -8px rgba(10, 37, 64, 0.14), 0 0 0 1px rgba(0, 128, 128, 0.22) !important;
 }
 
 /* Counter box */
 .neom-counter-box {
-  transition: all 0.3s ease !important;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease !important;
 }
 .neom-counter-box:hover {
-  transform: translateY(-4px) !important;
-  border-color: #008080 !important;
-  box-shadow: 0 10px 25px rgba(10, 37, 64, 0.1) !important;
+  transform: translateY(-3px) !important;
+  border-color: #2DD4BF !important;
+  box-shadow: 0 12px 26px rgba(5, 23, 42, 0.14) !important;
 }
 
-/* Reset for Neom City Corporation components */
+/* Clean text rendering reset without wiping dark/gradient surfaces */
 body.neom-city-theme a,
 body.neom-city-theme button,
 body.neom-city-theme label,
@@ -84,7 +82,7 @@ body.neom-city-theme svg:not([fill="currentColor"]) {
 .neom-city-corp-theme header nav a,
 body.neom-city-theme header nav a,
 body.neom-city-corp-theme header nav a {
-  font-size: 16px !important;
+  font-size: 15px !important;
   font-weight: 700 !important;
 }
 
@@ -93,7 +91,15 @@ body.neom-city-corp-theme header nav a {
   .neom-city-corp-theme header nav a,
   body.neom-city-theme header nav a,
   body.neom-city-corp-theme header nav a {
-    font-size: 14.5px !important;
+    font-size: 14px !important;
   }
 }
 
+/* Hide scrollbars on horizontal filter rails */
+.neom-city-theme .scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.neom-city-theme .scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

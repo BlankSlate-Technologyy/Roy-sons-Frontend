@@ -205,7 +205,7 @@ export function WaltonFoodNavbar({ onOpenWholesaleModal }) {
             <span className="text-[15px] sm:text-base lg:text-[17px] xl:text-[17.5px] font-black tracking-tight leading-tight uppercase whitespace-nowrap" style={{ color: theme.greenDark }}>
               Walton &amp; Mirror Food
             </span>
-            <span className="text-[9.5px] sm:text-[10px] xl:text-[10.5px] font-bold tracking-wider uppercase mt-0.5 whitespace-nowrap" style={{ color: theme.ochre }}>
+            <span className="text-xs font-bold tracking-wider uppercase mt-0.5 whitespace-nowrap" style={{ color: theme.ochre }}>
               Food Processing &amp; Production
             </span>
           </div>
@@ -307,7 +307,7 @@ export function WaltonFoodFooter() {
                 <p className="text-base font-black uppercase tracking-wider leading-tight" style={{ color: theme.greenDark }}>
                   Walton &amp; Mirror Food
                 </p>
-                <p className="text-[10px] font-bold tracking-[0.18em] uppercase mt-0.5" style={{ color: theme.ochre }}>
+                <p className="text-xs font-bold tracking-[0.18em] uppercase mt-0.5" style={{ color: theme.ochre }}>
                   Food Processing &amp; Production (Pvt) Ltd
                 </p>
               </div>
@@ -318,15 +318,15 @@ export function WaltonFoodFooter() {
             </p>
 
             <div className="flex flex-wrap items-center gap-2">
-              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-[11px] font-bold bg-emerald-50/60" style={{ borderColor: theme.border, color: theme.greenDark }}>
+              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-bold bg-emerald-50/60" style={{ borderColor: theme.border, color: theme.greenDark }}>
                 <ShieldCheck size={14} style={{ color: theme.green }} />
                 <span>ISO 22000 &amp; HACCP</span>
               </div>
-              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-[11px] font-bold bg-emerald-50/60" style={{ borderColor: theme.border, color: theme.greenDark }}>
+              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-bold bg-emerald-50/60" style={{ borderColor: theme.border, color: theme.greenDark }}>
                 <Award size={14} style={{ color: theme.ochre }} />
                 <span>100% Halal Verified</span>
               </div>
-              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-[11px] font-bold bg-emerald-50/60" style={{ borderColor: theme.border, color: theme.greenDark }}>
+              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-bold bg-emerald-50/60" style={{ borderColor: theme.border, color: theme.greenDark }}>
                 <Factory size={14} style={{ color: theme.green }} />
                 <span>120,000 MT / Year</span>
               </div>
@@ -402,7 +402,7 @@ export function WaltonFoodFooter() {
             <div className="mt-5 p-3.5 rounded-xl border bg-emerald-50/50 flex items-center gap-3" style={{ borderColor: theme.border }}>
               <Headphones size={22} style={{ color: theme.green }} />
               <div>
-                <p className="text-[11px] font-bold uppercase" style={{ color: theme.greenDark }}>B2B &amp; Export Inquiries</p>
+                <p className="text-xs font-bold uppercase" style={{ color: theme.greenDark }}>B2B &amp; Export Inquiries</p>
                 <p className="text-[10.5px] font-medium" style={{ color: theme.textMuted }}>Direct Food Technologist Support</p>
               </div>
             </div>
@@ -457,10 +457,10 @@ export function ProductDetailModal({ product, isOpen, onClose, onInquire }) {
           </button>
           <div className="absolute bottom-4 left-6 right-6 text-white">
             <div className="flex items-center gap-2 mb-2">
-              <span className="px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-[#1E6B43] text-white">
+              <span className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#1E6B43] text-white">
                 {product.category}
               </span>
-              <span className="px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#D89C46] text-white">
+              <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#D89C46] text-white">
                 {product.badge}
               </span>
             </div>
@@ -484,15 +484,15 @@ export function ProductDetailModal({ product, isOpen, onClose, onInquire }) {
           {/* Quick Specifications Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 p-4 rounded-2xl bg-slate-50 border" style={{ borderColor: theme.border }}>
             <div>
-              <span className="text-[10px] font-bold uppercase text-slate-400">Packaging Format</span>
+              <span className="text-xs font-bold uppercase text-slate-500">Packaging Format</span>
               <p className="text-xs font-extrabold text-slate-800 mt-0.5">{product.packaging}</p>
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase text-slate-400">Shelf Life</span>
+              <span className="text-xs font-bold uppercase text-slate-500">Shelf Life</span>
               <p className="text-xs font-extrabold text-[#1E6B43] mt-0.5">{product.shelfLife}</p>
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase text-slate-400">Minimum Order (MOQ)</span>
+              <span className="text-xs font-bold uppercase text-slate-500">Minimum Order (MOQ)</span>
               <p className="text-xs font-extrabold text-[#D89C46] mt-0.5">{product.moq}</p>
             </div>
           </div>
@@ -536,7 +536,7 @@ export function ProductDetailModal({ product, isOpen, onClose, onInquire }) {
             <div className="p-3.5 rounded-xl border bg-amber-50/60 flex items-start gap-2.5" style={{ borderColor: "#F3D299" }}>
               <Info size={16} className="text-[#BC8330] flex-shrink-0 mt-0.5" />
               <div>
-                <p className="text-[11px] font-black uppercase text-[#BC8330]">Allergen Statement</p>
+                <p className="text-xs font-black uppercase text-[#BC8330]">Allergen Statement</p>
                 <p className="text-xs font-medium text-slate-700">{product.allergens}</p>
               </div>
             </div>
@@ -637,7 +637,7 @@ export function WholesaleInquiryModal({ product, isOpen, onClose }) {
         {/* Header */}
         <div className="p-6 border-b bg-emerald-50/50 flex items-center justify-between" style={{ borderColor: theme.border }}>
           <div>
-            <span className="text-[10px] font-black uppercase tracking-wider text-[#D89C46]">
+            <span className="text-xs font-black uppercase tracking-wider text-[#D89C46]">
               Commercial Procurement Desk
             </span>
             <h3 className="text-xl font-black text-[#134A2D] mt-0.5">

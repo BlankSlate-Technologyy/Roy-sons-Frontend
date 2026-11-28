@@ -81,7 +81,7 @@ export default function WaltonFoodSustainabilityPage() {
       <WaltonFoodNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
@@ -169,7 +169,7 @@ export default function WaltonFoodSustainabilityPage() {
       </section>
 
       {/* Sustainability Pillars Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAF8]" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAF8]" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Our Four Environmental Pillars</SectionLabel>
