@@ -4,19 +4,11 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Zap,
-  Battery,
-  Truck,
-  Sun,
   MapPin,
   CheckCircle2,
   ArrowRight,
   Phone,
   Search,
-  Sparkles,
-  PlugZap,
-  Award,
-  ShieldCheck,
 } from "lucide-react";
 import {
   theme,
@@ -28,8 +20,8 @@ import {
 
 const CATEGORIES = [
   "All",
-  "Highway Fast Charging Corridors",
-  "Fleet Electrification Depots",
+  "Highway Fast Corridors",
+  "E-Bus & Fleet Depots",
   "Smart City Networks",
   "Solar EV Hubs",
   "Commercial Malls",
@@ -38,62 +30,86 @@ const CATEGORIES = [
 const SIGNATURE_PROJECTS = [
   {
     name: "National Motorway M-2 / M-3 EV Fast Charging Corridor",
-    category: "Highway Fast Charging Corridors",
-    location: "Sukheke, Bhera, Sial Mor & Kalar Kahar Service Areas",
-    status: "Operational – 24/7 Ultra-Fast Charging",
-    desc: "Deployment of 360kW liquid-cooled ultra-fast DC chargers with integrated solar PV canopies and 1MWh BESS energy storage buffers across Pakistan's primary intercity motorway network.",
-    specs: ["Chargers: 360kW Dual Liquid-Cooled Guns", "Storage: 1MWh BESS Buffer", "Turnaround: 12-Min Rapid Charging"],
-    image: "/GTX-card1.png",
+    category: "Highway Fast Corridors",
+    location: "Bhera, Sukheke, Sial Mor & Kallar Kahar Service Areas",
+    status: "NHA 40-Site Phase-1 Aligned · 24/7 Active",
+    desc: "Deployment of 360kW liquid-cooled CCS2 & GB/T fast chargers paired with bifacial solar canopies and 1MWh LFP BESS buffers across Pakistan's busiest Lahore–Islamabad motorway link.",
+    specs: [
+      "Chargers: 360kW Dual Liquid-Cooled Guns",
+      "Storage: 1MWh LFP BESS Peak Buffer",
+      "Turnaround: 12-Minute Intercity Fast Charge",
+    ],
+    image: "/images/walton/project_01_interchange.jpg",
     tag: "Motorway Fast Corridor",
   },
   {
-    name: "Capital Smart City Urban EV Network",
+    name: "Punjab E-Bus Rapid Transit Charging Depot",
+    category: "E-Bus & Fleet Depots",
+    location: "Lahore, Rawalpindi & Multan Transit Corridors",
+    status: "Supporting Punjab's 1,900 E-Bus Expansion",
+    desc: "High-voltage heavy-duty transit depot engineered with 240kW dual GB/T bus chargers, automated overnight load shifting under NEPRA EVCS tariffs, and live battery diagnostics.",
+    specs: [
+      "Depot Power: 240kW Dual-Gun GB/T Dispensers",
+      "Capacity: 60+ Simultaneous Electric Buses",
+      "Uptime SLA: 99.9% Continuous Transit Readiness",
+    ],
+    image: "/images/walton/service_04_infrastructure.jpg",
+    tag: "Provincial E-Bus Depot",
+  },
+  {
+    name: "Capital Smart City & Islamabad Urban EV Network",
     category: "Smart City Networks",
     location: "Main Boulevard & Commercial Zones, Islamabad",
-    status: "50+ Stations Connected via Cloud CMS",
-    desc: "Comprehensive smart city charging deployment featuring 120kW DC fast chargers and 22kW AC wallboxes with integrated mobile app reservations and automated digital payments.",
-    specs: ["Network: 50+ Connected EV Chargers", "Software: OCPP 2.0.1 Cloud Management", "Payment: JazzCash, Easypaisa, Credit Cards"],
-    image: "/GTX-card2.png",
-    tag: "Smart City Infrastructure",
+    status: "50+ Stations Live via OCPP 2.0.1 CMS",
+    desc: "Integrated urban smart-city charging backbone combining 180kW DC fast chargers and 22kW AC destination wallboxes with live mobile reservations and digital wallet settlement.",
+    specs: [
+      "Network: 50+ Cloud-Connected EV Points",
+      "Software: OCPP 2.0.1 Dynamic Load Balancing",
+      "Billing: JazzCash, Easypaisa, Raast & Cards",
+    ],
+    image: "/images/walton/project_06_urban.jpg",
+    tag: "Smart City Network",
   },
   {
-    name: "Commercial Logistics Fleet Electrification Depot",
-    category: "Fleet Electrification Depots",
-    location: "Multan Road Industrial Gateway, Lahore",
-    status: "Electrified 120+ Commercial Vans",
-    desc: "Turnkey logistics depot equipped with automated overnight staggered charging schedules, power load balancing, and real-time battery state-of-health monitoring for delivery vehicles.",
-    specs: ["Depot Capacity: 60 Simultaneous Commercial Vans", "Management: Dynamic Load Balancing", "Uptime SLA: 99.9% Operational Guarantee"],
-    image: "/GTX-card3.png",
-    tag: "Fleet Logistics Depot",
-  },
-  {
-    name: "Financial District Corporate Solar EV Hub",
+    name: "Karachi Port Qasim & Clifton Solar EV Logistics Hub",
     category: "Solar EV Hubs",
-    location: "I.I. Chundrigar Road / Clifton Commercial, Karachi",
-    status: "Zero-Carbon Solar EV Canopy",
-    desc: "Architectural 150kW bifacial solar carport powering 12 commercial EV charging bays for executive office towers with surplus clean electricity fed into the building grid.",
-    specs: ["Solar PV: 150kW Bifacial Rooftop Canopy", "Chargers: 8x 22kW AC + 2x 120kW DC", "Carbon Offset: 180 Tons CO2 / Year"],
-    image: "/GTX-card4.png",
-    tag: "Corporate Solar Hub",
+    location: "Port Qasim Industrial Zone & Clifton Corridor, Karachi",
+    status: "Zero-Carbon Coastal Solar Microgrid",
+    desc: "Salt-mist-resistant 200kW bifacial solar carport and containerized BESS hub powering commercial logistics trucks and corporate EV fleets with surplus clean power exported to the facility grid.",
+    specs: [
+      "Solar PV: 200kW Corrosion-Resistant Canopy",
+      "Chargers: 8x 22kW AC + 4x 180kW DC Fast",
+      "Carbon Offset: 240 Metric Tons CO2 / Year",
+    ],
+    image: "/neomcity/card_industrial_sez.jpg",
+    tag: "Coastal Solar EV Hub",
   },
   {
-    name: "International Airport VIP Electric Shuttle Hub",
-    category: "Fleet Electrification Depots",
+    name: "Allama Iqbal International Airport VIP Shuttle Hub",
+    category: "E-Bus & Fleet Depots",
     location: "Allama Iqbal International Airport, Lahore",
-    status: "High-Availability 180kW Fast Charging",
-    desc: "Dedicated high-power DC fast charging infrastructure supporting airport ground-handling electric passenger shuttle buses and executive VIP electric fleet transfers.",
-    specs: ["Chargers: 180kW High-Voltage DC Chargers", "Vehicles: Electric Passenger Buses & Shuttles", "Operation: 24/7 Continuous Mission-Critical"],
-    image: "/GTX_hero.png",
-    tag: "Airport Transit Infrastructure",
+    status: "Mission-Critical 180kW Fast Charging",
+    desc: "Dedicated airside and terminal-access DC fast-charging bay supporting zero-emission passenger shuttle buses, ground-support vehicles, and executive airport EV transfers.",
+    specs: [
+      "Chargers: 180kW High-Voltage Dual Dispensers",
+      "Fleet: Electric Airport Shuttles & Executive EVs",
+      "Operation: 24/7 NOC Monitored Mission-Critical",
+    ],
+    image: "/images/walton/hero_infrastructure.jpg",
+    tag: "Airport Transit Hub",
   },
   {
-    name: "Emporium Mega Mall Retail Fast Charging Station",
+    name: "Emporium & Gulberg Retail Fast Charging Plaza",
     category: "Commercial Malls",
-    location: "Johar Town Commercial Avenue, Lahore",
-    status: "Public EV Destination Hub",
-    desc: "High-traffic public retail charging station offering premium shopper EV charging with 120kW DC fast chargers and 22kW AC wallboxes with contactless NFC card payments.",
-    specs: ["Bays: 10 Dedicated EV Parking Slots", "Chargers: 2x 120kW DC + 6x 22kW AC", "Footfall: 5,000+ Charges Monthly"],
-    image: "/GTX-about.png",
+    location: "Johar Town & Gulberg Commercial District, Lahore",
+    status: "High-Footfall Public EV Destination Hub",
+    desc: "Flagship retail destination hub offering dual CCS2/GB/T rapid top-ups for shoppers and diners alongside 22kW AC parking slots with instant tap-to-charge NFC convenience.",
+    specs: [
+      "Bays: 12 Dedicated Illuminated EV Parking Slots",
+      "Chargers: 2x 180kW DC + 8x 22kW AC Wallboxes",
+      "Throughput: 5,000+ Monthly Charging Sessions",
+    ],
+    image: "/images/walton/project_02_commercial.jpg",
     tag: "Retail Destination Hub",
   },
 ];
@@ -112,33 +128,43 @@ export default function GTXProjectsPage() {
   });
 
   return (
-    <main className="min-h-screen bg-white text-[#202A36] font-sans antialiased overflow-x-hidden">
+    <main className="min-h-screen bg-white text-[#1E293B] font-sans antialiased overflow-x-hidden">
       <GTXNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="relative py-10 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto">
             <SectionLabel center>Deployed EV Infrastructure</SectionLabel>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.charcoal }}>
-              Signature Projects &amp; <span style={{ color: theme.primary }}>Charging Networks</span>
+            <h1
+              className="text-3xl sm:text-4xl lg:text-[46px] font-black tracking-tight leading-[1.12] uppercase mb-5"
+              style={{ color: theme.charcoal }}
+            >
+              Signature Projects &amp;{" "}
+              <span style={{ color: theme.primary }}>Pakistan Charging Networks</span>
             </h1>
 
-            <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Explore our landmark deployments across national motorways, smart cities, corporate fleet depots, and premier retail destinations powering Pakistan&apos;s electric mobility revolution.
+            <p
+              className="text-base sm:text-lg font-medium leading-relaxed mb-7"
+              style={{ color: theme.textMuted }}
+            >
+              Explore landmark GTX deployments across NHA motorways, provincial electric bus depots, smart cities, logistics hubs, and premier commercial malls accelerating Pakistan&apos;s NEV Policy 2030 goals.
             </p>
 
             {/* Live Search */}
             <div className="flex justify-center">
               <div className="relative w-full max-w-md">
-                <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
+                <Search size={19} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
                 <input
                   type="text"
-                  placeholder="Search projects by name, location, or type..."
+                  placeholder="Search projects by city, motorway, or sector..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all bg-white shadow-xs"
+                  className="w-full pl-11 pr-4 py-3 rounded-xl border text-sm sm:text-[15px] font-medium focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all bg-white shadow-xs"
                   style={{ borderColor: theme.border }}
                 />
               </div>
@@ -148,19 +174,22 @@ export default function GTXProjectsPage() {
       </section>
 
       {/* Category Filter Pills */}
-      <section className="py-6 px-4 sm:px-6 lg:px-8 border-b bg-slate-50/70" style={{ borderColor: theme.border }}>
+      <section
+        className="py-5 px-4 sm:px-6 lg:px-8 border-b"
+        style={{ borderColor: theme.border, backgroundColor: theme.bgLight }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+          <div className="flex items-center justify-start md:justify-center gap-2.5 overflow-x-auto pb-1 scrollbar-none">
             {CATEGORIES.map((cat) => {
               const active = selectedCategory === cat;
               return (
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-4 py-2 rounded-xl text-xs font-extrabold uppercase tracking-wider whitespace-nowrap transition-all duration-200 cursor-pointer ${
+                  className={`px-4 py-2.5 rounded-xl text-xs sm:text-[13px] font-extrabold uppercase tracking-wider whitespace-nowrap transition-all duration-200 cursor-pointer ${
                     active
                       ? "bg-[#16A34A] text-white shadow-md"
-                      : "bg-white border text-slate-700 hover:border-[#16A34A]"
+                      : "bg-white border text-slate-700 hover:border-[#16A34A] hover:text-[#15803D]"
                   }`}
                   style={{ borderColor: active ? theme.primary : theme.border }}
                 >
@@ -173,116 +202,146 @@ export default function GTXProjectsPage() {
       </section>
 
       {/* Projects Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filtered.map((proj) => (
-              <div
-                key={proj.name}
-                className="gtx-card-hover rounded-3xl border overflow-hidden flex flex-col justify-between bg-white shadow-xs"
-                style={{ borderColor: theme.border }}
+          {filtered.length === 0 ? (
+            <div
+              className="text-center py-12 px-6 rounded-3xl border bg-slate-50 max-w-xl mx-auto"
+              style={{ borderColor: theme.border }}
+            >
+              <p className="text-base font-bold mb-2" style={{ color: theme.charcoal }}>
+                No projects found matching your filter.
+              </p>
+              <button
+                onClick={() => {
+                  setSelectedCategory("All");
+                  setSearchQuery("");
+                }}
+                className="text-sm font-bold text-[#16A34A] hover:underline cursor-pointer"
               >
-                <div>
-                  {/* Card Image */}
-                  <div className="relative w-full h-52 bg-slate-100 overflow-hidden group">
-                    <Image
-                      src={proj.image}
-                      alt={proj.name}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                    <div className="absolute top-4 left-4">
-                      <span className="text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#202A36]" style={{ borderColor: theme.border }}>
-                        {proj.tag}
-                      </span>
+                Reset Filters
+              </button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+              {filtered.map((proj) => (
+                <div
+                  key={proj.name}
+                  className="gtx-card-hover rounded-3xl border overflow-hidden flex flex-col justify-between bg-white shadow-xs"
+                  style={{ borderColor: theme.border }}
+                >
+                  <div>
+                    {/* Card Image */}
+                    <div className="gtx-img-wrapper relative w-full h-56 bg-slate-100">
+                      <Image
+                        src={proj.image}
+                        alt={proj.name}
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover"
+                      />
+                      <div className="absolute top-4 left-4">
+                        <span
+                          className="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1E293B]"
+                          style={{ borderColor: theme.border }}
+                        >
+                          {proj.tag}
+                        </span>
+                      </div>
                     </div>
-                  </div>
 
-                  {/* Body Content */}
-                  <div className="p-7">
-                    <div className="flex items-center justify-between mb-2">
-                      <h3 className="text-xl font-black" style={{ color: theme.charcoal }}>
+                    {/* Body Content */}
+                    <div className="p-6">
+                      <h3 className="text-xl font-black mb-2 leading-snug" style={{ color: theme.charcoal }}>
                         {proj.name}
                       </h3>
-                    </div>
 
-                    <div className="flex items-start gap-1.5 text-xs font-semibold text-slate-500 mb-3">
-                      <MapPin size={14} className="flex-shrink-0 mt-0.5 text-[#16A34A]" />
-                      <span>{proj.location}</span>
-                    </div>
+                      <div className="flex items-start gap-2 text-sm font-semibold text-slate-600 mb-3">
+                        <MapPin size={16} className="flex-shrink-0 mt-0.5 text-[#16A34A]" />
+                        <span>{proj.location}</span>
+                      </div>
 
-                    <div className="mb-4">
-                      <span className="text-[11px] font-extrabold uppercase px-2.5 py-1 rounded bg-[#16A34A]/10 text-[#16A34A]">
-                        {proj.status}
-                      </span>
-                    </div>
+                      <div className="mb-4">
+                        <span className="inline-block text-xs font-extrabold uppercase tracking-wide px-3 py-1 rounded-full bg-[#16A34A]/12 text-[#15803D]">
+                          {proj.status}
+                        </span>
+                      </div>
 
-                    <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                      {proj.desc}
-                    </p>
-
-                    {/* Specs List */}
-                    <div className="space-y-2 pt-4 border-t" style={{ borderColor: "rgba(214, 226, 240, 0.7)" }}>
-                      <p className="text-xs font-bold uppercase tracking-wider" style={{ color: theme.charcoal }}>
-                        Engineering Specifications:
+                      <p className="text-sm sm:text-[15px] font-medium leading-relaxed mb-5" style={{ color: theme.textMuted }}>
+                        {proj.desc}
                       </p>
-                      {proj.specs.map((s) => (
-                        <div key={s} className="flex items-center gap-2">
-                          <CheckCircle2 size={14} className="flex-shrink-0 text-[#16A34A]" />
-                          <span className="text-xs font-medium text-slate-700">{s}</span>
-                        </div>
-                      ))}
+
+                      {/* Specs List */}
+                      <div
+                        className="space-y-2.5 pt-4 border-t"
+                        style={{ borderColor: "rgba(214, 226, 240, 0.85)" }}
+                      >
+                        <p className="text-xs sm:text-[13px] font-extrabold uppercase tracking-wider" style={{ color: theme.charcoal }}>
+                          Engineering Specifications:
+                        </p>
+                        {proj.specs.map((s) => (
+                          <div key={s} className="flex items-start gap-2.5">
+                            <CheckCircle2 size={16} className="flex-shrink-0 mt-0.5 text-[#16A34A]" />
+                            <span className="text-sm font-medium text-slate-700 leading-snug">{s}</span>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </div>
-                </div>
 
-                <div className="p-7 pt-0">
-                  <Link
-                    href="/group-companies/GTX/contact"
-                    className="w-full py-3 rounded-xl border text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-slate-50 transition-colors cursor-pointer"
-                    style={{ borderColor: theme.border, color: theme.charcoal }}
-                  >
-                    <span>Request Project Case Study</span>
-                    <ArrowRight size={14} />
-                  </Link>
+                  <div className="px-6 pb-6 pt-1">
+                    <Link
+                      href="/group-companies/GTX/contact"
+                      className="gtx-link-arrow w-full py-3 rounded-xl border text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-emerald-50 hover:border-[#16A34A] hover:text-[#15803D] transition-colors cursor-pointer"
+                      style={{ borderColor: theme.border, color: theme.charcoal }}
+                    >
+                      <span>Request Case Study</span>
+                      <ArrowRight size={15} />
+                    </Link>
+                  </div>
                 </div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          )}
         </div>
       </section>
 
       {/* CTA Section */}
-      <section className="py-14 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: theme.bgLight }}>
         <div className="mx-auto max-w-screen-xl">
-          <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
+          <div
+            className="rounded-3xl p-7 sm:p-10 flex flex-col lg:flex-row gap-7 items-center justify-between shadow-lg border"
+            style={{ backgroundColor: theme.charcoalDark, borderColor: "#1E293B" }}
+          >
             <div>
-              <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#16A34A]">
+              <span className="text-xs sm:text-[13px] font-black uppercase tracking-widest block mb-2 text-[#4ADE80]">
                 ELECTRIFY YOUR COMMERCIAL PREMISES
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.charcoal }}>
+              <h2 className="text-2xl sm:text-3xl font-extrabold mb-2 text-white">
                 Partner With Pakistan&apos;s Leading EV Engineering Team
               </h2>
-              <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                From site assessment to high-voltage grid connection and monetization, we deliver complete turn-key charging infrastructure.
+              <p className="text-sm sm:text-base font-medium max-w-xl text-slate-300">
+                From site load assessment and DISCO sanctions to hardware commissioning and CMS monetization, we deliver turnkey charging networks.
               </p>
             </div>
 
-            <div className="flex flex-wrap gap-4 flex-shrink-0 w-full lg:w-auto">
+            <div className="flex flex-wrap gap-3.5 flex-shrink-0 w-full lg:w-auto">
               <Link
                 href="/group-companies/GTX/contact"
-                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white flex items-center gap-2 transition-all duration-300 shadow-md hover:opacity-95 cursor-pointer"
+                className="gtx-link-arrow flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm sm:text-[15px] font-bold text-white flex items-center gap-2 transition-all duration-300 shadow-md hover:bg-[#15803D] cursor-pointer"
                 style={{ backgroundColor: theme.primary }}
               >
                 <span>Request Site Evaluation</span>
-                <ArrowRight size={15} />
+                <ArrowRight size={16} />
               </Link>
               <a
                 href="tel:00924238924737"
-                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm font-bold border-2 flex items-center gap-2 transition-all duration-300 hover:bg-slate-50 cursor-pointer"
-                style={{ borderColor: theme.charcoal, color: theme.charcoal }}
+                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm sm:text-[15px] font-bold border border-slate-500 text-white flex items-center gap-2 transition-all duration-300 hover:bg-white/10 cursor-pointer"
               >
-                <Phone size={15} />
+                <Phone size={16} />
                 <span>0092-42-38924737</span>
               </a>
             </div>

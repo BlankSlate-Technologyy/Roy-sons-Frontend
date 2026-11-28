@@ -7,25 +7,29 @@
   --gtx-primary: #16A34A;       /* Clean Tech Green */
   --gtx-primary-dark: #15803D;
   --gtx-primary-light: #22C55E;
-  --gtx-charcoal: #202A36;      /* Slate Charcoal */
+  --gtx-charcoal: #1E293B;      /* Slate Charcoal */
   --gtx-charcoal-dark: #0F172A;
-  --gtx-white: #ffffff;
+  --gtx-white: #FFFFFF;
   --gtx-offwhite: #F4F7FA;
   --gtx-border: #D6E2F0;
-  --gtx-text-muted: #3E4C5E;
-  --gtx-text-light: #6B7A8E;
+  --gtx-text-muted: #475569;
+  --gtx-text-light: #64748B;
 }
 
 body.gtx-theme,
-.gtx-theme,
+.gtx-theme {
+  background-color: #ffffff;
+  color: #1E293B;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
 body.gtx-theme main,
-body.gtx-theme section,
-body.gtx-theme header,
-.gtx-theme main,
-.gtx-theme section,
-.gtx-theme header {
-  background-color: #ffffff !important;
-  color: #202A36;
+.gtx-theme main {
+  background-color: #ffffff;
+  color: #1E293B;
 }
 
 body.gtx-theme .cursor-pointer,
@@ -35,25 +39,52 @@ body.gtx-theme .cursor-pointer,
 
 /* Card hover animation */
 .gtx-card-hover {
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease !important;
 }
+
 .gtx-card-hover:hover {
   transform: translateY(-5px) !important;
   border-color: #16A34A !important;
-  box-shadow: 0 16px 32px -8px rgba(22, 163, 74, 0.16), 0 0 0 1px rgba(22, 163, 74, 0.25) !important;
+  box-shadow: 0 18px 34px -10px rgba(22, 163, 74, 0.18), 0 0 0 1px rgba(22, 163, 74, 0.24) !important;
+}
+
+/* Image zoom hover inside cards */
+.gtx-img-wrapper {
+  overflow: hidden;
+}
+
+.gtx-img-wrapper img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gtx-card-hover:hover .gtx-img-wrapper img,
+.gtx-img-wrapper:hover img {
+  transform: scale(1.06);
 }
 
 /* Counter box */
 .gtx-counter-box {
-  transition: all 0.3s ease !important;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease !important;
 }
+
 .gtx-counter-box:hover {
   transform: translateY(-4px) !important;
   border-color: #16A34A !important;
-  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.1) !important;
+  box-shadow: 0 12px 26px rgba(22, 163, 74, 0.12) !important;
 }
 
-/* Reset for GTX components */
+/* Smooth link arrow transition */
+.gtx-link-arrow svg {
+  transition: transform 0.25s ease;
+}
+
+.gtx-link-arrow:hover svg {
+  transform: translateX(4px);
+}
+
+/* Reset inherited dark/gradient styles safely without breaking button backgrounds */
 body.gtx-theme a,
 body.gtx-theme button,
 body.gtx-theme label,
@@ -67,10 +98,7 @@ body.gtx-theme p,
 body.gtx-theme span,
 body.gtx-theme li {
   -webkit-text-fill-color: inherit;
-  text-shadow: none !important;
-  background-image: none !important;
-  background-clip: unset !important;
-  -webkit-background-clip: unset !important;
+  text-shadow: none;
 }
 
 body.gtx-theme svg:not([fill="currentColor"]) {

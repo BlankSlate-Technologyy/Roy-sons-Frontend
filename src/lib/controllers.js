@@ -1,5 +1,6 @@
 import { Router } from "express";
 import { asyncHandler, validateRequiredFields, validateEmailFormat } from "./middleware.js";
+import { sanitizeText, sanitizeAdditionalFields } from "./api-utils.js";
 
 // Models
 import Contact from "./models/Contact.js";
@@ -66,22 +67,24 @@ apiRouter.post(
       ...rest
     } = req.body;
 
-    const applicantName = (fullName || name || "").trim();
-    validateRequiredFields({ fullName: applicantName, email, message }, ["fullName", "email", "message"]);
-    validateEmailFormat(email);
+    const applicantName = sanitizeText(fullName || name, 120);
+    const cleanEmail = sanitizeText(email, 254).toLowerCase();
+    const cleanMessage = sanitizeText(message, 5000);
+    validateRequiredFields({ fullName: applicantName, email: cleanEmail, message: cleanMessage }, ["fullName", "email", "message"]);
+    validateEmailFormat(cleanEmail);
 
     const record = await CompanyContact.create({
-      companySlug: (companySlug || "general").trim(),
-      companyName: (companyName || companySlug || "General").trim(),
+      companySlug: sanitizeText(companySlug || "general", 80),
+      companyName: sanitizeText(companyName || companySlug || "General", 150),
       fullName: applicantName,
-      email: email.trim().toLowerCase(),
-      phone: (phone || "").trim(),
-      subject: (subject || "Company Inquiry").trim(),
-      message: message.trim(),
-      additionalFields: {
-        ...(additionalFields || {}),
+      email: cleanEmail,
+      phone: sanitizeText(phone, 40),
+      subject: sanitizeText(subject || "Company Inquiry", 200),
+      message: cleanMessage,
+      additionalFields: sanitizeAdditionalFields({
+        ...(additionalFields && typeof additionalFields === "object" ? additionalFields : {}),
         ...rest,
-      },
+      }),
     });
 
     res.status(201).json({

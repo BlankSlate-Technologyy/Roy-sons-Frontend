@@ -36,7 +36,7 @@ export const INDUSTRIES_LIST = [
     icon: Building2,
     badge: "Healthcare & Tertiary Centers",
     heroImage: "/images/roys/hospital_tertiary_hero.jpg",
-    aboutImage: "/images/roys/hospital_diagnostic_suite.jpg",
+    aboutImage: "/roysons-trust-building.png",
     overview: [
       "Hospitals represent the most complex operational environments in healthcare, requiring flawless integration between medical technology, sterile architecture, and continuous MEP engineering. Roys & Roys International is a trusted partner for 50-bed community hospitals to 1,000+ bed tertiary multi-specialty medical centers.",
       "We deliver turnkey solutions covering Diagnostic Radiology (MRI, CT, DR, Ultrasound), Critical Care & ICUs, Modular Operating Theaters, Medical Gas Pipeline Systems (MGPS), Central Sterile Services (CSSD), and hospital furniture.",
@@ -392,8 +392,8 @@ export const INDUSTRIES_LIST = [
     tagline: "Enabling research organizations with advanced technology, specialized equipment, and solutions built for innovation.",
     icon: Microscope,
     badge: "Genomics & Scientific R&D",
-    heroImage: "/biomax_research_lab.jpg",
-    aboutImage: "/biomax_scientific_instruments_ai.jpg",
+    heroImage: "/biomax_ind_research_ai.jpg",
+    aboutImage: "/biomax_header_rnd_ai.jpg",
     overview: [
       "Scientific research and molecular discovery require extraordinary analytical sensitivity, repeatable precision, and strict contamination containment. Roys & Roys International partners with leading national research institutes, biotechnology centers, and clinical trial organizations.",
       "We supply advanced research instrumentation including Real-Time PCR thermal cyclers, High-Performance Liquid Chromatography (HPLC), mass spectrometers, high-speed refrigerated centrifuges, -86°C ultra-low freezers, and Class II/III biosafety containment hoods.",
@@ -749,8 +749,8 @@ export const INDUSTRIES_LIST = [
     tagline: "Delivering solutions that support accurate diagnostics, advanced laboratory environments, and efficient healthcare operations.",
     icon: FlaskConical,
     badge: "Clinical Pathology & Diagnostics",
-    heroImage: "/roys_ct_scan.png",
-    aboutImage: "/team/laboratory_professional.jpg",
+    heroImage: "/biomax_header_about_ai.jpg",
+    aboutImage: "/biomax_header_industries_ai.jpg",
     overview: [
       "Clinical diagnostic laboratories are under constant pressure to deliver faster turnaround times, flawless analytical accuracy, and high-throughput sample processing while reducing operating cost per test. Roys & Roys International equips standalone pathology labs, hospital diagnostic hubs, and multi-branch laboratory chains.",
       "We provide automated clinical chemistry analyzers (up to 1,200 tests/hour), 5-part differential hematology systems, real-time PCR molecular platforms, automated ELISA processors, and biosafety cleanrooms.",

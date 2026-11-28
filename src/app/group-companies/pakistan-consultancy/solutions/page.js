@@ -255,12 +255,12 @@ export default function PakConsultSolutionsPage() {
                 placeholder="Search sectors or solutions (e.g. Transport, Energy, SEZ, Mining)..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 text-sm font-medium focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors"
+                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 text-sm sm:text-base font-medium focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors"
               />
             </div>
 
             {/* Counter */}
-            <span className="text-xs font-semibold text-slate-500">
+            <span className="text-xs sm:text-sm font-semibold text-slate-500">
               Showing {filtered.length} of {SECTORS_AND_SOLUTIONS.length} Sector Solutions
             </span>
           </div>
@@ -273,7 +273,7 @@ export default function PakConsultSolutionsPage() {
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                  className={`px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
                     active
                       ? "bg-[#0A2540] text-white shadow-xs"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
@@ -288,7 +288,7 @@ export default function PakConsultSolutionsPage() {
       </section>
 
       {/* ─── 10 SECTORS & SOLUTIONS GRID ───────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filtered.map((item) => {
@@ -308,7 +308,7 @@ export default function PakConsultSolutionsPage() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute top-3.5 left-3.5">
-                        <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
+                        <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
                           {item.tag}
                         </span>
                       </div>
@@ -320,28 +320,28 @@ export default function PakConsultSolutionsPage() {
                         <div className="w-8 h-8 rounded-lg bg-teal-50 text-[#0D7C85] flex items-center justify-center flex-shrink-0">
                           <Icon size={18} />
                         </div>
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#C5A059]">
+                        <span className="text-xs font-bold uppercase tracking-wider text-[#C5A059]">
                           {item.category}
                         </span>
                       </div>
 
-                      <h3 className="text-[17px] font-bold text-[#0A2540] mb-2.5 leading-snug">
+                      <h3 className="text-xl sm:text-2xl font-bold text-[#0A2540] mb-2.5 leading-snug">
                         {item.name}
                       </h3>
 
-                      <p className="text-[13px] text-slate-600 leading-relaxed mb-5 font-normal">
+                      <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-5 font-normal">
                         {item.desc}
                       </p>
 
                       {/* Specs List */}
                       <div className="space-y-2 pt-4 border-t border-slate-100">
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2540]">
+                        <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A2540]">
                           Advisory Deliverables &amp; Scope:
                         </p>
                         {item.specs.map((s) => (
                           <div key={s} className="flex items-start gap-2">
-                            <CheckCircle2 size={14} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
-                            <span className="text-[12px] text-slate-600 leading-tight">{s}</span>
+                            <CheckCircle2 size={15} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
+                            <span className="text-xs sm:text-sm text-slate-600 leading-tight">{s}</span>
                           </div>
                         ))}
                       </div>
@@ -351,10 +351,10 @@ export default function PakConsultSolutionsPage() {
                   <div className="p-6 pt-0">
                     <Link
                       href="/group-companies/pakistan-consultancy/contact"
-                      className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                      className="w-full py-3 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs sm:text-sm font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                     >
                       <span>Request Sector Proposal</span>
-                      <ArrowRight size={13} />
+                      <ArrowRight size={14} />
                     </Link>
                   </div>
                 </div>

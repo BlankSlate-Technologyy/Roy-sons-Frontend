@@ -10,18 +10,13 @@ import {
   ArrowRight,
   Phone,
   Award,
-  Leaf,
   Cloud,
   Cpu,
-  Sparkles,
   Server,
   Zap,
   Globe2,
-  Building2,
-  Scale,
 } from "lucide-react";
 import {
-  theme,
   DigitalZoneNavbar,
   DigitalZoneFooter,
   SectionLabel,
@@ -80,7 +75,7 @@ const SUSTAINABILITY_PILLARS = [
     icon: Cpu,
     title: "Code Efficiency & High-Concurrency Software Design",
     tag: "Efficient Code",
-    image: "/images/digitalzone/sustainability_hero.jpg",
+    image: "/images/digitalzone/sustainability_code_efficiency.jpg",
     desc: "Writing mathematically optimized, compiled backend services in Go, Rust, and optimized C++ runtimes that handle millions of transactions with a fraction of the CPU cycles and memory footprints required by legacy monolithic code.",
     features: [
       "Replacing bloated interpreted scripts with high-performance compiled microservices",
@@ -96,34 +91,35 @@ export default function DigitalZoneSustainabilityPage() {
     <main className="min-h-screen bg-white text-slate-700 font-sans antialiased overflow-x-hidden">
       <DigitalZoneNavbar />
 
-      {/* ─── EDITORIAL HERO BANNER (USER'S CATCHY HEADLINE) ─────────────────── */}
-      <section className="relative min-h-[420px] lg:h-[460px] flex items-center overflow-hidden bg-slate-950">
+      {/* ─── EDITORIAL HERO BANNER ─────────────────────────────────────────── */}
+      <section className="relative min-h-[340px] lg:h-[380px] flex items-center overflow-hidden bg-slate-950">
         <Image
           src="/images/digitalzone/sustainability_hero.jpg"
           alt="Digital Zoning Green Computing & Sustainable Technology"
           fill
           priority
           className="object-cover"
+          sizes="100vw"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#061A30]/95 via-[#0A2540]/85 to-[#061A30]/50 z-10" />
 
-        <div className="relative z-20 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 w-full">
+        <div className="relative z-20 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-12 w-full">
           <div className="max-w-2xl lg:max-w-3xl">
             <SectionLabel light>Green IT &amp; Responsible AI</SectionLabel>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
+            <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-white tracking-tight leading-tight mb-3.5">
               Building Technology With A Smaller Footprint
             </h1>
-            <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-normal leading-relaxed mb-6 max-w-2xl">
+            <p className="text-base sm:text-lg text-slate-100 font-normal leading-relaxed mb-5 max-w-2xl">
               We combine intelligent infrastructure, responsible AI and efficient digital systems to create technology that delivers business value while reducing unnecessary resource consumption.
             </p>
-            <div className="flex items-center gap-3 text-xs text-slate-300 font-medium">
+            <div className="flex flex-wrap items-center gap-3 text-sm text-slate-200 font-semibold">
               <span className="flex items-center gap-1.5">
-                <CheckCircle2 size={15} className="text-[#00A8E8]" />
+                <CheckCircle2 size={16} className="text-[#00A8E8]" />
                 <span>Green Cloud &amp; Efficient AI</span>
               </span>
               <span>•</span>
               <span className="flex items-center gap-1.5">
-                <ShieldCheck size={15} className="text-[#00A8E8]" />
+                <ShieldCheck size={16} className="text-[#00A8E8]" />
                 <span>ISO 14001 Standards</span>
               </span>
               <span>•</span>
@@ -134,23 +130,23 @@ export default function DigitalZoneSustainabilityPage() {
       </section>
 
       {/* ─── STATS COUNTER STRIP ───────────────────────────────────────────── */}
-      <section className="py-10 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-8 sm:py-10 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
             {SUSTAINABILITY_STATS.map((stat, i) => {
               const Icon = stat.icon;
               return (
                 <div
                   key={stat.label}
-                  className="rounded-xl border border-slate-200 bg-white p-5 text-center flex flex-col items-center justify-center shadow-xs"
+                  className="digitalzone-counter-box rounded-xl border border-slate-200 bg-white p-5 text-center flex flex-col items-center justify-center shadow-xs"
                 >
-                  <div className="w-10 h-10 rounded-lg flex items-center justify-center mb-2.5 bg-cyan-50 text-[#00A8E8]">
-                    <Icon size={20} />
+                  <div className="w-11 h-11 rounded-lg flex items-center justify-center mb-2.5 bg-cyan-50 text-[#00A8E8]">
+                    <Icon size={22} />
                   </div>
                   <div className="text-[#061A30] mb-1">
                     <AnimatedCounter targetValue={stat.value} duration={1400 + i * 100} />
                   </div>
-                  <p className="text-[11.5px] font-semibold text-slate-500 uppercase tracking-wider whitespace-pre-line leading-tight">
+                  <p className="text-xs sm:text-sm font-bold text-slate-600 uppercase tracking-wide whitespace-pre-line leading-snug">
                     {stat.label}
                   </p>
                 </div>
@@ -161,65 +157,63 @@ export default function DigitalZoneSustainabilityPage() {
       </section>
 
       {/* ─── 4 SUSTAINABILITY PILLARS GRID ─────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
+      <section className="py-10 sm:py-12 lg:py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-8">
             <SectionLabel center>Engineering Architecture</SectionLabel>
-            <SectionHeading center className="mb-3">
+            <SectionHeading center className="mb-2.5">
               The 4 Pillars of Sustainable Enterprise Technology
             </SectionHeading>
-            <p className="text-sm sm:text-base text-slate-600 font-normal">
+            <p className="text-[15px] sm:text-base text-slate-600 font-normal leading-relaxed">
               Empirical methodologies ensuring that every line of software, cloud cluster, and AI model delivers maximum enterprise throughput with minimum environmental overhead.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {SUSTAINABILITY_PILLARS.map((pillar) => {
               const Icon = pillar.icon;
               return (
                 <div
                   key={pillar.title}
-                  className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between group"
+                  className="digitalzone-card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs flex flex-col justify-between group"
                 >
                   <div>
-                    {/* Real Image Header */}
                     <div className="relative w-full h-56 bg-slate-100 overflow-hidden">
                       <Image
                         src={pillar.image}
                         alt={pillar.title}
                         fill
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        sizes="(max-width: 768px) 100vw, 50vw"
                       />
                       <div className="absolute top-3.5 left-3.5">
-                        <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#061A30]/90 text-white backdrop-blur-xs">
+                        <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#061A30]/90 text-white backdrop-blur-xs">
                           {pillar.tag}
                         </span>
                       </div>
                     </div>
 
-                    {/* Card Content */}
                     <div className="p-6">
-                      <div className="w-8 h-8 rounded-lg bg-cyan-50 text-[#00A8E8] flex items-center justify-center mb-3">
-                        <Icon size={18} />
+                      <div className="w-10 h-10 rounded-lg bg-cyan-50 text-[#00A8E8] flex items-center justify-center mb-3">
+                        <Icon size={20} />
                       </div>
 
-                      <h3 className="text-[17px] font-bold text-[#061A30] mb-2 leading-snug">
+                      <h3 className="text-lg sm:text-xl font-bold text-[#061A30] mb-2 leading-snug">
                         {pillar.title}
                       </h3>
 
-                      <p className="text-[13px] text-slate-600 leading-relaxed mb-5 font-normal">
+                      <p className="text-[15px] text-slate-600 leading-relaxed mb-4 font-normal">
                         {pillar.desc}
                       </p>
 
-                      {/* Features */}
-                      <div className="space-y-2 pt-4 border-t border-slate-100">
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#061A30]">
+                      <div className="space-y-2 pt-3.5 border-t border-slate-100">
+                        <p className="text-xs font-bold uppercase tracking-wider text-[#061A30]">
                           Practice Deliverables &amp; Controls:
                         </p>
                         {pillar.features.map((f) => (
                           <div key={f} className="flex items-start gap-2">
-                            <CheckCircle2 size={14} className="flex-shrink-0 mt-0.5 text-[#00A8E8]" />
-                            <span className="text-[12px] text-slate-600 leading-tight">{f}</span>
+                            <CheckCircle2 size={15} className="flex-shrink-0 mt-0.5 text-[#00A8E8]" />
+                            <span className="text-sm text-slate-700 leading-snug">{f}</span>
                           </div>
                         ))}
                       </div>
@@ -229,10 +223,10 @@ export default function DigitalZoneSustainabilityPage() {
                   <div className="p-6 pt-0">
                     <Link
                       href="/group-companies/digitalzone/contact"
-                      className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-cyan-50 border border-slate-200 hover:border-[#00A8E8] text-xs font-bold text-[#061A30] hover:text-[#00A8E8] flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                      className="w-full py-3 rounded-xl bg-slate-50 hover:bg-cyan-50 border border-slate-200 hover:border-[#00A8E8] text-sm font-bold text-[#061A30] hover:text-[#0086BA] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                     >
                       <span>Request Green Cloud Audit</span>
-                      <ArrowRight size={13} />
+                      <ArrowRight size={15} />
                     </Link>
                   </div>
                 </div>
@@ -243,17 +237,17 @@ export default function DigitalZoneSustainabilityPage() {
       </section>
 
       {/* ─── CALL TO ACTION ────────────────────────────────────────────────── */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
-          <div className="rounded-2xl p-8 sm:p-12 bg-gradient-to-r from-[#061A30] to-[#0A2540] text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-lg">
+          <div className="rounded-2xl p-6 sm:p-10 bg-gradient-to-r from-[#061A30] to-[#0A2540] text-white flex flex-col lg:flex-row items-center justify-between gap-6 shadow-lg">
             <div className="max-w-xl">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#00A8E8] block mb-2">
+              <span className="text-xs sm:text-[13px] font-bold uppercase tracking-widest text-[#00A8E8] block mb-1.5">
                 Sustainable Infrastructure &amp; Green Computing
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-2">
                 Conduct A Green Cloud &amp; AI Efficiency Audit
               </h2>
-              <p className="text-sm text-slate-300 leading-relaxed">
+              <p className="text-[15px] sm:text-base text-slate-200 leading-relaxed">
                 Connect with our cloud architects and AI researchers to assess your Kubernetes clusters, neural model quantization, and data center energy consumption.
               </p>
             </div>
@@ -261,15 +255,15 @@ export default function DigitalZoneSustainabilityPage() {
             <div className="flex flex-wrap gap-3.5 w-full lg:w-auto">
               <Link
                 href="/group-companies/digitalzone/contact"
-                className="flex-1 lg:flex-none justify-center px-6 py-3 rounded-lg bg-[#00A8E8] hover:bg-[#0086BA] text-white text-sm font-bold tracking-wide transition-all text-center cursor-pointer shadow-md"
+                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl bg-[#00A8E8] hover:bg-[#0086BA] text-white text-sm sm:text-[15px] font-bold tracking-wide transition-all text-center cursor-pointer shadow-md"
               >
                 Schedule Green IT Audit
               </Link>
               <a
                 href="tel:00924238924737"
-                className="flex-1 lg:flex-none justify-center px-6 py-3 rounded-lg bg-white/10 hover:bg-white/20 border border-white/25 text-white text-sm font-semibold tracking-wide transition-all flex items-center gap-2 cursor-pointer"
+                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white text-sm sm:text-[15px] font-bold tracking-wide transition-all flex items-center gap-2 cursor-pointer"
               >
-                <Phone size={15} />
+                <Phone size={16} />
                 <span>042-38924737</span>
               </a>
             </div>

@@ -98,6 +98,7 @@ export const FOOD_CATEGORIES = [
   "Dairy & UHT Line",
   "Beverages & Purees",
   "Grains & Flours",
+  "Gourmet & Mineral Salts",
   "Bakery & Snacks",
   "Sauces & Condiments",
   "Private Label OEM",
@@ -277,7 +278,7 @@ export const FOOD_LISTINGS = [
     shelfLife: "12 Months Ambient",
     origin: "Lahore Retort Canning Plant",
     certifications: "ISO 22000 · HACCP · Halal Certified",
-    image: "/waltonfood/listing_retort_curry.jpg",
+    image: "/waltonfood/card_retort_meals.jpg",
     badge: "Combo Feast",
     moq: "450 Master Cartons",
     summary:
@@ -360,7 +361,7 @@ export const FOOD_LISTINGS = [
     shelfLife: "12 Months at -18°C",
     origin: "Raiwind Dairy Processing Complex",
     certifications: "ISO 22000 · HACCP · Halal Certified",
-    image: "/waltonfood/hero_dairy_beverage.jpg",
+    image: "/waltonfood/card_dairy_processing.jpg",
     badge: "Foodservice Gold",
     moq: "300 Master Cartons",
     summary:
@@ -416,7 +417,7 @@ export const FOOD_LISTINGS = [
     shelfLife: "12 Months Ambient",
     origin: "Multan Tropical Fruit Processing Facility",
     certifications: "ISO 22000 · HACCP · Halal Certified",
-    image: "/waltonfood/listing_fruit_juice.jpg",
+    image: "/waltonfood/card_culinary_specialty.jpg",
     badge: "100% Juice",
     moq: "800 Master Cartons",
     summary:
@@ -586,7 +587,7 @@ export const FOOD_LISTINGS = [
     shelfLife: "24 Months at -18°C",
     origin: "Lahore Processing Hub",
     certifications: "ISO 22000 · HACCP · Halal Certified",
-    image: "/waltonfood/plant_cold_storage.jpg",
+    image: "/waltonfood/hero_farm_sourcing.jpg",
     badge: "HORECA Bulk",
     moq: "200 Master Cartons",
     summary:
@@ -605,6 +606,35 @@ export const FOOD_LISTINGS = [
     ],
     allergens: "Allergen-free vegetable processing.",
   },
+
+  // ─── 9. GOURMET & MINERAL SALTS (PAKISTAN SALT RANGE CONCESSIONS) ───
+  {
+    id: "wmf-salt-01",
+    name: "Gourmet Himalayan Pink Rock Salt (Fine & Coarse Grinders)",
+    category: "Gourmet & Mineral Salts",
+    packaging: "110g Glass Grinders / 500g Standup Pouch / 25kg Bulk Foodservice",
+    shelfLife: "Indefinite Natural Shelf Life",
+    origin: "Pakistan Khewra Salt Range Concession (Punjab)",
+    certifications: "ISO 22000 · HACCP · Halal · 100% Pure Natural",
+    image: "/national-mines/mineral-pink-salt.png",
+    badge: "84+ Minerals · Khewra",
+    moq: "300 Master Cartons / 1 FCL Container",
+    summary:
+      "Hand-harvested unrefined gourmet pink mineral salt from Pakistan's legendary Salt Range. Rich in 84+ essential ionic trace minerals including magnesium, potassium, and calcium with zero chemical anti-caking agents.",
+    specs: {
+      "Mineral Profile": "84+ Natural Trace Minerals (Iron, Calcium, Magnesium, Potassium)",
+      "Purity Grade": "98.5% – 99.2% Pure Sodium Chloride (NaCl) Unbleached",
+      "Granule Sizes": "Coarse (2-4mm Grinder Refill) · Fine Table Grade (0.5-1mm)",
+      "Processing": "Optical Sorted, Stainless Steel Crushed, Triple De-Dusted",
+    },
+    features: [
+      "Natural rose-pink crystalline hue with delicate gourmet mineral savor",
+      "Zero chemical bleaches, zero synthetic anti-caking additives, and zero toxins",
+      "Packaged in premium adjustable ceramic-core glass grinders and retail pouches",
+      "Available for international private-label supermarket branding and bulk food processing",
+    ],
+    allergens: "100% Natural Mineral Salt. Pure and allergen-free.",
+  },
 ];
 
 export const PROCESSING_CAPABILITIES = [
@@ -612,7 +642,7 @@ export const PROCESSING_CAPABILITIES = [
     id: "automated-processing",
     title: "High-Speed Automated Processing & Canning",
     desc: "Equipped with automated continuous optical sorters, vibrating destoners, hydro-coolers, and high-speed rotary vacuum can seamers operating at 400 cans per minute.",
-    image: "/waltonfood/hero_automated_processing.jpg",
+    image: "/waltonfood/card_ready_meals.jpg",
     metrics: "400 Cans / Minute Speed",
     features: [
       "Automated optical laser sorting removing 99.9% of visual blemish defects",
@@ -625,7 +655,7 @@ export const PROCESSING_CAPABILITIES = [
     id: "cryogenic-iqf",
     title: "Sub-Zero Cryogenic IQF Freezing Tunnels (-38°C)",
     desc: "Dual fluidized bed IQF freezing tunnels utilizing sub-zero cold air blasts that instantly freeze food pieces in suspension, locking cellular moisture and crispness.",
-    image: "/waltonfood/hero_iqf_freezing.jpg",
+    image: "/waltonfood/card_cold_storage.jpg",
     metrics: "8,000 kg / Hour IQF Capacity",
     features: [
       "Ultra-rapid freezing halts cellular moisture migration within 6 minutes",
@@ -638,7 +668,7 @@ export const PROCESSING_CAPABILITIES = [
     id: "retort-sterilization",
     title: "High-Pressure Counter-Pressure Retort Sterilizers",
     desc: "Automated water-spray retort autoclaves delivering precise F0 thermal sterilization for shelf-stable ready meals, curries, and soups without refrigeration.",
-    image: "/waltonfood/hero_canning_retort.jpg",
+    image: "/waltonfood/card_retort_meals.jpg",
     metrics: "12-Month Ambient Shelf Life",
     features: [
       "Over-pressure steam-air regulation preventing pouch bursting during cooling",
@@ -651,7 +681,7 @@ export const PROCESSING_CAPABILITIES = [
     id: "dairy-processing",
     title: "Aseptic UHT Dairy & Cultured Creamery Systems",
     desc: "Turnkey continuous UHT pasteurization and aseptic packaging plants producing homogenized long-life milk, cultured butter, clarified ghee, and shredded cheeses.",
-    image: "/waltonfood/hero_dairy_beverage.jpg",
+    image: "/waltonfood/card_dairy_processing.jpg",
     metrics: "250,000 Litres / Day Milk",
     features: [
       "Direct steam infusion UHT reaching 142°C for 4 seconds with zero cooked taste",
@@ -664,7 +694,7 @@ export const PROCESSING_CAPABILITIES = [
     id: "food-science-lab",
     title: "Food Science R&D & Sensory Test Kitchen",
     desc: "State-of-the-art pilot kitchens and microbiological laboratories where culinary chefs and certified food technologists formulate next-generation FMCG recipes.",
-    image: "/waltonfood/plant_qa_lab.jpg",
+    image: "/waltonfood/card_test_kitchen.jpg",
     metrics: "400+ Custom Recipes Formulated",
     features: [
       "Accelerated environmental shelf-life chambers testing temperature extremes",
@@ -677,7 +707,7 @@ export const PROCESSING_CAPABILITIES = [
     id: "cold-chain-logistics",
     title: "Automated Cold Storage & Global Shipping Hub",
     desc: "Centrally managed automated high-bay sub-zero warehouse with 15,000 pallet positions connected to dedicated reefer fleets and international export sea terminals.",
-    image: "/waltonfood/plant_cold_storage.jpg",
+    image: "/waltonfood/hero_global_export.jpg",
     metrics: "15,000 Pallet Cold Capacity",
     features: [
       "Constant -20°C holding temperature with computerized rack stacker cranes",

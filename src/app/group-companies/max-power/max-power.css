@@ -4,28 +4,42 @@
 ───────────────────────────────────────────────────────────── */
 
 :root {
-  --max-navy: #0E4B7E;          /* Deep Electric Navy */
-  --max-navy-dark: #0A3860;
-  --max-amber: #F5A623;         /* High-Voltage Electric Amber/Gold */
-  --max-amber-dark: #D88E12;
-  --max-charcoal: #2D3748;      /* Slate Charcoal */
+  --max-navy: #0B2545;          /* Deep Corporate Power Navy */
+  --max-navy-dark: #061527;
+  --max-teal: #0D7A82;          /* Modern Energy Teal */
+  --max-teal-dark: #095358;
+  --max-green: #059669;         /* Clean Energy Green */
+  --max-gold: #D97706;          /* High-Voltage Amber / Gold */
+  --max-gold-light: #F59E0B;
+  --max-charcoal: #334155;
   --max-white: #ffffff;
-  --max-offwhite: #F4F7FA;
-  --max-border: #D2E0EC;
-  --max-text-muted: #3E4C5E;
-  --max-text-light: #6B7A8E;
+  --max-offwhite: #F8FAFC;
+  --max-border: #E2E8F0;
+  --max-border-light: #EDF2F7;
+  --max-text-muted: #475569;
+  --max-text-light: #64748B;
 }
 
+/* Base canvas — preserve alternating slate & gradient sections cleanly */
 body.max-power-theme,
-.max-power-theme,
+.max-power-theme {
+  background-color: #ffffff;
+  color: var(--max-navy);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
 body.max-power-theme main,
-body.max-power-theme section,
+.max-power-theme main {
+  background-color: #ffffff;
+  color: var(--max-navy);
+}
+
 body.max-power-theme header,
-.max-power-theme main,
-.max-power-theme section,
 .max-power-theme header {
   background-color: #ffffff !important;
-  color: #2D3748;
+  border-bottom: 1px solid var(--max-border) !important;
+  color: var(--max-navy);
 }
 
 body.max-power-theme .cursor-pointer,
@@ -33,27 +47,61 @@ body.max-power-theme .cursor-pointer,
   cursor: pointer !important;
 }
 
-/* Card hover animation */
+/* Refined Card Elevation & Hover */
+.mp-card,
 .max-power-card-hover {
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  background-color: #ffffff;
+  border: 1px solid var(--max-border);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease !important;
 }
+
+.mp-card:hover,
 .max-power-card-hover:hover {
-  transform: translateY(-5px) !important;
-  border-color: #F5A623 !important;
-  box-shadow: 0 16px 32px -8px rgba(14, 75, 126, 0.16), 0 0 0 1px rgba(245, 166, 35, 0.25) !important;
+  transform: translateY(-4px) !important;
+  border-color: rgba(13, 122, 130, 0.5) !important;
+  box-shadow: 0 14px 30px -6px rgba(11, 37, 69, 0.12), 0 4px 12px -2px rgba(13, 122, 130, 0.1) !important;
+}
+
+/* Smooth Image Hover Zoom */
+.mp-img-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.mp-img-wrapper img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.mp-card:hover .mp-img-wrapper img,
+.max-power-card-hover:hover .mp-img-wrapper img {
+  transform: scale(1.06) !important;
 }
 
 /* Counter box */
 .max-power-counter-box {
-  transition: all 0.3s ease !important;
-}
-.max-power-counter-box:hover {
-  transform: translateY(-4px) !important;
-  border-color: #F5A623 !important;
-  box-shadow: 0 10px 25px rgba(14, 75, 126, 0.1) !important;
+  background-color: #ffffff;
+  border: 1px solid var(--max-border);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
 }
 
-/* Reset for Max Power components */
+.max-power-counter-box:hover {
+  transform: translateY(-3px) !important;
+  border-color: rgba(13, 122, 130, 0.5) !important;
+  box-shadow: 0 10px 22px rgba(11, 37, 69, 0.08) !important;
+}
+
+/* Clean Scrollbar Hiding for Filter Bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe Typography Reset */
 body.max-power-theme a,
 body.max-power-theme button,
 body.max-power-theme label,
@@ -68,20 +116,19 @@ body.max-power-theme span,
 body.max-power-theme li {
   -webkit-text-fill-color: inherit;
   text-shadow: none !important;
-  background-image: none !important;
-  background-clip: unset !important;
-  -webkit-background-clip: unset !important;
 }
 
 body.max-power-theme svg:not([fill="currentColor"]) {
   fill: none !important;
 }
 
-/* Max Power Navbar typography */
+/* Max Power Navbar Typography */
 .max-power-theme header nav a,
 body.max-power-theme header nav a {
   font-size: 16px !important;
   font-weight: 700 !important;
+  letter-spacing: 0.015em !important;
+  text-decoration: none !important;
 }
 
 @media (max-width: 1279px) {
@@ -90,4 +137,3 @@ body.max-power-theme header nav a {
     font-size: 14.5px !important;
   }
 }
-

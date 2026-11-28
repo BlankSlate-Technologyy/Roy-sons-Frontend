@@ -34,6 +34,7 @@ import {
   SectionLabel,
   SectionHeading,
   AnimatedCounter,
+  PakConsultTeamSection,
 } from "./components/PakConsultShared";
 
 const HERO_SLIDES = [
@@ -349,7 +350,7 @@ export default function PakConsultHomePage() {
       </section>
 
       {/* ─── STATS COUNTER STRIP ───────────────────────────────────────────── */}
-      <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-8 sm:py-10 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
             {STATS.map((stat, i) => {
@@ -359,13 +360,13 @@ export default function PakConsultHomePage() {
                   key={stat.label}
                   className="rounded-xl border border-slate-200 bg-white p-5 text-center flex flex-col items-center justify-center shadow-xs hover:border-[#0D7C85]/50 transition-colors"
                 >
-                  <div className="w-10 h-10 rounded-lg flex items-center justify-center mb-2.5 bg-teal-50 text-[#0D7C85]">
-                    <Icon size={20} />
+                  <div className="w-11 h-11 rounded-lg flex items-center justify-center mb-2.5 bg-teal-50 text-[#0D7C85]">
+                    <Icon size={22} />
                   </div>
                   <div className="text-[#0A2540] mb-1">
                     <AnimatedCounter targetValue={stat.value} duration={1400 + i * 100} />
                   </div>
-                  <p className="text-[11.5px] font-semibold text-slate-500 uppercase tracking-wider whitespace-pre-line leading-tight">
+                  <p className="text-xs sm:text-[13px] font-bold text-slate-700 uppercase tracking-wider whitespace-pre-line leading-snug">
                     {stat.label}
                   </p>
                 </div>
@@ -376,9 +377,9 @@ export default function PakConsultHomePage() {
       </section>
 
       {/* ─── ABOUT PRACTICE SUMMARY ────────────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Visual with Realistic Photography */}
             <div className="lg:col-span-6">
               <div className="relative w-full h-[380px] sm:h-[440px] rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
@@ -390,10 +391,10 @@ export default function PakConsultHomePage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/90 via-[#0A2540]/20 to-transparent flex items-end p-6">
                   <div className="text-white">
-                    <span className="text-[11px] font-bold uppercase tracking-widest text-[#C5A059] block mb-1">
+                    <span className="text-xs font-bold uppercase tracking-widest text-[#C5A059] block mb-1">
                       Institutional Trust
                     </span>
-                    <h3 className="text-lg font-bold">15+ Years of Proven Advisory &amp; Feasibility Excellence</h3>
+                    <h3 className="text-lg sm:text-xl font-bold">15+ Years of Proven Advisory &amp; Feasibility Excellence</h3>
                   </div>
                 </div>
               </div>
@@ -402,36 +403,36 @@ export default function PakConsultHomePage() {
             {/* Right Content */}
             <div className="lg:col-span-6 flex flex-col justify-center">
               <SectionLabel>About Our Practice</SectionLabel>
-              <SectionHeading className="mb-5">
+              <SectionHeading className="mb-4">
                 Strategic Consulting Engineered for Real-World Execution
               </SectionHeading>
 
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 font-normal">
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-6 font-normal">
                 Pakistan Consultancy Services delivers high-impact management consulting, techno-economic feasibility studies, PPP transaction structuring, and turnkey Project Management Office (PMO) governance. We bridge the gap between grand strategic vision and bankable, compliant execution across Pakistan&apos;s industrial and infrastructure landscape.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8">
                 <div className="flex items-center gap-3 p-3.5 rounded-lg border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#0D7C85] flex-shrink-0" />
-                  <span className="text-xs font-semibold text-slate-800">FIDIC &amp; PPRA Certified Advisory</span>
+                  <span className="text-xs sm:text-sm font-bold text-slate-800">FIDIC &amp; PPRA Certified Advisory</span>
                 </div>
                 <div className="flex items-center gap-3 p-3.5 rounded-lg border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#0D7C85] flex-shrink-0" />
-                  <span className="text-xs font-semibold text-slate-800">400+ Delivered Studies</span>
+                  <span className="text-xs sm:text-sm font-bold text-slate-800">400+ Delivered Studies</span>
                 </div>
                 <div className="flex items-center gap-3 p-3.5 rounded-lg border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#0D7C85] flex-shrink-0" />
-                  <span className="text-xs font-semibold text-slate-800">Bankable Financial DCF Models</span>
+                  <span className="text-xs sm:text-sm font-bold text-slate-800">Bankable Financial DCF Models</span>
                 </div>
                 <div className="flex items-center gap-3 p-3.5 rounded-lg border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#0D7C85] flex-shrink-0" />
-                  <span className="text-xs font-semibold text-slate-800">Multi-City Senior Partner Access</span>
+                  <span className="text-xs sm:text-sm font-bold text-slate-800">Multi-City Senior Partner Access</span>
                 </div>
               </div>
 
               <Link
                 href="/group-companies/pakistan-consultancy/about"
-                className="inline-flex items-center gap-2 text-sm font-bold text-[#0D7C85] hover:text-[#08545A] transition-colors"
+                className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#0D7C85] hover:text-[#08545A] transition-colors"
               >
                 <span>Read Full Corporate Profile &amp; Governance</span>
                 <ArrowRight size={16} />
@@ -442,9 +443,9 @@ export default function PakConsultHomePage() {
       </section>
 
       {/* ─── 8 IMAGE-LED PRACTICE AREAS (SERVICE CARDS) ────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
               <SectionLabel>Core Practice Areas</SectionLabel>
               <SectionHeading>Strategic Advisory &amp; Technical Services</SectionHeading>
@@ -452,7 +453,7 @@ export default function PakConsultHomePage() {
 
             <Link
               href="/group-companies/pakistan-consultancy/services"
-              className="inline-flex items-center gap-2 text-sm font-bold text-[#0D7C85] hover:text-[#08545A] transition-colors"
+              className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#0D7C85] hover:text-[#08545A] transition-colors"
             >
               <span>View All 8 Practice Areas</span>
               <ArrowRight size={16} />
@@ -477,22 +478,22 @@ export default function PakConsultHomePage() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute top-3 left-3">
-                        <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-[#0A2540]/85 text-white backdrop-blur-xs">
+                        <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-[#0A2540]/85 text-white backdrop-blur-xs">
                           {svc.tag}
                         </span>
                       </div>
                     </div>
 
                     <div className="p-5">
-                      <div className="w-8 h-8 rounded-md bg-teal-50 text-[#0D7C85] flex items-center justify-center mb-3">
-                        <Icon size={18} />
+                      <div className="w-9 h-9 rounded-md bg-teal-50 text-[#0D7C85] flex items-center justify-center mb-3">
+                        <Icon size={20} />
                       </div>
 
-                      <h3 className="text-[15px] font-bold text-[#0A2540] mb-2 leading-snug">
+                      <h3 className="text-base sm:text-[17px] font-black text-[#0A2540] mb-2 leading-snug">
                         {svc.title}
                       </h3>
 
-                      <p className="text-[12.5px] text-slate-600 leading-relaxed font-normal">
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
                         {svc.desc}
                       </p>
                     </div>
@@ -501,7 +502,7 @@ export default function PakConsultHomePage() {
                   <div className="p-5 pt-0">
                     <Link
                       href={svc.href}
-                      className="w-full py-2.5 rounded-lg border border-slate-200 hover:border-[#0D7C85] hover:bg-teal-50/40 text-[12px] font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+                      className="w-full py-2.5 rounded-lg border border-slate-200 hover:border-[#0D7C85] hover:bg-teal-50/40 text-xs sm:text-[13px] font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                     >
                       <span>Explore Practice</span>
                       <ArrowRight size={13} />
@@ -515,9 +516,9 @@ export default function PakConsultHomePage() {
       </section>
 
       {/* ─── FEATURED SOLUTIONS & ENGAGEMENTS ──────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
               <SectionLabel>Flagship Engagements</SectionLabel>
               <SectionHeading>Featured Advisory Solutions</SectionHeading>
@@ -525,7 +526,7 @@ export default function PakConsultHomePage() {
 
             <Link
               href="/group-companies/pakistan-consultancy/solutions"
-              className="inline-flex items-center gap-2 text-sm font-bold text-[#0D7C85] hover:text-[#08545A] transition-colors"
+              className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#0D7C85] hover:text-[#08545A] transition-colors"
             >
               <span>Explore All Sectors</span>
               <ArrowRight size={16} />
@@ -547,17 +548,17 @@ export default function PakConsultHomePage() {
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 left-3">
-                      <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-[#C5A059] text-white">
+                      <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded bg-[#C5A059] text-white">
                         {item.tag}
                       </span>
                     </div>
                   </div>
 
                   <div className="p-6">
-                    <h3 className="text-lg font-bold text-[#0A2540] mb-2 leading-snug">
+                    <h3 className="text-lg sm:text-xl font-bold text-[#0A2540] mb-2 leading-snug">
                       {item.name}
                     </h3>
-                    <p className="text-[13px] text-slate-600 leading-relaxed font-normal">
+                    <p className="text-sm text-slate-600 leading-relaxed font-normal">
                       {item.desc}
                     </p>
                   </div>
@@ -566,10 +567,10 @@ export default function PakConsultHomePage() {
                 <div className="p-6 pt-0">
                   <Link
                     href="/group-companies/pakistan-consultancy/contact"
-                    className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                    className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs sm:text-sm font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <span>Request Technical Specifications</span>
-                    <ArrowRight size={13} />
+                    <ArrowRight size={14} />
                   </Link>
                 </div>
               </div>
@@ -578,10 +579,13 @@ export default function PakConsultHomePage() {
         </div>
       </section>
 
+      {/* ─── EXECUTIVE ADVISORY COUNCIL (TEAM SECTION) ────────────────────── */}
+      <PakConsultTeamSection bg="bg-[#F8FAFC]" />
+
       {/* ─── 6-STAGE METHODOLOGY LIFECYCLE ─────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="text-center max-w-3xl mx-auto mb-14">
+          <div className="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
             <SectionLabel center>Disciplined Methodology</SectionLabel>
             <SectionHeading center className="mb-3">
               The 6-Stage Advisory Lifecycle
@@ -595,15 +599,15 @@ export default function PakConsultHomePage() {
             {PROCESS_STEPS.map((step) => (
               <div
                 key={step.num}
-                className="p-6 sm:p-7 rounded-xl border border-slate-200 bg-white shadow-xs hover:border-[#0D7C85]/50 transition-colors"
+                className="p-6 sm:p-7 rounded-xl border border-slate-200 bg-[#F8FAFC] shadow-xs hover:border-[#0D7C85]/50 transition-colors"
               >
                 <div className="w-10 h-10 rounded-lg bg-[#0A2540] text-[#C5A059] font-black text-sm flex items-center justify-center mb-4">
                   {step.num}
                 </div>
-                <h4 className="text-base font-bold text-[#0A2540] mb-2">
+                <h4 className="text-base sm:text-lg font-bold text-[#0A2540] mb-2">
                   {step.title}
                 </h4>
-                <p className="text-[13px] text-slate-600 leading-relaxed font-normal">
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
                   {step.desc}
                 </p>
               </div>
@@ -613,14 +617,14 @@ export default function PakConsultHomePage() {
       </section>
 
       {/* ─── FAQS ACCORDION ────────────────────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
-          <div className="text-center max-w-3xl mx-auto mb-12">
+          <div className="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
             <SectionLabel center>Frequently Asked Questions</SectionLabel>
             <SectionHeading center className="mb-3">
               Advisory Governance &amp; Engagement
             </SectionHeading>
-            <p className="text-sm text-slate-600">
+            <p className="text-sm sm:text-base text-slate-600">
               Clear answers regarding our credentials, procurement compliance, and engagement protocols.
             </p>
           </div>
@@ -633,18 +637,18 @@ export default function PakConsultHomePage() {
               >
                 <button
                   onClick={() => setOpenFaq(openFaq === idx ? -1 : idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-[14px] sm:text-base text-[#0A2540] cursor-pointer hover:bg-slate-50 transition-colors"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-base sm:text-lg text-[#0A2540] cursor-pointer hover:bg-slate-50 transition-colors"
                 >
                   <span>{faq.q}</span>
                   <ChevronDown
-                    size={18}
+                    size={20}
                     className={`transition-transform duration-200 flex-shrink-0 text-slate-400 ${
                       openFaq === idx ? "rotate-180 text-[#0D7C85]" : ""
                     }`}
                   />
                 </button>
                 {openFaq === idx && (
-                  <div className="px-5 pb-5 text-[13px] sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
+                  <div className="px-5 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
                     {faq.a}
                   </div>
                 )}
@@ -655,7 +659,7 @@ export default function PakConsultHomePage() {
       </section>
 
       {/* ─── FINAL CALL TO ACTION ──────────────────────────────────────────── */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-7xl">
           <div className="rounded-2xl p-8 sm:p-12 bg-gradient-to-r from-[#0A2540] to-[#0C1E2E] text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-lg">
             <div className="max-w-xl">

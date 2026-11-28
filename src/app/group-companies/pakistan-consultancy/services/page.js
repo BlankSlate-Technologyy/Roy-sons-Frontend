@@ -239,7 +239,7 @@ export default function PakConsultServicesPage() {
                   <div className="text-[#0A2540] mb-1">
                     <AnimatedCounter targetValue={stat.value} duration={1400 + idx * 100} />
                   </div>
-                  <p className="text-[11.5px] font-semibold text-slate-500 uppercase tracking-wider">
+                  <p className="text-xs sm:text-[13px] font-semibold text-slate-500 uppercase tracking-wider">
                     {stat.label}
                   </p>
                 </div>
@@ -261,7 +261,7 @@ export default function PakConsultServicesPage() {
                 placeholder="Search practice areas or keywords..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 text-sm font-medium focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors"
+                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 text-sm sm:text-base font-medium focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors"
               />
             </div>
 
@@ -271,9 +271,9 @@ export default function PakConsultServicesPage() {
                 <button
                   key={tag}
                   onClick={() => setSelectedTag(tag)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold capitalize transition-colors cursor-pointer ${
+                  className={`px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold capitalize transition-colors cursor-pointer ${
                     selectedTag === tag
-                      ? "bg-[#0A2540] text-white"
+                      ? "bg-[#0A2540] text-white shadow-xs"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                   }`}
                 >
@@ -286,7 +286,7 @@ export default function PakConsultServicesPage() {
       </section>
 
       {/* ─── 8 PRACTICE AREAS GRID ─────────────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {filtered.map((svc) => {
@@ -307,7 +307,7 @@ export default function PakConsultServicesPage() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute top-4 left-4">
-                        <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
+                        <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
                           {svc.tag}
                         </span>
                       </div>
@@ -319,28 +319,28 @@ export default function PakConsultServicesPage() {
                         <div className="w-10 h-10 rounded-lg bg-teal-50 text-[#0D7C85] flex items-center justify-center flex-shrink-0">
                           <Icon size={20} />
                         </div>
-                        <h3 className="text-lg font-bold text-[#0A2540] leading-snug">
+                        <h3 className="text-xl sm:text-2xl font-bold text-[#0A2540] leading-snug">
                           {svc.title}
                         </h3>
                       </div>
 
-                      <p className="text-xs font-bold uppercase tracking-wider mb-3 text-[#C5A059]">
+                      <p className="text-xs sm:text-sm font-bold uppercase tracking-wider mb-3 text-[#C5A059]">
                         {svc.subtitle}
                       </p>
 
-                      <p className="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
+                      <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 font-normal">
                         {svc.desc}
                       </p>
 
                       {/* Deliverables List */}
                       <div className="space-y-2.5 pt-5 border-t border-slate-100">
-                        <p className="text-xs font-bold uppercase tracking-wider text-[#0A2540]">
+                        <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A2540]">
                           Key Consulting Deliverables:
                         </p>
                         {svc.deliverables.map((d) => (
                           <div key={d} className="flex items-start gap-2.5">
-                            <CheckCircle2 size={15} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
-                            <span className="text-xs text-slate-600 leading-snug">{d}</span>
+                            <CheckCircle2 size={16} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
+                            <span className="text-xs sm:text-sm text-slate-600 leading-snug">{d}</span>
                           </div>
                         ))}
                       </div>
@@ -350,10 +350,10 @@ export default function PakConsultServicesPage() {
                   <div className="p-7 pt-0">
                     <Link
                       href="/group-companies/pakistan-consultancy/contact"
-                      className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                      className="w-full py-3 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs sm:text-sm font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                     >
                       <span>Inquire About This Practice Area</span>
-                      <ArrowRight size={13} />
+                      <ArrowRight size={14} />
                     </Link>
                   </div>
                 </div>

@@ -146,17 +146,15 @@ export function RoysNavbar({ active = "Home" }) {
 
 // ─── Shared Footer ────────────────────────────────────────────────────────────
 export function RoysFooter() {
-  const [hovered, setHovered] = useState(null);
-
   const footerNav = [
     {
       heading: "Company",
       links: [
         { label: "About Us",       href: "/group-companies/roys-roys/about" },
-        { label: "Our Leadership", href: "/group-companies/roys-roys/about" },
-        { label: "Careers",        href: "/group-companies/roys-roys/about" },
-        { label: "News & Media",   href: "/group-companies/roys-roys/about" },
-        { label: "CSR",            href: "/group-companies/roys-roys/about" },
+        { label: "Our Leadership", href: "/group-companies/roys-roys/about#leadership" },
+        { label: "Our Team",       href: "/group-companies/roys-roys/about#team" },
+        { label: "Core Business",  href: "/group-companies/roys-roys/core-business" },
+        { label: "Contact Us",     href: "/group-companies/roys-roys/contact" },
       ],
     },
     {
@@ -165,8 +163,8 @@ export function RoysFooter() {
         { label: "Our Services",        href: "/group-companies/roys-roys/services" },
         { label: "Turnkey Solutions",   href: "/group-companies/roys-roys/solutions" },
         { label: "Equipment Supply",    href: "/group-companies/roys-roys/products" },
-        { label: "Facility Management", href: "/group-companies/roys-roys/services" },
-        { label: "Consultancy",         href: "/group-companies/roys-roys/what-we-do" },
+        { label: "Facility Management", href: "/group-companies/roys-roys/core-business/facility-management" },
+        { label: "Consultancy",         href: "/group-companies/roys-roys/core-business/consultancy-advisory" },
       ],
     },
     {
@@ -174,30 +172,30 @@ export function RoysFooter() {
       links: [
         { label: "Healthcare",          href: "/group-companies/roys-roys/industries/hospitals" },
         { label: "Government",          href: "/group-companies/roys-roys/industries/government" },
-        { label: "Military & Defence",   href: "/group-companies/roys-roys/industries/military-healthcare" },
-        { label: "Education",           href: "/group-companies/roys-roys/industries/universities" },
-        { label: "Corporate",           href: "/group-companies/roys-roys/industries/pharmaceutical-industry" },
+        { label: "Military & Defence",   href: "/group-companies/roys-roys/industries/military-defence" },
+        { label: "Education",           href: "/group-companies/roys-roys/industries/educational-institutions" },
+        { label: "Pharma & Labs",       href: "/group-companies/roys-roys/industries/pharma-companies" },
       ],
     },
     {
       heading: "Resources",
       links: [
-        { label: "Case Studies",  href: "/group-companies/roys-roys/what-we-do" },
-        { label: "Brochures",     href: "/group-companies/roys-roys/what-we-do" },
-        { label: "Whitepapers",   href: "/group-companies/roys-roys/what-we-do" },
-        { label: "Blog",          href: "/group-companies/roys-roys/what-we-do" },
-        { label: "FAQ",           href: "/group-companies/roys-roys/about" },
+        { label: "All Offerings",   href: "/group-companies/roys-roys/what-we-do" },
+        { label: "Medical Devices", href: "/group-companies/roys-roys/products" },
+        { label: "Turnkey Suites",  href: "/group-companies/roys-roys/solutions" },
+        { label: "Core Divisions",  href: "/group-companies/roys-roys/core-business" },
+        { label: "Request Quote",   href: "/group-companies/roys-roys/contact" },
       ],
     },
   ];
 
   return (
     <footer style={{ backgroundColor: "#061527" }} className="text-white" data-aos="fade-up" data-aos-duration="700">
-      {/* Upper Footer: Balanced 6-column layout with generous spacing */}
-      <div className="mx-auto max-w-[1536px] px-4 sm:px-8 lg:px-12 py-12 sm:py-14 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-6 lg:gap-x-8 gap-y-9 sm:gap-10">
+      {/* Upper Footer: Balanced 6-column layout with crisp spacing */}
+      <div className="mx-auto max-w-[1536px] px-4 sm:px-8 lg:px-12 py-10 sm:py-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-6 lg:gap-x-8 gap-y-8">
         {/* Column 1: Brand */}
         <div className="col-span-2 sm:col-span-3 lg:col-span-1" data-aos="fade-up" data-aos-delay="50">
-          <Link href="/group-companies/roys-roys" className="inline-flex items-center gap-3 mb-4 select-none group">
+          <Link href="/group-companies/roys-roys" className="inline-flex items-center gap-3 mb-3.5 select-none group">
             <Image
               src="/logos/r&r-white.png"
               alt="ROYS & ROYS"
@@ -206,15 +204,15 @@ export function RoysFooter() {
               className="h-11 sm:h-12 w-auto object-contain brightness-0 invert"
             />
             <div className="flex flex-col justify-center">
-              <span className="text-[19px] sm:text-[21px] font-black tracking-tight leading-none text-white">
+              <span className="text-[18px] sm:text-[19px] font-black tracking-tight leading-none text-white">
                 ROYS &amp; ROYS
               </span>
-              <span className="text-[12px] sm:text-[13px] font-black tracking-[0.22em] uppercase leading-none text-white mt-1.5">
+              <span className="text-[11px] sm:text-[12px] font-black tracking-[0.22em] uppercase leading-none text-white mt-1.5">
                 INTERNATIONAL
               </span>
             </div>
           </Link>
-          <p className="text-[16.5px] sm:text-[18px] leading-relaxed text-slate-200 mb-5 font-normal">
+          <p className="text-[15px] leading-relaxed text-slate-200 mb-5 font-normal">
             Roys &amp; Roys International is a global leader in healthcare infrastructure and institutional solutions.
           </p>
           <div className="flex items-center gap-3 text-slate-200">
@@ -263,15 +261,15 @@ export function RoysFooter() {
         {footerNav.map((sec, i) => {
           return (
             <div key={sec.heading} className="col-span-1" data-aos="fade-up" data-aos-delay={100 + i * 40}>
-              <h4 className="text-[18px] sm:text-[20px] font-bold uppercase tracking-wider text-white mb-4 sm:mb-5">
+              <h4 className="text-[15px] sm:text-[16px] font-extrabold uppercase tracking-wider text-white mb-3.5 sm:mb-4">
                 {sec.heading}
               </h4>
-              <ul className="space-y-3.5">
+              <ul className="space-y-2.5">
                 {sec.links.map((lnk) => (
                   <li key={lnk.label}>
                     <Link
                       href={lnk.href}
-                      className="text-[17.5px] sm:text-[19px] text-slate-200 hover:text-[#38bdf8] transition-colors leading-normal inline-block whitespace-nowrap"
+                      className="text-[15px] sm:text-[15.5px] text-slate-200 hover:text-[#38bdf8] transition-colors leading-normal inline-block whitespace-nowrap"
                     >
                       {lnk.label}
                     </Link>
@@ -284,44 +282,44 @@ export function RoysFooter() {
 
         {/* Column 6: Contact Us */}
         <div className="col-span-2 sm:col-span-3 lg:col-span-1" data-aos="fade-up" data-aos-delay="260">
-          <h4 className="text-[18px] sm:text-[20px] font-bold uppercase tracking-wider text-white mb-4 sm:mb-5">
+          <h4 className="text-[15px] sm:text-[16px] font-extrabold uppercase tracking-wider text-white mb-3.5 sm:mb-4">
             Contact Us
           </h4>
-          <div className="space-y-4 text-[17px] sm:text-[18px] text-slate-200 mb-5">
+          <div className="space-y-3 text-[15px] text-slate-200 mb-5">
             <a
               href="tel:+9242111786786"
-              className="flex items-center gap-3 hover:text-[#38bdf8] transition-colors group"
+              className="flex items-center gap-2.5 hover:text-[#38bdf8] transition-colors group"
             >
-              <Phone size={18} className="text-[#38bdf8] shrink-0" />
+              <Phone size={17} className="text-[#38bdf8] shrink-0" />
               <span className="whitespace-nowrap">+92 42 111 786 786</span>
             </a>
             <a
               href="mailto:info@roysroys.com"
-              className="flex items-center gap-3 hover:text-[#38bdf8] transition-colors group"
+              className="flex items-center gap-2.5 hover:text-[#38bdf8] transition-colors group"
             >
-              <Mail size={18} className="text-[#38bdf8] shrink-0" />
+              <Mail size={17} className="text-[#38bdf8] shrink-0" />
               <span>info@roysroys.com</span>
             </a>
-            <div className="flex items-center gap-3">
-              <MapPin size={18} className="text-[#38bdf8] shrink-0" />
+            <div className="flex items-center gap-2.5">
+              <MapPin size={17} className="text-[#38bdf8] shrink-0" />
               <span>Lahore, Pakistan</span>
             </div>
           </div>
           <Link
             href="/group-companies/roys-roys/contact"
-            className="inline-flex items-center justify-between gap-2.5 px-5 py-3 rounded text-[14px] sm:text-[15px] font-bold tracking-wider uppercase text-[#d4af37] border border-[#B49438] hover:bg-[#B49438] hover:text-[#061527] transition-all whitespace-nowrap mt-1 shadow-sm"
+            className="inline-flex items-center justify-between gap-2.5 px-4 py-2.5 rounded text-sm font-bold tracking-wider uppercase text-[#d4af37] border border-[#B49438] hover:bg-[#B49438] hover:text-[#061527] transition-all whitespace-nowrap shadow-sm"
           >
             <span>Request a Quote</span>
-            <ArrowRight size={16} />
+            <ArrowRight size={15} />
           </Link>
         </div>
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-white/10 py-5 px-4 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-[1536px] flex flex-wrap items-center justify-between text-[15px] sm:text-[16.5px] text-slate-300 gap-4">
+      <div className="border-t border-white/10 py-4 px-4 sm:px-8 lg:px-12">
+        <div className="mx-auto max-w-[1536px] flex flex-wrap items-center justify-between text-sm sm:text-[15px] text-slate-300 gap-4">
           <p>© {new Date().getFullYear()} Roys &amp; Roys International. All rights reserved.</p>
-          <div className="flex items-center gap-7">
+          <div className="flex items-center gap-6">
             <Link href="/group-companies/roys-roys/privacy-policy" className="hover:text-white transition-colors">
               Privacy Policy
             </Link>
@@ -355,12 +353,12 @@ export function RoysButton({ href, onClick, children, variant = "primary", style
     alignItems: "center",
     gap: "8px",
     fontWeight: "800",
-    fontSize: "13px",
+    fontSize: "14px",
     textTransform: "uppercase",
     letterSpacing: "0.08em",
     textDecoration: "none",
-    padding: "14px 28px",
-    borderRadius: "3px",
+    padding: "13px 26px",
+    borderRadius: "4px",
     border: "none",
     cursor: "pointer",
     transition: "all 0.25s ease-out",
@@ -428,17 +426,17 @@ export function SectionHeading({ eyebrow, title, light = false, centered = true,
     <div
       data-aos="fade-up"
       data-aos-duration="600"
-      style={{ marginBottom: "52px", textAlign: centered ? "center" : "left" }}
+      style={{ marginBottom: "34px", textAlign: centered ? "center" : "left" }}
     >
       {eyebrow && (
         <p
           style={{
             color: light ? C.gold : C.primary,
-            fontSize: "12px",
+            fontSize: "13px",
             fontWeight: "800",
-            letterSpacing: "0.35em",
+            letterSpacing: "0.28em",
             textTransform: "uppercase",
-            marginBottom: "12px",
+            marginBottom: "10px",
           }}
         >
           {eyebrow}
@@ -447,11 +445,11 @@ export function SectionHeading({ eyebrow, title, light = false, centered = true,
       <h2
         style={{
           color: light ? C.white : C.primary,
-          fontSize: "clamp(1.75rem, 3.5vw, 2.5rem)",
+          fontSize: "clamp(1.75rem, 3.2vw, 2.4rem)",
           fontWeight: "900",
           lineHeight: "1.2",
           letterSpacing: "-0.01em",
-          marginBottom: subtitle ? "14px" : "0",
+          marginBottom: subtitle ? "12px" : "0",
         }}
       >
         {title}
@@ -460,9 +458,9 @@ export function SectionHeading({ eyebrow, title, light = false, centered = true,
         <p
           className={subtitleClassName || ""}
           style={{
-            color: light ? "rgba(255,255,255,0.8)" : "#475569",
-            fontSize: "17.5px",
-            lineHeight: "1.7",
+            color: light ? "rgba(255,255,255,0.85)" : "#475569",
+            fontSize: "16.5px",
+            lineHeight: "1.65",
             maxWidth: "680px",
             margin: centered ? "0 auto" : "0",
             ...subtitleStyle,
@@ -477,7 +475,7 @@ export function SectionHeading({ eyebrow, title, light = false, centered = true,
           height: "4px",
           backgroundColor: light ? C.gold : C.primary,
           borderRadius: "2px",
-          margin: centered ? "18px auto 0" : "18px 0 0",
+          margin: centered ? "14px auto 0" : "14px 0 0",
         }}
       />
     </div>

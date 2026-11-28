@@ -16,17 +16,11 @@ import {
   Search,
   Award,
   Users2,
-  Sparkles,
-  Server,
-  Lock,
-  Cpu,
 } from "lucide-react";
 import {
-  theme,
   DigitalZoneNavbar,
   DigitalZoneFooter,
   SectionLabel,
-  SectionHeading,
   AnimatedCounter,
 } from "../components/DigitalZoneShared";
 
@@ -140,14 +134,24 @@ export default function DigitalZoneServicesPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedTag, setSelectedTag] = useState("all");
 
-  const tags = ["all", "AI & Machine Learning", "Enterprise Engineering", "Enterprise ERP", "Cloud & DevOps", "Cyber Defense", "Mobile Development"];
+  const tags = [
+    "all",
+    "AI & Machine Learning",
+    "Enterprise Engineering",
+    "Enterprise ERP",
+    "Cloud & DevOps",
+    "Cyber Defense",
+    "Mobile Development",
+  ];
 
+  const q = searchQuery.trim().toLowerCase();
   const filtered = ALL_SERVICES.filter((s) => {
     const matchesSearch =
-      s.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      s.desc.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      s.subtitle.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      s.tag.toLowerCase().includes(searchQuery.toLowerCase());
+      !q ||
+      s.title.toLowerCase().includes(q) ||
+      s.desc.toLowerCase().includes(q) ||
+      s.subtitle.toLowerCase().includes(q) ||
+      s.tag.toLowerCase().includes(q);
     const matchesTag = selectedTag === "all" || s.tag === selectedTag;
     return matchesSearch && matchesTag;
   });
@@ -157,33 +161,34 @@ export default function DigitalZoneServicesPage() {
       <DigitalZoneNavbar />
 
       {/* ─── EDITORIAL HERO BANNER ─────────────────────────────────────────── */}
-      <section className="relative min-h-[400px] lg:h-[440px] flex items-center overflow-hidden bg-slate-950">
+      <section className="relative min-h-[340px] lg:h-[380px] flex items-center overflow-hidden bg-slate-950">
         <Image
-          src="/images/digitalzone/hero_cloud_infra.jpg"
-          alt="Digital Zoning Enterprise Technology Services"
+          src="/images/digitalzone/services_hero.jpg"
+          alt="Digital Zoning Enterprise AI and Software Engineering Hub"
           fill
           priority
-          className="object-cover"
+          className="object-cover object-right md:object-center"
+          sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#061A30]/95 via-[#0A2540]/85 to-[#061A30]/50 z-10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#061A30]/95 via-[#0A2540]/85 to-[#061A30]/40 z-10" />
 
-        <div className="relative z-20 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 w-full">
+        <div className="relative z-20 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 lg:py-12 w-full">
           <div className="max-w-2xl lg:max-w-3xl">
             <SectionLabel light>Engineering Practice Catalog</SectionLabel>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
+            <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-white tracking-tight leading-tight mb-3.5">
               Technology That Moves Business Forward
             </h1>
-            <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-normal leading-relaxed mb-6 max-w-2xl">
+            <p className="text-base sm:text-lg text-slate-100 font-normal leading-relaxed mb-5 max-w-2xl">
               From intelligent AI systems to enterprise ERP, cloud infrastructure and zero-trust security, we engineer digital solutions designed for performance, scale and long-term growth.
             </p>
-            <div className="flex items-center gap-3 text-xs text-slate-300 font-medium">
+            <div className="flex flex-wrap items-center gap-3 text-sm text-slate-200 font-semibold">
               <span className="flex items-center gap-1.5">
-                <CheckCircle2 size={15} className="text-[#00A8E8]" />
+                <CheckCircle2 size={16} className="text-[#00A8E8]" />
                 <span>6 Core Technology Divisions</span>
               </span>
               <span>•</span>
               <span className="flex items-center gap-1.5">
-                <ShieldCheck size={15} className="text-[#00A8E8]" />
+                <ShieldCheck size={16} className="text-[#00A8E8]" />
                 <span>ISO 27001 &amp; SOC-2 Certified</span>
               </span>
               <span>•</span>
@@ -194,23 +199,23 @@ export default function DigitalZoneServicesPage() {
       </section>
 
       {/* ─── METRICS STRIP ─────────────────────────────────────────────────── */}
-      <section className="py-10 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-8 sm:py-10 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
             {SERVICE_STATS.map((stat, idx) => {
               const Icon = stat.icon;
               return (
                 <div
                   key={stat.label}
-                  className="rounded-xl border border-slate-200 bg-white p-5 text-center flex flex-col items-center justify-center shadow-xs"
+                  className="digitalzone-counter-box rounded-xl border border-slate-200 bg-white p-5 text-center flex flex-col items-center justify-center shadow-xs"
                 >
-                  <div className="w-10 h-10 rounded-lg flex items-center justify-center mb-2 bg-cyan-50 text-[#00A8E8]">
-                    <Icon size={20} />
+                  <div className="w-11 h-11 rounded-lg flex items-center justify-center mb-2 bg-cyan-50 text-[#00A8E8]">
+                    <Icon size={22} />
                   </div>
                   <div className="text-[#061A30] mb-1">
                     <AnimatedCounter targetValue={stat.value} duration={1400 + idx * 100} />
                   </div>
-                  <p className="text-[11.5px] font-semibold text-slate-500 uppercase tracking-wider">
+                  <p className="text-xs sm:text-sm font-bold text-slate-600 uppercase tracking-wide">
                     {stat.label}
                   </p>
                 </div>
@@ -221,31 +226,29 @@ export default function DigitalZoneServicesPage() {
       </section>
 
       {/* ─── SEARCH & FILTER CONTROLS ──────────────────────────────────────── */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
+      <section className="py-7 sm:py-8 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-            {/* Search Input */}
-            <div className="relative w-full md:w-96">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-4">
+            <div className="relative w-full lg:w-96">
               <Search size={18} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
               <input
                 type="text"
-                placeholder="Search capabilities (e.g. AI, ERP, Cloud, Security, Mobile)..."
+                placeholder="Search capabilities (e.g. AI, ERP, Cloud, Security)..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 text-sm font-medium focus:outline-none focus:border-[#00A8E8] focus:ring-1 focus:ring-[#00A8E8] bg-white transition-colors"
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm sm:text-[15px] font-medium focus:outline-none focus:border-[#00A8E8] focus:ring-2 focus:ring-[#00A8E8]/20 bg-white transition-colors"
               />
             </div>
 
-            {/* Filter Pills */}
-            <div className="flex flex-wrap items-center gap-2 w-full md:w-auto">
+            <div className="flex flex-wrap items-center gap-2 w-full lg:w-auto">
               {tags.map((tag) => (
                 <button
                   key={tag}
                   onClick={() => setSelectedTag(tag)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold capitalize transition-colors cursor-pointer ${
+                  className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold capitalize transition-colors cursor-pointer ${
                     selectedTag === tag
                       ? "bg-[#061A30] text-white"
-                      : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                   }`}
                 >
                   {tag}
@@ -257,107 +260,122 @@ export default function DigitalZoneServicesPage() {
       </section>
 
       {/* ─── 6 PRACTICE AREAS GRID ─────────────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-10 sm:py-12 lg:py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {filtered.map((svc) => {
-              const Icon = svc.icon;
-              return (
-                <div
-                  key={svc.id}
-                  id={svc.id}
-                  className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between group"
-                >
-                  <div>
-                    {/* Real Image Header */}
-                    <div className="relative w-full h-56 bg-slate-100 overflow-hidden">
-                      <Image
-                        src={svc.image}
-                        alt={svc.title}
-                        fill
-                        className="object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                      <div className="absolute top-4 left-4">
-                        <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#061A30]/90 text-white backdrop-blur-xs">
-                          {svc.tag}
-                        </span>
-                      </div>
-                    </div>
-
-                    {/* Card Content */}
-                    <div className="p-7">
-                      <div className="flex items-center gap-3 mb-3">
-                        <div className="w-10 h-10 rounded-lg bg-cyan-50 text-[#00A8E8] flex items-center justify-center flex-shrink-0">
-                          <Icon size={20} />
-                        </div>
-                        <h3 className="text-lg font-bold text-[#061A30] leading-snug">
-                          {svc.title}
-                        </h3>
-                      </div>
-
-                      <p className="text-xs font-bold uppercase tracking-wider mb-3 text-[#00A8E8]">
-                        {svc.subtitle}
-                      </p>
-
-                      <p className="text-sm text-slate-600 leading-relaxed mb-5 font-normal">
-                        {svc.desc}
-                      </p>
-
-                      {/* Tech Stack Pills */}
-                      <div className="flex flex-wrap gap-1.5 mb-5">
-                        {svc.techStack.map((tech) => (
-                          <span
-                            key={tech}
-                            className="text-[10.5px] font-semibold px-2.5 py-0.5 rounded bg-slate-100 text-slate-700"
-                          >
-                            {tech}
+          {filtered.length === 0 ? (
+            <div className="text-center py-12 bg-white rounded-2xl border border-slate-200 max-w-lg mx-auto">
+              <p className="text-base font-bold text-[#061A30] mb-2">
+                No matching practices found
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSearchQuery("");
+                  setSelectedTag("all");
+                }}
+                className="text-sm font-bold text-[#00A8E8] hover:underline cursor-pointer"
+              >
+                Reset search &amp; filters
+              </button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {filtered.map((svc) => {
+                const Icon = svc.icon;
+                return (
+                  <div
+                    key={svc.id}
+                    id={svc.id}
+                    className="digitalzone-card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs flex flex-col justify-between group"
+                  >
+                    <div>
+                      <div className="relative w-full h-56 bg-slate-100 overflow-hidden">
+                        <Image
+                          src={svc.image}
+                          alt={svc.title}
+                          fill
+                          className="object-cover group-hover:scale-105 transition-transform duration-500"
+                          sizes="(max-width: 768px) 100vw, 50vw"
+                        />
+                        <div className="absolute top-3.5 left-3.5">
+                          <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#061A30]/90 text-white backdrop-blur-xs">
+                            {svc.tag}
                           </span>
-                        ))}
+                        </div>
                       </div>
 
-                      {/* Deliverables List */}
-                      <div className="space-y-2.5 pt-5 border-t border-slate-100">
-                        <p className="text-xs font-bold uppercase tracking-wider text-[#061A30]">
-                          Key Engineering Deliverables:
-                        </p>
-                        {svc.deliverables.map((d) => (
-                          <div key={d} className="flex items-start gap-2.5">
-                            <CheckCircle2 size={15} className="flex-shrink-0 mt-0.5 text-[#00A8E8]" />
-                            <span className="text-xs text-slate-600 leading-snug">{d}</span>
+                      <div className="p-6">
+                        <div className="flex items-center gap-3 mb-2.5">
+                          <div className="w-10 h-10 rounded-lg bg-cyan-50 text-[#00A8E8] flex items-center justify-center flex-shrink-0">
+                            <Icon size={21} />
                           </div>
-                        ))}
+                          <h3 className="text-lg sm:text-xl font-bold text-[#061A30] leading-snug">
+                            {svc.title}
+                          </h3>
+                        </div>
+
+                        <p className="text-sm font-bold mb-2.5 text-[#0086BA]">
+                          {svc.subtitle}
+                        </p>
+
+                        <p className="text-[15px] text-slate-600 leading-relaxed mb-4 font-normal">
+                          {svc.desc}
+                        </p>
+
+                        <div className="flex flex-wrap gap-2 mb-5">
+                          {svc.techStack.map((tech) => (
+                            <span
+                              key={tech}
+                              className="text-xs font-bold px-2.5 py-1 rounded-md bg-slate-100 text-slate-700"
+                            >
+                              {tech}
+                            </span>
+                          ))}
+                        </div>
+
+                        <div className="space-y-2.5 pt-4 border-t border-slate-100">
+                          <p className="text-xs font-bold uppercase tracking-wider text-[#061A30]">
+                            Key Engineering Deliverables:
+                          </p>
+                          {svc.deliverables.map((d) => (
+                            <div key={d} className="flex items-start gap-2.5">
+                              <CheckCircle2 size={16} className="flex-shrink-0 mt-0.5 text-[#00A8E8]" />
+                              <span className="text-sm text-slate-700 leading-snug">{d}</span>
+                            </div>
+                          ))}
+                        </div>
                       </div>
                     </div>
-                  </div>
 
-                  <div className="p-7 pt-0">
-                    <Link
-                      href="/group-companies/digitalzone/contact"
-                      className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-cyan-50 border border-slate-200 hover:border-[#00A8E8] text-xs font-bold text-[#061A30] hover:text-[#00A8E8] flex items-center justify-center gap-2 transition-colors cursor-pointer"
-                    >
-                      <span>Inquire With Solution Architect</span>
-                      <ArrowRight size={13} />
-                    </Link>
+                    <div className="p-6 pt-0">
+                      <Link
+                        href="/group-companies/digitalzone/contact"
+                        className="w-full py-3 rounded-xl bg-slate-50 hover:bg-cyan-50 border border-slate-200 hover:border-[#00A8E8] text-sm font-bold text-[#061A30] hover:text-[#0086BA] flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                      >
+                        <span>Inquire With Solution Architect</span>
+                        <ArrowRight size={15} />
+                      </Link>
+                    </div>
                   </div>
-                </div>
-              );
-            })}
-          </div>
+                );
+              })}
+            </div>
+          )}
         </div>
       </section>
 
       {/* ─── CALL TO ACTION ────────────────────────────────────────────────── */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="rounded-2xl p-8 sm:p-12 bg-gradient-to-r from-[#061A30] to-[#0A2540] text-white flex flex-col lg:flex-row items-center justify-between gap-8 shadow-lg">
+          <div className="rounded-2xl p-6 sm:p-10 bg-gradient-to-r from-[#061A30] to-[#0A2540] text-white flex flex-col lg:flex-row items-center justify-between gap-6 shadow-lg">
             <div className="max-w-xl">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#00A8E8] block mb-2">
+              <span className="text-xs sm:text-[13px] font-bold uppercase tracking-widest text-[#00A8E8] block mb-1.5">
                 Enterprise Engineering Consultation
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-2">
                 Need A Scalable Digital System Or Custom AI Model?
               </h2>
-              <p className="text-sm text-slate-300 leading-relaxed">
+              <p className="text-[15px] sm:text-base text-slate-200 leading-relaxed">
                 Connect with our senior architects to review your technical requirements, API blueprints, data governance protocols, and deployment timeline.
               </p>
             </div>
@@ -365,15 +383,15 @@ export default function DigitalZoneServicesPage() {
             <div className="flex flex-wrap gap-3.5 w-full lg:w-auto">
               <Link
                 href="/group-companies/digitalzone/contact"
-                className="flex-1 lg:flex-none justify-center px-6 py-3 rounded-lg bg-[#00A8E8] hover:bg-[#0086BA] text-white text-sm font-bold tracking-wide transition-all text-center cursor-pointer shadow-md"
+                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl bg-[#00A8E8] hover:bg-[#0086BA] text-white text-sm sm:text-[15px] font-bold tracking-wide transition-all text-center cursor-pointer shadow-md"
               >
                 Schedule Architecture Call
               </Link>
               <a
                 href="tel:00924238924737"
-                className="flex-1 lg:flex-none justify-center px-6 py-3 rounded-lg bg-white/10 hover:bg-white/20 border border-white/25 text-white text-sm font-semibold tracking-wide transition-all flex items-center gap-2 cursor-pointer"
+                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white text-sm sm:text-[15px] font-bold tracking-wide transition-all flex items-center gap-2 cursor-pointer"
               >
-                <Phone size={15} />
+                <Phone size={16} />
                 <span>042-38924737</span>
               </a>
             </div>

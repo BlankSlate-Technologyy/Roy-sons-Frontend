@@ -12,7 +12,7 @@ export default function MaxPowerLayout({ children }) {
   }, []);
 
   return (
-    <div className="max-power-theme min-h-screen bg-white text-[#2D3748]">
+    <div className="max-power-theme min-h-screen bg-white text-[#0B2545]">
       {children}
     </div>
   );

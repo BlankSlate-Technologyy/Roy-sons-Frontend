@@ -23,6 +23,7 @@ import {
   theme,
   WaltonFoodNavbar,
   WaltonFoodFooter,
+  WaltonFoodTeamSection,
   SectionLabel,
   SectionHeading,
   AnimatedCounter,
@@ -65,18 +66,18 @@ export default function WaltonFoodAboutPage() {
       <WaltonFoodNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
               <SectionLabel>About Walton &amp; Mirror Food</SectionLabel>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.greenDark }}>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-5" style={{ color: theme.greenDark }}>
                 Producing Pure Quality Food. <span style={{ color: theme.green }}>Nourishing Every Generation.</span>
               </h1>
 
-              <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
+              <p className="text-base sm:text-lg font-medium leading-relaxed mb-6 text-slate-700">
                 Walton &amp; Mirror Food (Pvt) Ltd is a flagship food processing and FMCG manufacturing corporation of ROYSONS Group. Operating high-throughput processing lines, cryogenic IQF freezing tunnels, retort canning suites, and certified cleanroom packaging facilities, we supply premium consumer packaged foods to leading national supermarkets and global export markets.
               </p>
 
@@ -115,7 +116,7 @@ export default function WaltonFoodAboutPage() {
                     <p className="text-xs font-black uppercase tracking-widest text-[#F3C677] mb-1">
                       Industrial Processing Leadership
                     </p>
-                    <h4 className="text-lg font-bold">25+ Years of Food Engineering</h4>
+                    <h4 className="text-lg sm:text-xl font-bold">25+ Years of Food Engineering</h4>
                   </div>
                 </div>
               </div>
@@ -125,24 +126,24 @@ export default function WaltonFoodAboutPage() {
       </section>
 
       {/* Stats Counter Bar */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-10 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5 sm:gap-6">
             {ABOUT_STATS.map((stat, i) => {
               const Icon = stat.icon;
               return (
                 <div
                   key={stat.label}
-                  className="rounded-2xl border p-6 text-center flex flex-col items-center justify-center bg-white shadow-xs hover:border-[#1E6B43] transition-colors"
+                  className="rounded-2xl border p-5 sm:p-6 text-center flex flex-col items-center justify-center bg-white shadow-xs hover:border-[#1E6B43] transition-colors"
                   style={{ borderColor: theme.border }}
                 >
                   <div className="w-12 h-12 rounded-full flex items-center justify-center mb-3" style={{ backgroundColor: `${theme.green}12` }}>
                     <Icon size={22} style={{ color: theme.green }} />
                   </div>
-                  <div className="mb-1" style={{ color: theme.greenDark }}>
+                  <div className="mb-1 text-2xl sm:text-3xl font-black text-[#134A2D]">
                     <AnimatedCounter targetValue={stat.value} duration={1400 + i * 150} />
                   </div>
-                  <p className="text-xs font-bold uppercase tracking-wider whitespace-pre-line" style={{ color: theme.textMuted }}>
+                  <p className="text-xs font-bold uppercase tracking-wider whitespace-pre-line text-slate-600">
                     {stat.label}
                   </p>
                 </div>
@@ -153,12 +154,12 @@ export default function WaltonFoodAboutPage() {
       </section>
 
       {/* Corporate Heritage Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAF8]" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAF8]" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Visual Left */}
             <div className="lg:col-span-6">
-              <div className="relative w-full h-[400px] rounded-3xl overflow-hidden border shadow-lg group bg-slate-900" style={{ borderColor: theme.border }}>
+              <div className="relative w-full h-[360px] sm:h-[400px] rounded-3xl overflow-hidden border shadow-lg group bg-slate-900" style={{ borderColor: theme.border }}>
                 <Image
                   src="/waltonfood/card_quality_lab.jpg"
                   alt="Quality Assurance Laboratory"
@@ -170,7 +171,7 @@ export default function WaltonFoodAboutPage() {
                     <span className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#1E6B43] text-white inline-block mb-2">
                       Certified Laboratories
                     </span>
-                    <h4 className="text-base font-bold">In-House Microbiology &amp; Spectrometry Testing</h4>
+                    <h4 className="text-base sm:text-lg font-bold">In-House Microbiology &amp; Spectrometry Testing</h4>
                   </div>
                 </div>
               </div>
@@ -179,26 +180,26 @@ export default function WaltonFoodAboutPage() {
             {/* Text Right */}
             <div className="lg:col-span-6 flex flex-col justify-center">
               <SectionLabel>Our Commitment</SectionLabel>
-              <SectionHeading className="mb-6">Pure Sourcing to Global Export</SectionHeading>
+              <SectionHeading className="mb-4 sm:mb-5">Pure Sourcing to Global Export</SectionHeading>
 
-              <p className="text-sm sm:text-base font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
+              <p className="text-sm sm:text-base font-medium leading-relaxed mb-6 text-slate-700">
                 Established with a vision to deliver world-standard packaged foods, Walton &amp; Mirror Food bridges direct contract farming with cutting-edge European processing technology. Our facilities transform raw agricultural crops, prime livestock, and farmstead dairy into shelf-stable delicacies and flash-frozen convenience foods.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                 <div className="p-4 rounded-2xl border bg-white shadow-xs" style={{ borderColor: theme.border }}>
-                  <div className="flex items-center gap-2 font-bold text-xs text-[#134A2D] mb-1">
+                  <div className="flex items-center gap-2 font-bold text-xs sm:text-sm text-[#134A2D] mb-1">
                     <CheckCircle2 size={16} className="text-[#1E6B43]" />
                     <span>Halal Certified Supply Chain</span>
                   </div>
-                  <p className="text-xs text-slate-500 font-medium">100% verified Islamic compliance across every processing bay.</p>
+                  <p className="text-xs sm:text-sm text-slate-600 font-medium">100% verified Islamic compliance across every processing bay.</p>
                 </div>
                 <div className="p-4 rounded-2xl border bg-white shadow-xs" style={{ borderColor: theme.border }}>
-                  <div className="flex items-center gap-2 font-bold text-xs text-[#134A2D] mb-1">
+                  <div className="flex items-center gap-2 font-bold text-xs sm:text-sm text-[#134A2D] mb-1">
                     <CheckCircle2 size={16} className="text-[#1E6B43]" />
                     <span>Cold Chain Integrity</span>
                   </div>
-                  <p className="text-xs text-slate-500 font-medium">Continuous -20°C holding across transport and warehouse logistics.</p>
+                  <p className="text-xs sm:text-sm text-slate-600 font-medium">Continuous -20°C holding across transport and warehouse logistics.</p>
                 </div>
               </div>
 
@@ -214,13 +215,21 @@ export default function WaltonFoodAboutPage() {
         </div>
       </section>
 
+      {/* ─── Executive Leadership & Technical Food Science Team ─── */}
+      <WaltonFoodTeamSection
+        title="Executive Leadership & Technical Food Science Team"
+        subtitle="Directing Pakistan's premier automated food processing lines, cold-chain logistics, and export quality verification standards."
+        bgClass="bg-white"
+        showDisciplines={true}
+      />
+
       {/* Core Values Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAF8]" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
             <SectionLabel center>Core Principles</SectionLabel>
-            <SectionHeading center className="mb-4">Guiding Values of Food Manufacturing</SectionHeading>
-            <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
+            <SectionHeading center className="mb-3">Guiding Values of Food Manufacturing</SectionHeading>
+            <p className="text-xs sm:text-sm md:text-base font-medium text-slate-700 leading-relaxed">
               Every process at Walton &amp; Mirror Food is guided by our dedication to consumer health, technological precision, and environmental stewardship.
             </p>
           </div>
@@ -231,17 +240,17 @@ export default function WaltonFoodAboutPage() {
               return (
                 <div
                   key={val.title}
-                  className="rounded-3xl border p-8 bg-white shadow-xs hover:shadow-xl hover:border-[#1E6B43] transition-all duration-300 flex flex-col justify-between"
+                  className="rounded-3xl border p-6 sm:p-7 bg-white shadow-xs hover:shadow-xl hover:border-[#1E6B43] transition-all duration-300 flex flex-col justify-between"
                   style={{ borderColor: theme.border }}
                 >
                   <div>
-                    <div className="w-12 h-12 rounded-2xl flex items-center justify-center mb-6" style={{ backgroundColor: `${theme.green}12` }}>
+                    <div className="w-12 h-12 rounded-2xl flex items-center justify-center mb-5" style={{ backgroundColor: `${theme.green}12` }}>
                       <Icon size={24} style={{ color: theme.green }} />
                     </div>
-                    <h3 className="text-base font-black mb-3" style={{ color: theme.greenDark }}>
+                    <h3 className="text-base sm:text-lg font-black mb-2" style={{ color: theme.greenDark }}>
                       {val.title}
                     </h3>
-                    <p className="text-xs sm:text-sm font-medium leading-relaxed" style={{ color: theme.textMuted }}>
+                    <p className="text-xs sm:text-sm font-medium leading-relaxed text-slate-700">
                       {val.desc}
                     </p>
                   </div>

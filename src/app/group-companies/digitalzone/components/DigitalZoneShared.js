@@ -11,26 +11,10 @@ import {
   MapPin,
   Menu,
   X,
-  ArrowRight,
   ShieldCheck,
-  CheckCircle2,
-  Clock,
-  Send,
-  Headphones,
-  Award,
   ChevronRight,
   Brain,
-  Code2,
-  Layers,
-  Cloud,
-  Smartphone,
-  BarChart3,
-  Users2,
-  Lock,
-  Cpu,
-  Sparkles,
   Building2,
-  Server,
 } from "lucide-react";
 
 export const theme = {
@@ -62,26 +46,26 @@ export const NAV_LINKS = [
 ];
 
 export const FOOTER_SERVICES = [
-  { label: "Artificial Intelligence & Predictive Machine Learning", href: "/group-companies/digitalzone/services#artificial-intelligence" },
-  { label: "Custom Enterprise Software & Scalable SaaS Platforms", href: "/group-companies/digitalzone/services#custom-software" },
-  { label: "Integrated Enterprise Resource Planning (ERP) Systems", href: "/group-companies/digitalzone/services#erp-solutions" },
-  { label: "Cloud Migration, DevOps & Multi-Cloud Infrastructure", href: "/group-companies/digitalzone/services#cloud-computing" },
-  { label: "Zero-Trust Cybersecurity & Threat Defense Operations", href: "/group-companies/digitalzone/services#cybersecurity" },
-  { label: "Native iOS, Android & Cross-Platform Mobile Apps", href: "/group-companies/digitalzone/services#mobile-apps" },
+  { label: "Artificial Intelligence & Predictive ML", href: "/group-companies/digitalzone/services#artificial-intelligence" },
+  { label: "Custom Enterprise Software & SaaS", href: "/group-companies/digitalzone/services#custom-software" },
+  { label: "Enterprise Resource Planning (ERP)", href: "/group-companies/digitalzone/services#erp-solutions" },
+  { label: "Cloud Migration, DevOps & Kubernetes", href: "/group-companies/digitalzone/services#cloud-computing" },
+  { label: "Zero-Trust Cybersecurity & SIEM", href: "/group-companies/digitalzone/services#cybersecurity" },
+  { label: "Native iOS, Android & Mobile Apps", href: "/group-companies/digitalzone/services#mobile-apps" },
 ];
 
 export function SectionLabel({ children, center, light = false }) {
   return (
     <div
-      className={`inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-[0.18em] mb-4 transition-colors ${
+      className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] mb-3 transition-colors ${
         center ? "mx-auto" : ""
       } ${
         light
-          ? "bg-white/10 text-cyan-200 border border-white/20"
+          ? "bg-white/12 text-cyan-200 border border-white/25"
           : "bg-cyan-50 text-[#0086BA] border border-cyan-200/80"
       }`}
     >
-      <span className="w-1.5 h-1.5 rounded-full bg-[#00A8E8]" />
+      <span className="w-2 h-2 rounded-full bg-[#00A8E8]" />
       <span>{children}</span>
     </div>
   );
@@ -90,7 +74,7 @@ export function SectionLabel({ children, center, light = false }) {
 export function SectionHeading({ children, className = "", center, light = false }) {
   return (
     <h2
-      className={`text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight ${
+      className={`text-2xl sm:text-3xl lg:text-[38px] font-extrabold tracking-tight leading-tight ${
         center ? "text-center" : ""
       } ${light ? "text-white" : "text-[#061A30]"} ${className}`}
     >
@@ -108,6 +92,9 @@ export function AnimatedCounter({ targetValue, duration = 1600 }) {
   const suffix = String(targetValue).replace(/[0-9]/g, "");
 
   useEffect(() => {
+    const el = elementRef.current;
+    if (!el) return;
+
     const observer = new IntersectionObserver(
       (entries) => {
         const [entry] = entries;
@@ -133,19 +120,15 @@ export function AnimatedCounter({ targetValue, duration = 1600 }) {
       { threshold: 0.2 }
     );
 
-    if (elementRef.current) {
-      observer.observe(elementRef.current);
-    }
+    observer.observe(el);
 
     return () => {
-      if (elementRef.current) {
-        observer.unobserve(elementRef.current);
-      }
+      observer.unobserve(el);
     };
   }, [numericTarget, duration]);
 
   return (
-    <span ref={elementRef} className="font-extrabold text-2xl sm:text-3xl lg:text-4xl tracking-tight">
+    <span ref={elementRef} className="font-extrabold text-3xl sm:text-4xl tracking-tight">
       {count}
       {suffix}
     </span>
@@ -184,7 +167,7 @@ export function DigitalZoneNavbar() {
       }`}
     >
       <div className="mx-auto max-w-7xl h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-        {/* Brand Logo - Clean & properly proportioned */}
+        {/* Brand Logo */}
         <Link
           href="/group-companies/digitalzone"
           className="flex items-center gap-2.5 sm:gap-3 group select-none shrink-0"
@@ -203,13 +186,13 @@ export function DigitalZoneNavbar() {
             <span className="text-[15px] sm:text-[16px] lg:text-[17.5px] font-black tracking-tight text-[#061A30] leading-none group-hover:text-[#00A8E8] transition-colors whitespace-nowrap">
               Digital Zoning Corporation
             </span>
-            <span className="text-[10px] sm:text-[10.5px] font-bold tracking-wider text-[#00A8E8] uppercase mt-1 whitespace-nowrap">
+            <span className="text-[11px] sm:text-xs font-bold tracking-wider text-[#0086BA] uppercase mt-1 whitespace-nowrap">
               AI &amp; Enterprise Software
             </span>
           </div>
         </Link>
 
-        {/* Desktop Navigation Links - Bold & highly legible font */}
+        {/* Desktop Navigation Links */}
         <nav className="hidden lg:flex items-center gap-3.5 xl:gap-5.5 2xl:gap-7 shrink">
           {NAV_LINKS.map((link) => {
             const active = isActive(link.href);
@@ -247,7 +230,7 @@ export function DigitalZoneNavbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-slate-200 bg-white shadow-xl px-5 py-4 space-y-1 animate-in fade-in slide-in-from-top-2 duration-150">
+        <div className="lg:hidden border-t border-slate-200 bg-white shadow-xl px-5 py-4 space-y-1">
           {NAV_LINKS.map((link) => {
             const active = isActive(link.href);
             return (
@@ -255,7 +238,7 @@ export function DigitalZoneNavbar() {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className={`block text-[15px] sm:text-[16px] font-bold py-2.5 px-3 rounded-md transition-colors ${
+                className={`block text-base font-bold py-2.5 px-3 rounded-md transition-colors ${
                   active
                     ? "bg-[#00A8E8]/10 text-[#00A8E8]"
                     : "text-[#1E293B] hover:bg-slate-50 hover:text-[#00A8E8]"
@@ -265,9 +248,9 @@ export function DigitalZoneNavbar() {
               </Link>
             );
           })}
-          <div className="pt-3 mt-2 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 px-3">
+          <div className="pt-3 mt-2 border-t border-slate-100 flex items-center justify-between text-sm text-slate-600 px-3">
             <span>Lahore • Islamabad • Karachi</span>
-            <span className="text-[#00A8E8] font-semibold">0092-42-38924737</span>
+            <span className="text-[#0086BA] font-bold">042-38924737</span>
           </div>
         </div>
       )}
@@ -278,11 +261,11 @@ export function DigitalZoneNavbar() {
 // ─── Modern Corporate Footer ────────────────────────────────────────────────
 export function DigitalZoneFooter() {
   return (
-    <footer className="border-t border-slate-200 bg-white text-slate-700 pt-16 pb-10">
+    <footer className="border-t border-slate-200 bg-white text-slate-700 pt-10 pb-6">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-200">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-8 border-b border-slate-200">
           {/* Brand Column */}
-          <div className="lg:col-span-4 space-y-5">
+          <div className="lg:col-span-4 space-y-4">
             <Link
               href="/group-companies/digitalzone"
               className="flex items-center gap-3 select-none"
@@ -300,22 +283,22 @@ export function DigitalZoneFooter() {
                 <p className="text-base font-extrabold text-[#061A30] leading-tight">
                   Digital Zoning Corporation
                 </p>
-                <p className="text-[11px] font-semibold tracking-wider text-[#00A8E8] uppercase">
+                <p className="text-xs font-bold tracking-wider text-[#0086BA] uppercase">
                   AI &amp; Enterprise Software
                 </p>
               </div>
             </Link>
 
-            <p className="text-[13px] text-slate-600 leading-relaxed max-w-sm">
+            <p className="text-sm text-slate-600 leading-relaxed max-w-sm">
               Digital Zoning Corporation engineers intelligent digital ecosystems, enterprise ERP platforms, custom SaaS architectures, multi-cloud DevOps infrastructure, and zero-trust cybersecurity frameworks for global scale.
             </p>
 
             <div className="flex flex-wrap items-center gap-2 pt-1">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md border border-slate-200 bg-slate-50 text-[11.5px] font-semibold text-[#061A30]">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md border border-slate-200 bg-slate-50 text-xs font-bold text-[#061A30]">
                 <ShieldCheck size={14} className="text-[#00A8E8]" />
                 <span>ISO 27001 &amp; SOC-2 Compliant</span>
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md border border-slate-200 bg-slate-50 text-[11.5px] font-semibold text-[#061A30]">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md border border-slate-200 bg-slate-50 text-xs font-bold text-[#061A30]">
                 <Brain size={14} className="text-[#00A8E8]" />
                 <span>500+ Delivered Deployments</span>
               </span>
@@ -324,17 +307,17 @@ export function DigitalZoneFooter() {
 
           {/* Quick Links */}
           <div className="lg:col-span-2">
-            <h4 className="text-[12px] font-bold uppercase tracking-[0.16em] text-[#061A30] mb-4">
+            <h4 className="text-sm font-bold uppercase tracking-wider text-[#061A30] mb-3.5">
               Navigation
             </h4>
-            <ul className="space-y-2.5 text-[13px]">
+            <ul className="space-y-2 text-sm font-medium">
               {NAV_LINKS.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}
                     className="text-slate-600 hover:text-[#00A8E8] transition-colors flex items-center gap-1.5"
                   >
-                    <ChevronRight size={13} className="text-slate-400" />
+                    <ChevronRight size={14} className="text-[#00A8E8]" />
                     <span>{link.label}</span>
                   </Link>
                 </li>
@@ -344,17 +327,17 @@ export function DigitalZoneFooter() {
 
           {/* Core Engineering Divisions */}
           <div className="lg:col-span-3">
-            <h4 className="text-[12px] font-bold uppercase tracking-[0.16em] text-[#061A30] mb-4">
+            <h4 className="text-sm font-bold uppercase tracking-wider text-[#061A30] mb-3.5">
               Technology Divisions
             </h4>
-            <ul className="space-y-2.5 text-[13px]">
+            <ul className="space-y-2 text-sm font-medium">
               {FOOTER_SERVICES.map((s) => (
                 <li key={s.label}>
                   <Link
                     href={s.href}
                     className="text-slate-600 hover:text-[#00A8E8] transition-colors flex items-center gap-1.5"
                   >
-                    <ChevronRight size={13} className="text-slate-400 flex-shrink-0" />
+                    <ChevronRight size={14} className="text-[#00A8E8] flex-shrink-0" />
                     <span className="line-clamp-1">{s.label}</span>
                   </Link>
                 </li>
@@ -363,33 +346,33 @@ export function DigitalZoneFooter() {
           </div>
 
           {/* Regional Coordinates */}
-          <div className="lg:col-span-3 space-y-4">
-            <h4 className="text-[12px] font-bold uppercase tracking-[0.16em] text-[#061A30]">
+          <div className="lg:col-span-3 space-y-3.5">
+            <h4 className="text-sm font-bold uppercase tracking-wider text-[#061A30]">
               Technology Desks
             </h4>
-            <div className="space-y-3 text-[13px] text-slate-600">
+            <div className="space-y-2.5 text-sm text-slate-600">
               <div className="flex items-start gap-2.5">
                 <MapPin size={16} className="text-[#00A8E8] flex-shrink-0 mt-0.5" />
                 <div>
-                  <strong className="text-slate-800 font-semibold block text-[12.5px]">Headquarters (Lahore):</strong>
+                  <strong className="text-slate-800 font-bold block">Headquarters (Lahore):</strong>
                   <span>First Floor, Rehman Centre-2, Service Lane Ring Road, Near ASK-11 Gate #3, Lahore</span>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <Building2 size={16} className="text-[#00A8E8] flex-shrink-0 mt-0.5" />
                 <div>
-                  <strong className="text-slate-800 font-semibold block text-[12.5px]">Liaison Centers:</strong>
+                  <strong className="text-slate-800 font-bold block">Liaison Centers:</strong>
                   <span>Blue Area, Islamabad &amp; I.I. Chundrigar Road, Karachi</span>
                 </div>
               </div>
-              <div className="flex items-center gap-2.5 pt-1">
-                <Phone size={15} className="text-[#00A8E8] flex-shrink-0" />
-                <a href="tel:00924238924737" className="hover:text-[#00A8E8] font-medium">
+              <div className="flex items-center gap-2.5 pt-0.5">
+                <Phone size={16} className="text-[#00A8E8] flex-shrink-0" />
+                <a href="tel:00924238924737" className="hover:text-[#00A8E8] font-semibold text-[#061A30]">
                   0092-42-38924737 / 0321-8431665
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
-                <Mail size={15} className="text-[#00A8E8] flex-shrink-0" />
+                <Mail size={16} className="text-[#00A8E8] flex-shrink-0" />
                 <a href="mailto:info@roysons.org" className="hover:text-[#00A8E8]">
                   info@roysons.org
                 </a>
@@ -399,9 +382,9 @@ export function DigitalZoneFooter() {
         </div>
 
         {/* Copyright Sub-bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12.5px] text-slate-500">
+        <div className="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
           <p>&copy; {new Date().getFullYear()} Digital Zoning Corporation (Pvt) Ltd. A Roy &amp; Sons Group Company.</p>
-          <div className="flex items-center gap-4 text-slate-500">
+          <div className="flex items-center gap-4 text-slate-600 font-medium">
             <Link href="/group-companies/digitalzone/about" className="hover:text-[#00A8E8] transition-colors">
               Architecture Governance
             </Link>

@@ -13,48 +13,39 @@ import {
   X,
   ArrowRight,
   ShieldCheck,
-  CheckCircle2,
-  Clock,
-  Send,
   Headphones,
   Award,
   ChevronRight,
-  ChevronLeft,
-  Building2,
-  Hammer,
-  Wind,
-  Gauge,
-  FlaskConical,
-  Cpu,
-  Microscope,
-  LifeBuoy,
   HeartPulse,
   BriefcaseMedical,
+  BadgeCheck,
 } from "lucide-react";
 
 export const theme = {
   navy: "#0A2540",
+  navyCard: "#123357",
   royalBlue: "#1A4FA0",
   royalBlueDark: "#0E3570",
   teal: "#0D7C85",
+  tealBright: "#2DD4BF",
   skyBlue: "#2B8DD6",
-  cyan: "#0EA5E9",
+  cyan: "#38BDF8",
   charcoal: "#1E2A3A",
   charcoalDark: "#0F172A",
   white: "#FFFFFF",
-  bgLight: "#F8FAFC",
+  bgLight: "#F4F8FD",
   bgOffWhite: "#F4F8FD",
   border: "#D2E4F5",
   borderLight: "#E2E8F0",
-  textMuted: "#475569",
-  textLight: "#64748B",
+  textMuted: "#3B4C63",
+  textLight: "#52657E",
 };
 
 export const NAV_LINKS = [
   { label: "Home", href: "/group-companies/pak-janitorial" },
   { label: "About Us", href: "/group-companies/pak-janitorial/about" },
   { label: "Services", href: "/group-companies/pak-janitorial/services" },
-  { label: "Solutions & Products", href: "/group-companies/pak-janitorial/solutions" },
+  { label: "Solutions", href: "/group-companies/pak-janitorial/solutions" },
   { label: "Projects", href: "/group-companies/pak-janitorial/projects" },
   { label: "Sustainability", href: "/group-companies/pak-janitorial/sustainability" },
   { label: "Contact", href: "/group-companies/pak-janitorial/contact" },
@@ -62,49 +53,91 @@ export const NAV_LINKS = [
 
 export const FOOTER_SERVICES = [
   { label: "Modular Operation Theatres & Hospital Engineering", href: "/group-companies/pak-janitorial/services#hospital-engineering" },
-  { label: "ISO 14644 & GMP Pharmaceutical Clean Rooms", href: "/group-companies/pak-janitorial/services#clean-room-systems" },
-  { label: "Hospital HVAC, Laminar Flow & HEPA Filtration", href: "/group-companies/pak-janitorial/services#hvac-engineering" },
+  { label: "ISO 14644 & cGMP Pharmaceutical Clean Rooms", href: "/group-companies/pak-janitorial/services#clean-room-systems" },
   { label: "Medical Gas Pipeline Systems (MGPS) HTM 02-01", href: "/group-companies/pak-janitorial/services#medical-gas-pipeline" },
-  { label: "Biotechnology & Research Laboratory Fit-Out", href: "/group-companies/pak-janitorial/services#laboratory-engineering" },
-  { label: "Preventive Hospital Facility Maintenance & Validation", href: "/group-companies/pak-janitorial/services#maintenance-support" },
+  { label: "Hospital HVAC, Laminar Flow & HEPA Filtration", href: "/group-companies/pak-janitorial/services#hvac-engineering" },
+  { label: "Turnkey Hospital Infrastructure & Biomedical MEP", href: "/group-companies/pak-janitorial/services#turnkey-projects" },
+  { label: "Surgical Pendants, OT Lamps & ICU Equipment", href: "/group-companies/pak-janitorial/services#equipment-installation" },
 ];
 
-export function SectionLabel({ children, center }) {
+export const PAK_MEDICAL_LEADERSHIP = [
+  {
+    name: "Ijaz Naseer",
+    role: "Chairman & Chief Executive Officer",
+    badge: "Founder · ROYSONS Group",
+    credentials: "25+ Years Healthcare Infrastructure Vision",
+    bio: "Founder of ROYSONS Pvt. Ltd., directing strategic public-sector hospital EPC alliances, tertiary healthcare expansion, and international OEM medical partnerships across Pakistan.",
+    image: "/national-agricultural/team-ijaz-naseer.jpg",
+  },
+  {
+    name: "Hesham Sultan Ijaz",
+    role: "Executive Director, Healthcare EPC & Growth",
+    badge: "Board of Directors",
+    credentials: "Turnkey Hospital & Cleanroom Delivery",
+    bio: "Leading modular surgical theatre rollouts, ISO 14644 pharmaceutical cleanroom contracts, and nationwide hospital engineering operations across Lahore, Islamabad, and Karachi.",
+    image: "/national-agricultural/team-hesham-sultan.jpg",
+  },
+  {
+    name: "Engr. Tariq Mahmood",
+    role: "Director of Hospital MEP, HVAC & Clean Rooms",
+    badge: "Principal Cleanroom Lead",
+    credentials: "ISO 14644 & WHO cGMP Validation Lead",
+    bio: "Directing laminar airflow engineering, positive/negative pressure isolation cascades, AHU heat-recovery design, and DOP/PAO HEPA certification across 150+ hospital facilities.",
+    image: "/team/project_engineer.jpg",
+  },
+  {
+    name: "Dr. Bilal Qureshi",
+    role: "Head of Biomedical Systems & MGPS Validation",
+    badge: "HTM 02-01 Specialist",
+    credentials: "HTM 02-01 & NFPA 99 Certified Engineer",
+    bio: "Overseeing fail-safe cryogenic oxygen networks, isolated surgical power systems, articulated ICU pendants, and 24/7 preventive biomedical maintenance across critical care wards.",
+    image: "/team/medical_equipment.jpg",
+  },
+];
+
+export function SectionLabel({ children, center, dark = false }) {
   return (
     <div
-      className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-black uppercase tracking-[0.18em] mb-4 bg-[#F4F8FD] ${
+      className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full border text-[12.5px] sm:text-[13px] font-extrabold uppercase tracking-[0.16em] mb-3.5 ${
         center ? "mx-auto" : ""
       }`}
-      style={{ borderColor: theme.border, color: theme.royalBlue }}
+      style={{
+        backgroundColor: dark ? "rgba(56, 189, 248, 0.14)" : "#F4F8FD",
+        borderColor: dark ? "rgba(56, 189, 248, 0.38)" : theme.border,
+        color: dark ? theme.cyan : theme.royalBlue,
+      }}
     >
-      <HeartPulse size={14} style={{ color: theme.skyBlue }} />
+      <HeartPulse size={15} style={{ color: dark ? theme.tealBright : theme.teal }} />
       <span>{children}</span>
     </div>
   );
 }
 
-export function SectionHeading({ children, className = "", center }) {
+export function SectionHeading({ children, className = "", center, dark = false }) {
   return (
     <h2
-      className={`text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight uppercase ${
+      className={`text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight uppercase leading-[1.14] ${
         center ? "text-center" : ""
       } ${className}`}
-      style={{ color: theme.navy }}
+      style={{ color: dark ? "#FFFFFF" : theme.navy }}
     >
       {children}
     </h2>
   );
 }
 
-export function AnimatedCounter({ targetValue, duration = 1600 }) {
+export function AnimatedCounter({ targetValue, duration = 1500 }) {
   const [count, setCount] = useState(0);
   const elementRef = useRef(null);
   const hasAnimated = useRef(false);
 
-  const numericTarget = parseInt(String(targetValue).replace(/[^0-9]/g, ""), 10) || 0;
-  const suffix = String(targetValue).replace(/[0-9]/g, "");
+  const rawStr = String(targetValue);
+  const numericTarget = parseFloat(rawStr.replace(/[^0-9.]/g, "")) || 0;
+  const hasDecimal = rawStr.includes(".");
+  const suffix = rawStr.replace(/[0-9.]/g, "");
 
   useEffect(() => {
+    const node = elementRef.current;
     const observer = new IntersectionObserver(
       (entries) => {
         const [entry] = entries;
@@ -116,7 +149,8 @@ export function AnimatedCounter({ targetValue, duration = 1600 }) {
             if (!startTimestamp) startTimestamp = timestamp;
             const progress = Math.min((timestamp - startTimestamp) / duration, 1);
             const easeProgress = 1 - (1 - progress) * (1 - progress);
-            setCount(Math.floor(easeProgress * numericTarget));
+            const currentVal = easeProgress * numericTarget;
+            setCount(hasDecimal ? Number(currentVal.toFixed(1)) : Math.floor(currentVal));
             if (progress < 1) {
               window.requestAnimationFrame(step);
             } else {
@@ -130,26 +164,139 @@ export function AnimatedCounter({ targetValue, duration = 1600 }) {
       { threshold: 0.2 }
     );
 
-    if (elementRef.current) {
-      observer.observe(elementRef.current);
+    if (node) {
+      observer.observe(node);
     }
 
     return () => {
-      if (elementRef.current) {
-        observer.unobserve(elementRef.current);
+      if (node) {
+        observer.unobserve(node);
       }
     };
-  }, [numericTarget, duration]);
+  }, [numericTarget, hasDecimal, duration]);
 
   return (
-    <span ref={elementRef} className="font-black text-2xl sm:text-3xl lg:text-4xl tracking-tight">
+    <span ref={elementRef} className="font-black text-3xl sm:text-4xl tracking-tight leading-none">
       {count}
       {suffix}
     </span>
   );
 }
 
-// ─── Compact & Minimal Navbar ───────────────────────────────────────
+// ─── Shared Executive Leadership & Biomedical Engineering Team Section (Home & About) ──
+export function PakMedicalLeadershipSection({
+  eyebrow = "Leadership & Biomedical Council",
+  title = "Healthcare Engineering Leadership Team",
+  subtitle = "Led by ROYSONS Group executives, certified ISO 14644 cleanroom architects, and HTM 02-01 biomedical specialists delivering Pakistan's premier clinical infrastructure.",
+  showProfileLink = false,
+}) {
+  return (
+    <section
+      id="leadership-team"
+      className="py-10 sm:py-12 lg:py-14 px-4 sm:px-6 lg:px-8 border-b relative overflow-hidden"
+      style={{
+        backgroundColor: theme.navy,
+        borderColor: "rgba(255,255,255,0.1)",
+        color: "#FFFFFF",
+      }}
+    >
+      <div className="mx-auto max-w-screen-xl relative z-10">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-9">
+          <div className="max-w-2xl">
+            <SectionLabel dark>{eyebrow}</SectionLabel>
+            <SectionHeading dark className="mb-3">
+              {title}
+            </SectionHeading>
+            <p className="text-[15.5px] sm:text-[16.5px] font-medium leading-relaxed text-[#D8E7F6]">
+              {subtitle}
+            </p>
+          </div>
+
+          {showProfileLink && (
+            <Link
+              href="/group-companies/pak-janitorial/about#leadership-team"
+              className="inline-flex items-center gap-2 text-[15px] font-extrabold uppercase tracking-wider shrink-0 transition-all hover:gap-3 cursor-pointer"
+              style={{ color: theme.cyan }}
+            >
+              <span>Full Engineering Profile</span>
+              <ArrowRight size={17} />
+            </Link>
+          )}
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+          {PAK_MEDICAL_LEADERSHIP.map((member) => (
+            <div
+              key={member.name}
+              className="pakmed-card-hover rounded-3xl overflow-hidden flex flex-col justify-between border shadow-lg group"
+              style={{
+                backgroundColor: theme.navyCard,
+                borderColor: "rgba(56, 189, 248, 0.24)",
+              }}
+            >
+              <div>
+                {/* Portrait */}
+                <div className="relative w-full h-72 bg-[#071B30] overflow-hidden">
+                  <Image
+                    src={member.image}
+                    alt={`${member.name} - ${member.role}`}
+                    fill
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540] via-transparent to-transparent" />
+                  <div className="absolute top-3.5 left-3.5">
+                    <span
+                      className="inline-flex items-center gap-1.5 text-[12px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm"
+                      style={{
+                        backgroundColor: "rgba(10, 37, 64, 0.9)",
+                        color: theme.cyan,
+                        border: "1px solid rgba(56, 189, 248, 0.45)",
+                      }}
+                    >
+                      <Award size={13} />
+                      <span>{member.badge}</span>
+                    </span>
+                  </div>
+                </div>
+
+                {/* Member Info */}
+                <div className="p-5 sm:p-6">
+                  <h3 className="text-[20px] font-black text-white leading-snug mb-1">
+                    {member.name}
+                  </h3>
+                  <p
+                    className="text-[14px] font-bold uppercase tracking-wide mb-3"
+                    style={{ color: theme.tealBright }}
+                  >
+                    {member.role}
+                  </p>
+                  <p className="text-[14.5px] sm:text-[15px] font-medium leading-relaxed text-[#DCEAF8]">
+                    {member.bio}
+                  </p>
+                </div>
+              </div>
+
+              {/* Credentials Footer */}
+              <div
+                className="px-5 sm:px-6 py-4 border-t flex items-center gap-2 text-[13px] font-bold"
+                style={{
+                  borderColor: "rgba(255,255,255,0.12)",
+                  color: "#BAE6FD",
+                }}
+              >
+                <BadgeCheck size={16} style={{ color: theme.tealBright }} className="shrink-0" />
+                <span>{member.credentials}</span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ─── Crisp Corporate Navbar ─────────────────────────────────────────
 export function PakMedicalNavbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -171,72 +318,79 @@ export function PakMedicalNavbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all duration-300 w-full h-16 lg:h-[68px] flex items-center ${
+      className={`sticky top-0 z-50 transition-all duration-300 w-full ${
         scrolled
-          ? "bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200"
-          : "bg-white border-b border-slate-200/80"
+          ? "bg-white/95 backdrop-blur-md shadow-md border-b border-[#D2E4F5] py-2"
+          : "bg-white border-b border-[#D2E4F5] py-2.5"
       }`}
     >
-      <div className="mx-auto max-w-screen-xl w-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <div className="mx-auto max-w-screen-2xl w-full px-3 sm:px-5 lg:px-6 xl:px-8 flex items-center justify-between gap-3">
         {/* Brand Logo & Title */}
-        <Link href="/group-companies/pak-janitorial" className="flex items-center gap-3 select-none group flex-shrink-0">
-          <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-slate-50 border border-slate-200 p-1 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform duration-200">
+        <Link href="/group-companies/pak-janitorial" className="flex items-center gap-2.5 sm:gap-3 select-none group flex-shrink-0">
+          <div className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-white border border-[#D2E4F5] p-1.5 flex items-center justify-center flex-shrink-0 shadow-xs group-hover:scale-105 transition-transform duration-200">
             <Image
               src="/logos/20.png"
               alt="Pakistan Medical Supplies Logo"
-              width={44}
-              height={44}
+              width={48}
+              height={48}
               className="object-contain w-full h-full"
               priority
             />
           </div>
-          <div className="flex flex-col">
-            <span className="text-sm sm:text-base font-black tracking-tight leading-tight uppercase text-[#0A2540]">
+          <div className="flex flex-col shrink-0">
+            <span className="text-[16.5px] sm:text-[18.5px] font-black tracking-tight leading-none uppercase text-[#0A2540] whitespace-nowrap">
               Pak Medical Supplies
             </span>
-            <span className="text-[10px] font-bold tracking-wider uppercase text-[#0D7C85]">
+            <span className="text-[11.5px] sm:text-[12px] font-extrabold tracking-[0.12em] uppercase mt-1 text-[#0D7C85] whitespace-nowrap">
               Hospital Engineering &amp; Clean Rooms
             </span>
           </div>
         </Link>
 
-        {/* Desktop Navigation Links (Compact 13-14px, No CTA Button) */}
-        <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
+        {/* Desktop Navigation Links */}
+        <nav className="hidden lg:flex items-center gap-3.5 xl:gap-5 2xl:gap-6">
           {NAV_LINKS.map((link) => {
             const active = isActive(link.href);
             return (
               <Link
                 key={link.label}
                 href={link.href}
-                className={`text-[13px] xl:text-[13.5px] font-semibold tracking-normal transition-all duration-200 relative py-1 hover:text-[#1A4FA0] cursor-pointer ${
-                  active ? "text-[#1A4FA0] font-bold" : "text-slate-700"
+                className={`text-[14px] xl:text-[15px] font-bold tracking-wide uppercase transition-all duration-200 relative py-1.5 hover:text-[#1A4FA0] cursor-pointer whitespace-nowrap ${
+                  active ? "text-[#1A4FA0]" : "text-[#0A2540]"
                 }`}
               >
                 {link.label}
                 {active && (
-                  <span className="absolute bottom-0 left-0 w-full h-[2px] bg-[#1A4FA0] rounded-full" />
+                  <span className="absolute bottom-0 left-0 w-full h-[2.5px] bg-[#1A4FA0] rounded-full" />
                 )}
               </Link>
             );
           })}
         </nav>
 
-        {/* Right Portal & Mobile Hamburger Toggle */}
-        <div className="flex items-center gap-2 sm:gap-3">
+        {/* Right Portal, CTA & Mobile Hamburger Toggle */}
+        <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
           <RoysonsPortalButton />
+          <Link
+            href="/group-companies/pak-janitorial/contact"
+            className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 xl:px-4.5 xl:py-2.5 rounded-xl text-[13.5px] font-extrabold uppercase tracking-wider text-white bg-[#1A4FA0] hover:bg-[#0E3570] shadow-xs transition-all cursor-pointer whitespace-nowrap"
+          >
+            <span>Consult Desk</span>
+            <ArrowRight size={15} />
+          </Link>
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 rounded-lg border border-slate-200 text-slate-700 hover:text-[#1A4FA0] hover:bg-slate-50 transition-colors cursor-pointer"
+            className="lg:hidden p-2 rounded-lg border border-[#D2E4F5] text-[#0A2540] hover:text-[#1A4FA0] hover:bg-[#F4F8FD] transition-colors cursor-pointer"
             aria-label="Toggle Menu"
           >
-            {mobileOpen ? <X size={20} /> : <Menu size={20} />}
+            {mobileOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
       </div>
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-16 bg-white border-b border-slate-200 shadow-xl px-6 py-5 space-y-2.5 z-50">
+        <div className="lg:hidden border-t border-[#D2E4F5] bg-white shadow-xl px-5 py-4 space-y-2 mt-2">
           {NAV_LINKS.map((link) => {
             const active = isActive(link.href);
             return (
@@ -244,121 +398,95 @@ export function PakMedicalNavbar() {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className={`block text-sm font-semibold tracking-wide py-2.5 px-3 rounded-lg transition-colors ${
+                className={`block text-[15.5px] font-bold uppercase tracking-wide py-2.5 px-3.5 rounded-lg transition-colors ${
                   active
-                    ? "bg-[#1A4FA0]/10 text-[#1A4FA0] font-bold"
-                    : "text-slate-700 hover:bg-slate-50 hover:text-[#1A4FA0]"
+                    ? "bg-[#1A4FA0]/10 text-[#1A4FA0]"
+                    : "text-[#0A2540] hover:bg-[#F4F8FD] hover:text-[#1A4FA0]"
                 }`}
               >
                 {link.label}
               </Link>
             );
           })}
+          <div className="pt-2">
+            <Link
+              href="/group-companies/pak-janitorial/contact"
+              onClick={() => setMobileOpen(false)}
+              className="w-full py-3 rounded-xl text-[14.5px] font-extrabold uppercase tracking-wider text-white bg-[#1A4FA0] flex items-center justify-center gap-2"
+            >
+              <span>Consult Bio-Engineer</span>
+              <ArrowRight size={15} />
+            </Link>
+          </div>
         </div>
       )}
     </header>
   );
 }
 
-// ─── Card Image Slider / Mini Carousel Component ────────────────────
-export function CardImageSlider({ images = [], alt = "Card Image", height = "h-48", className = "" }) {
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [isHovered, setIsHovered] = useState(false);
-
-  useEffect(() => {
-    if (!images || images.length <= 1 || isHovered) return;
-    const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % images.length);
-    }, 3800);
-    return () => clearInterval(interval);
-  }, [images, isHovered]);
-
-  if (!images || images.length === 0) return null;
-
-  return (
-    <div
-      className={`relative w-full ${height} overflow-hidden rounded-t-2xl group ${className}`}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-    >
-      {images.map((src, idx) => (
-        <div
-          key={src + idx}
-          className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
-            idx === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0"
-          }`}
-        >
-          <Image
-            src={src}
-            alt={`${alt} - view ${idx + 1}`}
-            fill
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          />
-        </div>
-      ))}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/60 via-transparent to-transparent z-20 pointer-events-none" />
-
-      {images.length > 1 && (
-        <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 flex items-center gap-1.5 z-30">
-          {images.map((_, dotIdx) => (
-            <button
-              key={dotIdx}
-              onClick={(e) => {
-                e.stopPropagation();
-                setCurrentIndex(dotIdx);
-              }}
-              className={`h-1.5 rounded-full transition-all duration-300 ${
-                dotIdx === currentIndex ? "w-4 bg-white" : "w-1.5 bg-white/50 hover:bg-white/80"
-              }`}
-              aria-label={`Slide ${dotIdx + 1}`}
-            />
-          ))}
-        </div>
-      )}
-    </div>
-  );
-}
-
-// ─── Reusable Corporate Healthcare Footer ───────────────────────────
+// ─── Reusable Executive Medical Navy Footer ─────────────────────────
 export function PakMedicalFooter() {
   return (
-    <footer className="border-t border-slate-200 bg-white pt-16 pb-10">
+    <footer
+      className="border-t pt-12 pb-8"
+      style={{
+        backgroundColor: theme.navy,
+        borderColor: "rgba(56, 189, 248, 0.25)",
+        color: "#FFFFFF",
+      }}
+    >
       <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-200">
+        <div
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b"
+          style={{ borderColor: "rgba(255,255,255,0.14)" }}
+        >
           {/* Brand Column */}
           <div className="lg:col-span-4">
-            <Link href="/group-companies/pak-janitorial" className="flex items-center gap-3.5 mb-5 select-none">
-              <div className="w-12 h-12 rounded-xl bg-slate-50 p-1 border border-slate-200 shadow-xs flex items-center justify-center flex-shrink-0">
+            <Link href="/group-companies/pak-janitorial" className="inline-flex items-center gap-3.5 mb-5 select-none">
+              <div className="w-14 h-14 rounded-2xl bg-white p-2 border-2 border-white/40 shadow-lg flex items-center justify-center flex-shrink-0">
                 <Image
                   src="/logos/20.png"
                   alt="Pakistan Medical Supplies Logo"
-                  width={46}
-                  height={46}
-                  className="object-contain"
+                  width={52}
+                  height={52}
+                  className="object-contain w-full h-full"
                 />
               </div>
               <div>
-                <p className="text-base font-black uppercase tracking-wider leading-tight text-[#0A2540]">
+                <p className="text-[18.5px] font-black uppercase tracking-wider leading-tight text-white">
                   Pakistan Medical Supplies
                 </p>
-                <p className="text-[10px] font-bold tracking-[0.16em] uppercase text-[#0D7C85]">
+                <p className="text-[12px] font-extrabold tracking-[0.14em] uppercase mt-0.5" style={{ color: theme.tealBright }}>
                   Hospital Engineering &amp; Clean Rooms
                 </p>
               </div>
             </Link>
 
-            <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6 text-slate-600">
-              Pioneering turnkey hospital infrastructure, modular operation theatres (MOT), ISO Class 5–8 clean rooms, medical gas pipeline systems (MGPS), and pharmaceutical GMP facilities across Pakistan.
+            <p className="text-[14.5px] sm:text-[15px] font-medium leading-relaxed mb-5 text-[#D8E7F6]">
+              Pioneering turnkey hospital infrastructure, modular operation theatres (MOT), ISO Class 4–8 clean rooms, medical gas pipeline systems (MGPS), and pharmaceutical cGMP facilities across Pakistan.
             </p>
 
-            <div className="flex flex-wrap items-center gap-2">
-              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border border-slate-200 text-[11px] font-bold bg-slate-50 text-[#0A2540]">
-                <ShieldCheck size={14} className="text-[#0D7C85]" />
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div
+                className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border text-[12.5px] font-bold"
+                style={{
+                  backgroundColor: "rgba(255,255,255,0.08)",
+                  borderColor: "rgba(56, 189, 248, 0.35)",
+                  color: "#FFFFFF",
+                }}
+              >
+                <ShieldCheck size={15} style={{ color: theme.tealBright }} />
                 <span>ISO 14644 &amp; HTM 02-01</span>
               </div>
-              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border border-slate-200 text-[11px] font-bold bg-slate-50 text-[#0A2540]">
-                <BriefcaseMedical size={14} className="text-[#0D7C85]" />
+              <div
+                className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border text-[12.5px] font-bold"
+                style={{
+                  backgroundColor: "rgba(255,255,255,0.08)",
+                  borderColor: "rgba(56, 189, 248, 0.35)",
+                  color: "#FFFFFF",
+                }}
+              >
+                <BriefcaseMedical size={15} style={{ color: theme.cyan }} />
                 <span>150+ Hospital Facilities</span>
               </div>
             </div>
@@ -366,17 +494,17 @@ export function PakMedicalFooter() {
 
           {/* Navigation Links */}
           <div className="lg:col-span-2">
-            <h4 className="text-xs font-black uppercase tracking-widest mb-4 text-[#0A2540]">
+            <h4 className="text-[13.5px] font-black uppercase tracking-widest mb-4" style={{ color: theme.cyan }}>
               Navigation
             </h4>
-            <ul className="space-y-2.5 text-xs font-semibold">
+            <ul className="space-y-2.5 text-[14.5px] font-semibold">
               {NAV_LINKS.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="hover:underline transition-colors hover:text-[#1A4FA0] flex items-center gap-1.5 text-slate-600"
+                    className="text-[#E2EEF9] hover:text-[#38BDF8] transition-colors flex items-center gap-1.5"
                   >
-                    <ChevronRight size={12} className="text-[#0D7C85]" />
+                    <ChevronRight size={14} style={{ color: theme.tealBright }} />
                     <span>{link.label}</span>
                   </Link>
                 </li>
@@ -386,17 +514,17 @@ export function PakMedicalFooter() {
 
           {/* Healthcare Engineering Divisions */}
           <div className="lg:col-span-3">
-            <h4 className="text-xs font-black uppercase tracking-widest mb-4 text-[#0A2540]">
+            <h4 className="text-[13.5px] font-black uppercase tracking-widest mb-4" style={{ color: theme.cyan }}>
               Medical Divisions
             </h4>
-            <ul className="space-y-2.5 text-xs font-semibold">
+            <ul className="space-y-2.5 text-[14.5px] font-semibold">
               {FOOTER_SERVICES.map((s) => (
                 <li key={s.label}>
                   <Link
                     href={s.href}
-                    className="hover:underline transition-colors hover:text-[#1A4FA0] flex items-center gap-1.5 text-slate-600"
+                    className="text-[#E2EEF9] hover:text-[#38BDF8] transition-colors flex items-center gap-1.5"
                   >
-                    <ChevronRight size={12} className="text-[#0D7C85]" />
+                    <ChevronRight size={14} style={{ color: theme.tealBright }} className="shrink-0" />
                     <span>{s.label}</span>
                   </Link>
                 </li>
@@ -406,47 +534,53 @@ export function PakMedicalFooter() {
 
           {/* Contact Coordinates */}
           <div className="lg:col-span-3">
-            <h4 className="text-xs font-black uppercase tracking-widest mb-4 text-[#0A2540]">
+            <h4 className="text-[13.5px] font-black uppercase tracking-widest mb-4" style={{ color: theme.cyan }}>
               Hospital Engineering Desk
             </h4>
-            <div className="space-y-3 text-xs font-medium text-slate-600">
+            <div className="space-y-3 text-[14.5px] font-medium text-[#E2EEF9]">
               <div className="flex items-start gap-2.5">
-                <MapPin size={16} className="flex-shrink-0 mt-0.5 text-[#1A4FA0]" />
+                <MapPin size={18} className="flex-shrink-0 mt-0.5" style={{ color: theme.cyan }} />
                 <span>First Floor, Rehman Centre-2, Service Lane Ring Road, Near ASK-11 Gate #3, Lahore.</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Phone size={16} className="flex-shrink-0 text-[#1A4FA0]" />
-                <a href="tel:00924238924737" className="hover:underline font-bold text-[#0A2540]">
+                <Phone size={18} className="flex-shrink-0" style={{ color: theme.cyan }} />
+                <a href="tel:00924238924737" className="hover:underline font-bold text-white">
                   0092-42-38924737 / 0092-321-8431665
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
-                <Mail size={16} className="flex-shrink-0 text-[#1A4FA0]" />
-                <a href="mailto:info@roysons.org" className="hover:underline">
+                <Mail size={18} className="flex-shrink-0" style={{ color: theme.cyan }} />
+                <a href="mailto:info@roysons.org" className="hover:underline text-white">
                   info@roysons.org
                 </a>
               </div>
             </div>
 
-            <div className="mt-5 p-3.5 rounded-xl border border-slate-200 bg-slate-50 flex items-center gap-3">
-              <Headphones size={24} className="text-[#1A4FA0]" />
+            <div
+              className="mt-5 p-4 rounded-2xl border flex items-center gap-3"
+              style={{
+                backgroundColor: theme.navyCard,
+                borderColor: "rgba(56, 189, 248, 0.3)",
+              }}
+            >
+              <Headphones size={24} style={{ color: theme.tealBright }} className="shrink-0" />
               <div>
-                <p className="text-[11px] font-bold uppercase text-[#0A2540]">24/7 Medical Gas &amp; HVAC Support</p>
-                <p className="text-[10.5px] font-medium text-slate-500">Critical care facility emergency response</p>
+                <p className="text-[13.5px] font-extrabold uppercase text-white">24/7 Medical Gas &amp; HVAC Support</p>
+                <p className="text-[13px] font-medium text-[#D8E7F6]">Critical care facility emergency response</p>
               </div>
             </div>
           </div>
         </div>
 
         {/* Copyright Sub-bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-medium text-slate-500">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] font-medium text-[#C5DBEF]">
           <p>&copy; 2026 Pakistan Medical Supplies (Pvt) Ltd. A Roy &amp; Sons Group Company.</p>
           <div className="flex items-center gap-4">
-            <Link href="/group-companies/pak-janitorial/contact" className="hover:underline hover:text-[#1A4FA0]">
+            <Link href="/group-companies/pak-janitorial/contact" className="hover:underline text-[#E2EEF9] hover:text-[#38BDF8]">
               HTM 02-01 MGPS Compliance
             </Link>
             <span>•</span>
-            <Link href="/group-companies/pak-janitorial/contact" className="hover:underline hover:text-[#1A4FA0]">
+            <Link href="/group-companies/pak-janitorial/contact" className="hover:underline text-[#E2EEF9] hover:text-[#38BDF8]">
               ISO 14644 Cleanroom Protocol
             </Link>
           </div>

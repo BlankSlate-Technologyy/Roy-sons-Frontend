@@ -1,22 +1,8 @@
 "use client";
 
-import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ChevronRight,
-  ArrowRight,
-  Globe,
-  Package,
-  Stethoscope,
-  Wrench,
-  ShieldCheck,
-  Users,
-  CheckCircle2,
-  FileCheck,
-  Clock,
-  HeartPulse,
-} from "lucide-react";
+import { ArrowRight, Stethoscope, Wrench, ShieldCheck, FileCheck } from "lucide-react";
 import { RoysNavbar, RoysFooter } from "../_shared";
 import { OFFERINGS_LIST } from "../offerings-data";
 
@@ -53,12 +39,12 @@ export default function WhatWeDoPage() {
       <RoysNavbar active="Resources" />
 
       {/* ─── Hero Section ─────────────────────────────────────────────────── */}
-      <section className="relative bg-[#07152b] text-white pt-12 pb-16 lg:pt-16 lg:pb-20 px-6 overflow-hidden">
+      <section className="relative bg-[#07152b] text-white pt-10 pb-12 lg:pt-12 lg:pb-14 px-6 overflow-hidden">
         <div className="relative z-10 mx-auto max-w-screen-xl text-center">
           <div
             data-aos="fade-down"
             data-aos-duration="600"
-            className="inline-block px-3.5 py-1 rounded-full border border-[#B49438] bg-[#B49438]/10 text-[#d4af37] text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-4"
+            className="inline-block px-4 py-1.5 rounded-full border border-[#B49438] bg-[#B49438]/15 text-[#d4af37] text-xs sm:text-[13px] font-bold uppercase tracking-wider mb-3.5"
           >
             RESOURCES &amp; METHODOLOGY
           </div>
@@ -66,7 +52,7 @@ export default function WhatWeDoPage() {
             data-aos="fade-up"
             data-aos-delay="100"
             data-aos-duration="700"
-            className="text-3xl sm:text-4xl lg:text-[44px] font-black leading-[1.18] tracking-tight text-white mb-4 max-w-3xl mx-auto"
+            className="text-3xl sm:text-4xl lg:text-[46px] font-black leading-[1.16] tracking-tight text-white mb-3.5 max-w-3xl mx-auto"
           >
             How Roys &amp; Roys Delivers Excellence Globally
           </h1>
@@ -74,42 +60,42 @@ export default function WhatWeDoPage() {
             data-aos="fade-up"
             data-aos-delay="200"
             data-aos-duration="700"
-            className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl mx-auto mb-7 font-normal"
+            className="text-[15.5px] sm:text-lg text-slate-200 leading-relaxed max-w-2xl mx-auto font-normal"
           >
-            Explore our rigorous delivery framework, case studies, technical whitepapers, and international contracting capabilities.
+            Explore our rigorous delivery framework, strategic procurement verticals, technical capabilities, and international contracting solutions.
           </p>
         </div>
       </section>
 
       {/* ─── 4 Steps Process ───────────────────────────────────────────────── */}
-      <section className="py-14 px-6 bg-white">
+      <section className="py-10 sm:py-12 px-6 bg-white">
         <div className="mx-auto max-w-screen-xl text-center">
           <h2
             data-aos="fade-up"
-            className="text-xl sm:text-2xl font-black uppercase tracking-wider text-[#0f2b48] mb-10"
+            className="text-2xl sm:text-3xl font-black uppercase tracking-wider text-[#0f2b48] mb-7"
           >
             OUR 4-STAGE DELIVERY FRAMEWORK
           </h2>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 text-left mb-12">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 text-left">
             {WORKFLOW_STEPS.map((step, idx) => {
               const Icon = step.icon;
               return (
                 <div
                   key={step.num}
                   data-aos="fade-up"
-                  data-aos-delay={idx * 100}
+                  data-aos-delay={idx * 80}
                   className="p-6 rounded-xl border border-slate-200 bg-[#f8fafc] shadow-xs hover:shadow-md transition-all duration-200 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="flex items-center justify-between mb-5">
-                      <span className="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-300 font-mono">{step.num}</span>
+                    <div className="flex items-center justify-between mb-4">
+                      <span className="text-3xl sm:text-4xl font-black text-slate-300 font-mono">{step.num}</span>
                       <div className="w-12 h-12 rounded-full bg-[#2563eb] text-white flex items-center justify-center shadow-md">
                         <Icon size={22} />
                       </div>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#0f2b48] mb-2">{step.title}</h3>
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{step.desc}</p>
+                    <h3 className="text-lg font-bold text-[#0f2b48] mb-2">{step.title}</h3>
+                    <p className="text-[14.5px] sm:text-[15px] text-slate-600 leading-relaxed">{step.desc}</p>
                   </div>
                 </div>
               );
@@ -119,13 +105,13 @@ export default function WhatWeDoPage() {
       </section>
 
       {/* ─── Offerings Cards ───────────────────────────────────────────────── */}
-      <section className="py-14 px-6 bg-[#f8fafc] border-t border-slate-200">
+      <section className="py-10 sm:py-12 px-6 bg-[#f8fafc] border-t border-slate-200">
         <div className="mx-auto max-w-screen-xl">
-          <div data-aos="fade-up" className="text-center mb-10">
-            <h2 className="text-xl sm:text-2xl font-black uppercase tracking-wider text-[#0f2b48] mb-3">
+          <div data-aos="fade-up" className="text-center mb-8">
+            <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-wider text-[#0f2b48] mb-2.5">
               Strategic Procurement &amp; Trade Resources
             </h2>
-            <p className="text-xs sm:text-sm text-slate-600 max-w-xl mx-auto">
+            <p className="text-[15px] sm:text-base text-slate-600 max-w-xl mx-auto">
               Connecting international manufacturers with defense, governmental, and private institutions.
             </p>
           </div>
@@ -135,33 +121,40 @@ export default function WhatWeDoPage() {
               <div
                 key={off.slug}
                 data-aos="fade-up"
-                data-aos-delay={(idx % 3) * 100 + Math.floor(idx / 3) * 50}
-                className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs hover:shadow-lg transition-all duration-200 flex flex-col justify-between"
+                data-aos-delay={(idx % 3) * 70 + Math.floor(idx / 3) * 40}
+                className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs hover:shadow-lg hover:border-[#2563eb] transition-all duration-200 flex flex-col justify-between group"
               >
                 <div>
-                  <div className="relative h-44 w-full bg-slate-900">
+                  <div className="relative h-48 w-full bg-slate-900 overflow-hidden">
                     <Image
                       src={off.image}
                       alt={off.title}
                       fill
-                      className="object-cover"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 768px) 100vw, 33vw"
                     />
+                    <div className="absolute top-3 left-3">
+                      <span className="inline-block px-3 py-1 rounded-full bg-[#07152b]/90 text-[#d4af37] text-xs font-bold uppercase tracking-wider border border-white/15">
+                        #{off.number} · {off.badge}
+                      </span>
+                    </div>
                   </div>
-                  <div className="p-5">
-                    <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-[#2563eb] block mb-1">
-                      {off.tag}
-                    </span>
-                    <h3 className="text-base font-bold text-[#0f2b48] mb-2">{off.title}</h3>
-                    <p className="text-xs text-slate-600 leading-relaxed">{off.desc}</p>
+                  <div className="p-6">
+                    <h3 className="text-lg sm:text-[19px] font-black text-[#0f2b48] group-hover:text-[#2563eb] transition-colors mb-2 leading-snug">
+                      {off.title}
+                    </h3>
+                    <p className="text-[14.5px] sm:text-[15px] text-slate-600 leading-relaxed line-clamp-3">
+                      {off.tagline}
+                    </p>
                   </div>
                 </div>
-                <div className="px-5 pb-5 pt-0">
+                <div className="px-6 pb-5 pt-0">
                   <Link
                     href={"/group-companies/roys-roys/what-we-do/" + off.slug}
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#2563eb] hover:text-[#0f2b48] transition-colors"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#2563eb] hover:text-[#0f2b48] transition-colors"
                   >
                     <span>View Resource Overview</span>
-                    <ArrowRight size={13} />
+                    <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </div>
               </div>

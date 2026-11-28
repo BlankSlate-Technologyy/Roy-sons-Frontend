@@ -40,6 +40,7 @@ import {
   theme,
   WaltonFoodNavbar,
   WaltonFoodFooter,
+  WaltonFoodTeamSection,
   SectionLabel,
   SectionHeading,
   AnimatedCounter,
@@ -270,14 +271,14 @@ export default function WaltonFoodHomePage() {
       </section>
 
       {/* ─── 3. MASTER FOOD LISTINGS BOARD ("listings of each and every type") ─── */}
-      <section id="food-listings" className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#F8FAF8] border-b" style={{ borderColor: theme.border }}>
+      <section id="food-listings" className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 bg-[#F8FAF8] border-b" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-10">
+          <div className="text-center max-w-3xl mx-auto mb-8">
             <SectionLabel center>Comprehensive Food Processing Portfolio</SectionLabel>
             <SectionHeading center>
               Master Product &amp; Food Production Catalog
             </SectionHeading>
-            <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-3">
+            <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-3 leading-relaxed">
               Explore our diverse range of export-grade IQF frozen produce, shelf-stable retort ready meals, pasteurized dairy, stone-ground flours, fruit purees, and turnkey private-label supermarket lines.
             </p>
           </div>
@@ -307,8 +308,8 @@ export default function WaltonFoodHomePage() {
 
             {/* Category Pills */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none text-xs font-bold">
-              <span className="text-[11px] uppercase tracking-wider text-slate-400 flex items-center gap-1 pl-1 pr-2 flex-shrink-0">
-                <Filter size={12} />
+              <span className="text-xs uppercase tracking-wider text-slate-500 font-extrabold flex items-center gap-1 pl-1 pr-2 flex-shrink-0">
+                <Filter size={13} />
                 <span>Sector:</span>
               </span>
               {FOOD_CATEGORIES.map((cat) => {
@@ -318,10 +319,10 @@ export default function WaltonFoodHomePage() {
                     key={cat}
                     type="button"
                     onClick={() => setSelectedCategory(cat)}
-                    className={`px-3 py-1.5 rounded-full whitespace-nowrap transition-all duration-200 cursor-pointer ${
+                    className={`px-3.5 py-1.5 rounded-full whitespace-nowrap text-xs font-bold transition-all duration-200 cursor-pointer ${
                       isSelected
                         ? "bg-[#1E6B43] text-white shadow-xs"
-                        : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
+                        : "bg-slate-100 text-slate-700 hover:bg-slate-200 hover:text-slate-950"
                     }`}
                   >
                     {cat}
@@ -332,9 +333,9 @@ export default function WaltonFoodHomePage() {
           </div>
 
           {/* Results Counter & Reset Button */}
-          <div className="flex items-center justify-between text-xs text-slate-500 font-semibold mb-6 px-1">
+          <div className="flex items-center justify-between text-xs sm:text-sm text-slate-600 font-semibold mb-6 px-1">
             <span>
-              Showing <strong>{filteredListings.length}</strong> food product &amp; processing listing{filteredListings.length === 1 ? "" : "s"}
+              Showing <strong className="text-slate-900">{filteredListings.length}</strong> food product &amp; processing listing{filteredListings.length === 1 ? "" : "s"}
             </span>
             {(selectedCategory !== "All" || searchQuery !== "") && (
               <button
@@ -352,10 +353,10 @@ export default function WaltonFoodHomePage() {
 
           {/* Listings Grid */}
           {filteredListings.length === 0 ? (
-            <div className="text-center py-20 bg-white rounded-3xl border p-8" style={{ borderColor: theme.border }}>
+            <div className="text-center py-16 bg-white rounded-3xl border p-8" style={{ borderColor: theme.border }}>
               <Package className="mx-auto text-slate-300 mb-4" size={48} />
               <h3 className="text-lg font-bold text-slate-800 mb-2">No food products matched your search</h3>
-              <p className="text-sm text-slate-500 mb-6">Try clearing your search query or selecting a different category.</p>
+              <p className="text-xs sm:text-sm text-slate-500 mb-6">Try clearing your search query or selecting a different category.</p>
               <button
                 onClick={() => { setSelectedCategory("All"); setSearchQuery(""); }}
                 className="px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider bg-[#1E6B43] text-white cursor-pointer"
@@ -364,7 +365,7 @@ export default function WaltonFoodHomePage() {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
               {filteredListings.map((item) => (
                 <div
                   key={item.id}
@@ -373,7 +374,7 @@ export default function WaltonFoodHomePage() {
                 >
                   <div>
                     {/* Card Realistic Image */}
-                    <div className="relative w-full h-52 overflow-hidden bg-slate-900">
+                    <div className="relative w-full h-52 sm:h-56 overflow-hidden bg-slate-900">
                       <Image
                         src={item.image}
                         alt={item.name}
@@ -384,53 +385,53 @@ export default function WaltonFoodHomePage() {
 
                       {/* Top Badges */}
                       <div className="absolute top-3 left-3">
-                        <span className="px-2.5 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-white/95 text-[#134A2D] shadow-xs">
+                        <span className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-white/95 text-[#134A2D] shadow-xs">
                           {item.category}
                         </span>
                       </div>
                       <div className="absolute top-3 right-3">
-                        <span className="px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#D89C46] text-white shadow-xs">
+                        <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#D89C46] text-white shadow-xs">
                           {item.badge}
                         </span>
                       </div>
 
                       {/* Bottom Image Overlay Specs */}
-                      <div className="absolute bottom-2.5 left-3.5 right-3.5 text-white flex items-center justify-between text-[11px] font-bold">
+                      <div className="absolute bottom-2.5 left-3.5 right-3.5 text-white flex items-center justify-between text-xs font-bold">
                         <span className="text-[#F3C677]">{item.shelfLife}</span>
                         <span className="text-slate-200">{item.origin}</span>
                       </div>
                     </div>
 
                     {/* Card Content Body */}
-                    <div className="p-5">
+                    <div className="p-5 sm:p-6">
                       <h3 className="text-base sm:text-lg font-black leading-snug text-[#134A2D] mb-2 group-hover:text-[#1E6B43] transition-colors line-clamp-2">
                         {item.name}
                       </h3>
 
-                      <p className="text-xs text-slate-600 font-medium leading-relaxed mb-4 line-clamp-3">
+                      <p className="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed mb-4 line-clamp-3">
                         {item.summary}
                       </p>
 
                       {/* Packaging & MOQ */}
-                      <div className="p-3 rounded-xl bg-slate-50 border space-y-1 mb-4" style={{ borderColor: theme.border }}>
-                        <div className="flex items-center justify-between text-[11px]">
-                          <span className="font-bold text-slate-400 uppercase">Packaging:</span>
-                          <span className="font-extrabold text-slate-800 text-right truncate max-w-[180px]">{item.packaging}</span>
+                      <div className="p-3.5 rounded-xl bg-slate-50 border space-y-1.5 mb-4" style={{ borderColor: theme.border }}>
+                        <div className="flex items-center justify-between text-xs">
+                          <span className="font-bold text-slate-500 uppercase">Packaging:</span>
+                          <span className="font-extrabold text-slate-800 text-right truncate max-w-[190px]">{item.packaging}</span>
                         </div>
-                        <div className="flex items-center justify-between text-[11px]">
-                          <span className="font-bold text-slate-400 uppercase">MOQ:</span>
+                        <div className="flex items-center justify-between text-xs">
+                          <span className="font-bold text-slate-500 uppercase">MOQ:</span>
                           <span className="font-black text-[#1E6B43]">{item.moq}</span>
                         </div>
                       </div>
 
                       {/* Key Features Preview */}
-                      <div className="space-y-1.5 pt-3 border-t" style={{ borderColor: theme.border }}>
-                        <p className="text-[10.5px] font-black uppercase tracking-wider text-slate-400">
+                      <div className="space-y-2 pt-3 border-t" style={{ borderColor: theme.border }}>
+                        <p className="text-xs font-black uppercase tracking-wider text-slate-500">
                           Quality Highlights:
                         </p>
                         {item.features.slice(0, 2).map((feat, idx) => (
-                          <div key={idx} className="flex items-start gap-2 text-xs font-medium text-slate-700">
-                            <CheckCircle2 size={13} className="text-[#1E6B43] flex-shrink-0 mt-0.5" />
+                          <div key={idx} className="flex items-start gap-2 text-xs sm:text-sm font-medium text-slate-800">
+                            <CheckCircle2 size={14} className="text-[#1E6B43] flex-shrink-0 mt-0.5" />
                             <span className="line-clamp-1">{feat}</span>
                           </div>
                         ))}
@@ -439,15 +440,15 @@ export default function WaltonFoodHomePage() {
                   </div>
 
                   {/* Card Actions */}
-                  <div className="p-5 pt-0 border-t mt-3 pt-3" style={{ borderColor: theme.border }}>
+                  <div className="p-5 sm:p-6 pt-0 border-t mt-3 pt-3" style={{ borderColor: theme.border }}>
                     <button
                       type="button"
                       onClick={() => handleOpenInquiryFor(item)}
-                      className="w-full py-3 px-4 rounded-xl text-xs font-black uppercase tracking-wider text-white bg-[#1E6B43] hover:bg-[#134A2D] transition-all shadow-xs hover:shadow-md flex items-center justify-center gap-2 cursor-pointer"
+                      className="w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider text-white bg-[#1E6B43] hover:bg-[#134A2D] transition-all shadow-xs hover:shadow-md flex items-center justify-center gap-2 cursor-pointer"
                     >
-                      <Send size={13} className="text-[#F3C677]" />
+                      <Send size={14} className="text-[#F3C677]" />
                       <span>Inquire Supply &amp; Pricing</span>
-                      <ArrowRight size={13} />
+                      <ArrowRight size={14} />
                     </button>
                   </div>
                 </div>
@@ -458,19 +459,19 @@ export default function WaltonFoodHomePage() {
       </section>
 
       {/* ─── 4. PROCESSING CAPABILITIES & INFRASTRUCTURE ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-14">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
             <SectionLabel center>Industrial Infrastructure</SectionLabel>
             <SectionHeading center>
               High-Speed Manufacturing &amp; Processing Divisions
             </SectionHeading>
-            <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-3">
+            <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-3 leading-relaxed">
               Engineered with world-class automated machinery, optical laser sorters, cryogenic IQF tunnels, and counter-pressure retort autoclaves producing over 120,000 metric tons annually.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {PROCESSING_CAPABILITIES.map((cap) => (
               <div
                 key={cap.id}
@@ -478,7 +479,7 @@ export default function WaltonFoodHomePage() {
                 style={{ borderColor: theme.border }}
               >
                 <div>
-                  <div className="relative w-full h-48 bg-slate-900 overflow-hidden">
+                  <div className="relative w-full h-48 sm:h-52 bg-slate-900 overflow-hidden">
                     <Image
                       src={cap.image}
                       alt={cap.title}
@@ -487,24 +488,24 @@ export default function WaltonFoodHomePage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#061022]/85 via-transparent to-transparent" />
                     <div className="absolute bottom-3 left-4 right-4 text-white">
-                      <span className="px-3 py-1 rounded-full text-[10.5px] font-black uppercase bg-[#1E6B43] text-white">
+                      <span className="px-3 py-1 rounded-full text-xs font-black uppercase bg-[#1E6B43] text-white">
                         {cap.metrics}
                       </span>
                     </div>
                   </div>
 
                   <div className="p-6">
-                    <h3 className="text-lg font-black text-[#134A2D] mb-2.5">
+                    <h3 className="text-lg sm:text-xl font-black text-[#134A2D] mb-2.5">
                       {cap.title}
                     </h3>
-                    <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed mb-5">
+                    <p className="text-xs sm:text-sm font-medium text-slate-700 leading-relaxed mb-5">
                       {cap.desc}
                     </p>
 
                     <div className="space-y-2 pt-3 border-t" style={{ borderColor: theme.border }}>
                       {cap.features.map((f, i) => (
-                        <div key={i} className="flex items-start gap-2 text-xs font-medium text-slate-700">
-                          <CheckCircle2 size={13} className="text-[#1E6B43] flex-shrink-0 mt-0.5" />
+                        <div key={i} className="flex items-start gap-2 text-xs sm:text-sm font-medium text-slate-800">
+                          <CheckCircle2 size={14} className="text-[#1E6B43] flex-shrink-0 mt-0.5" />
                           <span>{f}</span>
                         </div>
                       ))}
@@ -516,11 +517,11 @@ export default function WaltonFoodHomePage() {
                   <button
                     type="button"
                     onClick={() => handleOpenInquiryFor(null)}
-                    className="w-full py-2.5 rounded-xl border text-xs font-bold uppercase tracking-wider text-[#134A2D] hover:bg-emerald-50/50 transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+                    className="w-full py-3 rounded-xl border text-xs sm:text-sm font-bold uppercase tracking-wider text-[#134A2D] hover:bg-emerald-50/50 transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
                     style={{ borderColor: theme.border }}
                   >
                     <span>Request Technical Dossier</span>
-                    <ArrowRight size={13} />
+                    <ArrowRight size={14} />
                   </button>
                 </div>
               </div>
@@ -530,14 +531,14 @@ export default function WaltonFoodHomePage() {
       </section>
 
       {/* ─── 5. 6-STAGE FARM-TO-FORK LIFECYCLE ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-[#F8FAF8] border-b" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 bg-[#F8FAF8] border-b" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-14">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
             <SectionLabel center>End-to-End Quality Assurance</SectionLabel>
             <SectionHeading center>
               6-Stage Farm-to-Fork Manufacturing Pathway
             </SectionHeading>
-            <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-3">
+            <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-3 leading-relaxed">
               Every single batch is rigorously verified through our certified hygiene protocols, continuous optical scanning, and laboratory testing before global distribution.
             </p>
           </div>
@@ -546,17 +547,17 @@ export default function WaltonFoodHomePage() {
             {PROCESS_STEPS.map((step) => (
               <div
                 key={step.num}
-                className="p-7 rounded-3xl border bg-white shadow-xs flex flex-col justify-between hover:shadow-md hover:border-[#1E6B43] transition-all"
+                className="p-6 sm:p-7 rounded-3xl border bg-white shadow-xs flex flex-col justify-between hover:shadow-md hover:border-[#1E6B43] transition-all"
                 style={{ borderColor: theme.border }}
               >
                 <div>
-                  <div className="w-12 h-12 rounded-2xl flex items-center justify-center font-black text-sm text-white mb-5 shadow-sm" style={{ backgroundColor: theme.green }}>
+                  <div className="w-12 h-12 rounded-2xl flex items-center justify-center font-black text-sm text-white mb-4 shadow-sm" style={{ backgroundColor: theme.green }}>
                     {step.num}
                   </div>
-                  <h3 className="text-base font-black text-[#134A2D] mb-2">
+                  <h3 className="text-base sm:text-lg font-black text-[#134A2D] mb-2">
                     {step.title}
                   </h3>
-                  <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
+                  <p className="text-xs sm:text-sm font-medium text-slate-700 leading-relaxed">
                     {step.desc}
                   </p>
                 </div>
@@ -567,14 +568,14 @@ export default function WaltonFoodHomePage() {
       </section>
 
       {/* ─── 6. QUALITY STANDARDS & HALAL CERTIFICATIONS ─── */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-12">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
             <SectionLabel center>Global Accreditations</SectionLabel>
             <SectionHeading center>
               International Food Safety &amp; Halal Compliance
             </SectionHeading>
-            <p className="text-xs sm:text-sm text-slate-600 mt-2">
+            <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-2 leading-relaxed">
               Audited and certified by premier global food safety boards, facilitating seamless export clearance across UK, EU, North America, and GCC jurisdictions.
             </p>
           </div>
@@ -590,9 +591,9 @@ export default function WaltonFoodHomePage() {
                   <div className="w-10 h-10 rounded-full bg-[#1E6B43]/10 text-[#1E6B43] flex items-center justify-center mx-auto mb-3">
                     <ShieldCheck size={20} />
                   </div>
-                  <h4 className="text-sm font-black text-[#134A2D] mb-1">{std.name}</h4>
-                  <p className="text-[11px] font-bold text-[#D89C46] uppercase mb-2">{std.title}</p>
-                  <p className="text-xs text-slate-600 leading-relaxed font-medium">{std.desc}</p>
+                  <h4 className="text-sm sm:text-base font-black text-[#134A2D] mb-1">{std.name}</h4>
+                  <p className="text-xs font-bold text-[#D89C46] uppercase mb-2">{std.title}</p>
+                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">{std.desc}</p>
                 </div>
               </div>
             ))}
@@ -600,10 +601,13 @@ export default function WaltonFoodHomePage() {
         </div>
       </section>
 
-      {/* ─── 7. INTERACTIVE FAQ ACCORDION ─── */}
-      <section className="py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-[#F8FAF8] border-b" style={{ borderColor: theme.border }}>
+      {/* ─── 7. EXECUTIVE LEADERSHIP & FOOD SCIENCE COUNCIL (TEAM SECTION) ─── */}
+      <WaltonFoodTeamSection bgClass="bg-[#F8FAF8]" />
+
+      {/* ─── 8. INTERACTIVE FAQ ACCORDION ─── */}
+      <section className="py-12 sm:py-14 px-4 sm:px-6 lg:px-8 bg-white border-b" style={{ borderColor: theme.border }}>
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8 sm:mb-10">
             <SectionLabel center>Frequently Asked Questions</SectionLabel>
             <SectionHeading center>
               Commercial &amp; Technical Inquiries
@@ -635,7 +639,7 @@ export default function WaltonFoodHomePage() {
                     />
                   </button>
                   {isOpen && (
-                    <div className="px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t pt-3" style={{ borderColor: theme.border }}>
+                    <div className="px-5 pb-5 text-xs sm:text-sm text-slate-700 leading-relaxed border-t pt-3" style={{ borderColor: theme.border }}>
                       {faq.a}
                     </div>
                   )}
@@ -646,8 +650,8 @@ export default function WaltonFoodHomePage() {
         </div>
       </section>
 
-      {/* ─── 8. B2B WHOLESALE & PRIVATE LABEL CALL TO ACTION ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#061022] text-white relative overflow-hidden">
+      {/* ─── 9. B2B WHOLESALE & PRIVATE LABEL CALL TO ACTION ─── */}
+      <section className="py-14 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-[#061022] text-white relative overflow-hidden">
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-500/30 text-xs font-black uppercase tracking-wider text-[#34D399] bg-emerald-950/40 mb-4">
             <Sparkles size={14} className="text-[#F3C677]" />
@@ -658,7 +662,7 @@ export default function WaltonFoodHomePage() {
             Partner With Walton &amp; Mirror Food
           </h2>
 
-          <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto mb-8 font-medium">
+          <p className="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto mb-8 font-medium">
             Whether you require high-capacity private-label co-packing, bulk IQF frozen vegetable containers, shelf-stable ambient retort meals, or dairy UHT supplies, our commercial team is ready to assist.
           </p>
 
@@ -666,7 +670,7 @@ export default function WaltonFoodHomePage() {
             <button
               type="button"
               onClick={() => handleOpenInquiryFor(null)}
-              className="px-8 py-3.5 rounded-xl text-xs font-black uppercase tracking-wider text-white bg-[#1E6B43] hover:bg-[#134A2D] transition-all shadow-lg hover:scale-105 flex items-center gap-2 cursor-pointer"
+              className="px-8 py-3.5 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider text-white bg-[#1E6B43] hover:bg-[#134A2D] transition-all shadow-lg hover:scale-105 flex items-center gap-2 cursor-pointer"
             >
               <Send size={14} className="text-[#F3C677]" />
               <span>Request Wholesale / OEM Quote</span>
@@ -674,7 +678,7 @@ export default function WaltonFoodHomePage() {
 
             <Link
               href="/group-companies/walton-mirror-food/contact"
-              className="px-8 py-3.5 rounded-xl text-xs font-black uppercase tracking-wider text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all cursor-pointer"
+              className="px-8 py-3.5 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all cursor-pointer"
             >
               <span>Contact Commercial Team</span>
             </Link>

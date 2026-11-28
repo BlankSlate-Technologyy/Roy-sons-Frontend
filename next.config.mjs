@@ -82,6 +82,16 @@ const nextConfig = {
         destination: "/group-companies/walton-consultants-contracting",
         permanent: true,
       },
+      {
+        source: "/group-companies/tdrc/:path*",
+        destination: "/group-companies/TDRC/:path*",
+        permanent: true,
+      },
+      {
+        source: "/group-companies/tdrc",
+        destination: "/group-companies/TDRC",
+        permanent: true,
+      },
     ];
   },
 };

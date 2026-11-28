@@ -242,12 +242,12 @@ export default function PakConsultProjectsPage() {
                 placeholder="Search projects by title, sector, or location..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 text-sm font-medium focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors"
+                className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-slate-200 text-sm sm:text-base font-medium focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors"
               />
             </div>
 
             {/* Counter */}
-            <span className="text-xs font-semibold text-slate-500">
+            <span className="text-xs sm:text-sm font-semibold text-slate-500">
               Showing {filtered.length} of {FLAGSHIP_PROJECTS.length} Landmark Projects
             </span>
           </div>
@@ -260,7 +260,7 @@ export default function PakConsultProjectsPage() {
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                  className={`px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
                     active
                       ? "bg-[#0A2540] text-white shadow-xs"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
@@ -275,7 +275,7 @@ export default function PakConsultProjectsPage() {
       </section>
 
       {/* ─── 9 FLAGSHIP PROJECTS GRID ──────────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filtered.map((proj) => (
@@ -293,7 +293,7 @@ export default function PakConsultProjectsPage() {
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3.5 left-3.5">
-                      <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
+                      <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
                         {proj.tag}
                       </span>
                     </div>
@@ -301,34 +301,34 @@ export default function PakConsultProjectsPage() {
 
                   {/* Body Content */}
                   <div className="p-6">
-                    <h3 className="text-[17px] font-bold text-[#0A2540] mb-2 leading-snug">
+                    <h3 className="text-xl sm:text-2xl font-bold text-[#0A2540] mb-2 leading-snug">
                       {proj.name}
                     </h3>
 
-                    <div className="flex items-start gap-1.5 text-xs text-slate-500 mb-3">
-                      <MapPin size={14} className="text-[#0D7C85] flex-shrink-0 mt-0.5" />
+                    <div className="flex items-start gap-1.5 text-xs sm:text-sm text-slate-500 mb-3">
+                      <MapPin size={15} className="text-[#0D7C85] flex-shrink-0 mt-0.5" />
                       <span>{proj.location}</span>
                     </div>
 
                     <div className="mb-4">
-                      <span className="text-[10.5px] font-bold uppercase px-2.5 py-1 rounded bg-teal-50 text-[#08545A] border border-teal-100 inline-block">
+                      <span className="text-xs font-bold uppercase px-2.5 py-1 rounded bg-teal-50 text-[#08545A] border border-teal-100 inline-block">
                         {proj.status}
                       </span>
                     </div>
 
-                    <p className="text-[13px] text-slate-600 leading-relaxed mb-5 font-normal">
+                    <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-5 font-normal">
                       {proj.desc}
                     </p>
 
                     {/* Specs List */}
                     <div className="space-y-2 pt-4 border-t border-slate-100">
-                      <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2540]">
+                      <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A2540]">
                         Project Specifications &amp; Mandate:
                       </p>
                       {proj.specs.map((s) => (
                         <div key={s} className="flex items-start gap-2">
-                          <CheckCircle2 size={14} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
-                          <span className="text-[12px] text-slate-600 leading-tight">{s}</span>
+                          <CheckCircle2 size={15} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
+                          <span className="text-xs sm:text-sm text-slate-600 leading-tight">{s}</span>
                         </div>
                       ))}
                     </div>
@@ -338,10 +338,10 @@ export default function PakConsultProjectsPage() {
                 <div className="p-6 pt-0">
                   <Link
                     href="/group-companies/pakistan-consultancy/contact"
-                    className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                    className="w-full py-3 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs sm:text-sm font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <span>Request Case Study Briefing</span>
-                    <ArrowRight size={13} />
+                    <ArrowRight size={14} />
                   </Link>
                 </div>
               </div>

@@ -828,3 +828,192 @@ export function WholesaleInquiryModal({ product, isOpen, onClose }) {
     </div>
   );
 }
+
+// ─── 8. EXECUTIVE LEADERSHIP & FOOD SCIENCE COUNCIL (TEAM SECTION) ───
+export const WALTON_FOOD_LEADERSHIP = [
+  {
+    name: "Ijaz Naseer",
+    role: "Group Chairman & Founder",
+    badge: "Executive Governance",
+    credentials: "Founder, ROYSONS Group · 25+ Years Industrial Leadership",
+    image: "/logos/chairman.jpeg",
+    bio: "Guiding the strategic vision, SIFC-aligned food security investments, automated agro-processing infrastructure, and international partnerships across Pakistan and overseas export corridors.",
+    tags: ["Food Security", "Executive Vision", "Agro-Industrial Scale"],
+  },
+  {
+    name: "Hesham Sultan Ijaz",
+    role: "Managing Director & Global Export Logistics",
+    badge: "Commercial & Off-Take",
+    credentials: "Global Supply Chain & Multimodal Freight Logistics",
+    image: "/Hesham Sultan Ijaz.jpg.jpeg",
+    bio: "Spearheading global FMCG export expansion across GCC, UK, EU, and North American retail supermarket channels, port cold-chain operations, and multi-container private label contracts.",
+    tags: ["GCC & UK Off-Take", "Maritime Cold Chain", "OEM Brand Growth"],
+  },
+  {
+    name: "Dr. Ahsan Sardar",
+    role: "Group Director, Corporate & Regulatory Strategy",
+    badge: "Board of Directors",
+    credentials: "LCCI Executive · International Trade Chambers",
+    image: "/logos/ashan sardar.jpeg",
+    bio: "Leading regulatory alignments with Pakistan Standards and Quality Control Authority (PSQCA), international Halal accreditation boards, and ESG sustainable agro-processing practices.",
+    tags: ["Regulatory Compliance", "Trade Chambers", "ESG Standards"],
+  },
+  {
+    name: "Dr. Tariq Mahmood",
+    role: "Director, Food Science & Technical R&D",
+    badge: "Chief Technologist",
+    credentials: "PhD Food Science & Technology · Lead Auditor ISO 22000",
+    image: "/images/tdrc/team_dr_tariq_mahmood.jpg",
+    bio: "Pioneering cryogenic sub-zero -38°C IQF thermal freezing models, high-pressure counter-pressure retort recipes, nutrient retention optimization, and sensory test kitchen operations.",
+    tags: ["IQF Flash Freezing", "Retort Autoclaving", "Food Chemistry"],
+  },
+  {
+    name: "Engr. Farooq Ahmed",
+    role: "Director, Industrial Automation & Plant Operations",
+    badge: "Engineering & MEP",
+    credentials: "PE Industrial Automation · European Packaging Specialist",
+    image: "/images/walton/team_02_farooq.jpg",
+    bio: "Managing high-speed European optical laser sorting machinery, continuous aseptic carton filling lines, industrial ammonia refrigeration chillers, and zero-defect packaging lines.",
+    tags: ["Laser Sorting", "Aseptic Tetra Pak", "Zero-Downtime Plants"],
+  },
+  {
+    name: "Sara Khan",
+    role: "Head of Quality Assurance & Microbiology",
+    badge: "HACCP & Halal Lead",
+    credentials: "M.Sc. Microbiology · Lead Halal Compliance Auditor",
+    image: "/images/walton/team_03_sara.jpg",
+    bio: "Directing in-house microbiology, spectrophotometry screening, mycotoxin testing, water purification reverse osmosis plants, and daily ISO 22000 hygiene barrier compliance.",
+    tags: ["Microbial Testing", "HACCP Verification", "100% Halal Audit"],
+  },
+];
+
+const FOOD_DISCIPLINES = [
+  { icon: FlaskConical, count: "30+", label: "Food Scientists & Quality Chemists" },
+  { icon: Factory, count: "85+", label: "Plant Automation & Process Engineers" },
+  { icon: ShieldCheck, count: "120+", label: "HACCP, ISO 22000 & Halal Auditors" },
+  { icon: Snowflake, count: "50+", label: "Sub-Zero IQF & Cold-Chain Technicians" },
+];
+
+export function WaltonFoodTeamSection({
+  title = "Executive Leadership & Food Science Council",
+  subtitle = "Guided by seasoned corporate governance, veteran food scientists, and precision plant automation engineers delivering pure quality and global food safety standard compliance.",
+  bgClass = "bg-[#F8FAF8]",
+  showDisciplines = true,
+}) {
+  return (
+    <section id="leadership-team" className={`py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 border-b ${bgClass}`} style={{ borderColor: theme.border }}>
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+          <SectionLabel center>Executive &amp; Technical Governance</SectionLabel>
+          <SectionHeading center>{title}</SectionHeading>
+          <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-3 leading-relaxed">
+            {subtitle}
+          </p>
+        </div>
+
+        {/* Leadership Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          {WALTON_FOOD_LEADERSHIP.map((member, idx) => (
+            <div
+              key={idx}
+              className="group bg-white rounded-3xl border shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between hover:border-[#1E6B43]"
+              style={{ borderColor: theme.border }}
+            >
+              <div>
+                {/* Photo Container */}
+                <div className="relative w-full h-64 sm:h-72 bg-slate-900 overflow-hidden">
+                  <Image
+                    src={member.image}
+                    alt={member.name}
+                    fill
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#061022]/90 via-[#061022]/30 to-transparent" />
+
+                  {/* Top Badge */}
+                  <div className="absolute top-3 left-3">
+                    <span className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-white/95 text-[#134A2D] shadow-sm">
+                      {member.badge}
+                    </span>
+                  </div>
+
+                  {/* Bottom Image Overlay Text */}
+                  <div className="absolute bottom-3 left-4 right-4 text-white">
+                    <h3 className="text-lg sm:text-xl font-black leading-tight text-white group-hover:text-[#F3C677] transition-colors">
+                      {member.name}
+                    </h3>
+                    <p className="text-xs font-bold text-[#F3C677] mt-0.5">{member.role}</p>
+                  </div>
+                </div>
+
+                {/* Content Body */}
+                <div className="p-5 sm:p-6 space-y-3">
+                  <p className="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
+                    <Award size={14} className="text-[#1E6B43] shrink-0" />
+                    <span>{member.credentials}</span>
+                  </p>
+
+                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
+                    {member.bio}
+                  </p>
+
+                  {/* Expertise Tags */}
+                  <div className="flex flex-wrap gap-1.5 pt-3 border-t" style={{ borderColor: theme.border }}>
+                    {member.tags.map((tag, tIdx) => (
+                      <span
+                        key={tIdx}
+                        className="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-[#134A2D] border border-emerald-200/60"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Bottom Card Footer */}
+              <div className="p-5 sm:p-6 pt-0">
+                <div className="pt-3 border-t flex items-center justify-between text-xs font-bold text-[#1E6B43]" style={{ borderColor: theme.border }}>
+                  <span className="flex items-center gap-1.5">
+                    <CheckCircle2 size={14} className="text-[#1E6B43]" />
+                    <span>Executive Council Member</span>
+                  </span>
+                  <span className="text-slate-400 font-mono">0{idx + 1}</span>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Technical Disciplines Counter */}
+        {showDisciplines && (
+          <div className="mt-10 sm:mt-12 pt-8 sm:pt-10 border-t" style={{ borderColor: theme.border }}>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 text-center">
+              {FOOD_DISCIPLINES.map((d, i) => {
+                const DIcon = d.icon;
+                return (
+                  <div
+                    key={i}
+                    className="p-4 sm:p-5 rounded-2xl bg-white border shadow-xs hover:border-[#1E6B43] transition-colors"
+                    style={{ borderColor: theme.border }}
+                  >
+                    <div className="w-10 h-10 rounded-xl bg-emerald-50 text-[#1E6B43] flex items-center justify-center mx-auto mb-2.5">
+                      <DIcon size={20} />
+                    </div>
+                    <div className="text-xl sm:text-2xl font-black text-[#134A2D] mb-0.5">
+                      {d.count}
+                    </div>
+                    <p className="text-xs font-bold text-slate-600 uppercase tracking-wider">
+                      {d.label}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+

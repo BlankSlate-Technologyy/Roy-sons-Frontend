@@ -34,6 +34,7 @@ export const OFFERINGS_LIST = [
     badge: "Public Sector & Defense",
     icon: Landmark,
     image: "/offerings/roys_gov_contracting.jpg",
+    secondaryImage: "/images/pakconsult/sector_government.jpg",
     overview: [
       "ROYS & ROYS International possesses extensive institutional expertise in executing large-scale government procurement contracts, public health tenders, and defense healthcare supplies across national and international jurisdictions.",
       "We strictly adhere to Public Procurement Regulatory Authority (PPRA) guidelines, multilateral donor frameworks (WHO, UNICEF, World Bank), and state-level compliance mandates, guaranteeing total transparency, audited pricing, and punctual delivery.",
@@ -131,6 +132,7 @@ export const OFFERINGS_LIST = [
     badge: "Cross-Border Trade",
     icon: Globe,
     image: "/offerings/roys_import_export.jpg",
+    secondaryImage: "/images/blog/global_trade_supply_chains_header.jpg",
     overview: [
       "Cross-border healthcare and industrial commerce demands flawless coordination across international trade laws, customs tariffs, drug regulatory authorizations, and multimodal freight networks. ROYS & ROYS International operates as a premier global trading house.",
       "We manage the export and import of high-value diagnostic machinery, pharmaceutical raw materials, veterinary supplies, and industrial equipment across Europe, the Middle East, North America, and Asia-Pacific.",
@@ -228,6 +230,7 @@ export const OFFERINGS_LIST = [
     badge: "Supply Chain & Logistics",
     icon: TrendingUp,
     image: "/offerings/roys_supply_chain.jpg",
+    secondaryImage: "/gateway/service_supply_chain.jpg",
     overview: [
       "In modern commerce, a resilient supply chain is a strategic differentiator. ROYS & ROYS International orchestrates integrated supply chain ecosystems that bridge global raw material producers, precision equipment manufacturers, and commercial consumers.",
       "Our supply chain services encompass strategic vendor selection, demand forecasting, just-in-time (JIT) replenishment, multi-echelon warehousing, and automated digital tracking systems.",
@@ -324,7 +327,8 @@ export const OFFERINGS_LIST = [
     tagline: "Empowering healthcare and industrial sectors with high-precision contract manufacturing, cleanroom production lines, and custom fabrication.",
     badge: "Industrial & Medical Manufacturing",
     icon: Cpu,
-    image: "/project-industrial-plant.jpg",
+    image: "/maxpak/hero_heavy_industry.jpg",
+    secondaryImage: "/maxpak/quality_inspection.jpg",
     overview: [
       "ROYS & ROYS International delivers advanced contract manufacturing and precision engineering solutions designed to meet the rigorous demands of healthcare device fabrication, sterile medical packaging, and industrial assembly.",
       "We partner with cutting-edge ISO 9001 and ISO 13485 certified manufacturing facilities equipped with automated CNC machining, plastic injection molding in Class 100,000 cleanrooms, and robotic ultrasonic welding lines.",
@@ -422,6 +426,7 @@ export const OFFERINGS_LIST = [
     badge: "Advisory & Compliance",
     icon: Target,
     image: "/About-us-hero.jpeg",
+    secondaryImage: "/gateway/gateway_header_expertise.jpg",
     overview: [
       "Navigating complex healthcare regulations, multi-million dollar hospital capital investments, and international market entry requires seasoned strategic guidance. ROYS & ROYS International delivers elite management and technical consultancy.",
       "Our multidisciplinary advisory team consists of former hospital directors, senior biomedical engineers, regulatory compliance attorneys, and pharmaceutical GMP auditors.",
@@ -518,7 +523,8 @@ export const OFFERINGS_LIST = [
     tagline: "Supplying world-class diagnostic imaging, surgical operating tables, anesthesia delivery, and ICU life support instrumentation.",
     badge: "Medical Technology",
     icon: HeartPulse,
-    image: "/roys_hospital_interior.png",
+    image: "/gateway/gateway_header_services.jpg",
+    secondaryImage: "/gateway/service_registration.jpg",
     overview: [
       "Accurate diagnostics and dependable surgical instrumentation are the foundations of superior patient outcomes. ROYS & ROYS International delivers state-of-the-art medical devices and capital equipment sourced from world-leading OEM manufacturers.",
       "Our portfolio spans high-field Magnetic Resonance Imaging (MRI), multi-slice Computed Tomography (CT), digital X-ray rooms, color Doppler ultrasound, ICU ventilators, anesthesia workstations, and surgical electrosurgical units.",
@@ -616,6 +622,7 @@ export const OFFERINGS_LIST = [
     badge: "Animal Health & Agriculture",
     icon: ShieldCheck,
     image: "/vetvac_dairy_vet_ai.jpg",
+    secondaryImage: "/vetvac_livestock_service.jpg",
     overview: [
       "Livestock health is critical to agricultural prosperity and food security. ROYS & ROYS International delivers comprehensive veterinary healthcare solutions supporting commercial dairy farms, poultry producers, feedlots, and veterinary clinical practices.",
       "Our portfolio includes broad-spectrum veterinary pharmaceuticals, antiparasitics, nutritional feed additives, automated farm diagnostic instruments, and biosecurity sanitation protocols.",
@@ -713,6 +720,7 @@ export const OFFERINGS_LIST = [
     badge: "Vaccines & Biologicals",
     icon: Sparkles,
     image: "/vetvac_vaccines_ai.jpg",
+    secondaryImage: "/vetvac_vaccine_slide_3.jpg",
     overview: [
       "Vaccines are the cornerstone of disease eradication and pandemic prevention across human and animal populations. ROYS & ROYS International operates an accredited specialized biologicals distribution division.",
       "We supply WHO-prequalified human vaccines (EPI programs, Hepatitis, Rabies, Typhoid, Influenza) and vital veterinary biologicals (Foot and Mouth Disease, Newcastle Disease, Hemorrhagic Septicemia, Anthrax, Brucellosis).",
@@ -809,7 +817,8 @@ export const OFFERINGS_LIST = [
     tagline: "Delivering high-barrier sterile surgical drapes, reinforced gowns, custom procedure trays, and single-use surgical consumables.",
     badge: "Surgical & Operating Room",
     icon: Scissors,
-    image: "/biomax_consumables_ai.jpg",
+    image: "/gateway/service_licensing.jpg",
+    secondaryImage: "/gateway/service_regulatory.jpg",
     overview: [
       "Preventing surgical site infections (SSIs) in the operating room is vital for patient safety and clinical success. ROYS & ROYS International manufactures and distributes high-performance sterile surgical disposables conforming to EN 13795 and AAMI Level 3/4 standards.",
       "Our range includes custom surgical procedure packs, fluid-resistant surgical gowns, fenestrated patient drapes with incise films, laparoscopic accessories, and electrosurgical pencils.",
@@ -906,7 +915,8 @@ export const OFFERINGS_LIST = [
     tagline: "Providing high-volume sterile clinical consumables, hypodermic syringes, IV cannulas, blood collection tubes, and wound care.",
     badge: "Clinical Consumables",
     icon: Package,
-    image: "/biomax_products_hero_ai.jpg",
+    image: "/gateway/industry_distributors.jpg",
+    secondaryImage: "/gateway/industry_nutra.jpg",
     overview: [
       "High-volume, dependable clinical consumables are the lifeblood of daily hospital and outpatient operations. ROYS & ROYS International manufactures and distributes certified medical disposables built to the highest safety and bio-compatibility standards.",
       "Our consumable range includes auto-disable (AD) and standard hypodermic syringes, sterile IV infusion sets, safety IV cannulas, vacuum blood collection tubes, sterile wound dressings, and examination gloves.",
@@ -1003,7 +1013,8 @@ export const OFFERINGS_LIST = [
     tagline: "Manufacturing motorized ICU beds, manual ward beds, hydraulic stretchers, examination couches, and modular medical cabinetry.",
     badge: "Hospital Infrastructure",
     icon: Building2,
-    image: "/roys_hospital_interior.png",
+    image: "/gateway/gateway_slider_3.jpg",
+    secondaryImage: "/bright-corporate-building.jpg",
     overview: [
       "Hospital furniture plays a direct role in patient recovery, caregiver ergonomics, and hospital infection control. ROYS & ROYS International designs and manufactures durable, aesthetic, and hygienic medical furniture.",
       "Our catalog includes multi-function motorized ICU beds with integrated weighing scales, hydraulic emergency transfer stretchers, stainless steel instrument trolleys, bedside lockers, overbed tables, and modular pharmacy storage cabinets.",
@@ -1100,7 +1111,8 @@ export const OFFERINGS_LIST = [
     tagline: "Equipping clinical pathology labs, molecular biology centers, and universities with automated analyzers, PCR systems, and lab furniture.",
     badge: "Laboratory & Diagnostics",
     icon: Microscope,
-    image: "/biomax_lab_equipment_ai.jpg",
+    image: "/vetvac_about_ai.jpg",
+    secondaryImage: "/waltonfood/plant_qa_lab.jpg",
     overview: [
       "Accurate laboratory diagnostics drive over 70% of all clinical medical decisions. ROYS & ROYS International delivers comprehensive laboratory instrumentation, analytical reagents, biosafety systems, and ergonomic laboratory furniture.",
       "Our offerings include fully automated clinical chemistry analyzers (up to 800 tests/hour), 5-part differential hematology analyzers, real-time quantitative PCR (qPCR) thermal cyclers, Class II Type A2 biosafety cabinets, and -86°C ultra-low freezers.",
@@ -1198,6 +1210,7 @@ export const OFFERINGS_LIST = [
     badge: "Pharmaceutical Manufacturing",
     icon: Pill,
     image: "/biomax_biotech_solutions_ai.jpg",
+    secondaryImage: "/gateway/gateway_slider_1.jpg",
     overview: [
       "Access to safe, effective, and affordable medicines is vital to global public health. ROYS & ROYS International manufactures and distributes high-quality pharmaceutical finished formulations (FDF) and Active Pharmaceutical Ingredients (API).",
       "Operating from state-of-the-art WHO-GMP compliant facilities, our portfolio spans oral solid dosages (tablets, capsules), oral liquid syrups, sterile intravenous infusions, small-volume injectables, and topical semi-solids.",
@@ -1294,8 +1307,8 @@ export const OFFERINGS_LIST = [
     tagline: "Engineering resilient, sterile, and technologically advanced infrastructure for modern hospitals and healthcare centers.",
     badge: "Hospital MEP Engineering",
     icon: Wrench,
-    image: "/images/roys/hospital_engineering_hero.jpg",
-    secondaryImage: "/images/roys/hospital_mgps_infrastructure.jpg",
+    image: "/images/roys/hospital_mgps_infrastructure.jpg",
+    secondaryImage: "/maxpak/industrial_valves_piping.jpg",
     overview: [
       "Hospital engineering requires specialized technical competence that goes far beyond general construction. ROYS & ROYS International designs, builds, and commissions critical healthcare MEP infrastructure.",
       "Our specialized engineering division executes Medical Gas Pipeline Systems (MGPS) adhering to HTM 02-01 / NFPA 99, modular operating theater cleanrooms with laminar air flow, Isolated Power Systems (IPS) for operating rooms, and radiation lead shielding.",
@@ -1392,7 +1405,8 @@ export const OFFERINGS_LIST = [
     tagline: "From concept master planning and MEP infrastructure to equipment installation and clinical commissioning — complete hospital delivery.",
     badge: "Turnkey Project Delivery",
     icon: Award,
-    image: "/project-infrastructure.png",
+    image: "/images/walton/hero_infrastructure.jpg",
+    secondaryImage: "/images/walton/hero_modern_architecture.jpg",
     overview: [
       "Executing a new hospital or healthcare expansion is one of the most demanding capital endeavors. ROYS & ROYS International delivers complete turnkey healthcare project delivery from initial feasibility concept to clinical commissioning and accreditation.",
       "We act as the single-point Master Contractor, integrating architectural design, specialized MEP hospital engineering, medical equipment procurement, modular operating theaters, hospital furniture, and IT infrastructure.",

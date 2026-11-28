@@ -44,7 +44,7 @@ export const CORE_BUSINESS_AREAS = [
     eyebrow: "WORLD-CLASS HEALTHCARE ARCHITECTURE & CIVIL ENGINEERING",
     tagline:
       "Master-planned healthcare architecture, structural resilience, infection-controlled clinical zoning, and turn-key hospital civil construction.",
-    heroImage: "/roys_hospital_interior.png",
+    heroImage: "/images/pakconsult/project_hospital.jpg",
     overview: [
       "Roys & Roys International designs and constructs advanced healthcare facilities engineered around clinical precision, human dignity, and lifelong infection control. We transform architectural visions into high-performance healthcare environments ranging from multi-specialty tertiary teaching hospitals to specialized cardiology, oncology, and surgical centers.",
       "Modern healthcare infrastructure demands rigorous compliance with international building and health codes. Our dedicated team of healthcare architects, structural engineers, and MEP specialists ensure optimized patient flows, distinct clean-dirty separation, robust seismic resistance, and modular adaptability for future technological expansions.",
@@ -124,7 +124,7 @@ export const CORE_BUSINESS_AREAS = [
       location: "South Asia / MENA Region",
       scope: "Full turnkey architectural design, civil contracting, 16 modular OTs, 60-bed ICU, and central utility plant.",
       outcome: "Delivered 3 months ahead of schedule with zero safety incidents; successfully achieved JCI accreditation on first audit.",
-      image: "/roys_hospital_interior.png",
+      image: "/roys slide 1.png",
     },
     faqs: [
       {
@@ -157,7 +157,7 @@ export const CORE_BUSINESS_AREAS = [
     eyebrow: "ADVANCED BIOMEDICAL PRECISION & CLINICAL SYSTEMS INTEGRATION",
     tagline:
       "Specialized biomedical engineering, modular surgical operating theatres, medical gas pipeline networks, and diagnostic imaging installation.",
-    heroImage: "/roys_operation_theatre.png",
+    heroImage: "/images/pakmedical/project_cardiology_mgps.jpg",
     overview: [
       "Medical Engineering represents the vital bridge between complex clinical care and sophisticated engineering technology. Roys & Roys International designs, installs, and validates critical life-support networks and clinical machinery that define modern surgical and diagnostic efficacy.",
       "Our engineering scope encompasses HTM 02-01 certified central medical gas pipeline systems (MGPS), prefabricated modular operating theatres with laminar airflow ceilings, surgical pendant booms, and comprehensive radiation-shielded diagnostic radiology suites.",
@@ -237,7 +237,7 @@ export const CORE_BUSINESS_AREAS = [
       location: "Lahore / Regional Healthcare Hub",
       scope: "Turnkey delivery of 12 modular operating rooms, 2 hybrid Cath Labs, 400-bed medical gas plant, and isolated power systems.",
       outcome: "Zero contamination record across 15,000+ cardiac surgeries; seamless integration with Siemens & Philips imaging suites.",
-      image: "/roys_operation_theatre.png",
+      image: "/images/pakmedical/solution_medgas.jpg",
     },
     faqs: [
       {
@@ -270,7 +270,7 @@ export const CORE_BUSINESS_AREAS = [
     eyebrow: "TOTAL HEALTHCARE FACILITY MANAGEMENT & 24/7 ENGINEERING RESILIENCE",
     tagline:
       "Comprehensive operation & maintenance, biomedical lifecycle management, cleanroom validation, and 24/7 preventive SLA maintenance.",
-    heroImage: "/cleanroom-facility.jpg",
+    heroImage: "/images/pakmedical/project_indus_hvac.jpg",
     overview: [
       "A hospital is an intricate ecosystem where power fluctuations, gas pressure drops, or climate control failures directly impact human lives. Roys & Roys International delivers specialized healthcare facility management (HFM) that guarantees 99.9% clinical utility uptime 24 hours a day, 365 days a year.",
       "Unlike generic commercial building management, our healthcare facility teams are trained in infection control, medical electrical standards, biomedical calibration, and statutory health authority compliance. We manage central chiller plants, medical air compressors, backup diesel generators, water treatment systems, and hazardous medical waste operations.",
@@ -350,7 +350,7 @@ export const CORE_BUSINESS_AREAS = [
       location: "Federal Capital Region",
       scope: "Complete operations and maintenance covering central energy plant, 22 OTs, 80 ICU beds, 4,200 biomedical devices, and BMS.",
       outcome: "Achieved 99.98% power and medical gas uptime across 4 consecutive years; reduced annual hospital energy costs by 21%.",
-      image: "/cleanroom-facility.jpg",
+      image: "/images/pakmedical/service_hvac.jpg",
     },
     faqs: [
       {
@@ -383,7 +383,7 @@ export const CORE_BUSINESS_AREAS = [
     eyebrow: "END-TO-END HEALTHCARE DELIVERY FROM CONCEPT TO PATIENT CARE",
     tagline:
       "Single-source accountability delivering design, civil construction, medical equipment fit-out, commissioning, and clinical readiness.",
-    heroImage: "/ROYS & ROYS INTERNATIONAL HERO IMAGE.jpeg",
+    heroImage: "/project-roysons-infrastructure.jpg",
     overview: [
       "Developing a new hospital or healthcare facility involves hundreds of specialized contractors, OEMs, and regulatory bodies. A failure in coordination leads to costly delays, incompatible equipment conduits, and budget overruns. Roys & Roys International acts as your single-point turnkey EPC (Engineering, Procurement, and Construction) partner.",
       "From greenfield site evaluation and architectural design to civil construction, MEP installations, medical device procurement, clinical IT networking, and healthcare worker training — we handle every aspect under one unified project umbrella.",
@@ -463,7 +463,7 @@ export const CORE_BUSINESS_AREAS = [
       location: "Khyber Pakhtunkhwa / Regional Healthcare District",
       scope: "Full greenfield turnkey delivery: architectural design, civil contracting, 6 OTs, 30-bed NICU/PICU, CT & X-Ray, and 12-month O&M.",
       outcome: "Delivered within 18 months; hospital now serves over 300,000 mothers and children annually.",
-      image: "/ROYS & ROYS INTERNATIONAL HERO IMAGE.jpeg",
+      image: "/images/pakmedical/sustainability_hero.jpg",
     },
     faqs: [
       {
@@ -576,7 +576,7 @@ export const CORE_BUSINESS_AREAS = [
       location: "Gulf / South Asia Corridor",
       scope: "Full market feasibility study, room-by-room medical equipment scheduling (1,800 items), financial modeling, and PPP contract drafting.",
       outcome: "Successfully secured $85M project financing from international development banks; project finished within 3% of original budget.",
-      image: "/ROYSONS PVT. LTD. OFFICE IMAGE.jpeg",
+      image: "/images/pakmedical/about_meeting.jpg",
     },
     faqs: [
       {
@@ -609,7 +609,7 @@ export const CORE_BUSINESS_AREAS = [
     eyebrow: "GLOBAL PROCUREMENT & INTEGRATION OF CUTTING-EDGE MEDICAL DEVICES",
     tagline:
       "Authorized direct OEM supply of diagnostic imaging, surgical instruments, patient monitoring, ICU life-support hardware, and clinical lab automation.",
-    heroImage: "/roys_ct_scan.png",
+    heroImage: "/biomax header.png",
     overview: [
       "Medical equipment represents the clinical frontline of any healthcare institution. The precision of a diagnosis and the efficacy of a surgical intervention depend directly on the caliber and calibration of the instruments in the clinician's hands. Roys & Roys International serves as a trusted global procurement and integration partner for world-class medical equipment.",
       "We maintain direct relationships with premier original equipment manufacturers (OEMs) across Europe, the USA, and Asia, bypassing unnecessary intermediary markups. Our portfolio spans high-field MRI scanners, multi-slice CT, digital X-rays, ultrasound, intelligent ventilators, electro-hydraulic surgical tables, endoscopy towers, and automated clinical chemistry analyzers.",
@@ -689,7 +689,7 @@ export const CORE_BUSINESS_AREAS = [
       location: "Islamabad / Regional Medical Center",
       scope: "Turnkey supply of 1.5T MRI, 128-slice CT, 8 Modular OT suites, 32-bed ICU monitor stack, and 180 motorized hospital beds.",
       outcome: "Executed within 4 months; achieved 100% equipment availability and zero patient downtime since launch.",
-      image: "/roys_ct_scan.png",
+      image: "/biomaxabout.png",
     },
     faqs: [
       {
@@ -722,7 +722,7 @@ export const CORE_BUSINESS_AREAS = [
     eyebrow: "GOVERNMENT, MILITARY & MULTILATERAL HEALTHCARE CONTRACTING",
     tagline:
       "High-volume procurement, public-sector healthcare tenders, military healthcare logistics, and emergency humanitarian relief supply.",
-    heroImage: "/pakmedical-card1.png",
+    heroImage: "/roysandroys contact.png",
     overview: [
       "Large-scale public health ministries, military medical corps, and multilateral donor organizations (such as WHO, UNICEF, and the World Bank) face unique procurement and logistical hurdles. Delivering thousands of medical kits, setting up emergency field hospitals, or outfitting district healthcare networks requires sovereign-scale contracting capability.",
       "Roys & Roys International possesses the financial bonding capacity, regulatory licensing, and global freight network required to execute multi-million-dollar institutional healthcare tenders smoothly and transparently.",
@@ -802,7 +802,7 @@ export const CORE_BUSINESS_AREAS = [
       location: "Nationwide Multi-Province Deployment",
       scope: "Emergency supply of 200 ICU ventilators, 500 patient monitors, 5 mobile surgical units, and 2 million sterile disposable items.",
       outcome: "Mobilized and distributed across 42 district sites within 14 days of tender award; zero cold-chain breaches.",
-      image: "/pakmedical-card1.png",
+      image: "/images/pakmedical/contact_technical_team.jpg",
     },
     faqs: [
       {

@@ -12,7 +12,7 @@ export default function DigitalZoneLayout({ children }) {
   }, []);
 
   return (
-    <div className="digitalzone-theme digital-zoning-theme min-h-screen bg-white text-[#3E4F61]">
+    <div className="digitalzone-theme digital-zoning-theme min-h-screen bg-white text-[#0F172A]">
       {children}
     </div>
   );

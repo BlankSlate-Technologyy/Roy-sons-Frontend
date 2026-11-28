@@ -1720,17 +1720,12 @@ body.gtx-theme li {
 }
 
 /* ─────────────────────────────────────────────
-   THAL DEVELOPMENT & RESEARCH CENTRE (TDRC) WHITE THEME
+   THAL DEVELOPMENT & RESEARCH CENTRE (TDRC) THEME
 ───────────────────────────────────────────── */
 body.tdrc-theme {
-  background-color: #ffffff !important;
-  color: #0E1F17 !important;
-}
-
-body.tdrc-theme main,
-body.tdrc-theme section,
-body.tdrc-theme header {
-  background-color: #ffffff !important;
+  background-color: #ffffff;
+  color: #0E1F17;
+  font-family: var(--font-inter, system-ui, -apple-system, sans-serif) !important;
 }
 
 body.tdrc-theme h1,
@@ -1739,7 +1734,7 @@ body.tdrc-theme h3,
 body.tdrc-theme h4,
 body.tdrc-theme h5,
 body.tdrc-theme h6 {
-  font-family: system-ui, -apple-system, sans-serif !important;
+  font-family: var(--font-inter, system-ui, -apple-system, sans-serif) !important;
   text-shadow: none !important;
 }
 
@@ -1763,7 +1758,6 @@ body.tdrc-theme span,
 body.tdrc-theme li {
   -webkit-text-fill-color: inherit;
   text-shadow: none !important;
-  background-image: none !important;
   background-clip: unset !important;
   -webkit-background-clip: unset !important;
 }
@@ -3129,7 +3123,6 @@ body.roys-roys-theme header a.roys-quote-btn *,
 body.roys-roys-theme header button.roys-quote-btn,
 body.roys-roys-theme header button.roys-quote-btn *,
 body.roys-roys-theme .text-white,
-body.roys-roys-theme .text-white *,
 body.roys-roys-theme .btn-white-text,
 body.roys-roys-theme .btn-white-text * {
   color: #ffffff !important;

@@ -177,7 +177,7 @@ export default function PakConsultSustainabilityPage() {
                   <div className="text-[#0A2540] mb-1">
                     <AnimatedCounter targetValue={stat.value} duration={1400 + i * 100} />
                   </div>
-                  <p className="text-[11.5px] font-semibold text-slate-500 uppercase tracking-wider whitespace-pre-line leading-tight">
+                  <p className="text-xs sm:text-[13px] font-semibold text-slate-500 uppercase tracking-wider whitespace-pre-line leading-tight">
                     {stat.label}
                   </p>
                 </div>
@@ -188,9 +188,9 @@ export default function PakConsultSustainabilityPage() {
       </section>
 
       {/* ─── 6 SUSTAINABILITY PILLARS GRID ─────────────────────────────────── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
             <SectionLabel center>Comprehensive Governance</SectionLabel>
             <SectionHeading center className="mb-3">
               The 6 Pillars of Sustainable Advisory
@@ -218,7 +218,7 @@ export default function PakConsultSustainabilityPage() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute top-3.5 left-3.5">
-                        <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
+                        <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-[#0A2540]/90 text-white backdrop-blur-xs">
                           {pillar.tag}
                         </span>
                       </div>
@@ -230,23 +230,23 @@ export default function PakConsultSustainabilityPage() {
                         <Icon size={18} />
                       </div>
 
-                      <h3 className="text-[17px] font-bold text-[#0A2540] mb-2 leading-snug">
+                      <h3 className="text-xl sm:text-2xl font-bold text-[#0A2540] mb-2 leading-snug">
                         {pillar.title}
                       </h3>
 
-                      <p className="text-[13px] text-slate-600 leading-relaxed mb-5 font-normal">
+                      <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-5 font-normal">
                         {pillar.desc}
                       </p>
 
                       {/* Features */}
                       <div className="space-y-2 pt-4 border-t border-slate-100">
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#0A2540]">
+                        <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A2540]">
                           Practice Deliverables:
                         </p>
                         {pillar.features.map((f) => (
                           <div key={f} className="flex items-start gap-2">
-                            <CheckCircle2 size={14} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
-                            <span className="text-[12px] text-slate-600 leading-tight">{f}</span>
+                            <CheckCircle2 size={15} className="flex-shrink-0 mt-0.5 text-[#0D7C85]" />
+                            <span className="text-xs sm:text-sm text-slate-600 leading-tight">{f}</span>
                           </div>
                         ))}
                       </div>
@@ -256,10 +256,10 @@ export default function PakConsultSustainabilityPage() {
                   <div className="p-6 pt-0">
                     <Link
                       href="/group-companies/pakistan-consultancy/contact"
-                      className="w-full py-2.5 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                      className="w-full py-3 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-[#0D7C85] text-xs sm:text-sm font-bold text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                     >
                       <span>Inquire About ESG Feasibility</span>
-                      <ArrowRight size={13} />
+                      <ArrowRight size={14} />
                     </Link>
                   </div>
                 </div>

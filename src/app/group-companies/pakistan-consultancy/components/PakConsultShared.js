@@ -31,6 +31,7 @@ import {
   Building2,
   Globe2,
 } from "lucide-react";
+import { PAKCONSULT_TEAM } from "../team-data";
 
 export const theme = {
   navy: "#0A2540",
@@ -77,7 +78,7 @@ export const FOOTER_SERVICES = [
 export function SectionLabel({ children, center, light = false }) {
   return (
     <div
-      className={`inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-[0.18em] mb-4 transition-colors ${
+      className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-extrabold uppercase tracking-[0.18em] mb-4 transition-colors ${
         center ? "mx-auto" : ""
       } ${
         light
@@ -85,7 +86,7 @@ export function SectionLabel({ children, center, light = false }) {
           : "bg-teal-50 text-[#0D7C85] border border-teal-200/80"
       }`}
     >
-      <span className="w-1.5 h-1.5 rounded-full bg-[#C5A059]" />
+      <span className="w-2 h-2 rounded-full bg-[#C5A059]" />
       <span>{children}</span>
     </div>
   );
@@ -94,7 +95,7 @@ export function SectionLabel({ children, center, light = false }) {
 export function SectionHeading({ children, className = "", center, light = false }) {
   return (
     <h2
-      className={`text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight ${
+      className={`text-2xl sm:text-3xl lg:text-4xl xl:text-[40px] font-black tracking-tight leading-tight ${
         center ? "text-center" : ""
       } ${light ? "text-white" : "text-[#0A2540]"} ${className}`}
     >
@@ -137,13 +138,14 @@ export function AnimatedCounter({ targetValue, duration = 1600 }) {
       { threshold: 0.2 }
     );
 
-    if (elementRef.current) {
-      observer.observe(elementRef.current);
+    const currentEl = elementRef.current;
+    if (currentEl) {
+      observer.observe(currentEl);
     }
 
     return () => {
-      if (elementRef.current) {
-        observer.unobserve(elementRef.current);
+      if (currentEl) {
+        observer.unobserve(currentEl);
       }
     };
   }, [numericTarget, duration]);
@@ -423,5 +425,92 @@ export function PakConsultFooter() {
         </div>
       </div>
     </footer>
+  );
+}
+
+// ─── Executive Advisory Council & Senior Partners Section ────────────────────
+export function PakConsultTeamSection({ bg = "bg-[#F8FAFC]" }) {
+  return (
+    <section className={`py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200 ${bg}`}>
+      <div className="mx-auto max-w-7xl">
+        <div className="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
+          <SectionLabel center>Executive Advisory Council</SectionLabel>
+          <SectionHeading center className="mb-3">
+            Senior Partners &amp; Practice Leaders
+          </SectionHeading>
+          <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
+            Chartered financial economists, Planning Commission PC-I specialists, FIDIC procurement attorneys, and PMO directors spearheading national initiatives.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {PAKCONSULT_TEAM.map((member) => {
+            const Icon = member.icon;
+            return (
+              <div
+                key={member.id}
+                className="rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-md transition-all duration-300 group"
+              >
+                <div>
+                  {/* Portrait with zoom and badge */}
+                  <div className="relative w-full h-64 sm:h-72 overflow-hidden bg-slate-100">
+                    <Image
+                      src={member.image}
+                      alt={member.name}
+                      fill
+                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                      sizes="(max-width: 768px) 100vw, 320px"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/80 via-transparent to-transparent" />
+
+                    <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+                      <span className="text-[11px] font-bold text-white bg-[#0D7C85]/90 backdrop-blur-xs px-2.5 py-1 rounded-md">
+                        {member.experience}
+                      </span>
+                      <span className="w-8 h-8 rounded-lg bg-white/95 text-[#0A2540] flex items-center justify-center shadow-xs">
+                        <Icon size={16} />
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="p-5 sm:p-6">
+                    <h3 className="text-lg sm:text-[19px] font-black text-[#0A2540] leading-snug mb-1 group-hover:text-[#0D7C85] transition-colors">
+                      {member.name}
+                    </h3>
+                    <p className="text-xs sm:text-[13px] font-bold text-[#0D7C85] uppercase tracking-wide mb-3">
+                      {member.role}
+                    </p>
+
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal mb-4">
+                      {member.bio}
+                    </p>
+
+                    {/* Highlights */}
+                    <div className="space-y-1.5 pt-3 border-t border-slate-100">
+                      {member.achievements.map((ach, aIdx) => (
+                        <div key={aIdx} className="flex items-start gap-2 text-xs sm:text-[12.5px] text-slate-700 font-semibold">
+                          <CheckCircle2 size={14} className="text-[#C5A059] shrink-0 mt-0.5" />
+                          <span className="line-clamp-1">{ach}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
+                <div className="p-5 sm:p-6 pt-0">
+                  <Link
+                    href="/group-companies/pakistan-consultancy/contact"
+                    className="w-full py-2.5 rounded-xl border border-slate-200 hover:border-[#0D7C85] hover:bg-teal-50/40 text-xs sm:text-[13px] font-bold uppercase tracking-wider text-[#0A2540] hover:text-[#0D7C85] flex items-center justify-center gap-1.5 transition-all"
+                  >
+                    <span>Consult Partner</span>
+                    <ArrowRight size={13} />
+                  </Link>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
   );
 }

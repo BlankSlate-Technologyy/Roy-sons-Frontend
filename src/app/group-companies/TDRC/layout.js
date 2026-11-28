@@ -1,19 +1,20 @@
-"use client";
+import TDRCThemeWrapper from "./components/TDRCThemeWrapper";
 
-import { useEffect } from "react";
-import "./tdrc.css";
+export const metadata = {
+  title: {
+    default: "TDRC – Thal Development & Research Centre",
+    template: "%s | TDRC – Thal Development & Research Centre",
+  },
+  description:
+    "Thal Development & Research Centre (TDRC) delivers applied scientific research, statutory Environmental Impact Assessments (EIA/IEE), GIS remote sensing, aquifer hydrology, climate adaptation, and rural community development across Pakistan.",
+  openGraph: {
+    title: "TDRC – Thal Development & Research Centre",
+    description:
+      "Evidence-based applied science, arid ecology restoration, groundwater hydrology, and environmental compliance across Pakistan.",
+    images: [{ url: "/logos/23.png", width: 512, height: 512, alt: "TDRC Logo" }],
+  },
+};
 
 export default function TDRCLayout({ children }) {
-  useEffect(() => {
-    document.body.classList.add("tdrc-theme");
-    return () => {
-      document.body.classList.remove("tdrc-theme");
-    };
-  }, []);
-
-  return (
-    <div className="tdrc-theme min-h-screen bg-white text-[#0E1F17]">
-      {children}
-    </div>
-  );
+  return <TDRCThemeWrapper>{children}</TDRCThemeWrapper>;
 }

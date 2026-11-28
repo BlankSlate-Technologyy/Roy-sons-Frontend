@@ -30,7 +30,7 @@ export const SERVICES_LIST = [
     icon: HeartPulse,
     badge: "Diagnostic & Critical Care",
     heroImage: "/images/roys/services/healthcare-technologies.jpg",
-    aboutImage: "/images/roys/hospital_diagnostic_suite.jpg",
+    aboutImage: "/biomaxchosseus.png",
     overview: [
       "Roys & Roys International delivers cutting-edge medical technologies and diagnostic systems designed to elevate clinical outcomes and hospital productivity. We partner with world-renowned healthcare manufacturers including Siemens Healthineers, Philips Healthcare, GE Healthcare, and Becton Dickinson to equip tertiary care facilities, military hospitals, and private clinical networks.",
       "From high-field MRI scanners and multi-slice CT systems to intensive care ventilators and telemetry patient monitors, our turnkey medical technology solutions include rigorous site planning, precision installation, clinical staff training, and long-term maintenance support.",
@@ -378,7 +378,7 @@ export const SERVICES_LIST = [
     icon: Microscope,
     badge: "Clinical & Analytical Lab",
     heroImage: "/images/roys/services/laboratory-solutions.jpg",
-    aboutImage: "/biomax_research_lab.jpg",
+    aboutImage: "/gateway/industry_diaglabs.jpg",
     overview: [
       "Accurate laboratory diagnostics form the backbone of clinical decision-making and scientific breakthroughs. Roys & Roys International supplies comprehensive laboratory instrumentation, furniture, biosafety systems, and analytical consumables to clinical pathology labs, university research centers, and industrial testing facilities.",
       "We provide automated clinical chemistry analyzers, 5-part hematology counters, real-time PCR systems, chromatography instruments, and certified Class II biosafety cabinets. Our turnkey laboratory setups include ergonomic anti-chemical lab furniture, fume extraction, and pure water purification plants.",
@@ -494,7 +494,7 @@ export const SERVICES_LIST = [
     icon: Pill,
     badge: "GMP & Regulatory Advisory",
     heroImage: "/images/roys/services/pharmaceutical-consultancy.jpg",
-    aboutImage: "/images/pharma/qc-laboratory.jpg",
+    aboutImage: "/gateway/industry_pharma_mfg.jpg",
     overview: [
       "The pharmaceutical and biotechnology sector operates in an intensively regulated global landscape. Roys & Roys International offers end-to-end pharmaceutical engineering and regulatory consultancy, guiding clients from initial facility concept design to international market approvals.",
       "Our team of senior pharmaceutical consultants, process engineers, and regulatory specialists provides comprehensive advisory in WHO-GMP, cGMP, and PIC/S compliance, facility layout engineering, process validation, and Common Technical Document (CTD / eCTD) dossier preparation.",
@@ -726,7 +726,7 @@ export const SERVICES_LIST = [
     icon: ShieldCheck,
     badge: "Calibration & 24/7 Support",
     heroImage: "/images/roys/services/biomedical-services.jpg",
-    aboutImage: "/team/medical_equipment.jpg",
+    aboutImage: "/images/pakmedical/contact_meeting.jpg",
     overview: [
       "Healthcare equipment failure directly compromises clinical outcomes and patient lives. Roys & Roys International offers dedicated Biomedical Engineering Services, ensuring that every piece of medical equipment in your facility operates with peak accuracy, electrical safety, and clinical reliability.",
       "Our team of certified biomedical engineers and technicians provides comprehensive lifecycle asset management, certified calibration, planned preventive maintenance (PPM), electrical safety testing (IEC 62353), and rapid 24/7 breakdown response.",
