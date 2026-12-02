@@ -7,29 +7,24 @@ import {
   Settings,
   Package,
   ClipboardList,
-  Wrench,
   Truck,
-  HardHat,
   Building2,
   Factory,
-  Zap,
-  Award,
   ShieldCheck,
   CheckCircle2,
   ArrowRight,
-  Phone,
-  Sparkles,
-  Layers,
   ClipboardCheck,
 } from "lucide-react";
 import {
   theme,
   MaxPakNavbar,
   MaxPakFooter,
+  MaxPakCTABanner,
   SectionLabel,
   SectionHeading,
   AnimatedCounter,
 } from "../components/MaxPakShared";
+import { MaxPakTeamSection } from "../components/MaxPakTeamSection";
 
 const ABOUT_STATS = [
   { value: "30+", label: "Years of Industrial\nTrading Experience", icon: ClipboardCheck },
@@ -43,7 +38,7 @@ const CORE_VALUES = [
   {
     icon: ShieldCheck,
     title: "Uncompromising Quality Assurance",
-    desc: "Every product supplied complies strictly with ASTM, DIN, BS, and ISO standards with comprehensive mill test certificates (MTCs).",
+    desc: "Every product supplied complies strictly with ASTM, DIN, BS, and ISO standards with comprehensive EN 10204 3.1 mill test certificates (MTCs).",
   },
   {
     icon: Truck,
@@ -64,39 +59,48 @@ const CORE_VALUES = [
 
 export default function MaxPakAboutPage() {
   return (
-    <main className="min-h-screen bg-white text-[#475569] font-sans antialiased overflow-x-hidden">
+    <main className="min-h-screen bg-white text-[#334155] font-sans antialiased overflow-x-hidden">
       <MaxPakNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="relative py-10 sm:py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-gradient-to-b from-[#F8FAFC] to-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            {/* Left Content */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7">
               <SectionLabel>About Max Pak Corporation</SectionLabel>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.navyDark }}>
-                Powering Industries. <span style={{ color: theme.green }}>Supplying Excellence.</span>
+              <h1
+                className="text-[32px] sm:text-[42px] lg:text-[48px] font-black tracking-tight leading-[1.12] uppercase mb-5"
+                style={{ color: theme.navyDark }}
+              >
+                Powering Industries.{" "}
+                <span style={{ color: theme.green }}>Supplying Excellence.</span>
               </h1>
 
-              <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
+              <p
+                className="text-[16px] sm:text-[18px] font-medium leading-relaxed mb-7"
+                style={{ color: theme.textMuted }}
+              >
                 Max Pak Corporation is a premier industrial trading, heavy machinery, construction materials, and commercial supplies enterprise. Combining 30+ years of technical procurement expertise with global supply chain partnerships, we empower manufacturers, contractors, and national infrastructure projects with certified engineering supplies.
               </p>
 
-              <div className="flex flex-wrap gap-4">
+              <div className="flex flex-wrap gap-3.5">
                 <Link
                   href="/group-companies/max-pak-corrpration/solutions"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
+                  className="mp-btn inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-[15px] font-extrabold uppercase tracking-wide text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.navy }}
                 >
                   <span>Explore Product Suites</span>
-                  <ArrowRight size={16} />
+                  <ArrowRight size={17} />
                 </Link>
 
                 <Link
                   href="/group-companies/max-pak-corrpration/contact"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold border transition-all duration-300 hover:bg-slate-50 cursor-pointer"
-                  style={{ borderColor: theme.border, color: theme.navyDark }}
+                  className="mp-btn inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-[15px] font-extrabold uppercase tracking-wide border-2 transition-all duration-300 hover:bg-slate-50 cursor-pointer"
+                  style={{ borderColor: theme.navy, color: theme.navy }}
                 >
                   <span>Request Industrial RFQ</span>
                 </Link>
@@ -105,21 +109,34 @@ export default function MaxPakAboutPage() {
 
             {/* Right Hero Visual Card */}
             <div className="lg:col-span-5 w-full flex justify-center">
-              <div className="relative w-full max-w-[500px] h-[360px] sm:h-[420px] rounded-3xl overflow-hidden shadow-xl border group bg-slate-50" style={{ borderColor: theme.border }}>
+              <div
+                className="relative w-full max-w-[520px] h-[340px] sm:h-[400px] rounded-3xl overflow-hidden shadow-xl border group bg-slate-50"
+                style={{ borderColor: theme.border }}
+              >
                 <Image
-                  src="/maxpak/hero_heavy_industry.jpg"
-                  alt="Max Pak Corporation Industrial Command"
+                  src="/maxpak/about_corporate_hub.jpg"
+                  alt="Max Pak Corporation Corporate Industrial Hub"
                   fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  className="object-cover mp-img-zoom"
                   priority
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#091424]/85 via-transparent to-transparent flex items-end p-6">
-                  <div className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full" style={{ borderColor: theme.border }}>
-                    <p className="text-xs font-black uppercase tracking-wider mb-1" style={{ color: theme.green }}>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/85 via-transparent to-transparent flex items-end p-5">
+                  <div
+                    className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full"
+                    style={{ borderColor: theme.border }}
+                  >
+                    <p
+                      className="text-[13px] font-extrabold uppercase tracking-wider mb-1"
+                      style={{ color: theme.green }}
+                    >
                       ISO 9001:2015 Quality Certified
                     </p>
-                    <p className="text-sm font-bold" style={{ color: theme.navyDark }}>
-                      10,000+ Products · 2,500+ Projects Executed
+                    <p
+                      className="text-[15.5px] font-extrabold"
+                      style={{ color: theme.navyDark }}
+                    >
+                      10,000+ Products &middot; 2,500+ Projects Executed
                     </p>
                   </div>
                 </div>
@@ -130,24 +147,36 @@ export default function MaxPakAboutPage() {
       </section>
 
       {/* Animated Number Counters */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="py-8 sm:py-10 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
             {ABOUT_STATS.map((stat, idx) => {
               const Icon = stat.icon;
               return (
                 <div
                   key={stat.label}
-                  className="mp-counter-box rounded-2xl border p-6 text-center flex flex-col items-center justify-center bg-white shadow-xs"
+                  className="mp-counter-box rounded-2xl border p-5 text-center flex flex-col items-center justify-center bg-[#F8FAFC] shadow-2xs"
                   style={{ borderColor: theme.border }}
                 >
-                  <div className="w-12 h-12 rounded-full flex items-center justify-center mb-3" style={{ backgroundColor: `${theme.navy}10` }}>
+                  <div
+                    className="w-12 h-12 rounded-full flex items-center justify-center mb-2.5"
+                    style={{ backgroundColor: `${theme.navy}12` }}
+                  >
                     <Icon size={22} style={{ color: theme.navy }} />
                   </div>
-                  <div className="mb-2" style={{ color: theme.navyDark }}>
-                    <AnimatedCounter targetValue={stat.value} duration={1400 + idx * 100} />
+                  <div className="mb-1.5" style={{ color: theme.navyDark }}>
+                    <AnimatedCounter
+                      targetValue={stat.value}
+                      duration={1350 + idx * 100}
+                    />
                   </div>
-                  <p className="text-[11px] font-bold uppercase tracking-wider whitespace-pre-line" style={{ color: theme.textMuted }}>
+                  <p
+                    className="text-[13.5px] font-bold uppercase tracking-wide whitespace-pre-line leading-snug"
+                    style={{ color: theme.textMuted }}
+                  >
                     {stat.label}
                   </p>
                 </div>
@@ -158,41 +187,54 @@ export default function MaxPakAboutPage() {
       </section>
 
       {/* Mission & Vision Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="py-10 sm:py-12 lg:py-14 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAFC]"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            {/* Left Graphic */}
-            <div className="relative w-full h-[380px] rounded-3xl overflow-hidden border shadow-lg group bg-slate-50" style={{ borderColor: theme.border }}>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div
+              className="relative w-full h-[340px] sm:h-[390px] rounded-3xl overflow-hidden border shadow-lg group bg-slate-50"
+              style={{ borderColor: theme.border }}
+            >
               <Image
                 src="/maxpak/quality_inspection.jpg"
-                alt="Industrial Procurement & Supply Chain Excellence"
+                alt="Industrial Quality Assurance & Precision Inspection"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-700"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover mp-img-zoom"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#091424]/85 via-transparent to-transparent flex items-end p-6">
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/85 via-transparent to-transparent flex items-end p-6">
                 <div className="text-white">
-                  <span className="text-xs font-black uppercase tracking-widest text-[#22C55E] block mb-1">
+                  <span className="text-[13px] font-extrabold uppercase tracking-wider text-[#4ADE80] block mb-1">
                     Industrial Supply Leadership
                   </span>
-                  <h4 className="text-base font-bold">30+ Years of Procurement Dependability</h4>
+                  <h4 className="text-[19px] font-black">
+                    30+ Years of Zero-Defect Procurement Dependability
+                  </h4>
                 </div>
               </div>
             </div>
 
-            {/* Right Text */}
-            <div className="space-y-8">
+            <div className="space-y-6">
               <div>
                 <SectionLabel>Our Core Purpose</SectionLabel>
-                <SectionHeading className="mb-4">Mission Statement</SectionHeading>
-                <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
+                <SectionHeading className="mb-3">Mission Statement</SectionHeading>
+                <p
+                  className="text-[15.5px] sm:text-[17px] font-medium leading-relaxed"
+                  style={{ color: theme.textMuted }}
+                >
                   To deliver highest-quality industrial equipment, certified construction materials, and turnkey procurement solutions that drive manufacturing productivity, enhance infrastructure longevity, and eliminate supply chain bottlenecks.
                 </p>
               </div>
 
-              <div className="pt-6 border-t" style={{ borderColor: theme.border }}>
+              <div className="pt-5 border-t" style={{ borderColor: theme.border }}>
                 <SectionLabel>Industrial Horizon</SectionLabel>
-                <SectionHeading className="mb-4">Our Vision</SectionHeading>
-                <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
+                <SectionHeading className="mb-3">Our Vision</SectionHeading>
+                <p
+                  className="text-[15.5px] sm:text-[17px] font-medium leading-relaxed"
+                  style={{ color: theme.textMuted }}
+                >
                   To be South Asia&apos;s most dependable and technologically integrated industrial trading partner, recognized for global sourcing excellence, zero-defect quality control, and rapid multi-modal logistics.
                 </p>
               </div>
@@ -202,12 +244,20 @@ export default function MaxPakAboutPage() {
       </section>
 
       {/* Core Values Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="py-10 sm:py-12 lg:py-14 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
             <SectionLabel center>Guiding Principles</SectionLabel>
-            <SectionHeading center className="mb-4">Our Core Values</SectionHeading>
-            <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
+            <SectionHeading center className="mb-3">
+              Our Core Values
+            </SectionHeading>
+            <p
+              className="text-[16px] sm:text-[17px] font-medium leading-relaxed"
+              style={{ color: theme.textMuted }}
+            >
               The technical rigor, engineering integrity, and customer dedication that guide every industrial procurement contract we fulfill.
             </p>
           </div>
@@ -218,24 +268,39 @@ export default function MaxPakAboutPage() {
               return (
                 <div
                   key={val.title}
-                  className="mp-card-hover p-8 rounded-3xl border flex flex-col justify-between bg-white shadow-xs"
+                  className="mp-card-hover p-6 sm:p-7 rounded-2xl border flex flex-col justify-between bg-[#F8FAFC] shadow-2xs"
                   style={{ borderColor: theme.border }}
                 >
                   <div>
-                    <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-6" style={{ backgroundColor: `${theme.navy}10` }}>
-                      <Icon size={26} style={{ color: theme.navy }} />
+                    <div
+                      className="w-13 h-13 rounded-2xl flex items-center justify-center mb-5 bg-white border shadow-2xs"
+                      style={{ borderColor: theme.border }}
+                    >
+                      <Icon size={25} style={{ color: theme.navy }} />
                     </div>
-                    <h3 className="text-lg font-bold mb-3" style={{ color: theme.navyDark }}>
+                    <h3
+                      className="text-[19px] font-black mb-2.5 leading-snug"
+                      style={{ color: theme.navyDark }}
+                    >
                       {val.title}
                     </h3>
-                    <p className="text-xs sm:text-sm font-medium leading-relaxed" style={{ color: theme.textMuted }}>
+                    <p
+                      className="text-[15px] font-medium leading-relaxed"
+                      style={{ color: theme.textMuted }}
+                    >
                       {val.desc}
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-4 border-t flex items-center gap-2" style={{ borderColor: theme.border }}>
-                    <CheckCircle2 size={15} style={{ color: theme.green }} />
-                    <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.navy }}>
+                  <div
+                    className="mt-5 pt-4 border-t flex items-center gap-2"
+                    style={{ borderColor: theme.border }}
+                  >
+                    <CheckCircle2 size={16} style={{ color: theme.green }} />
+                    <span
+                      className="text-[13px] font-extrabold uppercase tracking-wide"
+                      style={{ color: theme.navy }}
+                    >
                       ASTM / DIN Certified
                     </span>
                   </div>
@@ -246,43 +311,16 @@ export default function MaxPakAboutPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-14 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-screen-xl">
-          <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
-            <div>
-              <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#16A34A]">
-                PROCURING HEAVY MACHINERY, STRUCTURAL STEEL, OR PLANT EQUIPMENT?
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navyDark }}>
-                Schedule An Industrial Sourcing Consultation
-              </h2>
-              <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                Connect with our senior procurement engineers and supply chain specialists to review technical specifications, mill test certificates, and bulk delivery schedules.
-              </p>
-            </div>
+      {/* Executive Leadership & Procurement Team Section */}
+      <MaxPakTeamSection variant="about" bgClass="bg-[#F8FAFC]" />
 
-            <div className="flex flex-wrap gap-4 flex-shrink-0 w-full lg:w-auto">
-              <Link
-                href="/group-companies/max-pak-corrpration/contact"
-                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white flex items-center gap-2 transition-all duration-300 shadow-md hover:opacity-95 cursor-pointer"
-                style={{ backgroundColor: theme.navy }}
-              >
-                <span>Submit RFQ Specifications</span>
-                <ArrowRight size={15} />
-              </Link>
-              <a
-                href="tel:00924238924737"
-                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm font-bold border-2 flex items-center gap-2 transition-all duration-300 hover:bg-slate-50 cursor-pointer"
-                style={{ borderColor: theme.navy, color: theme.navy }}
-              >
-                <Phone size={15} />
-                <span>0092-42-38924737</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Executive Dark-Navy CTA */}
+      <MaxPakCTABanner
+        eyebrow="PROCURING HEAVY MACHINERY, STRUCTURAL STEEL, OR PLANT EQUIPMENT?"
+        title="Schedule An Industrial Sourcing Consultation"
+        description="Connect with our senior procurement engineers and supply chain specialists to review technical specifications, mill test certificates, and bulk delivery schedules."
+        primaryLabel="Submit RFQ Specifications"
+      />
 
       <MaxPakFooter />
     </main>

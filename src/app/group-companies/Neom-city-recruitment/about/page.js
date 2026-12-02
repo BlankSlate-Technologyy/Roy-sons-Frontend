@@ -203,11 +203,11 @@ export default function NeomRecruitmentAboutPage() {
       </section>
 
       {/* Core Values Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-12">
             <SectionLabel center>Guiding Principles</SectionLabel>
-            <SectionHeading center className="mb-4">Our Core Values</SectionHeading>
+            <SectionHeading center className="mb-3">Our Core Values</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
               The vetting precision, ethical compliance, and human-centric integrity that govern every talent placement we execute.
             </p>
@@ -226,17 +226,17 @@ export default function NeomRecruitmentAboutPage() {
                     <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-6" style={{ backgroundColor: `${theme.blue}10` }}>
                       <Icon size={26} style={{ color: theme.blue }} />
                     </div>
-                    <h3 className="text-lg font-bold mb-3" style={{ color: theme.navyDark }}>
+                    <h3 className="text-xl font-bold mb-3" style={{ color: theme.navyDark }}>
                       {val.title}
                     </h3>
-                    <p className="text-xs sm:text-sm font-medium leading-relaxed" style={{ color: theme.textMuted }}>
+                    <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
                       {val.desc}
                     </p>
                   </div>
 
                   <div className="mt-6 pt-4 border-t flex items-center gap-2" style={{ borderColor: theme.border }}>
-                    <CheckCircle2 size={15} style={{ color: theme.teal }} />
-                    <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.blue }}>
+                    <CheckCircle2 size={16} style={{ color: theme.teal }} />
+                    <span className="text-xs font-bold uppercase tracking-wider" style={{ color: theme.blue }}>
                       ILO Compliant
                     </span>
                   </div>
@@ -246,6 +246,9 @@ export default function NeomRecruitmentAboutPage() {
           </div>
         </div>
       </section>
+
+      {/* Leadership & Directorate Section */}
+      <NeomRecruitmentTeamSection bg="bg-[#F8FAFC]" />
 
       {/* CTA Section */}
       <section className="py-14 px-4 sm:px-6 lg:px-8 bg-white">

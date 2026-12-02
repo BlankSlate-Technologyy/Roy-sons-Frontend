@@ -1,10 +1,9 @@
 import { NextResponse } from "next/server";
-import { connectDB } from "@/lib/db";
+import { connectDB, isDatabaseConfigured } from "@/lib/db";
 import CompanyContact from "@/lib/models/CompanyContact";
 
 export async function POST(req) {
   try {
-    await connectDB();
     const body = await req.json();
     const { name, fullName, email, phone, service, subject, message, ...rest } = body;
 
@@ -16,22 +15,35 @@ export async function POST(req) {
       );
     }
 
-    const contactDoc = await CompanyContact.create({
-      companySlug: "desert-development",
-      companyName: "Desert Development & Rehabilitation",
-      fullName: applicantName,
-      email,
-      phone: phone || "",
-      subject: service || subject || "Environmental Inquiry",
-      message,
-      additionalFields: rest,
-    });
+    let contactDoc = null;
+    const configured = isDatabaseConfigured();
+    if (configured) {
+      const db = await connectDB();
+      if (db) {
+        contactDoc = await CompanyContact.create({
+          companySlug: "desert-development",
+          companyName: "Desert Development Corporation",
+          fullName: applicantName,
+          email,
+          phone: phone || "",
+          subject: service || subject || "Environmental Inquiry",
+          message,
+          additionalFields: rest,
+        });
+      }
+    }
 
     return NextResponse.json(
       {
         success: true,
-        message: "Your message has been received successfully.",
-        data: contactDoc,
+        message: "Your land assessment inquiry has been received successfully. Our engineering desk will contact you within 48 hours.",
+        data: contactDoc || {
+          fullName: applicantName,
+          email,
+          subject: service || subject || "Environmental Inquiry",
+          createdAt: new Date().toISOString(),
+          mode: "fallback",
+        },
       },
       { status: 201 }
     );

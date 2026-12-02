@@ -138,7 +138,7 @@ export default function DesertDevContactPage() {
       <DesertDevNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-18 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto">
             <SectionLabel center>Arid Land Restoration &amp; Consultation</SectionLabel>
@@ -173,7 +173,7 @@ export default function DesertDevContactPage() {
       </section>
 
       {/* Main Quotation & Office Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Contact Information */}

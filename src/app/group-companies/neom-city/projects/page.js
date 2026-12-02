@@ -4,33 +4,26 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Compass,
-  HardHat,
   Building2,
-  Factory,
-  Trees,
-  Zap,
   MapPin,
   CheckCircle2,
-  ArrowRight,
-  Phone,
   Search,
-  Sparkles,
-  Award,
-  ShieldCheck,
   Eye,
-  SlidersHorizontal,
+  X,
+  ArrowRight,
 } from "lucide-react";
 import {
   theme,
   NeomCityNavbar,
   NeomCityFooter,
   SectionLabel,
-  SectionHeading,
   DevelopmentDetailModal,
   MasterplanInquiryModal,
 } from "../components/NeomCityShared";
-import { MASTER_DEVELOPMENTS, DEVELOPMENT_CATEGORIES } from "../neom-city-data";
+import {
+  MASTER_DEVELOPMENTS,
+  DEVELOPMENT_CATEGORIES,
+} from "../neom-city-data";
 
 export default function NeomCityProjectsPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -38,175 +31,283 @@ export default function NeomCityProjectsPage() {
   const [activeModalDev, setActiveModalDev] = useState(null);
   const [activeInquiryDev, setActiveInquiryDev] = useState(null);
 
+  const getCategoryCount = (cat) => {
+    if (cat === "All") return MASTER_DEVELOPMENTS.length;
+    return MASTER_DEVELOPMENTS.filter((d) => d.category === cat).length;
+  };
+
   const filtered = MASTER_DEVELOPMENTS.filter((p) => {
-    const matchesCategory = selectedCategory === "All" || p.category === selectedCategory;
+    const matchesCategory =
+      selectedCategory === "All" || p.category === selectedCategory;
     const query = searchQuery.trim().toLowerCase();
     const matchesSearch =
       !query ||
-      (p.name && p.name.toLowerCase().includes(query)) ||
-      (p.zoning && p.zoning.toLowerCase().includes(query)) ||
-      (p.location && p.location.toLowerCase().includes(query)) ||
-      (p.totalArea && p.totalArea.toLowerCase().includes(query)) ||
-      (p.category && p.category.toLowerCase().includes(query));
+      p.name.toLowerCase().includes(query) ||
+      p.zoning.toLowerCase().includes(query) ||
+      p.location.toLowerCase().includes(query) ||
+      p.totalArea.toLowerCase().includes(query) ||
+      p.category.toLowerCase().includes(query) ||
+      p.status.toLowerCase().includes(query) ||
+      (p.features || []).some((f) => f.toLowerCase().includes(query));
     return matchesCategory && matchesSearch;
   });
 
   return (
-    <main className="min-h-screen bg-white text-[#475569] font-sans antialiased overflow-x-hidden">
+    <main className="min-h-screen bg-white text-[#334155] font-sans antialiased overflow-x-hidden">
       <NeomCityNavbar />
 
-      {/* Hero Section */}
-      <section className="relative py-20 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-gradient-to-b from-slate-50 to-white" style={{ borderColor: theme.border }}>
+      {/* Split Hero Section */}
+      <section
+        className="relative py-10 sm:py-12 px-4 sm:px-6 lg:px-8 border-b bg-gradient-to-b from-slate-50 to-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-3xl mx-auto">
-            <SectionLabel center>Urban Master Concessions &amp; Deployments</SectionLabel>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="lg:col-span-7">
+              <SectionLabel>Urban Master Concessions &amp; Deployments</SectionLabel>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.navyDark }}>
-              Landmark Smart Developments &amp; <span style={{ color: theme.teal }}>Urban Megaprojects</span>
-            </h1>
+              <h1
+                className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-4"
+                style={{ color: theme.navyDark }}
+              >
+                Landmark Smart Developments &amp;{" "}
+                <span style={{ color: theme.teal }}>Urban Megaprojects</span>
+              </h1>
 
-            <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Explore our comprehensive portfolio of smart city concessions, high-density financial bays, Special Economic Zones (SEZs), autonomous transit networks, and zero-carbon residential districts across Pakistan and the MENA region.
-            </p>
+              <p className="text-[15.5px] sm:text-lg font-medium leading-relaxed mb-6 text-slate-600">
+                Explore our portfolio of 12 smart city concessions, Grade-A financial bays, Special Economic Zones (SEZs), clean energy microgrids, and zero-carbon residential districts.
+              </p>
 
-            {/* Live Search */}
-            <div className="flex justify-center">
-              <div className="relative w-full max-w-lg">
-                <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
+              {/* Prominent Live Search */}
+              <div className="relative max-w-xl">
+                <Search
+                  size={18}
+                  className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"
+                />
                 <input
                   type="text"
-                  placeholder="Search by project name, urban sector, or location..."
+                  placeholder="Search developments by name, sector, zoning, status, or location..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-11 pr-4 py-3.5 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#0A2540] transition-all bg-white shadow-sm"
+                  className="w-full pl-11 pr-11 py-3.5 rounded-xl border text-[15px] font-medium text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#008080]/30 focus:border-[#008080] bg-white shadow-xs"
                   style={{ borderColor: theme.border }}
                 />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    onClick={() => setSearchQuery("")}
+                    aria-label="Clear search"
+                    className="absolute right-3.5 top-1/2 -translate-y-1/2 p-1 rounded-full text-slate-500 hover:text-slate-900 hover:bg-slate-100 cursor-pointer"
+                  >
+                    <X size={17} />
+                  </button>
+                )}
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div
+                className="relative w-full h-[300px] sm:h-[340px] rounded-3xl overflow-hidden shadow-xl border group bg-slate-50"
+                style={{ borderColor: theme.border }}
+              >
+                <Image
+                  src="/images/walton/service_04_infrastructure.jpg"
+                  alt="Neom City Metropolitan Arterial Corridor and Smart Infrastructure"
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  priority
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#05172A]/85 via-transparent to-transparent flex items-end p-5">
+                  <div
+                    className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full"
+                    style={{ borderColor: theme.border }}
+                  >
+                    <p
+                      className="text-[12.5px] font-black uppercase tracking-wider mb-1"
+                      style={{ color: theme.teal }}
+                    >
+                      $14.5B+ Portfolio Value
+                    </p>
+                    <p
+                      className="text-[15px] font-bold"
+                      style={{ color: theme.navyDark }}
+                    >
+                      12 Active &amp; Delivered Smart City Concessions
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Category Filter Pills */}
-      <section className="py-6 px-4 sm:px-6 lg:px-8 border-b bg-white sticky top-[65px] z-30 shadow-xs" style={{ borderColor: theme.border }}>
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      {/* Sticky Category Filter Pills with Live Counts */}
+      <section
+        className="py-4 px-4 sm:px-6 lg:px-8 border-b bg-white sticky top-[64px] z-30 shadow-2xs"
+        style={{ borderColor: theme.border }}
+      >
+        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
             {DEVELOPMENT_CATEGORIES.map((cat) => {
               const active = selectedCategory === cat;
+              const count = getCategoryCount(cat);
               return (
                 <button
                   key={cat}
+                  type="button"
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider whitespace-nowrap transition-all duration-200 cursor-pointer ${
+                  className={`px-4 py-2 rounded-xl text-[13px] font-extrabold uppercase tracking-wide whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
                     active
-                      ? "bg-[#0A2540] text-white shadow-md"
-                      : "bg-slate-50 border text-slate-700 hover:border-[#0A2540] hover:bg-white"
+                      ? "bg-[#0A2540] text-white shadow-sm"
+                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                   }`}
-                  style={{ borderColor: active ? theme.navy : theme.border }}
                 >
-                  {cat}
+                  <span>{cat}</span>
+                  <span
+                    className={`px-1.5 py-0.5 rounded-full text-[12px] font-black ${
+                      active
+                        ? "bg-white/20 text-[#2DD4BF]"
+                        : "bg-white text-slate-600"
+                    }`}
+                  >
+                    {count}
+                  </span>
                 </button>
               );
             })}
           </div>
-          <span className="hidden md:inline-flex text-xs font-bold text-slate-400 whitespace-nowrap">
-            Showing {filtered.length} developments
+          <span className="text-[13.5px] font-bold text-slate-600 whitespace-nowrap">
+            Showing {filtered.length} of {MASTER_DEVELOPMENTS.length} developments
           </span>
         </div>
       </section>
 
       {/* Projects Grid */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 border-b bg-slate-50/50" style={{ borderColor: theme.border }}>
+      <section
+        className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAFC]"
+        style={{ borderColor: theme.border }}
+      >
         <div className="max-w-7xl mx-auto">
           {filtered.length === 0 ? (
-            <div className="text-center py-20">
-              <Building2 className="mx-auto text-slate-300 mb-4" size={48} />
-              <h3 className="text-lg font-bold text-slate-800 mb-2">No developments matched your search</h3>
-              <p className="text-sm text-slate-500 mb-6">Try clearing your filters or search keywords.</p>
+            <div
+              className="text-center py-14 px-6 bg-white rounded-2xl border"
+              style={{ borderColor: theme.border }}
+            >
+              <Building2 className="mx-auto text-slate-300 mb-3" size={44} />
+              <h3 className="text-xl font-black text-[#05172A] mb-2">
+                No developments matched your search
+              </h3>
+              <p className="text-[15px] text-slate-600 mb-5">
+                Try clearing your filters or searching with different urban sector keywords.
+              </p>
               <button
-                onClick={() => { setSelectedCategory("All"); setSearchQuery(""); }}
-                className="px-5 py-2.5 rounded-xl text-xs font-bold uppercase bg-[#0A2540] text-white cursor-pointer"
+                type="button"
+                onClick={() => {
+                  setSelectedCategory("All");
+                  setSearchQuery("");
+                }}
+                className="px-6 py-3 rounded-xl text-[14px] font-extrabold uppercase bg-[#0A2540] text-white hover:bg-[#008080] cursor-pointer"
               >
                 Reset Filters
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {filtered.map((proj) => (
                 <div
                   key={proj.id}
-                  className="rounded-3xl border overflow-hidden flex flex-col justify-between bg-white shadow-sm hover:shadow-xl transition-all duration-300 group"
+                  className="neom-card-hover rounded-2xl border overflow-hidden flex flex-col justify-between bg-white shadow-xs group"
                   style={{ borderColor: theme.border }}
                 >
                   <div>
-                    {/* Card Realistic Image */}
                     <div className="relative w-full h-56 bg-slate-100 overflow-hidden">
                       <Image
                         src={proj.image}
                         alt={proj.name}
                         fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        sizes="(max-width: 768px) 100vw, 33vw"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/80 via-transparent to-transparent" />
-                      <div className="absolute top-4 left-4">
-                        <span className="text-[10.5px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#0A2540]" style={{ borderColor: theme.border }}>
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/90 via-[#0A2540]/20 to-transparent" />
+                      <div className="absolute top-3.5 left-3.5">
+                        <span
+                          className="text-[12px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#0A2540]"
+                          style={{ borderColor: theme.border }}
+                        >
                           {proj.category}
                         </span>
                       </div>
-                      <div className="absolute top-4 right-4">
-                        <span className="text-[10px] font-bold px-2.5 py-1 rounded-full bg-emerald-500/90 text-white backdrop-blur-xs">
-                          {proj.status}
-                        </span>
-                      </div>
                       <div className="absolute bottom-3 left-4 right-4 text-white">
-                        <p className="text-xs font-bold text-teal-300">{proj.totalArea}</p>
+                        <p className="text-[13px] font-extrabold text-[#2DD4BF]">
+                          {proj.totalArea} · {proj.investmentValue}
+                        </p>
                       </div>
                     </div>
 
-                    {/* Body Content */}
                     <div className="p-6">
-                      <h3 className="text-lg font-black leading-snug mb-2 text-[#0A2540]">
-                        {proj.name}
-                      </h3>
+                      <div className="mb-2.5">
+                        <span className="inline-block text-[12px] font-extrabold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+                          {proj.status}
+                        </span>
+                      </div>
 
-                      <div className="flex items-start gap-1.5 text-xs font-semibold text-slate-500 mb-3">
-                        <MapPin size={14} className="flex-shrink-0 mt-0.5 text-[#008080]" />
+                      <h2 className="text-lg font-black leading-snug mb-2 text-[#0A2540]">
+                        {proj.name}
+                      </h2>
+
+                      <div className="flex items-start gap-1.5 text-[14px] font-semibold text-slate-600 mb-3">
+                        <MapPin
+                          size={15}
+                          className="flex-shrink-0 mt-0.5 text-[#008080]"
+                        />
                         <span>{proj.location}</span>
                       </div>
 
-                      <p className="text-xs sm:text-sm font-medium leading-relaxed mb-5 line-clamp-3" style={{ color: theme.textMuted }}>
+                      <p className="text-[14.5px] font-medium leading-relaxed mb-4 line-clamp-2 text-slate-600">
                         {proj.zoning}
                       </p>
 
-                      {/* Specs List */}
-                      <div className="space-y-2 pt-4 border-t" style={{ borderColor: theme.border }}>
-                        <p className="text-[11px] font-black uppercase tracking-wider text-[#0A2540]">
+                      <div
+                        className="space-y-2 pt-4 border-t"
+                        style={{ borderColor: theme.border }}
+                      >
+                        <p className="text-[13px] font-black uppercase tracking-wider text-[#0A2540]">
                           Technical Highlights:
                         </p>
                         {(proj.features || []).slice(0, 3).map((s, idx) => (
                           <div key={idx} className="flex items-start gap-2">
-                            <CheckCircle2 size={13} className="flex-shrink-0 mt-0.5 text-[#008080]" />
-                            <span className="text-xs font-medium text-slate-700">{s}</span>
+                            <CheckCircle2
+                              size={15}
+                              className="flex-shrink-0 mt-0.5 text-[#008080]"
+                            />
+                            <span className="text-[14px] font-medium text-slate-700 leading-snug">
+                              {s}
+                            </span>
                           </div>
                         ))}
                       </div>
                     </div>
                   </div>
 
-                  <div className="p-6 pt-0 flex flex-col sm:flex-row gap-2.5">
+                  <div className="px-6 pb-6 flex flex-col sm:flex-row gap-2.5">
                     <button
+                      type="button"
                       onClick={() => setActiveModalDev(proj)}
-                      className="flex-1 py-2.5 px-3 rounded-xl border text-xs font-extrabold uppercase tracking-wider flex items-center justify-center gap-1.5 hover:bg-slate-50 transition-colors cursor-pointer text-[#0A2540]"
+                      className="flex-1 py-2.5 px-3.5 rounded-xl border text-[13.5px] font-extrabold uppercase tracking-wider flex items-center justify-center gap-1.5 hover:bg-slate-50 transition-colors cursor-pointer text-[#0A2540]"
                       style={{ borderColor: theme.border }}
                     >
-                      <Eye size={13} />
+                      <Eye size={15} />
                       <span>View Specs</span>
                     </button>
                     <button
+                      type="button"
                       onClick={() => setActiveInquiryDev(proj)}
-                      className="flex-1 py-2.5 px-3 rounded-xl text-xs font-extrabold uppercase tracking-wider text-white flex items-center justify-center gap-1.5 bg-[#0A2540] hover:bg-[#008080] transition-colors cursor-pointer shadow-xs"
+                      className="flex-1 py-2.5 px-3.5 rounded-xl text-[13.5px] font-extrabold uppercase tracking-wider text-white flex items-center justify-center gap-1.5 bg-[#0A2540] hover:bg-[#008080] transition-colors cursor-pointer shadow-xs"
                     >
-                      <span>Inquire Masterplan</span>
+                      <span>Inquire RFP</span>
+                      <ArrowRight size={14} />
                     </button>
                   </div>
                 </div>
@@ -216,20 +317,22 @@ export default function NeomCityProjectsPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#0A2540] text-white">
+      {/* Executive Deep Navy CTA Section */}
+      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-[#0A2540] text-white">
         <div className="max-w-4xl mx-auto text-center">
-          <SectionLabel center>Municipal &amp; Private Partnership</SectionLabel>
-          <h2 className="text-3xl sm:text-4xl font-black uppercase tracking-tight mb-4">
+          <SectionLabel center dark>
+            Municipal &amp; Private Partnership
+          </SectionLabel>
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight mb-3 text-white">
             Partner With Neom City On Your Next Master Plan
           </h2>
-          <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-8">
+          <p className="text-slate-200 text-[15.5px] sm:text-base leading-relaxed mb-6">
             From spatial zoning and master concessions to BOT infrastructure and turnkey smart city deployment, connect with our urban planning council today.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/group-companies/neom-city/contact"
-              className="px-8 py-3.5 rounded-xl text-xs font-black uppercase tracking-wider bg-[#008080] text-white hover:bg-white hover:text-[#0A2540] transition-all shadow-lg"
+              className="px-7 py-3.5 rounded-xl text-[14px] font-black uppercase tracking-wider bg-[#008080] text-white hover:bg-white hover:text-[#0A2540] transition-all shadow-lg"
             >
               Consult With Our Master Planners
             </Link>
@@ -237,16 +340,15 @@ export default function NeomCityProjectsPage() {
         </div>
       </section>
 
-      {/* Modals */}
+      {/* Fixed Modals with Explicit isOpen Props */}
       <DevelopmentDetailModal
         development={activeModalDev}
+        isOpen={Boolean(activeModalDev)}
+        initialTab="overview"
         onClose={() => setActiveModalDev(null)}
-        onInquire={(dev) => {
-          setActiveModalDev(null);
-          setActiveInquiryDev(dev);
-        }}
       />
       <MasterplanInquiryModal
+        isOpen={Boolean(activeInquiryDev)}
         development={activeInquiryDev}
         onClose={() => setActiveInquiryDev(null)}
       />

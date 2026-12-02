@@ -59,7 +59,7 @@ const SIGNATURE_PROJECTS = [
     status: "Completed – 18 Solar Deep Tube Wells Operational",
     desc: "Installation of 18 solar photovoltaic deep aquifer extraction stations, brackish water reverse osmosis desalination units, and communal livestock hydration points.",
     specs: ["Discharge: 2,200,000 Gallons Per Day Clean Potable Water", "Farming: 8,000 Hectares of Date Palm & Arid Fodder Irrigated", "Power: 100% Off-Grid 240 kW Solar PV Field Array"],
-    image: "/desertdev/solar_irrigation.jpg",
+    image: "/desertdev/solar_deep_well.jpg",
     tag: "Solar Hydrology",
   },
   {
@@ -69,7 +69,7 @@ const SIGNATURE_PROJECTS = [
     status: "Completed – 15,000 Hectares Coastal Sand Fixed",
     desc: "Deploying mechanical straw checkerboards, biological microbial crumbing, and salt-tolerant coastal halophyte vegetation to protect Gwadar Free Zone highways and ports.",
     specs: ["Dunes: 15,000 Hectares of Shifting Coastal Sand Stabilized", "Flora: 400,000 Avicennia Marina Mangroves & Halophytes Planted", "Infrastructure: Zero Sand Ingress on Port Access Expressways"],
-    image: "/desertdev/sand_dune_fixation.jpg",
+    image: "/desertdev/sand_fence_barrier.jpg",
     tag: "Coastal Stabilization",
   },
   {
@@ -79,7 +79,7 @@ const SIGNATURE_PROJECTS = [
     status: "Completed – 20,000 Hectares Reclaimed for Farming",
     desc: "Reclaiming hypersaline desert scrubland into high-yield commercial Spanish and Italian olive orchards, date palms, and jojoba plantations utilizing organic biochar amending.",
     specs: ["Area: 20,000 Hectares Barren Scrub Converted to Fertile Land", "Orchards: 650,000 High-Yield Olive Trees Producing Extra Virgin Oil", "Water: 80% Reduction in Water Use via Subsurface Drip"],
-    image: "/desertdev/arid_agriculture.jpg",
+    image: "/desertdev/commercial_olive_orchard.jpg",
     tag: "Olive Agro-Forestry",
   },
   {
@@ -89,7 +89,7 @@ const SIGNATURE_PROJECTS = [
     status: "Completed – 120 km Highway Linear Forest Belt",
     desc: "Planting multi-tier continuous shelterbelts along both sides of the M-9 motorway to arrest crosswind sand drift, improve driver visibility, and lower ambient roadside temperatures.",
     specs: ["Length: 120 Kilometers Continuous Multi-Row Shelterbelt", "Trees: 800,000 Fast-Growing Conocarpus & Tamarisk Trees", "Safety: 99% Reduction in Sand Accumulation on Highway Lanes"],
-    image: "/desertdev/hero_afforestation.jpg",
+    image: "/desertdev/highway_green_corridor.jpg",
     tag: "Highway Shelterbelt",
   },
   {
@@ -122,7 +122,7 @@ export default function DesertDevProjectsPage() {
       <DesertDevNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-18 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto">
             <SectionLabel center>Landmark Environmental Deployments</SectionLabel>
@@ -179,7 +179,7 @@ export default function DesertDevProjectsPage() {
       </section>
 
       {/* Projects Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filtered.map((proj) => (

@@ -83,7 +83,7 @@ export default function MaxWoodSolutionsPage() {
 
       {/* ─── HERO HEADER ─── */}
       <section
-        className="relative py-14 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
+        className="relative py-10 sm:py-14 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl text-center max-w-3xl">
@@ -231,10 +231,10 @@ export default function MaxWoodSolutionsPage() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#21140A]/85 via-transparent to-transparent" />
                       <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                        <span className="text-[10px] font-black uppercase tracking-widest bg-white/95 px-3 py-1 rounded-full text-[#5C3A21] shadow-xs">
+                        <span className="text-xs font-black uppercase tracking-widest bg-white/95 px-3 py-1 rounded-full text-[#5C3A21] shadow-xs">
                           {item.tag}
                         </span>
-                        <span className="text-[10.5px] font-mono font-bold bg-[#21140A]/85 text-amber-200 px-3 py-0.5 rounded-full">
+                        <span className="text-xs font-mono font-bold bg-[#21140A]/85 text-amber-200 px-3 py-0.5 rounded-full">
                           {item.sku}
                         </span>
                       </div>
@@ -242,7 +242,7 @@ export default function MaxWoodSolutionsPage() {
 
                     {/* Content */}
                     <div className="p-6">
-                      <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#BA7A3E] block mb-1">
+                      <span className="text-xs font-extrabold uppercase tracking-wider text-[#BA7A3E] block mb-1">
                         {item.category}
                       </span>
                       <h3
@@ -257,15 +257,15 @@ export default function MaxWoodSolutionsPage() {
 
                       <div className="space-y-2 pt-3 border-t text-xs" style={{ borderColor: theme.border }}>
                         <div className="flex items-center justify-between">
-                          <span className="text-slate-400 font-bold uppercase tracking-wider text-[10px]">Timber:</span>
+                          <span className="text-slate-500 font-bold uppercase tracking-wider text-xs">Timber:</span>
                           <span className="font-semibold text-slate-800 text-right truncate max-w-[200px]">{item.timber}</span>
                         </div>
                         <div className="flex items-center justify-between">
-                          <span className="text-slate-400 font-bold uppercase tracking-wider text-[10px]">Dimensions:</span>
+                          <span className="text-slate-500 font-bold uppercase tracking-wider text-xs">Dimensions:</span>
                           <span className="font-medium text-slate-700 text-right truncate max-w-[200px]">{item.dimensions}</span>
                         </div>
                         <div className="flex items-center justify-between">
-                          <span className="text-slate-400 font-bold uppercase tracking-wider text-[10px]">Warranty:</span>
+                          <span className="text-slate-500 font-bold uppercase tracking-wider text-xs">Warranty:</span>
                           <span className="font-bold text-emerald-700">{item.warranty}</span>
                         </div>
                       </div>
@@ -334,7 +334,7 @@ export default function MaxWoodSolutionsPage() {
                 fill
                 className="object-cover"
               />
-              <div className="absolute top-3 left-3 bg-[#21140A]/85 text-amber-200 text-[10px] font-mono px-3 py-1 rounded-full">
+              <div className="absolute top-3 left-3 bg-[#21140A]/85 text-amber-200 text-xs font-mono px-3 py-1 rounded-full">
                 {activeModalItem.sku}
               </div>
             </div>
@@ -353,27 +353,27 @@ export default function MaxWoodSolutionsPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 p-4 rounded-2xl bg-[#FDFBF7] border text-xs mb-5" style={{ borderColor: theme.border }}>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Timber Species</strong>
+                <strong className="text-slate-400 uppercase tracking-wider block text-xs">Timber Species</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.timber}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Surface Finish</strong>
+                <strong className="text-slate-400 uppercase tracking-wider block text-xs">Surface Finish</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.finish}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Dimensions</strong>
+                <strong className="text-slate-400 uppercase tracking-wider block text-xs">Dimensions</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.dimensions}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Hardware &amp; Joinery</strong>
+                <strong className="text-slate-400 uppercase tracking-wider block text-xs">Hardware &amp; Joinery</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.hardware}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Structural Warranty</strong>
+                <strong className="text-slate-400 uppercase tracking-wider block text-xs">Structural Warranty</strong>
                 <span className="font-bold text-emerald-700">{activeModalItem.warranty}</span>
               </div>
               <div>
-                <strong className="text-slate-400 uppercase tracking-wider block text-[10px]">Production Lead Time</strong>
+                <strong className="text-slate-400 uppercase tracking-wider block text-xs">Production Lead Time</strong>
                 <span className="font-bold text-slate-800">{activeModalItem.leadTime}</span>
               </div>
             </div>

@@ -2675,17 +2675,11 @@ body.neom-city-recruitment-theme li {
 }
 
 /* ─────────────────────────────────────────────
-   MAX PAK CORPORATION WHITE THEME
+   MAX PAK CORPORATION THEME
 ───────────────────────────────────────────── */
 body.max-pak-theme {
-  background-color: #ffffff !important;
-  color: #475569 !important;
-}
-
-body.max-pak-theme main,
-body.max-pak-theme section,
-body.max-pak-theme header {
-  background-color: #ffffff !important;
+  background-color: #ffffff;
+  color: #334155;
 }
 
 body.max-pak-theme h1,
@@ -2694,33 +2688,18 @@ body.max-pak-theme h3,
 body.max-pak-theme h4,
 body.max-pak-theme h5,
 body.max-pak-theme h6 {
-  font-family: system-ui, -apple-system, sans-serif !important;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   text-shadow: none !important;
 }
 
 body.max-pak-theme p,
 body.max-pak-theme span,
-body.max-pak-theme li {
-  text-shadow: none !important;
-}
-
+body.max-pak-theme li,
 body.max-pak-theme a,
 body.max-pak-theme button,
-body.max-pak-theme label,
-body.max-pak-theme h1,
-body.max-pak-theme h2,
-body.max-pak-theme h3,
-body.max-pak-theme h4,
-body.max-pak-theme h5,
-body.max-pak-theme h6,
-body.max-pak-theme p,
-body.max-pak-theme span,
-body.max-pak-theme li {
+body.max-pak-theme label {
   -webkit-text-fill-color: inherit;
   text-shadow: none !important;
-  background-image: none !important;
-  background-clip: unset !important;
-  -webkit-background-clip: unset !important;
 }
 
 /* ─────────────────────────────────────────────

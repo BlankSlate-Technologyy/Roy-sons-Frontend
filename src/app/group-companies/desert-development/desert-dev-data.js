@@ -392,7 +392,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "1,000 Hectares Seeded per Day",
     capacity: "10 Million Seed Balls / Campaign",
     accreditation: "Aero-Eco Precision Forestry Certified",
-    image: "/desertdev/hero_afforestation.jpg",
+    image: "/desertdev/drone_seed_dispersion.jpg",
     description: "Autonomous heavy-lift agricultural drone swarms firing bio-pelletized native tree seeds (encapsulated in clay, mycorrhizal nutrients, and moisture gels) across rugged desert terrain.",
     features: [
       "Bypasses impossible road terrain to re-green vast inaccessible arid mountain belts",
@@ -420,7 +420,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "10x Faster Growth than Traditional Plantations",
     capacity: "30,000 Trees / Pocket Unit",
     accreditation: "Miyawaki Ecological Protocol Approved",
-    image: "/desertdev/biological_soil_crust.jpg",
+    image: "/desertdev/miyawaki_pocket_forest.jpg",
     description: "Ultra-dense botanical planting of 30+ native arid species packed 3 trees per square meter, forming self-sustaining, biodiversity-rich micro-jungles within 24 months.",
     features: [
       "Drops localized ambient air temperature by 4°C to 7°C through intense evapotranspiration",
@@ -448,7 +448,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "100% Elimination of Highway Sand Accumulation",
     capacity: "Turnkey Linear 50km Contracts",
     accreditation: "National Highway Environmental Approved",
-    image: "/desertdev/hero_afforestation.jpg",
+    image: "/desertdev/highway_green_corridor.jpg",
     description: "50-meter-wide multi-row green barrier along trans-desert highways featuring drought-hardy tamarisk and eucalyptus backed by native thorny acacia shelterbelts.",
     features: [
       "Protects motorists from catastrophic sand drifts and blinding sand storm whiteouts",
@@ -476,7 +476,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "High Commercial Return & Carbon Credits",
     capacity: "Commercial Blocks: 500 Hectares",
     accreditation: "GlobalGAP & Organic Certified",
-    image: "/desertdev/arid_agriculture.jpg",
+    image: "/desertdev/commercial_olive_orchard.jpg",
     description: "High-yield commercial agro-forestry development planting tissue-cultured Medjool Date Palms, Spanish Picual Olives, and Jojoba bushes yielding premium exports from barren desert land.",
     features: [
       "Transforms barren desert acreage into multimillion-dollar cash-generating agro-estates",
@@ -534,7 +534,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "23.2% Module Conversion Efficiency",
     capacity: "50 MW to 500 MW Utility Installations",
     accreditation: "Grid Interconnection Compliant",
-    image: "/desertdev/renewable_solar_park.jpg",
+    image: "/desertdev/utility_solar_park.jpg",
     description: "Turnkey utility-scale solar photovoltaic power plant development engineered specifically for harsh desert environments with high ambient temperatures, wind-borne sand, and dust.",
     features: [
       "Thermal-engineered central inverters with sealed IP66 liquid cooling loops",
@@ -562,7 +562,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Saves 100% Water; Boosts Output by 12%",
     capacity: "1 Robot per 1.5 MW Row",
     accreditation: "CE & IEC Robotics Certified",
-    image: "/desertdev/renewable_solar_park.jpg",
+    image: "/desertdev/robotic_solar_cleaning.jpg",
     description: "Fully autonomous, self-charging robotic cleaning units running along solar panel rows nightly, utilizing micro-fiber electrostatic air blades to remove dust without a single drop of water.",
     features: [
       "Completely eliminates precious water hauling in remote desert solar facilities",
@@ -590,7 +590,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "24/7 Uninterrupted 100% Green Power",
     capacity: "100 kW to 2 MW Power Stations",
     accreditation: "Microgrid Reliability Standard",
-    image: "/desertdev/renewable_solar_park.jpg",
+    image: "/desertdev/hybrid_microgrid_power.png",
     description: "Self-contained hybrid power station combining solar PV, vertical-axis low-wind turbines, and industrial liquid-cooled LFP battery storage to power remote desert communities and agricultural pumps.",
     features: [
       "Zero reliance on expensive, dirty diesel fuel convoys across remote sand roads",
@@ -620,7 +620,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "±2cm Vertical Precision 3D DEMs",
     capacity: "50,000 Hectares / Survey Flight",
     accreditation: "RICS Geomatics Standard",
-    image: "/desertdev/ecological_survey.jpg",
+    image: "/desertdev/satellite_lidar_survey.jpg",
     description: "Comprehensive airborne LiDAR, thermal, and multispectral remote sensing mapping accurate 3D digital elevation models, hydrology flow corridors, and soil moisture gradients across arid lands.",
     features: [
       "Essential foundation for laser land leveling, drainage canals, and afforestation zoning",
@@ -648,7 +648,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "96% Well Drilling Strike Success Rate",
     capacity: "Deep Probing to 600m Depths",
     accreditation: "International Hydrologist Association",
-    image: "/desertdev/water_hydrology.jpg",
+    image: "/desertdev/hydrogeology_res_sounding.jpg",
     description: "Advanced Electro-Magnetic (TEM) and Electrical Resistivity Tomography (ERT) scanning underground strata to pinpoint sweet water aquifers while avoiding saline fracture zones.",
     features: [
       "Eliminates costly dry or hyper-saline borehole drilling failures",
@@ -704,7 +704,7 @@ export const FULL_CATALOG_LISTINGS = [
     efficiency: "Weekly Automated Satellite Biomass Telemetry",
     capacity: "Unlimited Global Land Asset Tracking",
     accreditation: "Verra VCS & Gold Standard Audit Certified",
-    image: "/desertdev/ecological_survey.jpg",
+    image: "/desertdev/satellite_carbon_audit.jpg",
     description: "Continuous automated satellite monitoring analyzing Normalized Difference Vegetation Index (NDVI), canopy moisture, tree growth rates, and verified carbon biomass sequestration.",
     features: [
       "Provides transparent third-party audited carbon credits for international carbon offset markets",
@@ -940,5 +940,56 @@ export const FAQS = [
   {
     q: "Can private landowners and corporate entities generate verified carbon credits?",
     a: "Yes. Through our turnkey afforestation, biochar soil conditioning, and ecological rehabilitation services, we structure projects under the UNCCD Land Degradation Neutrality framework and certify biomass carbon credits via Verra (VCS) and Gold Standard registries, generating recurring annual offset revenues.",
+  },
+];
+
+export const DESERT_DEV_TEAM = [
+  {
+    name: "Dr. Tariq Mahmood",
+    role: "Chief Hydrologist & Geoscientist",
+    credentials: "Ph.D. Hydrogeology (TU Delft), 24+ Yrs Exp.",
+    image: "/desertdev/team_dr_tariq.jpg",
+    bio: "Pioneered deep brackish aquifer exploration and managed recharge systems across Thar and Cholistan basins.",
+    specialties: ["Deep Aquifer Geophysics", "TEM & ERT Soundings", "Solar BWRO Architecture"],
+  },
+  {
+    name: "Dr. Ayesha Siddiqui",
+    role: "Director of Ecological Forestry & Carbon Science",
+    credentials: "Ph.D. Arid Land Ecology (Wageningen), 18+ Yrs Exp.",
+    image: "/desertdev/team_dr_ayesha.jpg",
+    bio: "International authority on xerophytic species adaptation, UNCCD land degradation neutrality, and VCS carbon accounting.",
+    specialties: ["Miyawaki Arid Adaptation", "Drone Pellet Seed Formulation", "Verra / Gold Standard MRV"],
+  },
+  {
+    name: "Dr. Kamran Haider",
+    role: "Principal Arid Soils & Bioremediation Scientist",
+    credentials: "Ph.D. Soil Chemistry (UC Davis), 20+ Yrs Exp.",
+    image: "/desertdev/team_dr_kamran.jpg",
+    bio: "Specializes in hypersaline soil desalinization, biochar subsoil moisture matrices, and mining tailing phyto-capping.",
+    specialties: ["Saline Soil Chemistry", "Thermal Biochar Matrix", "Industrial Phyto-Extraction"],
+  },
+  {
+    name: "Engr. Noman Rizvi",
+    role: "VP of Heavy Earthworks & Sand Defense Engineering",
+    credentials: "M.Sc. Civil & Geotechnical Engineering, 22+ Yrs Exp.",
+    image: "/desertdev/team_engr_rizvi.jpg",
+    bio: "Supervises large-scale laser grading fleets, wadi check dam construction, and mechanical straw checkerboard installations.",
+    specialties: ["Laser-Guided 3D Grading", "Hydraulic Check Dams", "Aerodynamic Sand Fencing"],
+  },
+  {
+    name: "Engr. Farooq Bilal",
+    role: "Head of Agrivoltaics & Solar Pumping Infrastructure",
+    credentials: "M.Sc. Renewable Power Systems (Imperial College), 15+ Yrs Exp.",
+    image: "/desertdev/team_engr_farooq.jpg",
+    bio: "Architect of utility-scale off-grid solar pumping networks, elevated agrivoltaic mounts, and autonomous robotic cleaning arrays.",
+    specialties: ["Agrivoltaic Micro-Climates", "Solar Deep Submersible Grids", "Waterless Robotic Cleaning"],
+  },
+  {
+    name: "Sara Al-Mansoor",
+    role: "Director of Geospatial Telemetry & Regulatory Compliance",
+    credentials: "M.Sc. Remote Sensing & GIS (ITC Netherlands), 14+ Yrs Exp.",
+    image: "/desertdev/team_sara_compliance.jpg",
+    bio: "Leads satellite LiDAR mapping, automated NDVI biomass auditing, and compliance reporting for governmental environmental bodies.",
+    specialties: ["Satellite NDVI Telemetry", "Drone Airborne LiDAR", "EPA & UNCCD Compliance"],
   },
 ];

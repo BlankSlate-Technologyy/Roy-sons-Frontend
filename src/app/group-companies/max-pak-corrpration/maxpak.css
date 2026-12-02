@@ -4,28 +4,25 @@
 ───────────────────────────────────────────────────────────── */
 
 :root {
-  --mp-navy: #1B365D;          /* Primary Deep Navy Shield */
+  --mp-navy: #1B365D;
   --mp-navy-dark: #0F172A;
-  --mp-green: #16A34A;         /* Emerald Green Accent */
+  --mp-navy-mid: #162D4F;
+  --mp-green: #16A34A;
   --mp-green-hover: #15803D;
   --mp-navy-light: #EDF2F7;
-  --mp-white: #ffffff;
+  --mp-white: #FFFFFF;
   --mp-off-white: #F8FAFC;
+  --mp-surface-tint: #F1F5F9;
   --mp-border: #E2E8F0;
   --mp-text-muted: #475569;
   --mp-text-light: #64748B;
 }
 
 body.max-pak-theme,
-.max-pak-theme,
-body.max-pak-theme main,
-body.max-pak-theme section,
-body.max-pak-theme header,
-.max-pak-theme main,
-.max-pak-theme section,
-.max-pak-theme header {
-  background-color: #ffffff !important;
-  color: #475569;
+.max-pak-theme {
+  background-color: #ffffff;
+  color: #334155;
+  scroll-behavior: smooth;
 }
 
 body.max-pak-theme .cursor-pointer,
@@ -33,55 +30,57 @@ body.max-pak-theme .cursor-pointer,
   cursor: pointer !important;
 }
 
-/* Card hover animation */
+/* Smooth Card Hover Animation */
 .mp-card-hover {
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.32s ease,
+    box-shadow 0.32s ease !important;
 }
 .mp-card-hover:hover {
-  transform: translateY(-5px) !important;
-  border-color: #16A34A !important;
-  box-shadow: 0 16px 32px -8px rgba(27, 54, 93, 0.16), 0 0 0 1px rgba(22, 163, 74, 0.25) !important;
-}
-
-/* Counter box */
-.mp-counter-box {
-  transition: all 0.3s ease !important;
-}
-.mp-counter-box:hover {
   transform: translateY(-4px) !important;
   border-color: #16A34A !important;
-  box-shadow: 0 10px 25px rgba(27, 54, 93, 0.1) !important;
+  box-shadow: 0 16px 32px -10px rgba(27, 54, 93, 0.16),
+    0 0 0 1px rgba(22, 163, 74, 0.22) !important;
 }
 
-/* Reset for Max Pak Corporation components */
-body.max-pak-theme a,
-body.max-pak-theme button,
-body.max-pak-theme label,
-body.max-pak-theme h1,
-body.max-pak-theme h2,
-body.max-pak-theme h3,
-body.max-pak-theme h4,
-body.max-pak-theme h5,
-body.max-pak-theme h6,
-body.max-pak-theme p,
-body.max-pak-theme span,
-body.max-pak-theme li {
-  -webkit-text-fill-color: inherit;
-  text-shadow: none !important;
-  background-image: none !important;
-  background-clip: unset !important;
-  -webkit-background-clip: unset !important;
+/* Counter Stat Box */
+.mp-counter-box {
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease !important;
+}
+.mp-counter-box:hover {
+  transform: translateY(-3px) !important;
+  border-color: #16A34A !important;
+  box-shadow: 0 12px 24px -6px rgba(27, 54, 93, 0.12) !important;
 }
 
+/* Smooth Image Zoom */
+.mp-img-zoom {
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.group:hover .mp-img-zoom {
+  transform: scale(1.05);
+}
+
+/* Keep SVG icons stroke-based unless explicitly filled */
 body.max-pak-theme svg:not([fill="currentColor"]) {
   fill: none !important;
 }
 
-/* Max Pak Corporation Navbar typography */
+/* Clean Scrollbar Hiding for Filter Bars */
+.max-pak-theme .scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.max-pak-theme .scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Navbar Typography */
 .max-pak-theme header nav a,
 body.max-pak-theme header nav a {
-  font-size: 16px !important;
+  font-size: 15.5px !important;
   font-weight: 700 !important;
+  line-height: 1.25 !important;
 }
 
 @media (max-width: 1279px) {
@@ -91,3 +90,18 @@ body.max-pak-theme header nav a {
   }
 }
 
+/* Preserve readable button & filter-pill sizes on mobile (override global mobile shrinkage) */
+@media (max-width: 767px) {
+  .max-pak-theme .mp-btn,
+  body.max-pak-theme .mp-btn {
+    font-size: 14.5px !important;
+    padding: 0.7rem 1.2rem !important;
+    min-height: 44px !important;
+  }
+  .max-pak-theme .mp-filter-pill,
+  body.max-pak-theme .mp-filter-pill {
+    font-size: 13.5px !important;
+    padding: 0.5rem 0.95rem !important;
+    min-height: 38px !important;
+  }
+}

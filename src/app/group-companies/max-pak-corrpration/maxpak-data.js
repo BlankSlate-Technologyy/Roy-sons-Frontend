@@ -4,7 +4,7 @@ export const COMPANY_INFO = {
   tagline: "Industrial Trading & Commercial Supplies",
   group: "A Flagship Enterprise of Roy Sons Pvt. Ltd.",
   established: 1994,
-  hq: "Roy Sons Corporate Complex, Sector G-5, Islamabad, Pakistan",
+  hq: "First Floor, Rehman Centre-2, Service Lane Ring Road, Lahore, Pakistan",
   warehouses: "Lahore Central Logistics Hub & Karachi Port Bonded Yard",
   phone: "0092-42-38924737 / 0092-321-8431665",
   whatsapp: "0092-304-7527498",
@@ -26,7 +26,7 @@ export const HERO_SLIDES = [
     title: "Heavy Industrial Machinery & Robotic Manufacturing Lines",
     subtitle: "Turnkey CNC Milling · Industrial Robotic Automation · German Engineering",
     description:
-      "Direct authorized distribution of multi-axis CNC machine centers, heavy fabrication systems, and automated robotic assembly plants engineered to deliver micro-precision productivity.",
+      "Direct authorized distribution of multi-axis CNC machine centers, heavy fabrication systems, and automated robotic assembly plants engineered for micro-precision productivity.",
     image: "/maxpak/hero_heavy_industry.jpg",
     badge: "Industrial Machinery",
     statLabel: "Installed Machinery",
@@ -39,7 +39,7 @@ export const HERO_SLIDES = [
     subtitle: "Grade 60 Deformed Rebar · Wide-Flange H-Beams · Certified MTC Traceability",
     description:
       "High-volume inventory and scheduled site delivery of ASTM A615 Grade 60 rebar, European wide-flange beams, and structural channels backed by EN 10204 3.1 Mill Test Certificates.",
-    image: "/maxpak/structural_steel_rebar.jpg",
+    image: "/maxpak/hero_steel_mill.jpg",
     badge: "Structural Steel",
     statLabel: "Steel Supplied",
     statValue: "250,000+ MT",
@@ -51,7 +51,7 @@ export const HERO_SLIDES = [
     subtitle: "CAT / Komatsu Earthmoving Fleet · All-Terrain Heavy Cranes · Job-Ready Logistics",
     description:
       "Comprehensive machinery supply from 20-to-85-ton hydraulic crawler excavators to 500-ton all-terrain cranes, complete with on-site commissioning and genuine OEM spare parts support.",
-    image: "/maxpak/earthmoving_excavators.jpg",
+    image: "/maxpak/hero_earthmoving_site.jpg",
     badge: "Earthmoving & Lifting",
     statLabel: "Fleet Readiness",
     statValue: "100% Certified",
@@ -63,7 +63,7 @@ export const HERO_SLIDES = [
     subtitle: "API 6D Pipeline Ball Valves · ASME Class 1500 Flanges · NACE MR0175",
     description:
       "Sourcing extreme-duty ball, gate, and check valves, pneumatic actuators, and forged steel pipe fittings for upstream oilfields, chemical refineries, and high-pressure steam utility plants.",
-    image: "/maxpak/industrial_valves_piping.jpg",
+    image: "/maxpak/hero_pipeline_manifold.jpg",
     badge: "Valves & Piping",
     statLabel: "Pressure Rating",
     statValue: "Up to 6,000 PSI",
@@ -75,7 +75,7 @@ export const HERO_SLIDES = [
     subtitle: "11kV / 132kV Vacuum Switchgear · 25 MVA Power Transformers · IEC 62271",
     description:
       "Supplying utility-grade medium and high-voltage vacuum circuit breakers, motor control centers (MCC), and industrial power transformers engineered for continuous round-the-clock uptime.",
-    image: "/maxpak/electrical_switchgear.jpg",
+    image: "/maxpak/hero_substation_grid.jpg",
     badge: "Electrical Switchgear",
     statLabel: "Grid Capacity",
     statValue: "500+ MW Powered",
@@ -117,7 +117,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Positioning Accuracy": "±0.003 mm across full XYZ travels",
       "Table Capacity": "1,200 kg maximum workpiece weight",
       "Tool Magazine": "60-Pocket automatic tool changer (ATC)",
-      "Warranty": "2-Year Comprehensive OEM Manufacturer Warranty",
+      Warranty: "2-Year Comprehensive OEM Manufacturer Warranty",
     },
     warranty: "2-Year OEM Comprehensive Warranty",
   },
@@ -129,7 +129,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Switzerland & South Korea",
     leadTime: "4 - 8 Weeks Ex-Stock / Freight",
     compliance: "CE, FDA Laser Safety Class 4, ISO 14001",
-    image: "/maxpak/hero_heavy_industry.jpg",
+    image: "/maxpak/cat_fiber_laser.jpg",
     description:
       "High-speed 12,000-watt fiber laser cutter capable of processing up to 45mm carbon steel, 30mm stainless steel, and 25mm aluminum with zero dross.",
     features: [
@@ -155,7 +155,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Italy & Japan",
     leadTime: "6 - 10 Weeks",
     compliance: "OSHA Compliant, CE Machinery Directive 2006/42/EC",
-    image: "/maxpak/hero_heavy_industry.jpg",
+    image: "/maxpak/cat_hydraulic_press.jpg",
     description:
       "Heavy four-column hydraulic deep drawing press designed for automotive body panels, gas cylinders, and industrial metal stamping applications.",
     features: [
@@ -181,14 +181,14 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Czech Republic & Germany",
     leadTime: "8 - 12 Weeks",
     compliance: "ISO 3070 Boring Machine Standards, CE",
-    image: "/maxpak/cnc_workshop.jpg",
+    image: "/maxpak/cat_horizontal_boring.jpg",
     description:
       "Massive floor-type horizontal boring mill designed for machining heavy engine blocks, hydro turbine housings, and large structural fabrications.",
     features: [
       "130mm nitrided high-rigidity chrome-molybdenum boring spindle",
       "Rotary indexing table handling workpieces up to 25 metric tons",
       "Full hydrostatic guideways on X, Y, and Z axes eliminating friction wear",
-      "Modular right-angle milling heads and universal universal angular heads",
+      "Modular right-angle milling heads and universal angular heads",
     ],
     specs: {
       "Spindle Diameter": "130 mm nitrided steel spindle",
@@ -222,7 +222,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Diameter Range": "10 mm (#3) to 40 mm (#12) standard diameters",
       "Tensile Strength": "90,000 PSI (620 MPa) minimum tensile rating",
       "Yield Strength": "60,000 PSI (420 MPa) minimum yield rating",
-      "Elongation": "16% minimum rupture elongation ductility",
+      Elongation: "16% minimum rupture elongation ductility",
       "Chemical Controls": "Carbon equivalent CE < 0.42% for weldability",
     },
     warranty: "100% Chemical & Mechanical Laboratory Certification",
@@ -235,7 +235,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "European Union, Turkey & South Korea",
     leadTime: "Ex-Stock Warehouse / Direct Mill Shipment",
     compliance: "EN 10025-2 S355JR / S275JR, ASTM A36 / A572 Grade 50",
-    image: "/maxpak/structural_steel_rebar.jpg",
+    image: "/maxpak/cat_h_beams.jpg",
     description:
       "Full range of European HEA, HEB, IPE, and American W-shape wide-flange structural steel beams for industrial steel sheds, warehouses, and overhead cranes.",
     features: [
@@ -249,7 +249,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Steel Grade": "S355JR high-yield structural steel (355 MPa)",
       "Standard Lengths": "12.0 meters and 15.0 meters factory lengths",
       "Charpy V-Notch": "27 Joules minimum impact energy at 20°C",
-      "Inspection": "Third-party inspection verified (SGS / TUV / Bureau Veritas)",
+      Inspection: "Third-party inspection verified (SGS / TUV / Bureau Veritas)",
     },
     warranty: "Certified Mill Test Certificate Backing",
   },
@@ -261,7 +261,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Japan, South Korea & Western Europe",
     leadTime: "Ex-Stock Yard / 2 - 4 Weeks",
     compliance: "API Spec 5L PSL-1 & PSL-2, ASTM A106 Grade B, NACE MR0175",
-    image: "/maxpak/industrial_valves_piping.jpg",
+    image: "/maxpak/cat_api_linepipes.jpg",
     description:
       "Seamless heavy-wall carbon steel linepipes engineered for high-pressure gas distribution, steam boilers, oil transmission, and industrial fluid transport.",
     features: [
@@ -272,10 +272,10 @@ export const FULL_CATALOG_LISTINGS = [
     ],
     specs: {
       "Nominal Pipe Size": "1/2 inch to 24 inch nominal diameters",
-      "Schedules": "SCH 40, SCH 80, SCH 160, and SCH XXS heavy wall",
+      Schedules: "SCH 40, SCH 80, SCH 160, and SCH XXS heavy wall",
       "Pressure Test": "Hydrostatically tested up to 5,000 PSI",
       "Yield Strength": "52,000 PSI (360 MPa) minimum for X52 PSL-2",
-      "Metallurgy": "Low-sulfur killed carbon steel with vacuum degassing",
+      Metallurgy: "Low-sulfur killed carbon steel with vacuum degassing",
     },
     warranty: "Full API Monogram & Material Test Traceability",
   },
@@ -287,7 +287,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Germany, Belgium & Japan",
     leadTime: "Ex-Stock Lahore/Karachi",
     compliance: "ASTM A516/A516M Grade 70, ASME SA516 Gr. 70, NACE TM0284",
-    image: "/maxpak/structural_steel_rebar.jpg",
+    image: "/maxpak/cat_steel_plates.jpg",
     description:
       "Normalized carbon steel boiler plates with high notch toughness for fabricators of steam boilers, industrial pressure vessels, and storage tanks.",
     features: [
@@ -301,7 +301,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Plate Dimensions": "2,500 mm x 8,000 mm / 3,000 mm x 12,000 mm",
       "Tensile Strength": "70,000 to 90,000 PSI (485 to 620 MPa)",
       "Impact Toughness": "Charpy impact tested down to -46°C",
-      "Condition": "Fully normalized (N) with vacuum degassing",
+      Condition: "Fully normalized (N) with vacuum degassing",
     },
     warranty: "Full ASME / ASTM Metallurgical Compliance Certificate",
   },
@@ -355,19 +355,19 @@ export const FULL_CATALOG_LISTINGS = [
       "Main Boom Length": "16.1 m to 84.0 m full telescopic extension",
       "Max Hoist Height": "142 m with luffing lattice fly jib",
       "Drive / Steering": "16 x 8 x 16 all-wheel active multi-steering",
-      "Engine": "6-Cylinder 505 kW carrier / 240 kW crane superstructure",
+      Engine: "6-Cylinder 505 kW carrier / 240 kW crane superstructure",
     },
     warranty: "Certified Annual Load Test & Third-Party Inspection",
   },
   {
     id: "mp-fleet-03",
     sku: "MP-LOADER-06",
-    title: "6.0 m³ Heavy Heavy-Duty Wheel Loader",
+    title: "6.0 m³ Heavy-Duty Quarry Wheel Loader",
     category: "Heavy Earthmoving & Lifting Fleet",
     origin: "Japan & USA",
     leadTime: "Ex-Stock Port",
     compliance: "Tier 4 Final Emissions, ISO 3471 ROPS Cabin",
-    image: "/maxpak/earthmoving_excavators.jpg",
+    image: "/maxpak/cat_wheel_loader.jpg",
     description:
       "High-production quarry and aggregate wheel loader with 6.0 m³ spade-nose bucket, powershift transmission, and heavy planetary final drives.",
     features: [
@@ -388,12 +388,12 @@ export const FULL_CATALOG_LISTINGS = [
   {
     id: "mp-fleet-04",
     sku: "MP-FORK-32",
-    title: "32-Ton Heavy Heavy-Duty Industrial Forklift",
+    title: "32-Ton Heavy-Duty Industrial Container Forklift",
     category: "Heavy Earthmoving & Lifting Fleet",
     origin: "Sweden & Germany (Konecranes / Kalmar)",
     leadTime: "3 - 5 Weeks",
     compliance: "ANSI/ITSDF B56.1 Industrial Truck Safety, CE",
-    image: "/maxpak/commercial_warehouse.jpg",
+    image: "/maxpak/cat_heavy_forklift.jpg",
     description:
       "Heavy industrial mast forklift designed for steel stockyards, seaport container terminals, and precast concrete manufacturing yards.",
     features: [
@@ -406,8 +406,8 @@ export const FULL_CATALOG_LISTINGS = [
       "Rated Capacity": "32,000 kg (32 Metric Tons) at 1,200 mm load center",
       "Lift Height": "5,000 mm standard duplex mast lift",
       "Engine Power": "194 kW (260 HP) industrial diesel",
-      "Forks": "2,400 mm forged alloy steel forks with hydraulic spread",
-      "Tires": "Solid pneumatic puncture-proof industrial tires",
+      Forks: "2,400 mm forged alloy steel forks with hydraulic spread",
+      Tires: "Solid pneumatic puncture-proof industrial tires",
     },
     warranty: "2-Year Warranty with Scheduled Maintenance Program",
   },
@@ -421,7 +421,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Italy, USA & South Korea",
     leadTime: "Ex-Stock / 3 - 6 Weeks Custom Trim",
     compliance: "API 6D, ASME B16.34, API 607 Fire-Safe, NACE MR0175",
-    image: "/maxpak/industrial_valves_piping.jpg",
+    image: "/maxpak/cat_ball_valve.jpg",
     description:
       "Forged steel trunnion-mounted pipeline ball valves engineered for crude oil, natural gas, sour gas transmission, and petrochemical process loops.",
     features: [
@@ -434,7 +434,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Size Range": "2 inch to 36 inch nominal bore sizes",
       "Pressure Classes": "ASME Class 150, 300, 600, 900, 1500, and 2500",
       "Body Material": "Forged Carbon Steel A105, Low-Temp A350 LF2, F316 Stainless",
-      "Testing": "100% Hydrostatic shell test to 1.5x rating & high-pressure gas test",
+      Testing: "100% Hydrostatic shell test to 1.5x rating & high-pressure gas test",
       "Temperature Range": "-46°C Low-Temp to +200°C High-Temp Process",
     },
     warranty: "5-Year Pressure Boundary Integrity Guarantee",
@@ -461,7 +461,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Pressure Rating": "ASME Class 150 to Class 2500",
       "Flow Characteristic": "Equal Percentage, Linear, or Quick-Opening",
       "Shut-off Class": "ANSI/FCI 70-2 Class IV, Class V, or Class VI Bubble-Tight",
-      "Actuator": "Multi-spring pneumatic diaphragm actuator with manual handwheel",
+      Actuator: "Multi-spring pneumatic diaphragm actuator with manual handwheel",
     },
     warranty: "3-Year Process Control Assurance Warranty",
   },
@@ -473,7 +473,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Italy, Japan & South Korea",
     leadTime: "Immediate Ex-Stock Warehouse",
     compliance: "ASME B16.5, ASTM A105N, ASTM A182 F316L, NACE MR0103",
-    image: "/maxpak/industrial_valves_piping.jpg",
+    image: "/maxpak/cat_forged_flanges.jpg",
     description:
       "Heavy forged carbon steel and stainless steel weld-neck, blind, and slip-on flanges with raised face (RF) or ring type joint (RTJ) facings.",
     features: [
@@ -484,10 +484,10 @@ export const FULL_CATALOG_LISTINGS = [
     ],
     specs: {
       "Flange Types": "Weld Neck (WN), Blind (BL), Slip-On (SO), Socket Weld (SW)",
-      "Sizes": "1/2 inch to 48 inch nominal pipe dimensions",
+      Sizes: "1/2 inch to 48 inch nominal pipe dimensions",
       "Pressure Ratings": "Class 150, 300, 600, 900, 1500, and 2500 RTJ",
       "Material Grades": "ASTM A105N Normalized, A350 LF2, A182 F304/F316L, Inconel",
-      "Markings": "Die-stamped size, rating, grade, schedule, and heat code number",
+      Markings: "Die-stamped size, rating, grade, schedule, and heat code number",
     },
     warranty: "Full Dimensional & Metallurgical MTC Certification",
   },
@@ -499,7 +499,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Germany & Japan (KSB / Warman Technology)",
     leadTime: "4 - 7 Weeks",
     compliance: "API 610 11th Edition, ISO 5199 Chemical Pumps, ATEX",
-    image: "/maxpak/industrial_valves_piping.jpg",
+    image: "/maxpak/cat_slurry_pump.jpg",
     description:
       "Heavy-duty horizontal end-suction centrifugal slurry pump with high-chrome alloy wet end engineered for abrasive mining slurries and aggressive chemicals.",
     features: [
@@ -553,7 +553,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Germany & South Korea",
     leadTime: "12 - 16 Weeks Heavy Haul Delivery",
     compliance: "IEC 60076 Power Transformers, IEEE C57, CE",
-    image: "/maxpak/electrical_switchgear.jpg",
+    image: "/maxpak/cat_power_transformer.jpg",
     description:
       "Heavy utility-scale three-phase oil-immersed power transformer with On-Load Tap Changer (OLTC) for industrial parks, grid substations, and captive power plants.",
     features: [
@@ -565,7 +565,7 @@ export const FULL_CATALOG_LISTINGS = [
     specs: {
       "Rated Capacity": "20 / 25 MVA ONAN / ONAF cooling capacity",
       "Voltage Ratio": "132,000 Volts Primary to 11,000 Volts Secondary",
-      "Frequency": "50 Hz 3-Phase alternating current",
+      Frequency: "50 Hz 3-Phase alternating current",
       "Vector Group": "YNd11 standard vector configuration",
       "Insulating Fluid": "High-dielectric mineral transformer oil (PCB-Free)",
     },
@@ -579,7 +579,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "European Technology Assembly",
     leadTime: "4 - 7 Weeks",
     compliance: "IEC 61439-1/2 Form 4b Segregation, CE",
-    image: "/maxpak/electrical_switchgear.jpg",
+    image: "/maxpak/cat_lv_imcc.jpg",
     description:
       "Fully withdrawable intelligent Motor Control Center (iMCC) panels featuring variable frequency drives (VFDs) and soft starters for heavy process plants.",
     features: [
@@ -605,7 +605,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "UK & USA (Cummins / Perkins / Stamford)",
     leadTime: "Immediate Ex-Stock Lahore / Karachi",
     compliance: "ISO 8528 Generator Set Standards, CE, EPA Tier 2/3",
-    image: "/maxpak/electrical_switchgear.jpg",
+    image: "/maxpak/cat_diesel_genset.jpg",
     description:
       "Containerized heavy diesel power generator set designed for continuous prime power and emergency black-start backup for industrial facilities.",
     features: [
@@ -633,7 +633,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Germany & Japan (Viessmann / Babcock Equivalent)",
     leadTime: "10 - 14 Weeks Turnkey Erection",
     compliance: "ASME Boiler and Pressure Vessel Code Section I, CE PED 2014/68/EU",
-    image: "/maxpak/epc_plant.jpg",
+    image: "/maxpak/cat_steam_boiler.jpg",
     description:
       "Complete packaged industrial steam boiler plant including multi-fuel burner, economizer, deaerator, water softener, and automated blowdown systems.",
     features: [
@@ -647,7 +647,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Design Pressure": "25 Bar (360 PSI) maximum operating pressure",
       "Steam Temperature": "Saturated or superheated up to 350°C",
       "Thermal Efficiency": "92.5% with integrated condensing flue gas economizer",
-      "Commissioning": "On-site hydrostatic pressure test and third-party inspection sign-off",
+      Commissioning: "On-site hydrostatic pressure test and third-party inspection sign-off",
     },
     warranty: "5-Year Pressure Vessel Shell Warranty",
   },
@@ -659,7 +659,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "Certified Heavy Fabrication Facilities",
     leadTime: "8 - 12 Weeks",
     compliance: "ASME 'U' Stamp, National Board Registered, PED 2014/68/EU",
-    image: "/maxpak/epc_plant.jpg",
+    image: "/maxpak/cat_pressure_vessels.jpg",
     description:
       "Custom engineered distillation columns, gas separators, and horizontal knock-out drums fabricated from carbon steel, stainless steel, and clad alloys.",
     features: [
@@ -672,7 +672,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Diameter Range": "Up to 4,500 mm internal diameter",
       "Wall Thickness": "12 mm to 80 mm heavy plate shell",
       "Design Pressure": "Full vacuum up to 150 Bar (2,175 PSI)",
-      "Materials": "SA516 Gr. 70, SA240 316L Stainless, SA387 Gr. 11 Chrome-Moly",
+      Materials: "SA516 Gr. 70, SA240 316L Stainless, SA387 Gr. 11 Chrome-Moly",
       "Corrosion Allowance": "3.0 mm to 6.0 mm standard process allowance",
     },
     warranty: "10-Year ASME Certified Structural Integrity",
@@ -698,7 +698,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Beam Span": "2,700 mm and 3,600 mm for 2 or 3 standard Euro/ISO pallets",
       "Load Capacity": "Up to 4,000 kg per beam level uniformly distributed",
       "Racking Height": "3.0 meters up to 14.0 meters vertical storage height",
-      "Finish": "Pre-treated shot blasted polyester powder coating",
+      Finish: "Pre-treated shot blasted polyester powder coating",
       "Seismic Rating": "Engineered for Zone 2B and Zone 3 seismic load resistance",
     },
     warranty: "5-Year Structural Frame Warranty",
@@ -711,7 +711,7 @@ export const FULL_CATALOG_LISTINGS = [
     origin: "USA & Europe (3M / Honeywell / MSA Equivalent)",
     leadTime: "Immediate Ex-Stock Warehouse Supply",
     compliance: "ANSI Z87.1, OSHA 1910, EN 397 Helmet Standard, ISO 20345",
-    image: "/maxpak/quality_inspection.jpg",
+    image: "/maxpak/cat_safety_ppe.jpg",
     description:
       "Bulk institutional supply of certified industrial personal protective equipment (PPE), gas detectors, spill containment kits, and facility maintenance supplies.",
     features: [
@@ -724,7 +724,7 @@ export const FULL_CATALOG_LISTINGS = [
       "Safety Certifications": "CE EN certified, ANSI standards compliant",
       "Supply Formats": "Pre-packaged site startup kits or bulk pallet crates",
       "Inventory Holding": "Over 50,000 safety units in stock ready for immediate dispatch",
-      "Customization": "Corporate silkscreen logo printing and custom reflective striping",
+      Customization: "Corporate silkscreen logo printing and custom reflective striping",
       "Emergency Delivery": "24-hour turnaround for critical shutdown and turnaround supplies",
     },
     warranty: "100% Certified PPE Standards Guarantee",
@@ -772,7 +772,7 @@ export const PROJECT_CASE_STUDIES = [
     client: "National Highway EPC Consortium",
     scope: "85 Heavy Hydraulic Excavators, Bulldozers & Asphalt Plants",
     desc: "Turnkey procurement, pre-shipment SGS inspection, chartered ocean vessel dispatch, and expedited green-channel customs clearance for 85 heavy machines with zero downtime over 24 months.",
-    image: "/maxpak/earthmoving_excavators.jpg",
+    image: "/maxpak/cs_cpec_highway.jpg",
     tag: "Earthmoving Fleet",
     metrics: ["85 Heavy Units Delivered", "100% On-Schedule Mobilization", "0 Lost-Time Incidents"],
   },
@@ -783,7 +783,7 @@ export const PROJECT_CASE_STUDIES = [
     client: "National Transmission & Dispatch Co. (NTDC)",
     scope: "12 Extra-Heavy 180-Ton 500kV Power Transformers & GIS Bays",
     desc: "Coordinating precision heavy-lift ocean shipping, hydraulic multi-axle overland road convoys with zero vibration, and on-site testing for twelve 500kV grid transformers.",
-    image: "/maxpak/electrical_switchgear.jpg",
+    image: "/maxpak/cs_ntdc_grid.jpg",
     tag: "Grid Power Trade",
     metrics: ["12 Units (180 Tons Each)", "Zero-Vibration Transport", "500kV Grid Energization"],
   },
@@ -794,7 +794,7 @@ export const PROJECT_CASE_STUDIES = [
     client: "National Oil Refinery Expansion Project",
     scope: "120 km API 5L Seamless Casings & 450 Trunnion Ball Valves",
     desc: "Supplied 120 kilometers of API 5L Grade X65 pipeline casing with 3LPE external wrap, along with 450 Class 1500 forged steel trunnion ball valves tested for severe sour gas service.",
-    image: "/maxpak/industrial_valves_piping.jpg",
+    image: "/maxpak/cs_oil_refinery.jpg",
     tag: "Refinery Supply",
     metrics: ["120 km High-Pressure Pipe", "100% Ultrasonic NDT Tested", "NACE MR0175 Compliant"],
   },

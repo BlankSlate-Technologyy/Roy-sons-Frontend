@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useMemo } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -10,22 +10,19 @@ import {
   Wrench,
   Truck,
   HardHat,
-  Building2,
-  Factory,
-  Zap,
   CheckCircle2,
   ArrowRight,
-  Phone,
   Search,
   Award,
-  Sparkles,
   ShieldCheck,
   ClipboardCheck,
+  X,
 } from "lucide-react";
 import {
   theme,
   MaxPakNavbar,
   MaxPakFooter,
+  MaxPakCTABanner,
   SectionLabel,
   SectionHeading,
   AnimatedCounter,
@@ -37,8 +34,9 @@ const PROCUREMENT_SERVICES = [
     title: "Heavy Industrial Equipment & Machinery",
     subtitle: "CNC Machines, Turbines, Boilers & Automated Lines",
     desc: "Supplying precision industrial manufacturing machinery, high-pressure steam boilers, diesel/gas turbines, and automated processing lines from world-class global OEMs.",
-    image: "/maxpak/cnc_workshop.jpg",
+    image: "/maxpak/svc_industrial_machinery.jpg",
     tag: "Machinery Trading",
+    divisionParam: "Heavy Industrial Equipment & Machinery",
     icon: Settings,
     deliverables: [
       "5-Axis CNC milling centers, heavy lathes, and metal fabrication machinery",
@@ -52,8 +50,9 @@ const PROCUREMENT_SERVICES = [
     title: "Construction Materials & Structural Steel",
     subtitle: "ASTM A615 Rebar, H-Beams, Girders, Cement & Pipes",
     desc: "Bulk sourcing of certified deformed steel reinforcement rebar, structural universal columns, ERW/seamless carbon steel linepipes, and high-early-strength cement.",
-    image: "/maxpak/structural_steel_rebar.jpg",
+    image: "/maxpak/svc_construction_steel.jpg",
     tag: "Structural Materials",
+    divisionParam: "Construction Materials & Structural Steel",
     icon: HardHat,
     deliverables: [
       "ASTM A615 / A706 Grade 60 deformed rebar with mill test certifications",
@@ -69,6 +68,7 @@ const PROCUREMENT_SERVICES = [
     desc: "End-to-end procurement management for mega civil and megawatt energy projects, managing global tenders, vendor pre-qualification, and quality inspections.",
     image: "/maxpak/epc_plant.jpg",
     tag: "EPC Procurement",
+    divisionParam: "Turnkey EPC Engineering Procurement",
     icon: ClipboardList,
     deliverables: [
       "Comprehensive vendor pre-qualification and international factory audits",
@@ -82,8 +82,9 @@ const PROCUREMENT_SERVICES = [
     title: "Heavy Earthmoving Machinery & Lifting Plants",
     subtitle: "Excavators, Wheel Loaders, Tower Cranes & Forklifts",
     desc: "Supplying new and certified refurbished heavy earthmoving equipment, 50-to-500-ton hydraulic mobile cranes, tower cranes, and material handling plant fleets.",
-    image: "/maxpak/earthmoving_excavators.jpg",
+    image: "/maxpak/svc_heavy_fleet.jpg",
     tag: "Heavy Fleet",
+    divisionParam: "Heavy Earthmoving Machinery & Lifting Plants",
     icon: Truck,
     deliverables: [
       "20-to-85-ton crawler hydraulic excavators with rock breakers and rippers",
@@ -97,8 +98,9 @@ const PROCUREMENT_SERVICES = [
     title: "Warehousing, Logistics & Supply Chain",
     subtitle: "Bonded Storage, Heavy Freight Transit & Just-In-Time Delivery",
     desc: "Operating modern central warehousing facilities in Lahore and Karachi with dedicated heavy transport trailer fleets for direct on-site project deliveries.",
-    image: "/maxpak/commercial_warehouse.jpg",
+    image: "/maxpak/commercial_warehouse_logistics.jpg",
     tag: "Supply Chain",
+    divisionParam: "Warehousing, Logistics & Supply Chain",
     icon: Package,
     deliverables: [
       "Strategic regional warehouses providing vendor-managed inventory (VMI)",
@@ -112,8 +114,9 @@ const PROCUREMENT_SERVICES = [
     title: "Technical Support, Commissioning & Spares",
     subtitle: "Installation Guidance, Predictive Maintenance & OEM Parts",
     desc: "Providing factory-trained mechanical and electrical engineers for equipment installation, commissioning, calibration, and long-term genuine spare parts buffer.",
-    image: "/maxpak/quality_inspection.jpg",
+    image: "/maxpak/svc_technical_commissioning.jpg",
     tag: "Technical Support",
+    divisionParam: "Technical Support & Spare Parts",
     icon: Wrench,
     deliverables: [
       "On-site mechanical and electrical machinery erection and commissioning",
@@ -134,47 +137,66 @@ const SERVICE_STATS = [
 export default function MaxPakServicesPage() {
   const [searchQuery, setSearchQuery] = useState("");
 
-  const filtered = PROCUREMENT_SERVICES.filter(
-    (s) =>
-      s.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      s.desc.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      s.tag.toLowerCase().includes(searchQuery.toLowerCase())
-  );
+  const filtered = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return PROCUREMENT_SERVICES;
+    return PROCUREMENT_SERVICES.filter(
+      (s) =>
+        s.title.toLowerCase().includes(q) ||
+        s.subtitle.toLowerCase().includes(q) ||
+        s.desc.toLowerCase().includes(q) ||
+        s.tag.toLowerCase().includes(q) ||
+        s.deliverables.some((d) => d.toLowerCase().includes(q))
+    );
+  }, [searchQuery]);
 
   return (
-    <main className="min-h-screen bg-white text-[#475569] font-sans antialiased overflow-x-hidden">
+    <main className="min-h-screen bg-white text-[#334155] font-sans antialiased overflow-x-hidden">
       <MaxPakNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="relative py-10 sm:py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-gradient-to-b from-[#F8FAFC] to-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            {/* Left Content */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7">
-              <SectionLabel>Industrial Procurement &amp; Trading Divisions</SectionLabel>
+              <SectionLabel>
+                Industrial Procurement &amp; Trading Divisions
+              </SectionLabel>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.navyDark }}>
-                Industrial Trading &amp; <span style={{ color: theme.navy }}>Procurement Capabilities</span>
+              <h1
+                className="text-[32px] sm:text-[42px] lg:text-[48px] font-black tracking-tight leading-[1.12] uppercase mb-5"
+                style={{ color: theme.navyDark }}
+              >
+                Industrial Trading &amp;{" "}
+                <span style={{ color: theme.green }}>
+                  Procurement Capabilities
+                </span>
               </h1>
 
-              <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
+              <p
+                className="text-[16px] sm:text-[18px] font-medium leading-relaxed mb-7"
+                style={{ color: theme.textMuted }}
+              >
                 From heavy industrial machinery and structural steel rebar to turnkey EPC engineering procurement, heavy earthmoving equipment fleets, and bonded warehousing, Max Pak Corporation delivers certified industrial supplies nationwide.
               </p>
 
-              <div className="flex flex-wrap gap-4">
+              <div className="flex flex-wrap gap-3.5">
                 <a
                   href="#services-catalog"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
+                  className="mp-btn inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-[15px] font-extrabold uppercase tracking-wide text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.navy }}
                 >
                   <span>Explore All 6 Divisions</span>
-                  <ArrowRight size={16} />
+                  <ArrowRight size={17} />
                 </a>
 
                 <Link
                   href="/group-companies/max-pak-corrpration/contact"
-                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold border transition-all duration-300 hover:bg-slate-50 cursor-pointer"
-                  style={{ borderColor: theme.border, color: theme.navyDark }}
+                  className="mp-btn inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-[15px] font-extrabold uppercase tracking-wide border-2 transition-all duration-300 hover:bg-slate-50 cursor-pointer"
+                  style={{ borderColor: theme.navy, color: theme.navy }}
                 >
                   <span>Request Industrial RFQ</span>
                 </Link>
@@ -183,21 +205,34 @@ export default function MaxPakServicesPage() {
 
             {/* Right Hero Image Card */}
             <div className="lg:col-span-5 w-full flex justify-center">
-              <div className="relative w-full max-w-[500px] h-[360px] sm:h-[420px] rounded-3xl overflow-hidden shadow-xl border group bg-slate-50" style={{ borderColor: theme.border }}>
+              <div
+                className="relative w-full max-w-[520px] h-[340px] sm:h-[400px] rounded-3xl overflow-hidden shadow-xl border group bg-slate-50"
+                style={{ borderColor: theme.border }}
+              >
                 <Image
-                  src="/maxpak/hero_heavy_industry.jpg"
-                  alt="Max Pak Corporation Industrial Divisions"
+                  src="/maxpak/svc_hero_procurement.jpg"
+                  alt="Max Pak Corporation Global Procurement & Maritime Supply"
                   fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  className="object-cover mp-img-zoom"
                   priority
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#091424]/85 via-transparent to-transparent flex items-end p-6">
-                  <div className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full" style={{ borderColor: theme.border }}>
-                    <p className="text-xs font-black uppercase tracking-wider mb-1" style={{ color: theme.green }}>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/85 via-transparent to-transparent flex items-end p-5">
+                  <div
+                    className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full"
+                    style={{ borderColor: theme.border }}
+                  >
+                    <p
+                      className="text-[13px] font-extrabold uppercase tracking-wider mb-1"
+                      style={{ color: theme.green }}
+                    >
                       Certified Procurement Divisions
                     </p>
-                    <p className="text-sm font-bold" style={{ color: theme.navyDark }}>
-                      Machinery · Structural Steel · Heavy Earthmoving Fleet
+                    <p
+                      className="text-[15.5px] font-extrabold"
+                      style={{ color: theme.navyDark }}
+                    >
+                      Machinery &middot; Structural Steel &middot; Heavy Earthmoving Fleet
                     </p>
                   </div>
                 </div>
@@ -208,24 +243,36 @@ export default function MaxPakServicesPage() {
       </section>
 
       {/* Metrics Section */}
-      <section className="py-14 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        className="py-8 sm:py-10 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             {SERVICE_STATS.map((stat, idx) => {
               const Icon = stat.icon;
               return (
                 <div
                   key={stat.label}
-                  className="mp-counter-box rounded-2xl border p-6 text-center flex flex-col items-center justify-center bg-white shadow-xs"
+                  className="mp-counter-box rounded-2xl border p-5 text-center flex flex-col items-center justify-center bg-[#F8FAFC] shadow-2xs"
                   style={{ borderColor: theme.border }}
                 >
-                  <div className="w-12 h-12 rounded-full flex items-center justify-center mb-3" style={{ backgroundColor: `${theme.navy}10` }}>
+                  <div
+                    className="w-12 h-12 rounded-full flex items-center justify-center mb-2.5"
+                    style={{ backgroundColor: `${theme.navy}12` }}
+                  >
                     <Icon size={22} style={{ color: theme.navy }} />
                   </div>
-                  <div className="mb-2" style={{ color: theme.navyDark }}>
-                    <AnimatedCounter targetValue={stat.value} duration={1400 + idx * 100} />
+                  <div className="mb-1.5" style={{ color: theme.navyDark }}>
+                    <AnimatedCounter
+                      targetValue={stat.value}
+                      duration={1350 + idx * 100}
+                    />
                   </div>
-                  <p className="text-[11px] font-bold uppercase tracking-wider whitespace-pre-line" style={{ color: theme.textMuted }}>
+                  <p
+                    className="text-[13.5px] font-bold uppercase tracking-wide"
+                    style={{ color: theme.textMuted }}
+                  >
                     {stat.label}
                   </p>
                 </div>
@@ -236,148 +283,178 @@ export default function MaxPakServicesPage() {
       </section>
 
       {/* Services Grid Section */}
-      <section id="services-catalog" className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section
+        id="services-catalog"
+        className="py-10 sm:py-12 lg:py-14 px-4 sm:px-6 lg:px-8 border-b bg-[#F8FAFC]"
+        style={{ borderColor: theme.border }}
+      >
         <div className="mx-auto max-w-screen-xl">
-          <div className="text-center max-w-3xl mx-auto mb-14">
+          <div className="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
             <SectionLabel center>Our Core Divisions</SectionLabel>
-            <SectionHeading center className="mb-4">Specialized Industrial Procurement Divisions</SectionHeading>
-            <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
+            <SectionHeading center className="mb-3">
+              Specialized Industrial Procurement Divisions
+            </SectionHeading>
+            <p
+              className="text-[16px] sm:text-[17px] font-medium leading-relaxed"
+              style={{ color: theme.textMuted }}
+            >
               Operating in full compliance with ISO 9001:2015 quality management, ASTM standards, and international engineering procurement practices.
             </p>
 
-            {/* Live Search */}
-            <div className="mt-8 flex justify-center">
-              <div className="relative w-full max-w-md">
-                <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
+            {/* Enhanced Live Search */}
+            <div className="mt-6 flex flex-col items-center gap-2">
+              <div className="relative w-full max-w-lg">
+                <Search
+                  size={19}
+                  className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"
+                />
                 <input
                   type="text"
-                  placeholder="Search divisions (e.g. Machinery, Construction, Procurement, Fleet, Warehousing, Technical)..."
+                  placeholder="Search divisions (e.g. Machinery, Steel, EPC, Cranes, Warehousing)..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-11 pr-4 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1B365D] transition-all bg-white shadow-xs"
+                  className="w-full pl-11 pr-16 py-3.5 rounded-xl border text-[15px] font-medium focus:outline-none focus:ring-2 focus:ring-[#1B365D] transition-all bg-white shadow-xs"
                   style={{ borderColor: theme.border }}
                 />
+                {searchQuery && (
+                  <button
+                    onClick={() => setSearchQuery("")}
+                    className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex items-center gap-1 text-[13.5px] font-bold text-slate-500 hover:text-slate-800 px-2 py-1 cursor-pointer"
+                  >
+                    <X size={15} />
+                    <span>Clear</span>
+                  </button>
+                )}
               </div>
+              <p className="text-[14px] font-semibold text-slate-500">
+                Showing {filtered.length} of {PROCUREMENT_SERVICES.length} industrial divisions
+              </p>
             </div>
           </div>
 
-          {/* Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filtered.map((svc) => {
-              const Icon = svc.icon;
-              return (
-                <div
-                  key={svc.id}
-                  id={svc.id}
-                  className="mp-card-hover rounded-3xl border overflow-hidden flex flex-col justify-between bg-white shadow-xs"
-                  style={{ borderColor: theme.border }}
-                >
-                  <div>
-                    {/* Card Image */}
-                    <div className="relative w-full h-52 bg-slate-100 overflow-hidden group">
-                      <Image
-                        src={svc.image}
-                        alt={svc.title}
-                        fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                      <div className="absolute top-4 left-4">
-                        <span className="text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1B365D]" style={{ borderColor: theme.border }}>
-                          {svc.tag}
-                        </span>
-                      </div>
-                    </div>
-
-                    {/* Content */}
-                    <div className="p-7">
-                      <div className="flex items-center gap-3 mb-3">
-                        <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style={{ backgroundColor: `${theme.navy}10` }}>
-                          <Icon size={20} style={{ color: theme.navy }} />
+          {filtered.length === 0 ? (
+            <div className="text-center py-14 px-6 bg-white rounded-3xl border border-slate-200 max-w-xl mx-auto">
+              <Package size={44} className="mx-auto text-slate-400 mb-3" />
+              <h3 className="text-[20px] font-black text-slate-900 mb-2">
+                No Procurement Division Found
+              </h3>
+              <p className="text-[15px] text-slate-600 mb-5">
+                No division matched &ldquo;{searchQuery}&rdquo;. Try another keyword like CNC, Rebar, EPC, Cranes, or Spares.
+              </p>
+              <button
+                onClick={() => setSearchQuery("")}
+                className="mp-btn px-6 py-2.5 rounded-xl text-[14.5px] font-extrabold uppercase tracking-wide text-white bg-[#1B365D] cursor-pointer"
+              >
+                Reset Search
+              </button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {filtered.map((svc) => {
+                const Icon = svc.icon;
+                return (
+                  <div
+                    key={svc.id}
+                    id={svc.id}
+                    className="mp-card-hover scroll-mt-24 rounded-2xl border overflow-hidden flex flex-col justify-between bg-white shadow-xs group"
+                    style={{ borderColor: theme.border }}
+                  >
+                    <div>
+                      <div className="relative w-full h-56 bg-slate-100 overflow-hidden">
+                        <Image
+                          src={svc.image}
+                          alt={svc.title}
+                          fill
+                          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                          className="object-cover mp-img-zoom"
+                        />
+                        <div className="absolute top-3 left-3">
+                          <span
+                            className="text-[13px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-full bg-white/95 border shadow-sm text-[#1B365D]"
+                            style={{ borderColor: theme.border }}
+                          >
+                            {svc.tag}
+                          </span>
                         </div>
-                        <div>
-                          <h3 className="text-lg font-black leading-tight" style={{ color: theme.navyDark }}>
+                      </div>
+
+                      <div className="p-6">
+                        <div className="flex items-start gap-3 mb-2.5">
+                          <div
+                            className="w-11 h-11 rounded-xl flex items-center justify-center shrink-0"
+                            style={{ backgroundColor: `${theme.navy}12` }}
+                          >
+                            <Icon size={21} style={{ color: theme.navy }} />
+                          </div>
+                          <h3
+                            className="text-[19px] sm:text-[20px] font-black leading-snug"
+                            style={{ color: theme.navyDark }}
+                          >
                             {svc.title}
                           </h3>
                         </div>
-                      </div>
 
-                      <p className="text-xs font-bold uppercase tracking-wider mb-3 text-[#16A34A]">
-                        {svc.subtitle}
-                      </p>
-
-                      <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                        {svc.desc}
-                      </p>
-
-                      {/* Deliverables */}
-                      <div className="space-y-2.5 pt-4 border-t" style={{ borderColor: "rgba(226, 232, 240, 0.7)" }}>
-                        <p className="text-xs font-extrabold uppercase tracking-wider" style={{ color: theme.navyDark }}>
-                          Division Specifications &amp; Standards:
+                        <p className="text-[13.5px] font-extrabold uppercase tracking-wide mb-2.5 text-[#16A34A]">
+                          {svc.subtitle}
                         </p>
-                        {svc.deliverables.map((d) => (
-                          <div key={d} className="flex items-start gap-2">
-                            <CheckCircle2 size={15} className="flex-shrink-0 mt-0.5 text-[#16A34A]" />
-                            <span className="text-xs font-medium text-slate-700 leading-snug">{d}</span>
-                          </div>
-                        ))}
+
+                        <p
+                          className="text-[15px] font-medium leading-relaxed mb-5"
+                          style={{ color: theme.textMuted }}
+                        >
+                          {svc.desc}
+                        </p>
+
+                        <div
+                          className="space-y-2.5 pt-4 border-t"
+                          style={{ borderColor: theme.border }}
+                        >
+                          <p
+                            className="text-[13.5px] font-extrabold uppercase tracking-wide"
+                            style={{ color: theme.navyDark }}
+                          >
+                            Division Specifications &amp; Standards:
+                          </p>
+                          {svc.deliverables.map((d) => (
+                            <div key={d} className="flex items-start gap-2">
+                              <CheckCircle2
+                                size={16}
+                                className="shrink-0 mt-0.5 text-[#16A34A]"
+                              />
+                              <span className="text-[14.5px] font-medium text-slate-700 leading-snug">
+                                {d}
+                              </span>
+                            </div>
+                          ))}
+                        </div>
                       </div>
                     </div>
-                  </div>
 
-                  <div className="p-7 pt-0">
-                    <Link
-                      href="/group-companies/max-pak-corrpration/contact"
-                      className="w-full py-3 rounded-xl border text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-slate-50 transition-colors cursor-pointer"
-                      style={{ borderColor: theme.border, color: theme.navyDark }}
-                    >
-                      <span>Inquire About This Division</span>
-                      <ArrowRight size={14} />
-                    </Link>
+                    <div className="px-6 pb-6 pt-0">
+                      <Link
+                        href={`/group-companies/max-pak-corrpration/contact?division=${encodeURIComponent(
+                          svc.divisionParam
+                        )}&topic=${encodeURIComponent(svc.title)}`}
+                        className="mp-btn w-full py-3 rounded-xl border text-[14.5px] font-extrabold uppercase tracking-wide flex items-center justify-center gap-2 hover:bg-[#1B365D] hover:text-white hover:border-[#1B365D] transition-colors cursor-pointer"
+                        style={{ borderColor: theme.border, color: theme.navyDark }}
+                      >
+                        <span>Inquire About This Division</span>
+                        <ArrowRight size={15} />
+                      </Link>
+                    </div>
                   </div>
-                </div>
-              );
-            })}
-          </div>
+                );
+              })}
+            </div>
+          )}
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-14 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-screen-xl">
-          <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
-            <div>
-              <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#16A34A]">
-                CERTIFIED INDUSTRIAL TRADING &amp; COMMERCIAL SUPPLIES
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navyDark }}>
-                Procure Certified Industrial Materials With Confidence
-              </h2>
-              <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                Speak with our senior procurement engineers to initiate bill of quantities (BOQ) review, mill test certifications, and scheduled batch shipments.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap gap-4 flex-shrink-0 w-full lg:w-auto">
-              <Link
-                href="/group-companies/max-pak-corrpration/contact"
-                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white flex items-center gap-2 transition-all duration-300 shadow-md hover:opacity-95 cursor-pointer"
-                style={{ backgroundColor: theme.navy }}
-              >
-                <span>Request Quotation</span>
-                <ArrowRight size={15} />
-              </Link>
-              <a
-                href="tel:00924238924737"
-                className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm font-bold border-2 flex items-center gap-2 transition-all duration-300 hover:bg-slate-50 cursor-pointer"
-                style={{ borderColor: theme.navy, color: theme.navy }}
-              >
-                <Phone size={15} />
-                <span>0092-42-38924737</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <MaxPakCTABanner
+        eyebrow="CERTIFIED INDUSTRIAL TRADING & COMMERCIAL SUPPLIES"
+        title="Procure Certified Industrial Materials With Confidence"
+        description="Speak with our senior procurement engineers to initiate bill of quantities (BOQ) review, mill test certifications, and scheduled batch shipments."
+      />
 
       <MaxPakFooter />
     </main>

@@ -1,4 +1,4 @@
-// Comprehensive Data Store for Swiss Home - Real Estate & Housing Development
+// Comprehensive Data Store for Swiss Homes - Real Estate & Housing Development
 
 export const HERO_SLIDES = [
   {
@@ -7,9 +7,10 @@ export const HERO_SLIDES = [
     title: "Swiss Enclave Signature Smart Villas",
     subtitle:
       "Architecturally stunning 10 Marla, 1 Kanal, and 2 Kanal luxury villas featuring Italian marble, German-fitted kitchens, integrated solar microgrids, and private lush landscaped lawns.",
-    image: "/swisshomes/hero_luxury_villas.jpg",
+    image: "/swisshomes/hero_master_community.jpg",
     ctaText: "Explore Signature Villas",
     ctaLink: "#listings",
+    category: "Residential Villas",
     tag: "Ready For Possession",
   },
   {
@@ -18,9 +19,10 @@ export const HERO_SLIDES = [
     title: "Luxury High-Rise Towers & Sky Penthouses",
     subtitle:
       "Iconic high-rise residential towers offering panoramic metropolitan skylines, private infinity plunge pools, high-speed smart elevators, and 24/7 executive concierge.",
-    image: "/swisshomes/hero_highrise_apartments.jpg",
+    image: "/swisshomes/card_gated_society.jpg",
     ctaText: "View Luxury Apartments",
     ctaLink: "#listings",
+    category: "Luxury Apartments",
     tag: "High Capital Appreciation",
   },
   {
@@ -29,9 +31,10 @@ export const HERO_SLIDES = [
     title: "Master-Planned Gated Housing Societies",
     subtitle:
       "Secure eco-friendly residential enclaves equipped with 100% subterranean utilities, wide carpeted 150-ft boulevards, family theme parks, civic clubs, and international schools.",
-    image: "/swisshomes/hero_master_community.jpg",
+    image: "/images/walton/hero_infrastructure.jpg",
     ctaText: "Discover Master Communities",
     ctaLink: "#listings",
+    category: "Gated Communities",
     tag: "100% LDA / CDA Approved",
   },
   {
@@ -43,6 +46,7 @@ export const HERO_SLIDES = [
     image: "/swisshomes/hero_commercial_plaza.jpg",
     ctaText: "Explore Commercial Real Estate",
     ctaLink: "#listings",
+    category: "Commercial Plazas",
     tag: "Guaranteed Rental Yields",
   },
 ];
@@ -59,7 +63,7 @@ export const PROPERTY_LISTINGS = [
     area: "1 Kanal (4,500 sq ft covered)",
     status: "Ready for Possession",
     badge: "Featured Masterpiece",
-    image: "/swisshomes/card_villa_exterior.jpg",
+    image: "/swisshomes/card_designer_kitchen.jpg",
     summary:
       "A bespoke architectural villa featuring Spanish porcelain facade, double-height lobby with crystal chandelier, 5 master ensuite bedrooms, heated indoor plunge pool, and smart iPad automation.",
     specs: {
@@ -90,7 +94,7 @@ export const PROPERTY_LISTINGS = [
     area: "10 Marla (3,100 sq ft covered)",
     status: "Ready for Possession",
     badge: "Scenic View",
-    image: "/swisshomes/hero_luxury_villas.jpg",
+    image: "/swissshuts/card_dining_bistro.jpg",
     summary:
       "Contemporary minimalist two-story residence overlooking the Margalla Hills, engineered with thermally insulated cavity walls, floor-to-ceiling glass, and a rooftop star-gazing deck.",
     specs: {
@@ -121,7 +125,7 @@ export const PROPERTY_LISTINGS = [
     area: "2 Kanal (8,200 sq ft covered)",
     status: "Ready for Possession",
     badge: "Royal Landmark",
-    image: "/swisshomes/card_villa_exterior.jpg",
+    image: "/ROYSONS Slider Image 9.jpeg",
     summary:
       "A grand palatial estate combining European neoclassical facades with cutting-edge smart infrastructure, expansive heated private swimming pool, private gymnasium, and lush rolling lawns.",
     specs: {
@@ -152,7 +156,7 @@ export const PROPERTY_LISTINGS = [
     area: "5 Marla (1,950 sq ft covered)",
     status: "Ready for Possession",
     badge: "Best Value",
-    image: "/swisshomes/card_smart_townhouse.jpg",
+    image: "/images/walton/service_07_quantity_surveying.jpg",
     summary:
       "Optimized modern living engineered for nuclear families, featuring high ceilings, zero wasted space, imported kitchen fittings, energy-efficient LED architecture, and car porch.",
     specs: {
@@ -200,7 +204,7 @@ export const PROPERTY_LISTINGS = [
       "Direct Private Keycard Elevator Entry",
       "Double-Height Living Room with 22ft Windows",
       "Italian Snaidero Custom Kitchen",
-      "Executive Cigar Lounge & Wine Cellar Nook",
+      "Executive Cigar Lounge & Private Study Nook",
       "Access to Tower Gym, Spa & Valet Service",
     ],
     installmentPlan: "20% Booking, 12 Quarterly Installments",
@@ -216,7 +220,7 @@ export const PROPERTY_LISTINGS = [
     area: "3-Bedroom Suite (2,650 sq ft)",
     status: "Ready for Fit-Out",
     badge: "Capital Luxury",
-    image: "/swisshomes/hero_highrise_apartments.jpg",
+    image: "/images/walton/hero_modern_architecture.jpg",
     summary:
       "Prestigious high-rise apartment offering sweeping unobstructed vistas of the Margalla National Park, floor-to-ceiling soundproof glazing, central air conditioning, and basement parking.",
     specs: {
@@ -247,9 +251,9 @@ export const PROPERTY_LISTINGS = [
     area: "Studio & 1-Bed Suites (650 – 850 sq ft)",
     status: "Under Construction",
     badge: "High Rental Yield",
-    image: "/swisshomes/card_designer_kitchen.jpg",
+    image: "/swisshomes/hero_highrise_apartments.jpg",
     summary:
-      "Fully serviced corporate suites designed for overseas executives, business travelers, and high-yield AirBnB investors, delivering projected 12-14% annual net rental return.",
+      "Fully serviced corporate suites designed for overseas executives, business travelers, and high-yield investors, delivering projected 12-14% annual net rental return.",
     specs: {
       bedrooms: "1 Executive Bedroom",
       bathrooms: "1 Luxury Bathroom",
@@ -280,7 +284,7 @@ export const PROPERTY_LISTINGS = [
     area: "500 Acres Master Concession",
     status: "Active Development Phase 1 & 2",
     badge: "LDA Approved",
-    image: "/swisshomes/card_gated_society.jpg",
+    image: "/neomcity/hero_smart_city.jpg",
     summary:
       "A flagship sustainable residential community featuring 5, 10 Marla, 1 & 2 Kanal residential and commercial plots, subterranean fiber electricity, 40-acre central lake park, and international schools.",
     specs: {
@@ -311,7 +315,7 @@ export const PROPERTY_LISTINGS = [
     area: "350 Acres Smart Housing Zone",
     status: "Booking Open – Early Bird Discount",
     badge: "CDA Compliant",
-    image: "/swisshomes/hero_master_community.jpg",
+    image: "/images/blog/building_diversified_future_header.jpg",
     summary:
       "Surrounded by natural hills and fresh mountain streams, offering scenic valley plots, an automated smart municipal operations center, hospital complex, and sports city.",
     specs: {
@@ -344,7 +348,7 @@ export const PROPERTY_LISTINGS = [
     area: "2 Acres (16 Kanals Private Land)",
     status: "Developed with Luxury Spanish Farm Villa",
     badge: "Serene Agro Living",
-    image: "/swisshomes/hero_master_community.jpg",
+    image: "/images/walton/sustainability_hero.jpg",
     summary:
       "Exclusive rural luxury farmhouse compound featuring organic olive and citrus orchards, a 4-bedroom Spanish country manor, private stable for thoroughbred horses, and deep tube-well water supply.",
     specs: {
@@ -377,7 +381,7 @@ export const PROPERTY_LISTINGS = [
     area: "G+9 Story Mixed-Use Commercial Complex",
     status: "Under Construction – 60% Slab Casted",
     badge: "Institutional Grade",
-    image: "/swisshomes/card_commercial_arcade.jpg",
+    image: "/images/walton/project_02_commercial.jpg",
     summary:
       "Prime front-facing commercial landmark hosting international retail brands on Ground, Mezzanine, and First floors, corporate IT headquarters on upper floors, and rooftop revolving restaurant.",
     specs: {
@@ -408,7 +412,7 @@ export const PROPERTY_LISTINGS = [
     area: "4 Marla & 8 Marla Commercial Concessions",
     status: "Ready for Construction (G+6 Allowed)",
     badge: "High Capital Gain",
-    image: "/swisshomes/hero_commercial_plaza.jpg",
+    image: "/commerical.png",
     summary:
       "Commercial plot concessions approved for G+6 floor development, situated right at the entrance of a 5,000-resident gated community with dedicated front parking and high commercial exposure.",
     specs: {
@@ -441,7 +445,7 @@ export const PROPERTY_LISTINGS = [
     area: "3-Story Townhouse (2,400 sq ft)",
     status: "Ready for Possession",
     badge: "Modern Urban Living",
-    image: "/swisshomes/card_smart_townhouse.jpg",
+    image: "/images/pakconsult/about_hero.jpg",
     summary:
       "Three-story urban townhomes featuring rooftop patio with outdoor kitchen, open-plan Nordic living room, double car garage, solar panels, and automated energy management.",
     specs: {

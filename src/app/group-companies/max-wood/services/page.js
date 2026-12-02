@@ -54,7 +54,7 @@ export default function MaxWoodServicesPage() {
 
       {/* ─── HERO ─── */}
       <section
-        className="relative py-14 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
+        className="relative py-10 sm:py-14 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl text-center max-w-3xl">
@@ -87,7 +87,7 @@ export default function MaxWoodServicesPage() {
       </section>
 
       {/* ─── DETAILED SERVICE VERTICALS ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-screen-xl space-y-20">
           {SERVICES_LIST.map((srv, idx) => {
             const Icon = srv.icon;
@@ -117,7 +117,7 @@ export default function MaxWoodServicesPage() {
                     <div className="absolute inset-0 bg-gradient-to-t from-[#21140A]/85 via-transparent to-transparent" />
                     <div className="absolute bottom-5 left-5 right-5 p-4 rounded-xl bg-white/95 backdrop-blur-md border text-[#5C3A21] shadow-md flex items-center justify-between">
                       <div>
-                        <span className="text-[10px] font-black uppercase tracking-widest text-[#BA7A3E] block">
+                        <span className="text-xs font-black uppercase tracking-widest text-[#BA7A3E] block">
                           Manufacturing Vertical #{idx + 1}
                         </span>
                         <strong className="text-sm font-black uppercase text-[#3A2312]">

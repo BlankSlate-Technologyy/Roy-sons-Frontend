@@ -92,6 +92,26 @@ const nextConfig = {
         destination: "/group-companies/TDRC",
         permanent: true,
       },
+      {
+        source: "/group-companies/max-pak-corporation/:path*",
+        destination: "/group-companies/max-pak-corrpration/:path*",
+        permanent: true,
+      },
+      {
+        source: "/group-companies/max-pak-corporation",
+        destination: "/group-companies/max-pak-corrpration",
+        permanent: true,
+      },
+      {
+        source: "/group-companies/max-pak/:path*",
+        destination: "/group-companies/max-pak-corrpration/:path*",
+        permanent: true,
+      },
+      {
+        source: "/group-companies/max-pak",
+        destination: "/group-companies/max-pak-corrpration",
+        permanent: true,
+      },
     ];
   },
 };

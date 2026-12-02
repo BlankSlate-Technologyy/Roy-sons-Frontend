@@ -31,6 +31,7 @@ import {
   SectionHeading,
   AnimatedCounter,
 } from "../components/DesertDevShared";
+import { DESERT_DEV_TEAM } from "../desert-dev-data";
 
 const ABOUT_STATS = [
   { value: "25+", label: "Years Environmental\nEngineering Experience", icon: Award },
@@ -69,7 +70,7 @@ export default function DesertDevAboutPage() {
       <DesertDevNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-18 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
@@ -108,7 +109,7 @@ export default function DesertDevAboutPage() {
             <div className="lg:col-span-5 w-full flex justify-center">
               <div className="relative w-full max-w-[500px] h-[360px] sm:h-[420px] rounded-3xl overflow-hidden shadow-xl border group bg-emerald-50/50" style={{ borderColor: theme.border }}>
                 <Image
-                  src="/desertdev/hero_afforestation.jpg"
+                  src="/desertdev/sust_hero_restoration.jpg"
                   alt="Desert Development Corporation Ecological Command"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -131,7 +132,7 @@ export default function DesertDevAboutPage() {
       </section>
 
       {/* Animated Number Counters */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
             {ABOUT_STATS.map((stat, idx) => {
@@ -159,13 +160,13 @@ export default function DesertDevAboutPage() {
       </section>
 
       {/* Mission & Vision Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Left Graphic */}
             <div className="relative w-full h-[380px] rounded-3xl overflow-hidden border shadow-lg group bg-emerald-50/50" style={{ borderColor: theme.border }}>
               <Image
-                src="/desertdev_hero_rehab.svg"
+                src="/desertdev/about_mission_vision.jpg"
                 alt="Afforestation and Desert Land Reclamation"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -203,7 +204,7 @@ export default function DesertDevAboutPage() {
       </section>
 
       {/* Core Values Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Guiding Principles</SectionLabel>
@@ -236,13 +237,77 @@ export default function DesertDevAboutPage() {
 
                   <div className="mt-6 pt-4 border-t flex items-center gap-2" style={{ borderColor: theme.border }}>
                     <CheckCircle2 size={15} style={{ color: theme.emerald }} />
-                    <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.primary }}>
+                    <span className="text-xs font-bold uppercase tracking-wider" style={{ color: theme.primary }}>
                       UNCCD Aligned
                     </span>
                   </div>
                 </div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Environmental Leadership & Engineering Scientists Team */}
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
+        <div className="mx-auto max-w-screen-xl">
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <SectionLabel center>Institute Leadership</SectionLabel>
+            <SectionHeading center>Environmental Leadership &amp; Engineering Scientists</SectionHeading>
+            <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
+              Meet our multidisciplinary council of doctorate hydrologists, geoscientists, soil chemists, and agrivoltaic engineers executing national-scale environmental mandates.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {DESERT_DEV_TEAM.map((member, idx) => (
+              <div
+                key={idx}
+                className="rounded-3xl border overflow-hidden bg-white hover:shadow-xl transition-all duration-300 flex flex-col group"
+                style={{ borderColor: theme.border }}
+              >
+                <div className="relative h-64 w-full overflow-hidden bg-slate-100">
+                  <Image
+                    src={member.image}
+                    alt={member.name}
+                    fill
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
+                  <div className="absolute top-3 left-3 bg-[#0D3025]/85 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full">
+                    {member.credentials.split(",")[0]}
+                  </div>
+                </div>
+
+                <div className="p-6 flex-1 flex flex-col justify-between">
+                  <div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#2D7D62] block mb-1">
+                      {member.role}
+                    </span>
+                    <h4 className="text-xl font-black uppercase tracking-tight mb-2" style={{ color: theme.darkGreen }}>
+                      {member.name}
+                    </h4>
+                    <p className="text-xs sm:text-sm text-slate-500 font-semibold mb-3">
+                      {member.credentials}
+                    </p>
+                    <p className="text-sm font-medium text-slate-600 mb-5 leading-relaxed">
+                      {member.bio}
+                    </p>
+                  </div>
+
+                  <div className="pt-4 border-t flex flex-wrap gap-1.5" style={{ borderColor: theme.border }}>
+                    {member.specialties.map((spec, sIdx) => (
+                      <span
+                        key={sIdx}
+                        className="text-xs font-bold px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-800"
+                      >
+                        {spec}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>

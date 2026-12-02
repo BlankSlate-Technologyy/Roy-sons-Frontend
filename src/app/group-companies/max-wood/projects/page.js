@@ -57,7 +57,7 @@ export default function MaxWoodProjectsPage() {
 
       {/* ─── HERO ─── */}
       <section
-        className="relative py-14 lg:py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
+        className="relative py-10 sm:py-14 px-4 sm:px-6 lg:px-8 border-b bg-[#FDFBF7]"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl text-center max-w-3xl">
@@ -96,7 +96,7 @@ export default function MaxWoodProjectsPage() {
       </section>
 
       {/* ─── PROJECTS LIST ─── */}
-      <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-screen-xl space-y-16">
           {filteredProjects.map((proj, idx) => {
             const isEven = idx % 2 === 0;
@@ -123,7 +123,7 @@ export default function MaxWoodProjectsPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#21140A]/85 via-transparent to-transparent" />
                     <div className="absolute top-4 left-4">
-                      <span className="text-[10px] font-black uppercase tracking-widest bg-white/95 px-3 py-1 rounded-full text-[#5C3A21] shadow-xs">
+                      <span className="text-xs font-black uppercase tracking-widest bg-white/95 px-3 py-1 rounded-full text-[#5C3A21] shadow-xs">
                         {proj.tag}
                       </span>
                     </div>
@@ -148,11 +148,11 @@ export default function MaxWoodProjectsPage() {
 
                   <div className="grid grid-cols-2 gap-3 text-xs p-3.5 rounded-xl bg-white border" style={{ borderColor: theme.border }}>
                     <div>
-                      <span className="text-slate-400 font-bold uppercase tracking-wider block text-[10px]">Client</span>
+                      <span className="text-slate-500 font-bold uppercase tracking-wider block text-xs">Client</span>
                       <span className="font-semibold text-slate-800">{proj.client}</span>
                     </div>
                     <div>
-                      <span className="text-slate-400 font-bold uppercase tracking-wider block text-[10px]">Duration</span>
+                      <span className="text-slate-500 font-bold uppercase tracking-wider block text-xs">Duration</span>
                       <span className="font-semibold text-slate-800">{proj.duration}</span>
                     </div>
                   </div>

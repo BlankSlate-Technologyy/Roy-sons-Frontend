@@ -78,7 +78,7 @@ export default function DesertDevSolutionsPage() {
 
       {/* ─── 1. PAGE HEADER BANNER ─── */}
       <section
-        className="relative py-20 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        className="relative py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -197,7 +197,7 @@ export default function DesertDevSolutionsPage() {
       </section>
 
       {/* ─── 3. LISTINGS GRID ─── */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-12 sm:py-14 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-screen-xl">
           {filteredListings.length === 0 ? (
             <div className="text-center py-20 p-8 rounded-3xl border bg-slate-50" style={{ borderColor: theme.border }}>

@@ -54,6 +54,7 @@ import {
   SIGNATURE_PROJECTS,
   PROCESS_STEPS,
   FAQS,
+  DESERT_DEV_TEAM,
 } from "./desert-dev-data";
 
 const HERO_SLIDES = [
@@ -174,7 +175,7 @@ export default function DesertDevHomePage() {
 
       {/* ─── 1. HERO SECTION (INTERACTIVE SLIDER + ENTERPRISE MISSION) ─── */}
       <section
-        className="relative py-16 lg:py-24 px-4 sm:px-6 lg:px-8 border-b bg-white"
+        className="relative py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white"
         style={{ borderColor: theme.border }}
       >
         <div className="mx-auto max-w-screen-xl">
@@ -367,7 +368,7 @@ export default function DesertDevHomePage() {
       </section>
 
       {/* ─── 3. CORE SERVICE DISCIPLINES ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Engineering Capabilities</SectionLabel>
@@ -432,7 +433,7 @@ export default function DesertDevHomePage() {
       </section>
 
       {/* ─── 4. INTERACTIVE CATALOG & SPECIFICATION MODAL SHOWCASE ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
             <div>
@@ -533,7 +534,7 @@ export default function DesertDevHomePage() {
       </section>
 
       {/* ─── 5. ARID GEOMORPHOLOGY & TERRAIN GUIDE ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <SectionLabel center>Terrain Classification</SectionLabel>
@@ -623,7 +624,7 @@ export default function DesertDevHomePage() {
       </section>
 
       {/* ─── 6. TURNKEY SCIENTIFIC RECLAMATION PIPELINE ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Turnkey Execution</SectionLabel>
@@ -656,7 +657,7 @@ export default function DesertDevHomePage() {
       </section>
 
       {/* ─── 7. SIGNATURE PROJECTS CASE STUDIES ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
             <div>
@@ -733,8 +734,81 @@ export default function DesertDevHomePage() {
         </div>
       </section>
 
+      {/* ─── ENVIRONMENTAL LEADERSHIP & ENGINEERING SCIENTISTS ─── */}
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+        <div className="mx-auto max-w-screen-xl">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
+            <div>
+              <SectionLabel>Scientific Leadership</SectionLabel>
+              <SectionHeading>Environmental Leadership &amp; Engineering Scientists</SectionHeading>
+              <p className="text-sm sm:text-base font-medium mt-2 max-w-2xl" style={{ color: theme.textMuted }}>
+                Led by internationally published doctorate hydrologists, geoscientists, and soil remediation engineers dedicated to reversing desertification.
+              </p>
+            </div>
+            <Link
+              href="/group-companies/desert-development/about"
+              className="mt-4 md:mt-0 inline-flex items-center gap-2 text-xs sm:text-sm font-black uppercase tracking-widest text-[#1B4D3E] hover:underline"
+            >
+              <span>Learn About Our Institute</span>
+              <ArrowRight size={15} />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {DESERT_DEV_TEAM.map((member, idx) => (
+              <div
+                key={idx}
+                className="rounded-3xl border overflow-hidden bg-white hover:shadow-xl transition-all duration-300 flex flex-col group"
+                style={{ borderColor: theme.border }}
+              >
+                <div className="relative h-64 w-full overflow-hidden bg-slate-100">
+                  <Image
+                    src={member.image}
+                    alt={member.name}
+                    fill
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
+                  <div className="absolute top-3 left-3 bg-[#0D3025]/85 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full">
+                    {member.credentials.split(",")[0]}
+                  </div>
+                </div>
+
+                <div className="p-6 flex-1 flex flex-col justify-between">
+                  <div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#2D7D62] block mb-1">
+                      {member.role}
+                    </span>
+                    <h4 className="text-xl font-black uppercase tracking-tight mb-2" style={{ color: theme.darkGreen }}>
+                      {member.name}
+                    </h4>
+                    <p className="text-xs sm:text-sm text-slate-500 font-semibold mb-3">
+                      {member.credentials}
+                    </p>
+                    <p className="text-sm font-medium text-slate-600 mb-5 leading-relaxed">
+                      {member.bio}
+                    </p>
+                  </div>
+
+                  <div className="pt-4 border-t flex flex-wrap gap-1.5" style={{ borderColor: theme.border }}>
+                    {member.specialties.map((spec, sIdx) => (
+                      <span
+                        key={sIdx}
+                        className="text-xs font-bold px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-800"
+                      >
+                        {spec}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ─── 8. CONSULTATION & FEASIBILITY ESTIMATOR ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6">
@@ -796,26 +870,26 @@ export default function DesertDevHomePage() {
                 <form className="space-y-4" onSubmit={handleAssessmentSubmit}>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="text-[11px] font-bold uppercase tracking-wider block mb-1 text-slate-600">Full Name</label>
+                      <label className="text-xs font-bold uppercase tracking-wider block mb-1.5 text-slate-700">Full Name</label>
                       <input
                         type="text"
                         required
                         value={assessmentForm.fullName}
                         onChange={(e) => setAssessmentForm({ ...assessmentForm, fullName: e.target.value })}
                         placeholder="Dr. / Engr. / Mr. Name"
-                        className="w-full text-xs p-3 rounded-xl border focus:outline-[#1B4D3E]"
+                        className="w-full text-sm p-3.5 rounded-xl border focus:outline-[#1B4D3E]"
                         style={{ borderColor: theme.border }}
                       />
                     </div>
                     <div>
-                      <label className="text-[11px] font-bold uppercase tracking-wider block mb-1 text-slate-600">Organization / Entity</label>
+                      <label className="text-xs font-bold uppercase tracking-wider block mb-1.5 text-slate-700">Organization / Entity</label>
                       <input
                         type="text"
                         required
                         value={assessmentForm.organization}
                         onChange={(e) => setAssessmentForm({ ...assessmentForm, organization: e.target.value })}
                         placeholder="Agency / Corporation"
-                        className="w-full text-xs p-3 rounded-xl border focus:outline-[#1B4D3E]"
+                        className="w-full text-sm p-3.5 rounded-xl border focus:outline-[#1B4D3E]"
                         style={{ borderColor: theme.border }}
                       />
                     </div>
@@ -823,37 +897,37 @@ export default function DesertDevHomePage() {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="text-[11px] font-bold uppercase tracking-wider block mb-1 text-slate-600">Email Address</label>
+                      <label className="text-xs font-bold uppercase tracking-wider block mb-1.5 text-slate-700">Email Address</label>
                       <input
                         type="email"
                         required
                         value={assessmentForm.email}
                         onChange={(e) => setAssessmentForm({ ...assessmentForm, email: e.target.value })}
                         placeholder="contact@domain.com"
-                        className="w-full text-xs p-3 rounded-xl border focus:outline-[#1B4D3E]"
+                        className="w-full text-sm p-3.5 rounded-xl border focus:outline-[#1B4D3E]"
                         style={{ borderColor: theme.border }}
                       />
                     </div>
                     <div>
-                      <label className="text-[11px] font-bold uppercase tracking-wider block mb-1 text-slate-600">Phone / WhatsApp</label>
+                      <label className="text-xs font-bold uppercase tracking-wider block mb-1.5 text-slate-700">Phone / WhatsApp</label>
                       <input
                         type="tel"
                         required
                         value={assessmentForm.phone}
                         onChange={(e) => setAssessmentForm({ ...assessmentForm, phone: e.target.value })}
                         placeholder="+92 300 1234567"
-                        className="w-full text-xs p-3 rounded-xl border focus:outline-[#1B4D3E]"
+                        className="w-full text-sm p-3.5 rounded-xl border focus:outline-[#1B4D3E]"
                         style={{ borderColor: theme.border }}
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="text-[11px] font-bold uppercase tracking-wider block mb-1 text-slate-600">Primary Solution Required</label>
+                    <label className="text-xs font-bold uppercase tracking-wider block mb-1.5 text-slate-700">Primary Solution Required</label>
                     <select
                       value={assessmentForm.solution}
                       onChange={(e) => setAssessmentForm({ ...assessmentForm, solution: e.target.value })}
-                      className="w-full text-xs p-3 rounded-xl border bg-white focus:outline-[#1B4D3E]"
+                      className="w-full text-sm p-3.5 rounded-xl border bg-white focus:outline-[#1B4D3E]"
                       style={{ borderColor: theme.border }}
                     >
                       <option>Desert Rehabilitation &amp; Sand Dune Fixation</option>
@@ -866,13 +940,13 @@ export default function DesertDevHomePage() {
                   </div>
 
                   <div>
-                    <label className="text-[11px] font-bold uppercase tracking-wider block mb-1 text-slate-600">Approximate Land Area (Hectares) &amp; Coordinates</label>
+                    <label className="text-xs font-bold uppercase tracking-wider block mb-1.5 text-slate-700">Approximate Land Area (Hectares) &amp; Coordinates</label>
                     <textarea
                       rows={3}
                       value={assessmentForm.message}
                       onChange={(e) => setAssessmentForm({ ...assessmentForm, message: e.target.value })}
                       placeholder="Provide approximate scale (e.g. 2,500 Hectares in Cholistan), soil conditions, and target objectives..."
-                      className="w-full text-xs p-3 rounded-xl border focus:outline-[#1B4D3E]"
+                      className="w-full text-sm p-3.5 rounded-xl border focus:outline-[#1B4D3E]"
                       style={{ borderColor: theme.border }}
                     />
                   </div>
@@ -880,10 +954,10 @@ export default function DesertDevHomePage() {
                   <button
                     type="submit"
                     disabled={assessmentSubmitting}
-                    className="w-full py-3.5 rounded-xl text-xs font-black uppercase tracking-widest text-white shadow-md hover:shadow-lg transition-all duration-300 hover:opacity-95 disabled:opacity-60 cursor-pointer flex items-center justify-center gap-2"
+                    className="w-full py-4 rounded-xl text-sm font-black uppercase tracking-widest text-white shadow-md hover:shadow-lg transition-all duration-300 hover:opacity-95 disabled:opacity-60 cursor-pointer flex items-center justify-center gap-2"
                     style={{ backgroundColor: theme.primary }}
                   >
-                    <Send size={14} />
+                    <Send size={15} />
                     <span>{assessmentSubmitting ? "Submitting Request..." : "Submit Land Assessment Request"}</span>
                   </button>
                 </form>
@@ -894,7 +968,7 @@ export default function DesertDevHomePage() {
       </section>
 
       {/* ─── 9. FREQUENTLY ASKED QUESTIONS ─── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-[#F7FBF9]" style={{ borderColor: theme.border }}>
+      <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <SectionLabel center>Technical Inquiries</SectionLabel>

@@ -138,7 +138,7 @@ export default function MaxWoodContactPage() {
       <MaxWoodNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto">
             <SectionLabel center>Interior Architecture &amp; Joinery Consultation</SectionLabel>
@@ -173,7 +173,7 @@ export default function MaxWoodContactPage() {
       </section>
 
       {/* Main Quotation & Office Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Contact Information */}
@@ -197,7 +197,7 @@ export default function MaxWoodContactPage() {
                       <h4 className="text-base font-black" style={{ color: theme.darkWood }}>
                         {office.city}
                       </h4>
-                      <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-50 border text-[#8B5A2B]" style={{ borderColor: theme.border }}>
+                      <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-50 border text-[#8B5A2B]" style={{ borderColor: theme.border }}>
                         {office.tag}
                       </span>
                     </div>

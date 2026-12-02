@@ -53,7 +53,7 @@ const DESERT_SERVICES = [
     title: "Arid Land Reclamation & Soil Regeneration",
     subtitle: "Biochar Inoculation, Salinity Leaching & Organic Enrichment",
     desc: "Transforming hypersaline, barren arid soils into productive agricultural and commercial development acreage through scientific soil remediation.",
-    image: "/desertdev/sustainable_earthworks.jpg",
+    image: "/desertdev/laser_land_grading.jpg",
     tag: "Soil Reclamation",
     icon: Layers,
     deliverables: [
@@ -83,7 +83,7 @@ const DESERT_SERVICES = [
     title: "Deep Aquifer & Solar Drip Water Management",
     subtitle: "Subsurface Drip, Solar Deep Wells & Aquifer Recharge",
     desc: "Comprehensive arid water hydrology covering solar-powered deep tube wells, brackish water desalination, and zero-evaporation subsurface drip systems.",
-    image: "/desertdev/solar_irrigation.jpg",
+    image: "/desertdev/solar_deep_well.jpg",
     tag: "Water Hydrology",
     icon: Droplets,
     deliverables: [
@@ -98,7 +98,7 @@ const DESERT_SERVICES = [
     title: "Large-Scale Afforestation & Green Belts",
     subtitle: "Native Acacia, Prosopis, Tamarisk & Olive Plantation",
     desc: "Designing and planting mega-scale green wall corridors and bio-diverse forest belts to sequester carbon, restore wildlife habitats, and cool microclimates.",
-    image: "/desertdev/hero_afforestation.jpg",
+    image: "/desertdev/drone_seed_dispersion.jpg",
     tag: "Afforestation",
     icon: Trees,
     deliverables: [
@@ -147,7 +147,7 @@ export default function DesertDevServicesPage() {
       <DesertDevNavbar />
 
       {/* Hero Section */}
-      <section className="relative py-20 lg:py-28 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="relative py-14 sm:py-18 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
@@ -186,7 +186,7 @@ export default function DesertDevServicesPage() {
             <div className="lg:col-span-5 w-full flex justify-center">
               <div className="relative w-full max-w-[500px] h-[360px] sm:h-[420px] rounded-3xl overflow-hidden shadow-xl border group bg-emerald-50/50" style={{ borderColor: theme.border }}>
                 <Image
-                  src="/desertdev_hero_rehab.svg"
+                  src="/desertdev/services_hero_main.jpg"
                   alt="Desert Development Environmental Divisions"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -209,7 +209,7 @@ export default function DesertDevServicesPage() {
       </section>
 
       {/* Metrics Section */}
-      <section className="py-14 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section className="py-12 sm:py-14 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {SERVICE_STATS.map((stat, idx) => {
@@ -237,7 +237,7 @@ export default function DesertDevServicesPage() {
       </section>
 
       {/* Services Grid Section */}
-      <section id="services-catalog" className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
+      <section id="services-catalog" className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <SectionLabel center>Our Core Divisions</SectionLabel>
