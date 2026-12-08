@@ -12,7 +12,7 @@ export const MAXPAK_TEAM = [
     specialty: "Industrial Trading & National EPC Strategy",
     divisionParam: "Turnkey EPC Engineering Procurement",
     icon: Briefcase,
-    bio: "Steering Max Pak Corporation's strategic mill partnerships, multi-million-dollar EPC equipment tenders, and long-term industrial supply contracts across Pakistan's energy, port, and motorway sectors.",
+    bio: "Steering Max Pak Corporation's strategic mill partnerships, multi million dollar EPC equipment tenders, and long term industrial supply contracts across Pakistan's energy, port, and motorway sectors.",
     achievements: [
       "Directed 2,500+ Industrial & EPC Supply Mandates",
       "Built Direct OEM Alliances Across Europe & Asia",
@@ -29,10 +29,10 @@ export const MAXPAK_TEAM = [
     specialty: "OEM Contracting & Bulk Steel Allocations",
     divisionParam: "Construction Materials & Structural Steel",
     icon: Globe,
-    bio: "Overseeing international vendor pre-qualification, factory-gate pricing negotiations, Letter of Credit (LC) structuring, and bulk ASTM steel and CNC machinery allocations from certified mills.",
+    bio: "Overseeing international vendor pre qualification, factory gate pricing negotiations, Letter of Credit (LC) structuring, and bulk ASTM steel and CNC machinery allocations from certified mills.",
     achievements: [
       "250,000+ MT Structural Steel & Rebar Sourced",
-      "Zero-Default International LC Compliance Record",
+      "Zero Default International LC Compliance Record",
     ],
   },
   {
@@ -43,13 +43,13 @@ export const MAXPAK_TEAM = [
     experience: "17+ Years Experience",
     location: "Karachi Port Qasim & Lahore Logistics Hub",
     image: "/maxpak/team_logistics_nadia.jpg",
-    specialty: "Customs Clearance & Heavy-Haul Transit",
+    specialty: "Customs Clearance & Heavy Haul Transit",
     divisionParam: "Warehousing, Logistics & Supply Chain",
     icon: Truck,
-    bio: "Managing bonded port clearance at Karachi and Gwadar, GPS-tracked multi-axle heavy haulage fleets, and vendor-managed inventory hubs ensuring 99.2% on-time in-full site delivery.",
+    bio: "Managing bonded port clearance at Karachi and Gwadar, GPS tracked multi axle heavy haulage fleets, and vendor managed inventory hubs ensuring 99.2% on time in full site delivery.",
     achievements: [
-      "99.2% On-Time In-Full (OTIF) Delivery Benchmark",
-      "Zero-Demurrage Green-Channel Customs Desk",
+      "99.2% On Time In Full (OTIF) Delivery Benchmark",
+      "Zero Demurrage Green Channel Customs Desk",
     ],
   },
   {
@@ -63,7 +63,7 @@ export const MAXPAK_TEAM = [
     specialty: "EN 10204 3.1 MTCs, NDT & Commissioning",
     divisionParam: "Technical Support & Spare Parts",
     icon: ShieldCheck,
-    bio: "Supervising third-party SGS/TUV pre-shipment inspections, ultrasonic non-destructive testing (NDT), ASME pressure verification, and on-site mechanical commissioning for heavy machinery lines.",
+    bio: "Supervising third party SGS/TUV pre shipment inspections, ultrasonic non destructive testing (NDT), ASME pressure verification, and on site mechanical commissioning for heavy machinery lines.",
     achievements: [
       "100% Certified EN 10204 3.1 MTC Traceability",
       "Leads 24/7 Field Commissioning & Spares Support",

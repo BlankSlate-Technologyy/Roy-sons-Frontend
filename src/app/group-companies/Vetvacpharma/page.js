@@ -110,7 +110,7 @@ const MISSION_VISION_CARDS = [
   {
     eyebrow: "OUR VISION",
     title: "Trusted Name in Veterinary Healthcare",
-    desc: "To become a trusted name in veterinary healthcare by delivering innovative, quality-focused, and scientifically driven solutions for the evolving needs of the animal-health industry.",
+    desc: "To become a trusted name in veterinary healthcare by delivering innovative, quality focused, and scientifically driven solutions for the evolving needs of the animal health industry.",
     icon: Award,
   },
 ];
@@ -145,7 +145,7 @@ const ABOUT_HIGHLIGHTS = [
   },
   {
     title: "Our Vision",
-    desc: "To become a trusted name in veterinary healthcare by delivering innovative, quality-focused, and scientifically driven solutions.",
+    desc: "To become a trusted name in veterinary healthcare by delivering innovative, quality focused, and scientifically driven solutions.",
   },
   {
     title: "Our Commitment",
@@ -163,13 +163,13 @@ const SOLUTIONS = [
   {
     icon: FlaskConical,
     title: "Biologicals",
-    desc: "High-quality biological products for disease control & immunity.",
+    desc: "High quality biological products for disease control & immunity.",
     img: "/vetvacphrama-biolagics.png",
   },
   {
     icon: Pill,
     title: "Medicines",
-    desc: "Antibiotics, anti-inflammatories, antiparasitics & more.",
+    desc: "Antibiotics, anti inflammatories, antiparasitics & more.",
     img: "/vetvacphrama-medicines.png",
   },
   {
@@ -272,7 +272,7 @@ const PROCESS_STEPS = [
     step: "4",
     icon: ClipboardCheck,
     title: "Quality Assurance",
-    desc: "Multi-stage testing & quality checks",
+    desc: "Multi stage testing & quality checks",
   },
   {
     step: "5",
@@ -526,7 +526,7 @@ const HERO_SLIDES = [
     badgeIcon: ShieldCheck,
     title1: "Protecting Animal Health.",
     title2: "Empowering Modern Farming.",
-    desc: "VET VAC PHARMA is a veterinary healthcare company focused on supporting healthier animals through innovative vaccines, biological products, and precision animal-health solutions.",
+    desc: "VET VAC PHARMA is a veterinary healthcare company focused on supporting healthier animals through innovative vaccines, biological products, and precision animal health solutions.",
     tag: "100+ Formulations • GMP Certified",
     primaryLabel: "Explore Products",
     primaryHref: "#solutions",
@@ -541,7 +541,7 @@ const HERO_SLIDES = [
     badgeIcon: HeartPulse,
     title1: "Healthier Cattle Herds.",
     title2: "Sustainable Farm Yields.",
-    desc: "Delivering scientifically validated therapeutics, immunity boosters, and clinical-grade veterinary pharmaceuticals for dairy cattle, buffalo, sheep, and goats.",
+    desc: "Delivering scientifically validated therapeutics, immunity boosters, and clinical grade veterinary pharmaceuticals for dairy cattle, buffalo, sheep, and goats.",
     tag: "Clinical Efficacy • Field Tested",
     primaryLabel: "Our Solutions",
     primaryHref: "/group-companies/Vetvacpharma/solutions",
@@ -552,11 +552,11 @@ const HERO_SLIDES = [
   {
     id: 3,
     image: "/vetvac_slider_3.jpg",
-    badge: "Next-Gen Veterinary Biotechnology",
+    badge: "Next Gen Veterinary Biotechnology",
     badgeIcon: Sparkles,
     title1: "Pioneering Avian Biotech.",
     title2: "Total Biosecurity Assurance.",
-    desc: "State-of-the-art laboratory research producing next-generation poultry vaccines, biological disease barriers, and sustainable farm biosecurity protocols.",
+    desc: "State of the art laboratory research producing next generation poultry vaccines, biological disease barriers, and sustainable farm biosecurity protocols.",
     tag: "Advanced R&D • ISO Compliant",
     primaryLabel: "Explore R&D Lab",
     primaryHref: "/group-companies/Vetvacpharma/rnd",
@@ -845,8 +845,8 @@ function AboutSection() {
                 style={{ color: COLORS.green }}
               >
                 VET VAC PHARMA is a veterinary healthcare company focused on
-                supporting healthier animals through innovative vaccines, biological
-                products, and animal-health solutions.
+ supporting healthier animals through innovative vaccines, biological
+ products, and animal health solutions.
               </p>
               <p
                 className="text-[16px] leading-relaxed"
@@ -1026,7 +1026,7 @@ function AboutSection() {
             </h3>
 
             <p className="text-[15px] sm:text-[16px] leading-relaxed text-slate-100/95 max-w-xl mb-5 drop-shadow-xs">
-              Healthy animals are fundamental to productive livestock and poultry farming. VET VAC PHARMA works toward solutions that help farmers and animal-health professionals address changing disease challenges while improving animal wellbeing and farm performance.
+              Healthy animals are fundamental to productive livestock and poultry farming. VET VAC PHARMA works toward solutions that help farmers and animal health professionals address changing disease challenges while improving animal wellbeing and farm performance.
             </p>
 
             {/* Feature Pills */}
@@ -1082,7 +1082,7 @@ function SolutionsSection() {
               className="text-[13px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full inline-block mb-2 border"
               style={{ backgroundColor: COLORS.white, color: COLORS.green, borderColor: COLORS.border }}
             >
-              03 — Products &amp; Solutions
+              03 · Products &amp; Solutions
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black mb-2" style={{ color: COLORS.green }}>
               Comprehensive Veterinary Healthcare Solutions
@@ -1140,7 +1140,7 @@ function SolutionsSection() {
                     "Livestock vaccination",
                     "Disease prevention",
                     "Immunization programs",
-                    "Farm-level health management",
+                    "Farm level health management",
                   ].map((item) => (
                     <li key={item} className="flex items-center gap-2.5 text-[15.5px] font-semibold" style={{ color: COLORS.green }}>
                       <CheckCircle2 size={18} style={{ color: COLORS.green }} className="flex-shrink-0" />
@@ -1214,7 +1214,7 @@ function SolutionsSection() {
                     "Immune response modulators",
                     "Biological disease control & biosecurity",
                     "Targeted therapeutic biologicals",
-                    "Sustainable, non-antibiotic farm formulations",
+                    "Sustainable, non antibiotic farm formulations",
                   ].map((item) => (
                     <li key={item} className="flex items-center gap-2.5 text-[15.5px] font-semibold" style={{ color: COLORS.green }}>
                       <CheckCircle2 size={18} style={{ color: COLORS.green }} className="flex-shrink-0" />
@@ -1275,7 +1275,7 @@ function SolutionsSection() {
                 </Link>
               </div>
               <p className="text-[16px] leading-relaxed mb-4" style={{ color: COLORS.green }}>
-                Modern poultry farming requires effective prevention and health-management strategies. Our poultry-focused solutions are designed to help address common health challenges and support healthier flocks and more efficient production.
+                Modern poultry farming requires effective prevention and health management strategies. Our poultry focused solutions are designed to help address common health challenges and support healthier flocks and more efficient production.
               </p>
               <div
                 className="relative w-full h-48 rounded-lg overflow-hidden border mb-4"
@@ -1448,7 +1448,7 @@ function WhyIndustriesProcessSection() {
       items: [
         "Poultry vaccines (live & inactivated)",
         "Preventive healthcare programs",
-        "Disease-management support",
+        "Disease management support",
         "Farm health & biosecurity",
       ],
       img: "/vetvac_poultry_service.jpg",
@@ -1459,7 +1459,7 @@ function WhyIndustriesProcessSection() {
       slug: "livestock",
       title: "Livestock",
       tagline: "Supporting Healthy & Productive Livestock",
-      desc: "Our livestock-focused solutions are designed to support cattle, dairy, and other commercial livestock operations. We focus on helping producers maintain animal health while supporting efficient and sustainable production.",
+      desc: "Our livestock focused solutions are designed to support cattle, dairy, and other commercial livestock operations. We focus on helping producers maintain animal health while supporting efficient and sustainable production.",
       items: [
         "Cattle & herd healthcare",
         "Preventive immunization schedules",
@@ -1489,7 +1489,7 @@ function WhyIndustriesProcessSection() {
       slug: "veterinary-professionals",
       title: "Veterinary Professionals",
       tagline: "Supporting Veterinary Expertise",
-      desc: "We work to provide veterinarians and animal-health professionals with reliable products and technical information that can support informed healthcare decisions.",
+      desc: "We work to provide veterinarians and animal health professionals with reliable products and technical information that can support informed healthcare decisions.",
       items: [
         "Diagnostic & technical literature",
         "Targeted pharmaceuticals & biologics",
@@ -1506,7 +1506,7 @@ function WhyIndustriesProcessSection() {
       tagline: "Solutions for Modern Animal Production",
       desc: "As farming systems become more intensive and technologically advanced, effective preventive healthcare becomes increasingly important. Our solutions are designed with the practical requirements of modern commercial farms in mind.",
       items: [
-        "High-density biosecurity perimeters",
+        "High density biosecurity perimeters",
         "Automated delivery compatibility",
         "Epidemic prevention protocols",
         "Farm yield performance analytics",
@@ -1522,7 +1522,7 @@ function WhyIndustriesProcessSection() {
     "Livestock producers",
     "Dairy farms",
     "Distributors",
-    "Animal-health organizations",
+    "Animal health organizations",
     "Agricultural businesses",
   ];
 
@@ -1547,7 +1547,7 @@ function WhyIndustriesProcessSection() {
               style={{ color: COLORS.green, borderColor: COLORS.border }}
             >
               <Globe size={13} />
-              <span>05 — Industries &amp; Services</span>
+              <span>05 · Industries &amp; Services</span>
             </span>
             <h2 className="text-2xl sm:text-3xl font-black mb-2" style={{ color: COLORS.green }}>
               Industries &amp; Core Services
@@ -1556,7 +1556,7 @@ function WhyIndustriesProcessSection() {
               Supporting Every Stage of Animal Health
             </p>
             <p className="text-[16px] leading-relaxed" style={{ color: COLORS.green }}>
-              VET VAC PHARMA develops its focus around the diverse requirements of the animal-health industry, helping healthcare professionals and producers manage animal health through preventive and supportive solutions.
+              VET VAC PHARMA develops its focus around the diverse requirements of the animal health industry, helping healthcare professionals and producers manage animal health through preventive and supportive solutions.
             </p>
           </div>
         </div>
@@ -1713,13 +1713,13 @@ function WhyIndustriesProcessSection() {
               className="text-[12.5px] font-black uppercase tracking-wider block mb-1"
               style={{ color: COLORS.green }}
             >
-              LONG-TERM COLLABORATION
+              LONG TERM COLLABORATION
             </span>
             <h3 className="text-2xl font-black mb-2" style={{ color: COLORS.green }}>
               Animal Health Partners
             </h3>
             <p className="text-[16px] leading-relaxed" style={{ color: COLORS.green }}>
-              We aim to build long-term relationships across the entire veterinary and agricultural network:
+              We aim to build long term relationships across the entire veterinary and agricultural network:
             </p>
           </div>
 
@@ -1756,7 +1756,7 @@ function WhyIndustriesProcessSection() {
                 Partner With VET VAC PHARMA
               </h3>
               <p className="text-[16px] text-white/90 max-w-xl">
-                Together, we can contribute to healthier animals, stronger farming operations, and a more sustainable future for the animal-health industry.
+                Together, we can contribute to healthier animals, stronger farming operations, and a more sustainable future for the animal health industry.
               </p>
             </div>
             <Link
@@ -1804,7 +1804,7 @@ function CommitmentRndSection() {
               style={{ color: COLORS.green, borderColor: COLORS.border }}
             >
               <Microscope size={14} />
-              <span>04 — R&amp;D &amp; Quality</span>
+              <span>04 · R&amp;D &amp; Quality</span>
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black mb-2" style={{ color: COLORS.green }}>
               Research &amp; Development
@@ -1816,7 +1816,7 @@ function CommitmentRndSection() {
               Research and development is essential to advancing modern veterinary healthcare.
             </p>
             <p className="text-[16px] leading-relaxed" style={{ color: COLORS.green }}>
-              At VET VAC PHARMA, our R&amp;D approach focuses on understanding emerging animal-health challenges and identifying opportunities for improved veterinary solutions.
+              At VET VAC PHARMA, our R&amp;D approach focuses on understanding emerging animal health challenges and identifying opportunities for improved veterinary solutions.
             </p>
           </div>
         </div>
@@ -1960,7 +1960,7 @@ function CommitmentRndSection() {
                     className="text-[13.5px] sm:text-[14px] font-black transition-colors duration-300 group-hover:text-[#1E855C]"
                     style={{ color: "#0F442E" }}
                   >
-                    State-of-the-Art Laboratory Facilities
+                    State of the Art Laboratory Facilities
                   </span>
                 </div>
                 <span
@@ -1995,7 +1995,7 @@ function CommitmentRndSection() {
                   Quality at Every Stage
                 </p>
                 <p className="text-[16px] leading-relaxed mb-3" style={{ color: COLORS.green }}>
-                  Quality is fundamental to veterinary healthcare. Our quality-focused approach emphasizes consistency, product integrity, controlled processes, and responsible handling.
+                  Quality is fundamental to veterinary healthcare. Our quality focused approach emphasizes consistency, product integrity, controlled processes, and responsible handling.
                 </p>
                 <p className="text-[16px] leading-relaxed" style={{ color: COLORS.green }}>
                   We aim to maintain high standards across product development, manufacturing partnerships, storage, distribution, and delivery.
@@ -2013,7 +2013,7 @@ function CommitmentRndSection() {
                     "Controlled processes",
                     "Product integrity",
                     "Proper storage and handling",
-                    "Safety-focused practices",
+                    "Safety focused practices",
                     "Continuous quality improvement",
                   ].map((principle) => (
                     <div
@@ -2055,7 +2055,7 @@ function CommitmentRndSection() {
               >
                 <Image
                   src="/vetvac_rd_quality_ai.jpg"
-                  alt="VET VAC PHARMA Automated Cold-Chain Quality Testing and Microscope Inspection"
+                  alt="VET VAC PHARMA Automated Cold Chain Quality Testing and Microscope Inspection"
                   fill
                   className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-108"
                 />
@@ -2077,7 +2077,7 @@ function CommitmentRndSection() {
                       className="text-[13.5px] sm:text-[14px] font-black transition-colors duration-300 group-hover:text-[#1E855C]"
                       style={{ color: "#0F442E" }}
                     >
-                      Automated Cold-Chain &amp; Quality Inspection
+                      Automated Cold Chain &amp; Quality Inspection
                     </span>
                   </div>
                   <span
@@ -2111,7 +2111,7 @@ function CommitmentRndSection() {
               Veterinary vaccine development and biological products require controlled quality systems and evaluation of safety, potency, and efficacy.
             </p>
             <p className="text-[16px] leading-relaxed" style={{ color: COLORS.green }}>
-              Our commitment is to combine scientific thinking with practical veterinary requirements to provide dependable solutions for animal-health professionals.
+              Our commitment is to combine scientific thinking with practical veterinary requirements to provide dependable solutions for animal health professionals.
             </p>
           </div>
         </div>
@@ -2483,22 +2483,22 @@ export default function VetVacPharmaPage() {
       {/* Dynamic Keyframes for Section Fade Up Animation */}
       <style>{`
         @keyframes sectionFadeUp {
-          from {
-            opacity: 0;
-            transform: translateY(55px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-        .section-animate {
-          opacity: 0;
-          will-change: transform, opacity;
-        }
-        .animate-section-fade {
-          animation: sectionFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
+ from {
+ opacity: 0;
+ transform: translateY(55px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+ .section animate {
+ opacity: 0;
+ will change: transform, opacity;
+ }
+ .animate section fade {
+ animation: sectionFadeUp 0.85s cubic bezier(0.16, 1, 0.3, 1) forwards;
+ }
       `}</style>
 
       <ScrollProgress color={COLORS.primary} />

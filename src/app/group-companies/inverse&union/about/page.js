@@ -43,7 +43,7 @@ const CORE_VALUES = [
   {
     icon: Globe,
     title: "Global Sourcing Network",
-    desc: "Direct relationships with Tier-1 verified manufacturers and ISO-certified suppliers across China, Europe, North America, and the Middle East.",
+    desc: "Direct relationships with Tier 1 verified manufacturers and ISO-certified suppliers across China, Europe, North America, and the Middle East.",
   },
   {
     icon: ShieldCheck,
@@ -52,13 +52,13 @@ const CORE_VALUES = [
   },
   {
     icon: Ship,
-    title: "Multi-Modal Freight Efficiency",
-    desc: "Strategic ocean container booking, chartered air freight, and bonded road transport ensuring on-time delivery with zero port demurrage.",
+    title: "Multi Modal Freight Efficiency",
+    desc: "Strategic ocean container booking, chartered air freight, and bonded road transport ensuring on time delivery with zero port demurrage.",
   },
   {
     icon: PackageCheck,
-    title: "End-to-End Trade Stewardship",
-    desc: "From factory audit and pre-shipment quality inspection to customs clearance and final warehouse door-to-door delivery.",
+    title: "End to End Trade Stewardship",
+    desc: "From factory audit and pre shipment quality inspection to customs clearance and final warehouse door to door delivery.",
   },
 ];
 
@@ -80,7 +80,7 @@ export default function InverseUnionAboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                Inverse &amp; Union Trading is a premier global sourcing, international procurement, and supply chain management company. We connect verified manufacturers, suppliers, and industrial buyers across 40+ countries with compliant, cost-efficient, and seamless cross-border trade solutions.
+                Inverse &amp; Union Trading is a premier global sourcing, international procurement, and supply chain management company. We connect verified manufacturers, suppliers, and industrial buyers across 40+ countries with compliant, cost efficient, and seamless cross border trade solutions.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -185,7 +185,7 @@ export default function InverseUnionAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-4">Mission Statement</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To empower global businesses by providing seamless cross-border procurement, bulletproof trade compliance, and multi-modal logistics solutions that reduce supply chain risk and accelerate economic prosperity.
+                  To empower global businesses by providing seamless cross border procurement, bulletproof trade compliance, and multi modal logistics solutions that reduce supply chain risk and accelerate economic prosperity.
                 </p>
               </div>
 
@@ -193,7 +193,7 @@ export default function InverseUnionAboutPage() {
                 <SectionLabel>Global Trade Horizon</SectionLabel>
                 <SectionHeading className="mb-4">Our Vision</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be the most trusted international trade bridge connecting emerging and established global industrial markets through digital supply chain telemetry, ethical sourcing, and zero-defect logistics execution.
+                  To be the most trusted international trade bridge connecting emerging and established global industrial markets through digital supply chain telemetry, ethical sourcing, and zero defect logistics execution.
                 </p>
               </div>
             </div>
@@ -208,7 +208,7 @@ export default function InverseUnionAboutPage() {
             <SectionLabel center>Guiding Principles</SectionLabel>
             <SectionHeading center className="mb-4">Our Core Values</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              The international compliance rigor, transparency, and logistical excellence that govern every cross-border shipment we facilitate.
+              The international compliance rigor, transparency, and logistical excellence that govern every cross border shipment we facilitate.
             </p>
           </div>
 

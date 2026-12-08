@@ -45,13 +45,13 @@ const CORE_VALUES = [
   },
   {
     icon: ShieldCheck,
-    title: "World-Class Comfort & Safety",
-    desc: "Ensuring five-star room amenities, international hygiene and sanitization standards, and 24/7 guest security across all resort properties.",
+    title: "World Class Comfort & Safety",
+    desc: "Ensuring five star room amenities, international hygiene and sanitization standards, and 24/7 guest security across all resort properties.",
   },
   {
     icon: Leaf,
-    title: "Eco-Friendly Tourism Practices",
-    desc: "Operating energy-efficient facilities, zero-plastic waste initiatives, organic farm-to-table dining, and preserving local mountain ecologies.",
+    title: "Eco Friendly Tourism Practices",
+    desc: "Operating energy efficient facilities, zero plastic waste initiatives, organic farm to table dining, and preserving local mountain ecologies.",
   },
   {
     icon: PartyPopper,
@@ -183,7 +183,7 @@ export default function SwissHutsAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-4">Mission Statement</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To deliver exceptional hospitality experiences through world-class accommodations, personalized guest care, and sustainable tourism development that enriches travelers&apos; lives and empowers local community economies.
+                  To deliver exceptional hospitality experiences through world class accommodations, personalized guest care, and sustainable tourism development that enriches travelers&apos; lives and empowers local community economies.
                 </p>
               </div>
 
@@ -191,7 +191,7 @@ export default function SwissHutsAboutPage() {
                 <SectionLabel>Strategic Horizon</SectionLabel>
                 <SectionHeading className="mb-4">Our Vision</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be Pakistan&apos;s most admired and trusted hospitality brand, known internationally for pioneering luxury mountain resorts, cultural heritage retreats, and zero-carbon tourism destinations.
+                  To be Pakistan&apos;s most admired and trusted hospitality brand, known internationally for pioneering luxury mountain resorts, cultural heritage retreats, and zero carbon tourism destinations.
                 </p>
               </div>
             </div>
@@ -234,7 +234,7 @@ export default function SwissHutsAboutPage() {
                   <div className="mt-6 pt-4 border-t flex items-center gap-2" style={{ borderColor: theme.border }}>
                     <CheckCircle2 size={15} style={{ color: theme.accentGold }} />
                     <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: theme.accentGold }}>
-                      5-Star Certified
+                      5 Star Certified
                     </span>
                   </div>
                 </div>

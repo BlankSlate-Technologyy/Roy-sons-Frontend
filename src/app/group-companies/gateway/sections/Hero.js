@@ -62,14 +62,14 @@ const HERO_SLIDES = [
     titleLine1: "EXPEDITE",
     titleHighlight: "MARKET ENTRY &",
     titleLine2: "PRODUCT LICENSING",
-    desc: "Accelerate your pharmaceutical product registrations, renewals, and cross-border commercial authorizations with our seasoned regulatory specialists.",
+    desc: "Accelerate your pharmaceutical product registrations, renewals, and cross border commercial authorizations with our seasoned regulatory specialists.",
     metric: "15+ Regulatory Experts • 150+ Corporate Partnerships",
     primaryLabel: "Areas of Expertise",
     primaryHref: "/group-companies/gateway/expertise",
     secondaryLabel: "Request Consultation",
     secondaryHref: "/group-companies/gateway#contact",
     sideBadgeTitle: "CTD Dossiers",
-    sideBadgeSubtitle: "Fast-Track Submissions",
+    sideBadgeSubtitle: "Fast Track Submissions",
   },
 ];
 

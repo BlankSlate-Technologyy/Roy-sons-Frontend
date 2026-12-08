@@ -101,11 +101,11 @@ export default function MaxWoodSolutionsPage() {
           <div className="flex flex-wrap justify-center gap-4 text-xs font-bold text-slate-700">
             <span className="flex items-center gap-1.5 bg-white px-3.5 py-1.5 rounded-full border shadow-2xs" style={{ borderColor: theme.border }}>
               <CheckCircle2 size={14} className="text-emerald-600" />
-              10-Year Structural Guarantee
+              10 Year Structural Guarantee
             </span>
             <span className="flex items-center gap-1.5 bg-white px-3.5 py-1.5 rounded-full border shadow-2xs" style={{ borderColor: theme.border }}>
               <CheckCircle2 size={14} className="text-emerald-600" />
-              Kiln-Dried 8% Hardwoods
+              Kiln Dried 8% Hardwoods
             </span>
             <span className="flex items-center gap-1.5 bg-white px-3.5 py-1.5 rounded-full border shadow-2xs" style={{ borderColor: theme.border }}>
               <CheckCircle2 size={14} className="text-emerald-600" />

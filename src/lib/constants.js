@@ -75,7 +75,7 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     highlight: "Engineering Mega Structures.",
     subheading: "Civil Engineering · Expressway Networks · Bridges & Heavy Infrastructure",
     description:
-      "Delivering state-of-the-art civil infrastructure, high-capacity expressway networks, complex bridge engineering, and pre-engineered industrial facilities across public and private sectors.",
+      "Delivering state of the art civil infrastructure, high capacity expressway networks, complex bridge engineering, and pre engineered industrial facilities across public and private sectors.",
     supportingText:
       "Backed by decades of multidisciplinary engineering excellence, ROYSONS builds enduring national foundations through precision construction management and sustainable EPC contracting.",
     cta1: { label: "Explore Projects", href: "/projects" },
@@ -89,7 +89,7 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     highlight: "Through Smart Innovation.",
     subheading: "Artificial Intelligence · Intelligent Command Centers · Enterprise Cloud",
     description:
-      "Pioneering enterprise artificial intelligence, intelligent mission-control operations, automated predictive analytics, and next-generation sovereign cyber defense systems.",
+      "Pioneering enterprise artificial intelligence, intelligent mission control operations, automated predictive analytics, and next generation sovereign cyber defense systems.",
     supportingText:
       "Through our advanced technology holdings, ROYSONS empowers government ministries and global enterprises with secure digital transformations, neural computing, and smart city architecture.",
     cta1: { label: "Discover AI & Tech", href: "/sector/it-ai" },
@@ -101,9 +101,9 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     subtitle: "SUSTAINABLE ENERGY & GREEN GRIDS",
     title: "Powering Progress.",
     highlight: "Sustaining Tomorrow.",
-    subheading: "Solar Mega-Utilities · Wind Power Generation · Intelligent Energy Grids",
+    subheading: "Solar Mega Utilities · Wind Power Generation · Intelligent Energy Grids",
     description:
-      "Accelerating the global transition toward clean energy independence through utility-scale photovoltaic solar parks, advanced wind turbine arrays, and smart power distribution networks.",
+      "Accelerating the global transition toward clean energy independence through utility scale photovoltaic solar parks, advanced wind turbine arrays, and smart power distribution networks.",
     supportingText:
       "ROYSONS is committed to global decarbonization and reliable clean power, deploying resilient renewable energy infrastructure that powers industries while preserving our planet.",
     cta1: { label: "Renewable Energy", href: "/sector/renewable-energy" },
@@ -115,25 +115,25 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     subtitle: "STRATEGIC DEFENSE & CRITICAL SECURITY",
     title: "Safeguarding Sovereignty.",
     highlight: "Securing Critical Assets.",
-    subheading: "Integrated Surveillance · Facility Protection · Mission-Critical Defense Systems",
+    subheading: "Integrated Surveillance · Facility Protection · Mission Critical Defense Systems",
     description:
       "Providing advanced electronic surveillance, perimeter security systems, border monitoring solutions, and strategic defense technologies for critical national infrastructure.",
     supportingText:
-      "ROYSONS defense division combines state-of-the-art sensory technology, professional protection expertise, and command centers to safeguard critical infrastructure and national assets.",
+      "ROYSONS defense division combines state of the art sensory technology, professional protection expertise, and command centers to safeguard critical infrastructure and national assets.",
     cta1: { label: "Defense Solutions", href: "/sector/defense-security" },
   },
   {
     id: "slide-electric-mobility",
     type: "image",
     src: "/logos/Electric Mobility.jpg.jpeg",
-    subtitle: "NEXT-GEN ELECTRIC MOBILITY",
+    subtitle: "NEXT GEN ELECTRIC MOBILITY",
     title: "Electrifying Transport.",
     highlight: "Transforming Urban Transit.",
     subheading: "Electric Transit Fleets · EV Solar Superchargers · Connected Green Mobility",
     description:
-      "Developing commercial electric transit vehicles, advanced EV battery systems, solar-powered ultra-fast charging corridors, and connected zero-emission public transportation.",
+      "Developing commercial electric transit vehicles, advanced EV battery systems, solar powered ultra fast charging corridors, and connected zero emission public transportation.",
     supportingText:
-      "German Technology Xperts (GTX), a ROYSONS company, leads the decarbonization of transit networks with high-efficiency commercial EVs, charging networks, and smart fleet management.",
+      "German Technology Xperts (GTX), a ROYSONS company, leads the decarbonization of transit networks with high efficiency commercial EVs, charging networks, and smart fleet management.",
     cta1: { label: "Explore EV Mobility", href: "/sector/electric-mobility" },
   },
   {
@@ -143,11 +143,11 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     subtitle: "PRECISION AGRICULTURE & DAIRY SYSTEMS",
     title: "Nourishing Nations.",
     highlight: "Revolutionizing Agribusiness.",
-    subheading: "Smart Agro-Tech · Modern Dairy Infrastructure · Silo Storage & Irrigation",
+    subheading: "Smart Agro Tech · Modern Dairy Infrastructure · Silo Storage & Irrigation",
     description:
-      "Empowering agricultural sustainability through IoT crop monitoring, automated center-pivot irrigation, high-yield dairy production systems, and modern grain storage silos.",
+      "Empowering agricultural sustainability through IoT crop monitoring, automated center pivot irrigation, high yield dairy production systems, and modern grain storage silos.",
     supportingText:
-      "Through National Agricultural Corporation and Swiss Farms, ROYSONS strengthens food security with advanced agro-technology, livestock genetics, and modernized dairy management.",
+      "Through National Agricultural Corporation and Swiss Farms, ROYSONS strengthens food security with advanced agro technology, livestock genetics, and modernized dairy management.",
     cta1: { label: "Agri & Dairy Services", href: "/sector/agriculture-dairy-development" },
   },
   {
@@ -159,7 +159,7 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     highlight: "From Harvest to Table.",
     subheading: "Automated Processing Lines · Global Food Safety · Hygienic Packaging Solutions",
     description:
-      "Operating high-capacity industrial food processing, automated packaging facilities, international food safety protocols, and temperature-controlled supply chains.",
+      "Operating high capacity industrial food processing, automated packaging facilities, international food safety protocols, and temperature controlled supply chains.",
     supportingText:
       "Delivering premium quality nutrition and packaged foods through certified international standards, advanced food technology, and automated hygienic production lines.",
     cta1: { label: "Food Processing", href: "/sector/food-processing" },
@@ -173,9 +173,9 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     highlight: "Stabilizing National Grids.",
     subheading: "Substation Engineering · Grid Modernization · Industrial Power Distribution",
     description:
-      "Engineering high-voltage transmission lines, automated electrical substations, industrial power distribution switchgear, and smart grid synchronization systems.",
+      "Engineering high voltage transmission lines, automated electrical substations, industrial power distribution switchgear, and smart grid synchronization systems.",
     supportingText:
-      "ROYSONS delivers turnkey electrical contracting, heavy power infrastructure, and grid reliability solutions that keep mission-critical industries operating without interruption.",
+      "ROYSONS delivers turnkey electrical contracting, heavy power infrastructure, and grid reliability solutions that keep mission critical industries operating without interruption.",
     cta1: { label: "Power Systems", href: "/sector/electrical-power-systems" },
   },
   {
@@ -189,19 +189,19 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     description:
       "Pioneering responsible mineral extraction, comprehensive geological surveying, modern mineral processing plants, and strategic national resource development.",
     supportingText:
-      "Through National Mines Corporation, ROYSONS applies cutting-edge excavation technology and rigorous environmental standards to extract vital minerals powering global industry.",
+      "Through National Mines Corporation, ROYSONS applies cutting edge excavation technology and rigorous environmental standards to extract vital minerals powering global industry.",
     cta1: { label: "Mining & Minerals", href: "/sector/mining-minerals" },
   },
   {
     id: "slide-real-estate",
     type: "image",
     src: "/logos/Real Estate & Development.jpg.jpeg",
-    subtitle: "MASTER-PLANNED COMMUNITIES & LUXURY LIVING",
+    subtitle: "MASTER PLANNED COMMUNITIES & LUXURY LIVING",
     title: "Shaping Skylines.",
     highlight: "Building Modern Communities.",
-    subheading: "High-Rise Towers · Luxury Residential Enclaves · Sustainable Urban Living",
+    subheading: "High Rise Towers · Luxury Residential Enclaves · Sustainable Urban Living",
     description:
-      "Designing and developing iconic commercial skyscrapers, master-planned residential communities, luxury gated villas, and integrated mixed-use urban developments.",
+      "Designing and developing iconic commercial skyscrapers, master planned residential communities, luxury gated villas, and integrated mixed use urban developments.",
     supportingText:
       "ROYSONS real estate division blends contemporary architecture, smart city amenities, and sustainable green construction to create premier living and business addresses.",
     cta1: { label: "Real Estate Solutions", href: "/sector/real-estate-development" },
@@ -213,11 +213,11 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     subtitle: "GLOBAL COMMERCE & SUPPLY CHAIN EXCELLENCE",
     title: "Connecting Continents.",
     highlight: "Empowering Global Trade.",
-    subheading: "Cross-Border Logistics · Maritime Shipping · Strategic Import & Export Networks",
+    subheading: "Cross Border Logistics · Maritime Shipping · Strategic Import & Export Networks",
     description:
-      "Facilitating cross-border commodity trade, intermodal freight logistics, maritime shipping solutions, and international customs clearance across major global ports.",
+      "Facilitating cross border commodity trade, intermodal freight logistics, maritime shipping solutions, and international customs clearance across major global ports.",
     supportingText:
-      "With an established worldwide network and robust logistics infrastructure, ROYSONS connects domestic producers to high-growth international export markets.",
+      "With an established worldwide network and robust logistics infrastructure, ROYSONS connects domestic producers to high growth international export markets.",
     cta1: { label: "Trade & Exports", href: "/sector/international-trade-exports" },
   },
   {
@@ -229,7 +229,7 @@ export const DEFAULT_BILLBOARD_SLIDES = [
     highlight: "Securing Livestock Vitality.",
     subheading: "Veterinary Vaccines · Biosecurity Solutions · Livestock Healthcare Systems",
     description:
-      "Producing research-grade veterinary pharmaceuticals, specialized poultry vaccines, cattle biologics, and modern animal diagnostics to safeguard livestock.",
+      "Producing research grade veterinary pharmaceuticals, specialized poultry vaccines, cattle biologics, and modern animal diagnostics to safeguard livestock.",
     supportingText:
       "Vet Vac Pharma, a proud subsidiary of ROYSONS, develops GMP-certified animal vaccines and therapeutic solutions supporting commercial farmers and animal welfare nationwide.",
     cta1: { label: "Veterinary Healthcare", href: "/sector/veterinary-livestock" },
@@ -258,7 +258,7 @@ export const CORPORATE_HOLDINGS = [
   { name: "German Technology Xperts (GTX)", subtitle: "Electric Mobility & Smart Transportation", tagline: "Developing electric vehicles, EV charging infrastructure, and future mobility solutions.", href: "/group-companies/GTX", image: "/logos/18.png" },
   { name: "Digital Zoning Corporation", subtitle: "Information Technology & Artificial Intelligence", tagline: "Providing software development, AI systems, cloud solutions, ERP platforms, and cybersecurity services.", href: "/group-companies/digitalzone", image: "/logos/17.png" },
   { name: "Pakistan Consultancy Services", subtitle: "Project Consultancy & Strategic Advisory", tagline: "Offering feasibility studies, business consulting, procurement support, and investment advisory.", href: "/group-companies/pakistan-consultancy", image: "/logos/16.png" },
-  { name: "TDRC – Thal Development & Research Centre", subtitle: "Research & Development Solutions", tagline: "Conducting applied research, environmental studies, and sustainable development initiatives.", href: "/group-companies/TDRC", image: "/logos/23.png" },
+  { name: "TDRC · Thal Development & Research Centre", subtitle: "Research & Development Solutions", tagline: "Conducting applied research, environmental studies, and sustainable development initiatives.", href: "/group-companies/TDRC", image: "/logos/23.png" },
   { name: "Max Power Corporation", subtitle: "Energy & Power Solutions", tagline: "Providing renewable energy, power generation, electrical engineering, and energy storage systems.", href: "/group-companies/max-power", image: "/logos/12.png" },
   { name: "National Food Services", subtitle: "Food Trading & Agricultural Commodities", tagline: "Specializing in commodity sourcing, food trading, exports, and supply chain management.", href: "/group-companies/national-food", image: "/logos/21.png" },
   { name: "Walton & Morris Foods", subtitle: "Food Processing & Manufacturing", tagline: "Producing processed food products, frozen foods, and packaged consumer goods.", href: "/group-companies/walton-mirror-food", image: "/logos/25.png" },
@@ -268,7 +268,7 @@ export const CORPORATE_HOLDINGS = [
   { name: "Neom City Recruitment Consultants", subtitle: "Human Resources & Recruitment Services", tagline: "Providing executive search, overseas recruitment, workforce planning, and talent acquisition services.", href: "/group-companies/Neom-city-recruitment", image: "/logos/24.png" },
   { name: "Max Pak Corporation", subtitle: "Industrial Trading & Commercial Supplies", tagline: "Supplying industrial equipment, machinery, construction materials, and commercial products.", href: "/group-companies/max-pak-corrpration", image: "/logos/7.png" },
   { name: "Inverse & Union Trading", subtitle: "International Procurement & Supply Chain", tagline: "Providing global sourcing, procurement management, and international trade solutions.", href: "/group-companies/inverse&union", image: "/logos/11.png" },
-  { name: "Max Wood Corporation", subtitle: "Furniture Manufacturing & Interior Solutions", tagline: "Designing premium furniture, customized interiors, and wood-based architectural solutions.", href: "/group-companies/max-wood", image: "/logos/00.png" },
+  { name: "Max Wood Corporation", subtitle: "Furniture Manufacturing & Interior Solutions", tagline: "Designing premium furniture, customized interiors, and wood based architectural solutions.", href: "/group-companies/max-wood", image: "/logos/00.png" },
   { name: "Desert Development & Rehabilitation", subtitle: "Land Development & Environmental Solutions", tagline: "Rehabilitating desert environments and developing sustainable infrastructure for arid regions.", href: "/group-companies/desert-development", image: "/logos/14.png" },
 ];
 
@@ -348,13 +348,13 @@ export const CORPORATE_SERVICES = [
   {
     icon: Utensils,
     title: "Food Processing",
-    description: "State-of-the-art agricultural food safety, packaging, and processing.",
+    description: "State of the art agricultural food safety, packaging, and processing.",
     href: "/sector/food-processing",
   },
   {
     icon: Globe,
     title: "International Trade & Exports",
-    description: "Global import-export trade processes and supply chain logistics.",
+    description: "Global import export trade processes and supply chain logistics.",
     href: "/sector/international-trade-exports",
   },
   {
@@ -382,7 +382,7 @@ export const FEATURED_STRUCTURAL_WORKS = [
   },
   {
     image: "/project-industrial.png",
-    title: "Pre-Engineered Industrial Plant",
+    title: "Pre Engineered Industrial Plant",
     client: "GO",
     category: "Industrial Infrastructure",
     href: "/projects/industrial-plant",
@@ -419,7 +419,7 @@ export const CORPORATE_BROADCAST_NEWS = [
   {
     image: "/images/blog/building_diversified_future_header.jpg",
     date: "August 18, 2026",
-    title: "Diversified Future: Why Multi-Sector Businesses Drive Sustainable Growth",
+    title: "Diversified Future: Why Multi Sector Businesses Drive Sustainable Growth",
     href: "/news/building-diversified-future",
   },
 ];

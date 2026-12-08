@@ -37,30 +37,30 @@ const HERO_SLIDES = [
   {
     tag: "Utility Solar & Wind Generation",
     badgeTitle: "Renewable Generation",
-    badgeSubtitle: "Quaid-e-Azam Solar Park & Gharo-Jhimpir Wind Corridors",
+    badgeSubtitle: "Quaid e Azam Solar Park & Gharo Jhimpir Wind Corridors",
     img: "/maxpower/hero_renewable_energy.jpg",
     alt: "Utility Scale Solar Farm and Wind Turbines Renewable Energy Infrastructure",
   },
   {
-    tag: "Thar Coal & Combined-Cycle Thermal",
-    badgeTitle: "Mine-Mouth & Thermal Plants",
+    tag: "Thar Coal & Combined Cycle Thermal",
+    badgeTitle: "Mine Mouth & Thermal Plants",
     badgeSubtitle: "Indigenous Thar Coal & Captive Industrial Power Stations",
     img: "/maxpower/hero_power_generation.jpg",
     alt: "Modern Power Generation Plant with Turbines and Cooling Towers",
   },
   {
-    tag: "132kV–500kV NTDC Transmission",
-    badgeTitle: "High-Voltage Grid & Mine Feeders",
+    tag: "132kV 500kV NTDC Transmission",
+    badgeTitle: "High Voltage Grid & Mine Feeders",
     badgeSubtitle: "132kV / 220kV / 500kV AIS & GIS Grid Substations",
     img: "/maxpower/hero_high_voltage_grid.jpg",
-    alt: "High-Voltage Electricity Transmission Towers and Grid Substation",
+    alt: "High Voltage Electricity Transmission Towers and Grid Substation",
   },
   {
     tag: "BESS & Grid Stabilization",
     badgeTitle: "Utility & Mining BESS Storage",
-    badgeSubtitle: "Containerized Liquid-Cooled LFP Battery Units (1–50 MWh)",
+    badgeSubtitle: "Containerized Liquid Cooled LFP Battery Units (1 to 50 MWh)",
     img: "/maxpower/hero_energy_storage.jpg",
-    alt: "Utility-Scale Battery Energy Storage System Beside Solar Farm",
+    alt: "Utility Scale Battery Energy Storage System Beside Solar Farm",
   },
 ];
 
@@ -79,14 +79,14 @@ const PAKISTAN_ENERGY_MACRO = [
   },
   {
     value: "175B+ Tonnes",
-    label: "Thar Lignite Coal Basin Powering Mine-Mouth Thermal & 60MW 132kV Mine Grid Shift",
+    label: "Thar Lignite Coal Basin Powering Mine Mouth Thermal & 60MW 132kV Mine Grid Shift",
   },
   {
     value: "7,319+ MW",
-    label: "Grid Net-Metered Solar Growth Driving NEPRA 10% BESS Firm-Capacity Mandate",
+    label: "Grid Net Metered Solar Growth Driving NEPRA 10% BESS Firm Capacity Mandate",
   },
   {
-    value: "$25–30M/yr",
+    value: "$25 to 30M/yr",
     label: "Foreign Exchange Saved via Thar Block I & II Grid Electrification Over Diesel",
   },
 ];
@@ -95,22 +95,22 @@ const SERVICES = [
   {
     icon: Sun,
     title: "Renewable Energy Solutions",
-    desc: "Designing and commissioning utility-scale solar PV parks, Gharo-Jhimpir wind farms, and clean hybrid microgrids across Pakistan.",
+    desc: "Designing and commissioning utility scale solar PV parks, Gharo Jhimpir wind farms, and clean hybrid microgrids across Pakistan.",
     href: "/group-companies/max-power/services#renewable-energy",
     img: "/maxpower/svc_renewable_energy.jpg",
     tag: "Renewable Energy",
   },
   {
     icon: Zap,
-    title: "Thermal, Coal & Co-Gen Plants",
-    desc: "Engineering mine-mouth Thar coal thermal integration, combined-cycle gas turbines (CCGT), and high-efficiency industrial co-generation blocks.",
+    title: "Thermal, Coal & Co Gen Plants",
+    desc: "Engineering mine mouth Thar coal thermal integration, combined cycle gas turbines (CCGT), and high efficiency industrial co generation blocks.",
     href: "/group-companies/max-power/services#power-generation",
     img: "/maxpower/svc_power_generation.jpg",
     tag: "Power Plants",
   },
   {
     icon: Radio,
-    title: "High-Voltage Grid (132kV–500kV)",
+    title: "High Voltage Grid (132kV 500kV)",
     desc: "Turnkey EPC delivery of NTDC/DISCO AIS & GIS substations, lattice transmission corridors, and dedicated 132kV mining electrification feeders.",
     href: "/group-companies/max-power/services#transmission-distribution",
     img: "/maxpower/svc_high_voltage.jpg",
@@ -119,7 +119,7 @@ const SERVICES = [
   {
     icon: Battery,
     title: "Battery Energy Storage (BESS)",
-    desc: "Containerized LFP storage systems enabling NEPRA-aligned grid frequency stabilization, peak shaving, and off-grid mining site resilience.",
+    desc: "Containerized LFP storage systems enabling NEPRA aligned grid frequency stabilization, peak shaving, and off grid mining site resilience.",
     href: "/group-companies/max-power/services#energy-storage",
     img: "/maxpower/svc_battery_storage.jpg",
     tag: "Energy Storage",
@@ -127,7 +127,7 @@ const SERVICES = [
   {
     icon: Cpu,
     title: "Switchgear & SCADA Automation",
-    desc: "Type-tested 11kV/33kV vacuum switchgear panels, IEC 61850 numerical relay protection, and plant-wide optical fiber SCADA automation.",
+    desc: "Type tested 11kV/33kV vacuum switchgear panels, IEC 61850 numerical relay protection, and plant wide optical fiber SCADA automation.",
     href: "/group-companies/max-power/services#electrical-engineering",
     img: "/maxpower/svc_switchgear_scada.jpg",
     tag: "SCADA & Switchgear",
@@ -135,7 +135,7 @@ const SERVICES = [
   {
     icon: Wrench,
     title: "Operations & Maintenance (O&M)",
-    desc: "24/7 certified power plant operations, predictive thermographic drone audits, transformer oil filtration, and guaranteed heat-rate SLAs.",
+    desc: "24/7 certified power plant operations, predictive thermographic drone audits, transformer oil filtration, and guaranteed heat rate SLAs.",
     href: "/group-companies/max-power/services#operations-maintenance",
     img: "/maxpower/svc_operations_maintenance.jpg",
     tag: "Plant O&M",
@@ -146,23 +146,23 @@ const PAKISTAN_POWER_MINE_CORRIDORS = [
   {
     title: "Thar Coalfield & 132kV Mine Electrification Belt",
     region: "Tharparkar & Islamkot, Sindh",
-    desc: "Supporting Pakistan's 175-billion-tonne lignite basin with mine-mouth thermal evacuation and dedicated 60 MW 132kV Islamkot grid feeders—replacing ~33¢/kWh diesel generation with ~13¢/kWh grid power and saving $25M–$30M annually in fuel imports.",
+    desc: "Supporting Pakistan's 175 billion tonne lignite basin with mine mouth thermal evacuation and dedicated 60 MW 132kV Islamkot grid feeders, replacing ~33¢/kWh diesel generation with ~13¢/kWh grid power and saving $25M to $30M annually in fuel imports.",
     img: "/mine header.png",
     metric: "175B+ Tonnes · 60MW Grid Shift",
     status: "Coal Power · 132kV Mine Feeders",
   },
   {
-    title: "Chagai Copper-Gold Mining Hybrid Power Corridor",
+    title: "Chagai Copper Gold Mining Hybrid Power Corridor",
     region: "Reko Diq & Saindak Belt, Balochistan",
-    desc: "Engineering resilient off-grid hybrid solar PV + liquid-cooled BESS + heavy thermal microgrids tailored for Balochistan's 5.9-billion-tonne Reko Diq copper-gold and Saindak mineral processing complexes far from national transmission lines.",
+    desc: "Engineering resilient off grid hybrid solar PV + liquid cooled BESS + heavy thermal microgrids tailored for Balochistan's 5.9 billion tonne Reko Diq copper gold and Saindak mineral processing complexes far from national transmission lines.",
     img: "/services/mining-1.jpg",
     metric: "5.9B Tonne Mineral Belt",
     status: "Hybrid Solar · BESS · Captive",
   },
   {
-    title: "Gharo-Jhimpir Wind & Bahawalpur Solar Corridors",
+    title: "Gharo Jhimpir Wind & Bahawalpur Solar Corridors",
     region: "Thatta (Sindh) & Cholistan (Punjab)",
-    desc: "Evacuating utility clean energy from Sindh's Gharo-Jhimpir wind belt and Bahawalpur's Quaid-e-Azam Solar Park via 220kV GIS substations and NEPRA-aligned 10%+ BESS grid firming systems.",
+    desc: "Evacuating utility clean energy from Sindh's Gharo Jhimpir wind belt and Bahawalpur's Quaid e Azam Solar Park via 220kV GIS substations and NEPRA aligned 10%+ BESS grid firming systems.",
     img: "/services/renewable-1.jpg",
     metric: "10,101 MW National Renewables",
     status: "220kV GIS · Wind · Utility Solar",
@@ -170,9 +170,9 @@ const PAKISTAN_POWER_MINE_CORRIDORS = [
   {
     title: "Khewra Salt Range & Central Punjab Industrial Grid",
     region: "Jhelum, Chiniot & M-3 Faisalabad",
-    desc: "Delivering high-capacity 132kV–500kV NTDC transmission pylons and industrial switchgear powering Khewra's 1B+ tonne Himalayan rock salt mines, Chiniot iron-steel complexes, and Punjab Special Economic Zones.",
+    desc: "Delivering high capacity 132kV 500kV NTDC transmission pylons and industrial switchgear powering Khewra's 1B+ tonne Himalayan rock salt mines, Chiniot iron steel complexes, and Punjab Special Economic Zones.",
     img: "/services/mining-2.jpg",
-    metric: "132kV–500kV NTDC Backbone",
+    metric: "132kV 500kV NTDC Backbone",
     status: "Mining Processing · SEZ Grid",
   },
 ];
@@ -181,23 +181,23 @@ const SOLUTIONS_PREVIEW = [
   {
     name: "MaxSolar Utility 100MW Farm EPC",
     tag: "Utility Solar EPC",
-    desc: "Tier-1 bifacial panels, AI single-axis trackers, central inverters, and dedicated 132kV grid connection with co-located BESS readiness.",
+    desc: "Tier 1 bifacial panels, AI single axis trackers, central inverters, and dedicated 132kV grid connection with co located BESS readiness.",
     img: "/maxpower/sol_maxsolar_100mw.jpg",
-    specs: ["100 MWac Grid Injection", "Bifacial PV & Single-Axis Trackers", "132kV High-Voltage Interconnection"],
+    specs: ["100 MWac Grid Injection", "Bifacial PV & Single Axis Trackers", "132kV High Voltage Interconnection"],
   },
   {
     name: "MaxGrid 220kV / 132kV AIS & GIS Substation",
-    tag: "High-Voltage Substations",
-    desc: "Step-up power transformers up to 250 MVA with SF6 gas-insulated switchgear and IEC 61850 numerical differential relays for NTDC & mine grids.",
+    tag: "High Voltage Substations",
+    desc: "Step up power transformers up to 250 MVA with SF6 gas insulated switchgear and IEC 61850 numerical differential relays for NTDC & mine grids.",
     img: "/maxpower/sol_maxgrid_substation.jpg",
-    specs: ["132kV / 220kV / 500kV Transmission", "SF6 Gas-Insulated Switchgear", "Sub-Cycle Fault Protection"],
+    specs: ["132kV / 220kV / 500kV Transmission", "SF6 Gas Insulated Switchgear", "Sub Cycle Fault Protection"],
   },
   {
     name: "MaxStorage PowerVault 20MWh BESS",
     tag: "Grid & Mining Storage",
-    desc: "Tier-1 Liquid-Cooled LFP containerized battery storage providing sub-20ms primary frequency regulation, solar duck-curve smoothing, and mine backup.",
+    desc: "Tier 1 Liquid Cooled LFP containerized battery storage providing sub 20ms primary frequency regulation, solar duck curve smoothing, and mine backup.",
     img: "/maxpower/sol_maxstorage_bess.jpg",
-    specs: ["20 MWh Liquid-Cooled LFP", "Sub-20ms Frequency Response", "Black-Start & Mining Islanding"],
+    specs: ["20 MWh Liquid Cooled LFP", "Sub 20ms Frequency Response", "Black Start & Mining Islanding"],
   },
 ];
 
@@ -209,47 +209,47 @@ const PROCESS_STEPS = [
   },
   {
     num: "02",
-    title: "Single-Line CAD & ETAP Design",
-    desc: "Developing optimized electrical schematics, transformer thermal sizing, arc-flash studies, and IEC 61850 protection coordination.",
+    title: "Single Line CAD & ETAP Design",
+    desc: "Developing optimized electrical schematics, transformer thermal sizing, arc flash studies, and IEC 61850 protection coordination.",
   },
   {
     num: "03",
     title: "Global OEM Sourcing",
-    desc: "Procuring Tier-1 250 MVA transformers, SF6 GIS switchgear, bifacial PV modules, LFP battery racks, and galvanized lattice steel.",
+    desc: "Procuring Tier 1 250 MVA transformers, SF6 GIS switchgear, bifacial PV modules, LFP battery racks, and galvanized lattice steel.",
   },
   {
     num: "04",
     title: "Heavy Civil & Electrical Build",
-    desc: "Executing reinforced substation foundations, 132kV/500kV pylon erection, ACSR stringing, and switchyard rigging under zero-harm HSE.",
+    desc: "Executing reinforced substation foundations, 132kV/500kV pylon erection, ACSR stringing, and switchyard rigging under zero harm HSE.",
   },
   {
     num: "05",
-    title: "Hi-Pot Testing & COD Sync",
-    desc: "High-potential dielectric testing, SCADA RTU verification, NEPRA/ISMO compliance audits, and commercial COD grid synchronization.",
+    title: "Hi Pot Testing & COD Sync",
+    desc: "High potential dielectric testing, SCADA RTU verification, NEPRA/ISMO compliance audits, and commercial COD grid synchronization.",
   },
   {
     num: "06",
     title: "24/7 O&M Asset Management",
-    desc: "Deploying on-site certified plant engineers, thermographic drone inspections, dissolved gas oil analysis (DGA), and spare parts SLAs.",
+    desc: "Deploying on site certified plant engineers, thermographic drone inspections, dissolved gas oil analysis (DGA), and spare parts SLAs.",
   },
 ];
 
 const FAQS = [
   {
     q: "What is Max Power Corporation's installed power generation capacity across Pakistan?",
-    a: "Max Power Corporation has engineered, constructed, and commissioned over 2,000 MW of power capacity across Pakistan—spanning utility solar parks, Thar & industrial thermal generation, 132kV–500kV transmission substations, and grid-scale BESS installations.",
+    a: "Max Power Corporation has engineered, constructed, and commissioned over 2,000 MW of power capacity across Pakistan, spanning utility solar parks, Thar & industrial thermal generation, 132kV 500kV transmission substations, and grid scale BESS installations.",
   },
   {
     q: "How does Max Power support Pakistan's major mining belts like Thar Coal, Reko Diq, Saindak, and Khewra?",
-    a: "We deliver both dedicated 132kV grid electrification lines (such as replacing high-cost diesel generators at open-pit mines in Thar and the Salt Range with reliable grid power) and off-grid hybrid Solar PV + Liquid-Cooled BESS + Captive Thermal microgrids for remote Chagai mineral belts.",
+    a: "We deliver both dedicated 132kV grid electrification lines (such as replacing high cost diesel generators at open pit mines in Thar and the Salt Range with reliable grid power) and off grid hybrid Solar PV + Liquid Cooled BESS + Captive Thermal microgrids for remote Chagai mineral belts.",
   },
   {
-    q: "Does Max Power execute high-voltage grid substations up to 500kV for NTDC and IPPs?",
-    a: "Yes. We hold PEC Category C-A (No Limit) constructor licensing and deliver turnkey 132kV, 220kV, and 500kV Air-Insulated (AIS) and Gas-Insulated (GIS) grid substations, auto-transformers up to 250 MVA, and double-circuit transmission lines.",
+    q: "Does Max Power execute high voltage grid substations up to 500kV for NTDC and IPPs?",
+    a: "Yes. We hold PEC Category C A (No Limit) constructor licensing and deliver turnkey 132kV, 220kV, and 500kV Air Insulated (AIS) and Gas Insulated (GIS) grid substations, auto transformers up to 250 MVA, and double circuit transmission lines.",
   },
   {
-    q: "Can Max Power integrate NEPRA-compliant Battery Energy Storage Systems (BESS) for solar and industrial clients?",
-    a: "Yes. With Pakistan's rapid solar expansion surpassing 7,300+ MW of net-metered capacity, we supply 1 MWh to 50 MWh containerized LFP BESS solutions that meet modern 10%+ firm-capacity requirements, manage duck-curve evening peaks, and eliminate industrial outages.",
+    q: "Can Max Power integrate NEPRA compliant Battery Energy Storage Systems (BESS) for solar and industrial clients?",
+    a: "Yes. With Pakistan's rapid solar expansion surpassing 7,300+ MW of net metered capacity, we supply 1 MWh to 50 MWh containerized LFP BESS solutions that meet modern 10%+ firm capacity requirements, manage duck curve evening peaks, and eliminate industrial outages.",
   },
 ];
 
@@ -308,14 +308,14 @@ export default function MaxPowerHomePage() {
                 className="text-base sm:text-lg lg:text-[19px] font-medium leading-relaxed mb-5 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Delivering turnkey utility solar &amp; wind farms, 132kV–500kV NTDC substations, grid-scale BESS storage, and dedicated power infrastructure for Pakistan&apos;s heavy industries and mineral corridors.
+                Delivering turnkey utility solar &amp; wind farms, 132kV 500kV NTDC substations, grid scale BESS storage, and dedicated power infrastructure for Pakistan&apos;s heavy industries and mineral corridors.
               </p>
 
               {/* 3 Value Indicators */}
               <div className="flex flex-wrap items-center gap-3 mb-6">
                 <div className="flex items-center gap-2 px-3.5 py-2 rounded-lg border bg-white shadow-2xs text-xs sm:text-sm font-bold" style={{ borderColor: theme.border, color: theme.navy }}>
                   <ShieldCheck size={16} style={{ color: theme.green }} />
-                  <span>PEC C-A (No Limit) EPC</span>
+                  <span>PEC C A (No Limit) EPC</span>
                 </div>
                 <div className="flex items-center gap-2 px-3.5 py-2 rounded-lg border bg-white shadow-2xs text-xs sm:text-sm font-bold" style={{ borderColor: theme.border, color: theme.navy }}>
                   <Leaf size={16} style={{ color: theme.green }} />
@@ -504,7 +504,7 @@ export default function MaxPowerHomePage() {
               <SectionHeading className="mb-4">Reliable Energy Solutions For National Progress</SectionHeading>
 
               <p className="text-base sm:text-[17px] font-normal leading-relaxed mb-5" style={{ color: theme.textMuted }}>
-                Max Power Corporation delivers end-to-end electrical engineering and energy infrastructure across Pakistan. From utility solar PV parks and 500kV NTDC transmission grid stations to Thar coal mine electrification, Chagai off-grid mining hybrid plants, and containerized BESS storage, we energize heavy industries and national utilities with 99.8% uptime.
+                Max Power Corporation delivers end to end electrical engineering and energy infrastructure across Pakistan. From utility solar PV parks and 500kV NTDC transmission grid stations to Thar coal mine electrification, Chagai off grid mining hybrid plants, and containerized BESS storage, we energize heavy industries and national utilities with 99.8% uptime.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
@@ -513,7 +513,7 @@ export default function MaxPowerHomePage() {
                   style={{ borderColor: theme.border }}
                 >
                   <CheckCircle2 size={18} style={{ color: theme.green }} className="flex-shrink-0" />
-                  <span className="text-sm font-bold text-slate-800">PEC Category C-A (No Limit) EPC</span>
+                  <span className="text-sm font-bold text-slate-800">PEC Category C A (No Limit) EPC</span>
                 </div>
                 <div
                   className="flex items-center gap-3 p-3.5 rounded-xl border bg-white shadow-2xs"
@@ -527,7 +527,7 @@ export default function MaxPowerHomePage() {
                   style={{ borderColor: theme.border }}
                 >
                   <CheckCircle2 size={18} style={{ color: theme.green }} className="flex-shrink-0" />
-                  <span className="text-sm font-bold text-slate-800">132kV–500kV Substations &amp; Mine Feeders</span>
+                  <span className="text-sm font-bold text-slate-800">132kV 500kV Substations &amp; Mine Feeders</span>
                 </div>
                 <div
                   className="flex items-center gap-3 p-3.5 rounded-xl border bg-white shadow-2xs"
@@ -632,7 +632,7 @@ export default function MaxPowerHomePage() {
               <SectionLabel>National Grid &amp; Mineral Belt Intelligence</SectionLabel>
               <SectionHeading className="mb-2.5">Powering Pakistan&apos;s Mines &amp; Energy Corridors</SectionHeading>
               <p className="text-base sm:text-[17px] font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-                Aligned with NEPRA, NTDC, and SIFC priorities—connecting Pakistan&apos;s indigenous coal, copper-gold, rock salt, and renewable corridors to high-efficiency transmission grids and hybrid BESS plants.
+                Aligned with NEPRA, NTDC, and SIFC priorities, connecting Pakistan&apos;s indigenous coal, copper gold, rock salt, and renewable corridors to high efficiency transmission grids and hybrid BESS plants.
               </p>
             </div>
             <Link
@@ -789,7 +789,7 @@ export default function MaxPowerHomePage() {
         <div className="w-full max-w-[1400px] mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
             <SectionLabel center>Disciplined Protocol</SectionLabel>
-            <SectionHeading center className="mb-3">6-Stage Power EPC Lifecycle</SectionHeading>
+            <SectionHeading center className="mb-3">6 Stage Power EPC Lifecycle</SectionHeading>
             <p className="text-base sm:text-[17px] font-normal" style={{ color: theme.textMuted }}>
               From initial energy &amp; mining load modeling to heavy switchgear erection, NTDC grid synchronization, and 24/7 O&amp;M asset management.
             </p>
@@ -881,7 +881,7 @@ export default function MaxPowerHomePage() {
                 Schedule An Energy Engineering Consultation
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-2xl" style={{ color: theme.textMuted }}>
-                Connect with our senior electrical engineers to review 132kV–500kV substations, utility solar + BESS integration, and turnkey mine-corridor power deployment.
+                Connect with our senior electrical engineers to review 132kV 500kV substations, utility solar + BESS integration, and turnkey mine corridor power deployment.
               </p>
             </div>
 

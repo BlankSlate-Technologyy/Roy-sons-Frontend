@@ -30,7 +30,7 @@ import {
 const CATEGORIES = [
   "All",
   "Frozen Foods & IQF",
-  "Ready-to-Eat Meals",
+  "Ready to Eat Meals",
   "Dairy Products",
   "Bakery & Confectionery",
   "Beverages & Juices",
@@ -42,29 +42,29 @@ const SIGNATURE_PROJECTS = [
     name: "Automated IQF Frozen Vegetable & French Fry Complex",
     category: "Frozen Foods & IQF",
     location: "M-3 Industrial City, Sahianwala, Punjab",
-    status: "Operational – 45,000 Tons Annual Capacity",
-    desc: "Turnkey automated industrial freezing plant featuring European fluid-bed IQF cryogenic tunnels, optical color sorting, and automated form-fill-seal packaging for export.",
-    specs: ["Capacity: 45,000 Tons/Year Cryogenic Flash-Frozen Capacity", "Technology: -38°C Individual Quick Freezing (IQF) Tunnel Line", "Certifications: ISO 22000, HACCP, BRCGS & Halal Certified"],
+    status: "Operational · 45,000 Tons Annual Capacity",
+    desc: "Turnkey automated industrial freezing plant featuring European fluid bed IQF cryogenic tunnels, optical color sorting, and automated form fill seal packaging for export.",
+    specs: ["Capacity: 45,000 Tons/Year Cryogenic Flash Frozen Capacity", "Technology: -38°C Individual Quick Freezing (IQF) Tunnel Line", "Certifications: ISO 22000, HACCP, BRCGS & Halal Certified"],
     image: "/waltonfood/hero_iqf_freezing.jpg",
-    tag: "IQF Mega-Plant",
+    tag: "IQF Mega Plant",
   },
   {
-    name: "High-Speed Aseptic UHT Dairy & Juice Bottling Facility",
+    name: "High Speed Aseptic UHT Dairy & Juice Bottling Facility",
     category: "Dairy Products",
     location: "Sundar Industrial Estate, Lahore",
-    status: "Operational – 30,000 Liters Per Hour",
-    desc: "Advanced dairy and natural fruit beverage processing plant equipped with direct steam injection UHT pasteurization and high-speed aseptic carton packaging lines.",
-    specs: ["Throughput: 30,000 Liters/Hour Automated Processing Speed", "Packaging: 250ml / 1-Liter Aseptic Tetra-Brik & PET Bottle Lines", "Hygiene: Automated Clean-in-Place (CIP) Sterile Sanitation"],
+    status: "Operational · 30,000 Liters Per Hour",
+    desc: "Advanced dairy and natural fruit beverage processing plant equipped with direct steam injection UHT pasteurization and high speed aseptic carton packaging lines.",
+    specs: ["Throughput: 30,000 Liters/Hour Automated Processing Speed", "Packaging: 250ml / 1 Liter Aseptic Tetra Brik & PET Bottle Lines", "Hygiene: Automated Clean in Place (CIP) Sterile Sanitation"],
     image: "/waltonfood/hero_dairy_beverage.jpg",
     tag: "Aseptic Dairy Facility",
   },
   {
-    name: "Export-Grade Ready-to-Eat Retort Pouch Complex",
-    category: "Ready-to-Eat Meals",
+    name: "Export Grade Ready to Eat Retort Pouch Complex",
+    category: "Ready to Eat Meals",
     location: "Port Qasim Industrial Corridor, Karachi",
-    status: "Operational – 15 Million Pouches Annual Output",
-    desc: "Manufacturing ambient shelf-stable traditional and continental ready meals utilizing computer-controlled industrial autoclave retort sterilizers.",
-    specs: ["Volume: 15,000,000 Shelf-Stable Retort Meal Pouches Annually", "Shelf-Life: 12-Month Ambient Temperature Storage Stability", "Export Reach: Shipped to Retail Supermarkets in UK, UAE & US"],
+    status: "Operational · 15 Million Pouches Annual Output",
+    desc: "Manufacturing ambient shelf stable traditional and continental ready meals utilizing computer controlled industrial autoclave retort sterilizers.",
+    specs: ["Volume: 15,000,000 Shelf Stable Retort Meal Pouches Annually", "Shelf Life: 12 Month Ambient Temperature Storage Stability", "Export Reach: Shipped to Retail Supermarkets in UK, UAE & US"],
     image: "/waltonfood/hero_canning_retort.jpg",
     tag: "Retort Meal Plant",
   },
@@ -72,29 +72,29 @@ const SIGNATURE_PROJECTS = [
     name: "Private Label FMCG Snack Manufacturing Facility",
     category: "Bakery & Confectionery",
     location: "Hattar Industrial Estate, KPK",
-    status: "Operational – 25 Million Retail Packs Annually",
-    desc: "Turnkey contract manufacturing and private label co-packing of savory snacks, biscuits, and extruded snacks for national supermarket chains.",
-    specs: ["Capabilities: Nitrogen-Flushed Multi-Layer Barrier Pillow Packs", "Customization: Tailored Flavor Seasonings & Packaging Designs", "Logistics: Weekly 40ft Export Container Consolidated Stuffing"],
+    status: "Operational · 25 Million Retail Packs Annually",
+    desc: "Turnkey contract manufacturing and private label co packing of savory snacks, biscuits, and extruded snacks for national supermarket chains.",
+    specs: ["Capabilities: Nitrogen Flushed Multi Layer Barrier Pillow Packs", "Customization: Tailored Flavor Seasonings & Packaging Designs", "Logistics: Weekly 40ft Export Container Consolidated Stuffing"],
     image: "/waltonfood/hero_bakery_line.jpg",
     tag: "Private Label Hub",
   },
   {
     name: "Industrial Tomato Paste & Condiment Aseptic Packing Complex",
     category: "Beverages & Juices",
-    location: "Multan Agro-Industrial Zone, Punjab",
-    status: "Operational – 20,000 Tons Annual Capacity",
-    desc: "High-volume tomato processing and sauce formulation plant with vacuum concentration evaporators and sterile 220-liter bag-in-drum packaging for foodservice.",
-    specs: ["Evaporation: Triple-Effect Falling Film Vacuum Concentrator", "Packaging: Aseptic 220-Liter Industrial Drums & Retail Pouches", "Sourcing: Contract Farming with 500+ Local Tomato Growers"],
+    location: "Multan Agro Industrial Zone, Punjab",
+    status: "Operational · 20,000 Tons Annual Capacity",
+    desc: "High volume tomato processing and sauce formulation plant with vacuum concentration evaporators and sterile 220 liter bag in drum packaging for foodservice.",
+    specs: ["Evaporation: Triple Effect Falling Film Vacuum Concentrator", "Packaging: Aseptic 220 Liter Industrial Drums & Retail Pouches", "Sourcing: Contract Farming with 500+ Local Tomato Growers"],
     image: "/waltonfood/plant_cold_storage.jpg",
     tag: "Aseptic Condiment Plant",
   },
   {
     name: "Halal Frozen Meat & Poultry Processing Facility",
     category: "Frozen Foods & IQF",
-    location: "Sheikhupura Agro-Meat Corridor, Punjab",
-    status: "Operational – 18,000 Tons Annual Capacity",
-    desc: "Sanitary meat processing, deboning, portion-controlled burger patty forming, and cryogenic spiral freezing under 100% strict Halal slaughter accreditation.",
-    specs: ["Processing: Automated Patty Forming, Breading & Frying Lines", "Freezing: Cryogenic Spiral Freezing Locking in Fresh Texture", "Compliance: 100% Hand-Slaughtered Halal Certified Batch Audit"],
+    location: "Sheikhupura Agro Meat Corridor, Punjab",
+    status: "Operational · 18,000 Tons Annual Capacity",
+    desc: "Sanitary meat processing, deboning, portion controlled burger patty forming, and cryogenic spiral freezing under 100% strict Halal slaughter accreditation.",
+    specs: ["Processing: Automated Patty Forming, Breading & Frying Lines", "Freezing: Cryogenic Spiral Freezing Locking in Fresh Texture", "Compliance: 100% Hand Slaughtered Halal Certified Batch Audit"],
     image: "/waltonfood/hero_food_processing.jpg",
     tag: "Halal Meat Processing",
   },
@@ -102,8 +102,8 @@ const SIGNATURE_PROJECTS = [
     name: "Khewra Range Gourmet Mineral Rock Salt Crushing & Export Facility",
     category: "Mineral Salt Processing",
     location: "Khewra Salt Range, Jhelum, Punjab",
-    status: "Operational – 60,000 MT Annual Export Throughput",
-    desc: "Turnkey optical sorting, food-grade stainless crushing, triple de-dusting, and automatic grinder packaging plant processing 100% pure Himalayan pink rock salt from Pakistan's prime salt concessions.",
+    status: "Operational · 60,000 MT Annual Export Throughput",
+    desc: "Turnkey optical sorting, food grade stainless crushing, triple de dusting, and automatic grinder packaging plant processing 100% pure Himalayan pink rock salt from Pakistan's prime salt concessions.",
     specs: [
       "Capacity: 60,000 MT/Year Optical Sorted Edible Salt",
       "Purity: 84+ Trace Minerals, Zero Chemical Bleaches/Additives",
@@ -145,7 +145,7 @@ export default function WaltonFoodProjectsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Explore our landmark food processing facilities across IQF cryogenic freezing mega-plants, aseptic UHT bottling complexes, retort canning facilities, and private label FMCG production lines across Pakistan.
+              Explore our landmark food processing facilities across IQF cryogenic freezing mega plants, aseptic UHT bottling complexes, retort canning facilities, and private label FMCG production lines across Pakistan.
             </p>
 
             {/* Live Search */}
@@ -258,7 +258,7 @@ export default function WaltonFoodProjectsPage() {
                     className="w-full py-3 rounded-xl border text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-[#1E6B43] hover:text-white transition-all cursor-pointer"
                     style={{ borderColor: theme.border, color: theme.greenDark }}
                   >
-                    <span>Inquire Capacity &amp; Co-Packing</span>
+                    <span>Inquire Capacity &amp; Co Packing</span>
                     <ArrowRight size={14} />
                   </button>
                 </div>
@@ -280,7 +280,7 @@ export default function WaltonFoodProjectsPage() {
                 Deploy Your FMCG Brand With Walton &amp; Mirror Food
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                From contract manufacturing and pilot batch formulation to container-load export logistics, connect with our industrial food team today.
+                From contract manufacturing and pilot batch formulation to container load export logistics, connect with our industrial food team today.
               </p>
             </div>
 

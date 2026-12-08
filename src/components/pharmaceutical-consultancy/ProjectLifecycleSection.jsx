@@ -25,7 +25,7 @@ export default function ProjectLifecycleSection() {
           </p>
           <div className="mx-auto h-[3.5px] w-20 bg-[#0a7a8c] mb-5" />
           <p className="text-base sm:text-lg lg:text-xl text-neutral-700 leading-relaxed font-normal">
-            A methodical seven-phase roadmap ensuring your pharmaceutical facility transitions smoothly from conceptual vision through civil build, validation, and commercial scale-up.
+            A methodical seven phase roadmap ensuring your pharmaceutical facility transitions smoothly from conceptual vision through civil build, validation, and commercial scale up.
           </p>
         </div>
 

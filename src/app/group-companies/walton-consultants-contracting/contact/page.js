@@ -72,7 +72,7 @@ export default function WaltonContactPage() {
       console.error("Walton submission error:", err);
       setErrorMessage(
         err.message ||
-          "Unable to connect to the server. Please verify your details or contact our engineering desk directly at +92 42 3892-4737."
+          "Unable to connect to the server. Please verify your details or contact our engineering desk directly at +92 42 3892 to 4737."
       );
     } finally {
       setSubmitting(false);
@@ -104,7 +104,7 @@ export default function WaltonContactPage() {
               <div className="space-y-3 mb-8">
                 <div className="flex items-center gap-3 text-sm sm:text-base font-semibold text-slate-700">
                   <CheckCircle2 size={18} className="text-[#C5A059] shrink-0" />
-                  <span>Licensed PEC Category C-A (No Limit) Constructor</span>
+                  <span>Licensed PEC Category C A (No Limit) Constructor</span>
                 </div>
                 <div className="flex items-center gap-3 text-sm sm:text-base font-semibold text-slate-700">
                   <CheckCircle2 size={18} className="text-[#C5A059] shrink-0" />
@@ -112,7 +112,7 @@ export default function WaltonContactPage() {
                 </div>
                 <div className="flex items-center gap-3 text-sm sm:text-base font-semibold text-slate-700">
                   <CheckCircle2 size={18} className="text-[#C5A059] shrink-0" />
-                  <span>Strict non-disclosure agreement (NDA) guaranteed on all blueprints</span>
+                  <span>Strict non disclosure agreement (NDA) guaranteed on all blueprints</span>
                 </div>
               </div>
 
@@ -123,7 +123,7 @@ export default function WaltonContactPage() {
                   style={{ backgroundColor: theme.navy }}
                 >
                   <Phone size={15} />
-                  <span>Call +92 42 3892-4737</span>
+                  <span>Call +92 42 3892 to 4737</span>
                 </a>
               </div>
             </div>
@@ -256,10 +256,10 @@ export default function WaltonContactPage() {
                       Business Hours
                     </h4>
                     <p className="text-xs sm:text-sm text-slate-600 font-normal">
-                      Monday &ndash; Friday: <span className="font-bold text-slate-800">08:30 AM &ndash; 06:00 PM</span>
+                      Monday to Friday: <span className="font-bold text-slate-800">08:30 AM to 06:00 PM</span>
                     </p>
                     <p className="text-xs sm:text-sm text-slate-600 font-normal mt-0.5">
-                      Saturday: <span className="font-bold text-slate-800">09:00 AM &ndash; 02:00 PM</span>
+                      Saturday: <span className="font-bold text-slate-800">09:00 AM to 02:00 PM</span>
                     </p>
                     <p className="text-xs sm:text-sm text-slate-500 font-normal mt-0.5">
                       Sunday: Closed (Emergency field teams on call 24/7)
@@ -504,7 +504,7 @@ export default function WaltonContactPage() {
                     Rehman Centre 2, DHA Phase 5, Ring Road Service Lane, Lahore, Pakistan
                   </p>
                   <div className="mt-3 flex items-center justify-between">
-                    <span className="text-xs sm:text-sm font-bold text-[#0E2A47]">+92 42 3892-4737</span>
+                    <span className="text-xs sm:text-sm font-bold text-[#0E2A47]">+92 42 3892 to 4737</span>
                     <a
                       href="https://maps.google.com"
                       target="_blank"

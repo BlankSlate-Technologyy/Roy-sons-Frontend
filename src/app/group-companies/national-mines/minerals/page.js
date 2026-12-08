@@ -54,11 +54,11 @@ export default function NationalMinesMineralsPage() {
             <SectionLabel center>Pakistan Commodities &amp; Raw Resources</SectionLabel>
 
             <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.14] mb-4" style={{ color: theme.navy }}>
-              Certified Export-Grade <span style={{ color: theme.gold }}>Minerals &amp; Metals</span>
+              Certified Export Grade <span style={{ color: theme.gold }}>Minerals &amp; Metals</span>
             </h1>
 
             <p className="text-base sm:text-lg font-normal leading-relaxed mb-7" style={{ color: theme.textMuted }}>
-              Sourced directly from our managed Pakistani mining concessions across Chagai, Khewra Salt Range, Thar, Chiniot, and Muslim Bagh—assayed and refined to international metallurgical and export specifications.
+              Sourced directly from our managed Pakistani mining concessions across Chagai, Khewra Salt Range, Thar, Chiniot, and Muslim Bagh, assayed and refined to international metallurgical and export specifications.
             </p>
 
             {/* Live Search */}
@@ -200,7 +200,7 @@ export default function NationalMinesMineralsPage() {
           <div className="rounded-2xl p-7 sm:p-10 flex flex-col lg:flex-row gap-6 items-center justify-between border bg-[#0B1B2B] text-white" style={{ borderColor: theme.borderDark }}>
             <div>
               <span className="text-xs font-bold uppercase tracking-wider block mb-2" style={{ color: theme.goldLight }}>
-                Bulk Mineral Procurement &amp; Off-Take
+                Bulk Mineral Procurement &amp; Off Take
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2 text-white">
                 Require Certified Mineral Assays or Volume Allocations?

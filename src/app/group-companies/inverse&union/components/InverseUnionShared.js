@@ -57,7 +57,7 @@ export const NAV_LINKS = [
 export const FOOTER_SERVICES = [
   { label: "Global Sourcing & Direct OEM Procurement", href: "/group-companies/inverse&union/services#global-sourcing" },
   { label: "Import & Export Trade Management", href: "/group-companies/inverse&union/services#import-export" },
-  { label: "Multi-Modal Freight Logistics (Sea, Air & Land)", href: "/group-companies/inverse&union/services#freight-logistics" },
+  { label: "Multi Modal Freight Logistics (Sea, Air & Land)", href: "/group-companies/inverse&union/services#freight-logistics" },
   { label: "Trade Compliance, HS Codes & Customs Clearance", href: "/group-companies/inverse&union/services#trade-compliance" },
   { label: "Bulk Industrial & Agricultural Commodity Sourcing", href: "/group-companies/inverse&union/services#commodity-sourcing" },
   { label: "Supply Chain Risk Management & Trade Finance", href: "/group-companies/inverse&union/services#risk-management" },
@@ -308,7 +308,7 @@ export function InverseUnionFooter() {
             </Link>
 
             <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Connecting global markets and facilitating international trade. Specializing in international procurement, multi-modal freight logistics, customs clearance, commodity sourcing, and supply chain risk mitigation across 40+ countries.
+              Connecting global markets and facilitating international trade. Specializing in international procurement, multi modal freight logistics, customs clearance, commodity sourcing, and supply chain risk mitigation across 40+ countries.
             </p>
 
             <div className="flex items-center gap-2.5">

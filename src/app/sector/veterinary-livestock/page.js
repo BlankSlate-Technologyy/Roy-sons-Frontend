@@ -134,12 +134,12 @@ const HERO_SLIDES = [
   {
     src: "/vetvac_poultry_service.jpg",
     tag: "AVIAN HEALTHCARE & VACCINES",
-    title: "High-Titer Poultry Vaccines, Flock Biosecurity & Serological Audits",
+    title: "High Titer Poultry Vaccines, Flock Biosecurity & Serological Audits",
   },
   {
     src: "/vetvac_vaccines_ai.jpg",
-    tag: "COLD-CHAIN BIOLOGICALS",
-    title: "Pharmaceutical-Grade Vaccine Logistics, 2°C–8°C Storage & Telemetry",
+    tag: "COLD CHAIN BIOLOGICALS",
+    title: "Pharmaceutical Grade Vaccine Logistics, 2°C to 8°C Storage & Telemetry",
   },
 ];
 
@@ -154,12 +154,12 @@ const CAPABILITIES = [
     description:
       "Access to comprehensive veterinary therapeutic solutions intended to support livestock health and professional veterinary care programs.",
     categories: [
-      "Broad-spectrum antibiotics & anti-infectives",
+      "Broad spectrum antibiotics & anti infectives",
       "Antiparasitic & deworming treatments",
-      "Supportive therapeutic agents & anti-inflammatories",
-      "Herd-health preventive medicines",
-      "Veterinary treatment-support formulations",
-      "Farm-animal healthcare & metabolic products",
+      "Supportive therapeutic agents & anti inflammatories",
+      "Herd health preventive medicines",
+      "Veterinary treatment support formulations",
+      "Farm animal healthcare & metabolic products",
     ],
     note: "All pharmaceutical solutions adhere strictly to veterinary guidance, product labeling, and regulatory requirements.",
   },
@@ -176,10 +176,10 @@ const CAPABILITIES = [
       "Porcine health & disease prevention regimens",
       "Avian & poultry flock vaccination schedules",
       "Small ruminant (sheep & goats) vaccine protocols",
-      "Vaccine storage coordination & 2°C–8°C cold chain",
+      "Vaccine storage coordination & 2°C to 8°C cold chain",
       "Serological titer monitoring & vaccination audits",
     ],
-    note: "Emphasizes preventive animal healthcare, disease-risk reduction, and professionally managed immunization.",
+    note: "Emphasizes preventive animal healthcare, disease risk reduction, and professionally managed immunization.",
   },
   {
     id: "biologics",
@@ -190,14 +190,14 @@ const CAPABILITIES = [
     description:
       "Advanced biological solutions engineered to elevate animal vitality, optimize digestive conversion, and strengthen immune resilience.",
     categories: [
-      "High-potency veterinary probiotics & prebiotics",
+      "High potency veterinary probiotics & prebiotics",
       "Digestive enzyme blends for maximum nutrient uptake",
-      "Metabolic bio-stimulants & organic trace minerals",
+      "Metabolic bio stimulants & organic trace minerals",
       "Intestinal mucosal barrier support products",
-      "Natural immune-modulating compounds",
+      "Natural immune modulating compounds",
       "Nutritional performance & feed efficiency enhancers",
     ],
-    note: "Promotes natural growth, gut-barrier integrity, and enhanced resistance against opportunistic pathogens.",
+    note: "Promotes natural growth, gut barrier integrity, and enhanced resistance against opportunistic pathogens.",
   },
   {
     id: "diagnostics",
@@ -206,16 +206,16 @@ const CAPABILITIES = [
     title: "Animal Diagnostics",
     subtitle: "Earlier Detection. Better Veterinary Decisions.",
     description:
-      "Three-tier diagnostic infrastructure spanning on-farm rapid testing, advanced laboratory analyzers, and digital epidemiology analytics.",
+      "Three tier diagnostic infrastructure spanning on farm rapid testing, advanced laboratory analyzers, and digital epidemiology analytics.",
     categories: [
-      "Field Diagnostics: Rapid lateral-flow test kits & on-farm disease screening",
+      "Field Diagnostics: Rapid lateral flow test kits & on farm disease screening",
       "Laboratory Diagnostics: Automated hematology, ELISA systems & sample processing",
-      "Digital Diagnostics: Animal-health telemetry & diagnostic data interpretation",
+      "Digital Diagnostics: Animal health telemetry & diagnostic data interpretation",
       "Pathogen serology profiling & antimicrobial sensitivity testing",
       "Early mastitis & metabolic deficiency detection tools",
-      "Epidemiological health-monitoring dashboards",
+      "Epidemiological health monitoring dashboards",
     ],
-    note: "Transforms veterinary practice from reactive intervention into precise, proactive diagnostic-driven healthcare.",
+    note: "Transforms veterinary practice from reactive intervention into precise, proactive diagnostic driven healthcare.",
   },
   {
     id: "health-programs",
@@ -226,14 +226,14 @@ const CAPABILITIES = [
     description:
       "Structured livestock health architectures designed around systematic preventive care, routine biosecurity auditing, and continuous health tracking.",
     categories: [
-      "Integrated herd-health planning & clinical calendars",
+      "Integrated herd health planning & clinical calendars",
       "Customized vaccination and booster timelines",
       "Routine disease surveillance & biometric monitoring",
       "Digital herd health records & epidemiological profiling",
       "Farm hygiene audits & sanitation schedules",
       "Veterinary intervention & quarantine management",
     ],
-    note: "Empowers commercial dairy and livestock operators to transition towards data-driven, systematic herd management.",
+    note: "Empowers commercial dairy and livestock operators to transition towards data driven, systematic herd management.",
   },
   {
     id: "dairy",
@@ -242,10 +242,10 @@ const CAPABILITIES = [
     title: "Dairy Farm Solutions",
     subtitle: "Improving Dairy Productivity Through Integrated Farm Technologies",
     description:
-      "End-to-end solutions for dairy producers combining automated milking machinery, herd management software, and precision nutrition planning.",
+      "End to end solutions for dairy producers combining automated milking machinery, herd management software, and precision nutrition planning.",
     categories: [
       "Milking Systems: Modern herringbone, rotary & automated milking parlors",
-      "Milking-system integration, milk cooling tanks & CIP sanitation",
+      "Milking system integration, milk cooling tanks & CIP sanitation",
       "Herd Management: Individual RFID animal records & lactation tracking",
       "Production, somatic cell count (SCC) & reproduction monitoring",
       "Dairy ration formulation & total mixed ration (TMR) strategies",
@@ -263,10 +263,10 @@ const CAPABILITIES = [
       "Nutritional science designed for peak livestock performance, tailored across dairy cattle, beef cattle, poultry, and small ruminants.",
     categories: [
       "Customized feed formulations tailored to production stages",
-      "High-yield dairy cattle transition & lactation rations",
-      "High-efficiency poultry broiler & layer premixes",
-      "Small-ruminant intensive fattening & breeding diets",
-      "Precision mineral, vitamin & amino-acid supplements",
+      "High yield dairy cattle transition & lactation rations",
+      "High efficiency poultry broiler & layer premixes",
+      "Small ruminant intensive fattening & breeding diets",
+      "Precision mineral, vitamin & amino acid supplements",
       "Feed efficiency optimization & rumen bypass technology",
     ],
     note: "Optimizes feed conversion ratios (FCR) while safeguarding animal metabolic health and reproductive longevity.",
@@ -278,14 +278,14 @@ const CAPABILITIES = [
     title: "Farm Management Systems",
     subtitle: "Connecting Livestock Operations Through Smart Technology",
     description:
-      "Integration of IoT sensors, environmental telemetry, and real-time operational dashboards for smart agricultural management.",
+      "Integration of IoT sensors, environmental telemetry, and real time operational dashboards for smart agricultural management.",
     categories: [
       "IoT animal sensors: Rumination, estrus detection & temperature boluses",
       "Barn microclimate & ambient weather intelligence integration",
       "Operational dashboards consolidating milk, feed & health data",
-      "Automated feed-inventory & resource consumption telemetry",
+      "Automated feed inventory & resource consumption telemetry",
       "Equipment maintenance alerts & energy consumption monitoring",
-      "Mobile analytics enabling data-driven management decisions",
+      "Mobile analytics enabling data driven management decisions",
     ],
     note: "Directly connects veterinary science with ROYSONS' enterprise Information Technology & Artificial Intelligence ecosystem.",
   },
@@ -298,7 +298,7 @@ const CAPABILITIES = [
     description:
       "Clinical and surgical hardware portfolio supporting field assessment, diagnostic imaging, sterile surgery, and mobile veterinary outreach.",
     categories: [
-      "Diagnostic Imaging: Portable veterinary ultrasound & wireless X-ray",
+      "Diagnostic Imaging: Portable veterinary ultrasound & wireless X ray",
       "Surgical Instruments: Autoclavable general & orthopedic surgical sets",
       "Mobile Veterinary Clinic Kits: Field backpacks & vehicle equipment",
       "Sterilization hardware, operating tables & examination lights",
@@ -316,14 +316,14 @@ const CAPABILITIES = [
     description:
       "Advanced reproductive technologies supporting genetic improvement, artificial insemination, embryo transfer, and herd fecundity.",
     categories: [
-      "Artificial Insemination (AI) hardware, nitrogen tanks & high-merit semen",
-      "Embryo-transfer (ET) equipment, media & recipient management",
+      "Artificial Insemination (AI) hardware, nitrogen tanks & high merit semen",
+      "Embryo transfer (ET) equipment, media & recipient management",
       "Herd genetic improvement planning & genomic selection",
       "Estrus synchronization regimens & pregnancy detection tools",
       "Reproductive performance auditing & calving interval reduction",
       "Digital breeding records & lineage management software",
     ],
-    note: "Accelerates genetic gain across successive generations, yielding more disease-resilient livestock populations.",
+    note: "Accelerates genetic gain across successive generations, yielding more disease resilient livestock populations.",
   },
   {
     id: "biosecurity",
@@ -337,7 +337,7 @@ const CAPABILITIES = [
       "Controlled Entry: Farm vehicle disinfection arches & personnel showers",
       "Quarantine Facilities: Biosecure isolation pens for incoming stock",
       "Cleaning & Disinfection: Automated misting, fogging & chemical dosing",
-      "Pathogen Exclusion: Wild-bird netting, rodent control & clean water lines",
+      "Pathogen Exclusion: Wild bird netting, rodent control & clean water lines",
       "Continuous disease surveillance & perimeter defense protocols",
       "Emergency containment plans for infectious outbreak prevention",
     ],
@@ -348,16 +348,16 @@ const CAPABILITIES = [
     number: "12",
     icon: ThermometerSnowflake,
     title: "Cold Chain Solutions",
-    subtitle: "Protecting Temperature-Sensitive Veterinary Products",
+    subtitle: "Protecting Temperature Sensitive Veterinary Products",
     description:
-      "End-to-end temperature-controlled infrastructure preserving the viability and potency of vaccines and biological products.",
+      "End to end temperature controlled infrastructure preserving the viability and potency of vaccines and biological products.",
     categories: [
-      "Refrigerated transport fleet with active multi-zone cooling",
-      "Cold-storage distribution centers with 24/7 backup power",
+      "Refrigerated transport fleet with active multi zone cooling",
+      "Cold storage distribution centers with 24/7 backup power",
       "Certified WHO/ISO veterinary vaccine refrigerators & freezers",
-      "Wireless IoT temperature-logging sensors with real-time alerts",
+      "Wireless IoT temperature logging sensors with real time alerts",
       "Thermal insulated distribution totes for remote field deliveries",
-      "Strict cold-chain validation audits from manufacturer to injection",
+      "Strict cold chain validation audits from manufacturer to injection",
     ],
     note: "Guarantees 100% biological potency and vaccine efficacy at the point of animal administration.",
   },
@@ -370,8 +370,8 @@ const INTEGRATED_SOLUTIONS = [
     badge: "Clinical Care",
     desc: "Veterinary Medicines + Vaccines + Diagnostics + Healthcare Equipment + Continuous Monitoring.",
     points: [
-      "End-to-end disease prevention, diagnostics, and therapeutic care",
-      "Early pathogen identification with field lateral-flow test kits",
+      "End to end disease prevention, diagnostics, and therapeutic care",
+      "Early pathogen identification with field lateral flow test kits",
       "Professional clinical protocol guidelines and specialist support",
     ],
   },
@@ -380,7 +380,7 @@ const INTEGRATED_SOLUTIONS = [
     badge: "Dairy Farming",
     desc: "Milking Equipment + Herd Health + Nutrition + Breeding + Software + Farm Management.",
     points: [
-      "Automated milking systems and milk-cooling infrastructure",
+      "Automated milking systems and milk cooling infrastructure",
       "Precision lactation rations and TMR nutrition planning",
       "Individual cow health, estrus, and daily yield telemetry",
     ],
@@ -391,7 +391,7 @@ const INTEGRATED_SOLUTIONS = [
     desc: "Vaccines + Diagnostics + Biosecurity + Quarantine + Surveillance + Cold Chain.",
     points: [
       "Holistic pathogen exclusion with vehicle and personnel disinfection",
-      "Guaranteed cold-chain vaccine potency from lab to pen",
+      "Guaranteed cold chain vaccine potency from lab to pen",
       "Systematic serological auditing and early outbreak alerts",
     ],
   },
@@ -410,8 +410,8 @@ const INTEGRATED_SOLUTIONS = [
     badge: "Genetics & Fertility",
     desc: "Artificial Insemination + Embryo Transfer + Genetics + Reproductive Monitoring.",
     points: [
-      "High-genetic merit semen straws and cryogenic storage tanks",
-      "Comprehensive synchronization and embryo-transfer protocols",
+      "High genetic merit semen straws and cryogenic storage tanks",
+      "Comprehensive synchronization and embryo transfer protocols",
       "Shorter calving intervals and higher conception rates",
     ],
   },
@@ -421,8 +421,8 @@ const INTEGRATED_SOLUTIONS = [
     desc: "Equipment + Diagnostics + Mobile Clinics + Regional Laboratories + Cold Storage.",
     points: [
       "Turnkey veterinary diagnostic lab design and instrumentation",
-      "All-terrain mobile veterinary clinics for rural outreach",
-      "Regional cold-storage hubs and logistical supply chain",
+      "All terrain mobile veterinary clinics for rural outreach",
+      "Regional cold storage hubs and logistical supply chain",
     ],
   },
 ];
@@ -437,12 +437,12 @@ const LIFECYCLE_STEPS = [
   {
     step: "02",
     title: "Health & Disease Strategy",
-    desc: "Establishing tailored herd-health protocols, disease surveillance calendars, diagnostic regimes, and customized vaccination plans.",
+    desc: "Establishing tailored herd health protocols, disease surveillance calendars, diagnostic regimes, and customized vaccination plans.",
   },
   {
     step: "03",
     title: "Nutrition & Productivity",
-    desc: "Formulating balanced rations, stage-specific supplements, precision feeding routines, and dairy yield enhancement programs.",
+    desc: "Formulating balanced rations, stage specific supplements, precision feeding routines, and dairy yield enhancement programs.",
   },
   {
     step: "04",
@@ -462,7 +462,7 @@ const LIFECYCLE_STEPS = [
   {
     step: "07",
     title: "Cold Chain & Distribution",
-    desc: "Operating temperature-monitored refrigerated transport, certified storage freezers, and telemetry alerts for biologicals.",
+    desc: "Operating temperature monitored refrigerated transport, certified storage freezers, and telemetry alerts for biologicals.",
   },
   {
     step: "08",
@@ -478,9 +478,9 @@ const TECH_PORTFOLIO = [
     items: [
       "Rapid Field Test Kits (Antigen / Antibody)",
       "Veterinary Laboratory Equipment (Hematology / Biochemistry)",
-      "Diagnostic Imaging Systems (Ultrasound / Digital X-Ray)",
-      "Disease-Detection Pathogen PCR Systems",
-      "Health-Data Analytics & Telemetry",
+      "Diagnostic Imaging Systems (Ultrasound / Digital X Ray)",
+      "Disease Detection Pathogen PCR Systems",
+      "Health Data Analytics & Telemetry",
     ],
   },
   {
@@ -517,7 +517,7 @@ const TECH_PORTFOLIO = [
     category: "Reproduction Technologies",
     items: [
       "Artificial Insemination (AI) Systems & Liquid Nitrogen Tanks",
-      "Embryo-Transfer Hardware & Recovery Media",
+      "Embryo Transfer Hardware & Recovery Media",
       "Genetic Improvement & Lineage Management Programs",
       "Ultrasound Pregnancy Scanners",
       "Estrus Detection Telemetry & Alerts",
@@ -529,8 +529,8 @@ const TECH_PORTFOLIO = [
       "Vehicle Disinfection Arches & Entry Sanitizers",
       "Quarantine Facility Hardware & Isolation Barriers",
       "Automated Misting & Disinfection Sprayers",
-      "Active Refrigerated Transport Vehicles (2°C–8°C)",
-      "IoT Temperature Loggers & Real-Time Cloud Alerts",
+      "Active Refrigerated Transport Vehicles (2°C to 8°C)",
+      "IoT Temperature Loggers & Real Time Cloud Alerts",
     ],
   },
 ];
@@ -543,7 +543,7 @@ const SPECIES_SEGMENTS = [
   },
   {
     name: "Sheep & Goats",
-    focus: "Small-ruminant healthcare, targeted vaccination, pasture nutrition, deworming, and genetic improvement.",
+    focus: "Small ruminant healthcare, targeted vaccination, pasture nutrition, deworming, and genetic improvement.",
   },
   {
     name: "Commercial Poultry",
@@ -555,7 +555,7 @@ const SPECIES_SEGMENTS = [
   },
   {
     name: "Commercial Agricultural Enterprises",
-    focus: "Large-scale integrated farming, cold-chain transport, smart farm dashboards, and veterinary supplies.",
+    focus: "Large scale integrated farming, cold chain transport, smart farm dashboards, and veterinary supplies.",
   },
 ];
 
@@ -570,27 +570,27 @@ const CLIENT_SEGMENTS = [
   "Commercial feed manufacturers & animal nutrition firms",
   "Agricultural investment groups & corporate farming projects",
   "Veterinary universities & agricultural research institutes",
-  "Government livestock departments & public-sector programs",
-  "Rural animal-health development initiatives",
-  "International development & disease-eradication agencies",
+  "Government livestock departments & public sector programs",
+  "Rural animal health development initiatives",
+  "International development & disease eradication agencies",
 ];
 
 // ─── Why Choose ROYSONS Pillars ──────────────────────────────────────────────
 const WHY_CHOOSE_PILLARS = [
   {
     title: "Comprehensive Platform Capability",
-    desc: "Combines animal healthcare, diagnostics, vaccines, dairy technology, nutrition, breeding, biosecurity, and cold-chain under one partner.",
+    desc: "Combines animal healthcare, diagnostics, vaccines, dairy technology, nutrition, breeding, biosecurity, and cold chain under one partner.",
   },
   {
-    title: "Preventive-First Approach",
-    desc: "Proactive animal healthcare centered on vaccination schedules, diagnostic screening, herd-health planning, and biosecurity exclusion.",
+    title: "Preventive First Approach",
+    desc: "Proactive animal healthcare centered on vaccination schedules, diagnostic screening, herd health planning, and biosecurity exclusion.",
   },
   {
     title: "Technology Integration",
-    desc: "Deep integration with IoT sensors, farm-management software, and operational dashboards from ROYSONS' IT & AI division.",
+    desc: "Deep integration with IoT sensors, farm management software, and operational dashboards from ROYSONS' IT & AI division.",
   },
   {
-    title: "Farm-to-Health Perspective",
+    title: "Farm to Health Perspective",
     desc: "Holistic understanding of the interplay between animal health, feed formulation, genetic traits, housing, and operational margins.",
   },
   {
@@ -598,8 +598,8 @@ const WHY_CHOOSE_PILLARS = [
     desc: "Milking equipment, milk storage tanks, herd management software, and precision nutrition packaged as complete turnkey farm programs.",
   },
   {
-    title: "Certified Cold-Chain Rigor",
-    desc: "Strict 2°C–8°C refrigerated storage and logistics with continuous IoT telemetry ensuring peak vaccine and biological potency.",
+    title: "Certified Cold Chain Rigor",
+    desc: "Strict 2°C to 8°C refrigerated storage and logistics with continuous IoT telemetry ensuring peak vaccine and biological potency.",
   },
 ];
 
@@ -771,7 +771,7 @@ export default function VeterinaryLivestockServicePage() {
           <span>•</span>
           <a href="#species" className="hover:text-[#009688] whitespace-nowrap transition-colors">Species Segments</a>
           <span>•</span>
-          <a href="#lifecycle" className="hover:text-[#009688] whitespace-nowrap transition-colors">Lifecycle (01–08)</a>
+          <a href="#lifecycle" className="hover:text-[#009688] whitespace-nowrap transition-colors">Lifecycle (01 to 08)</a>
           <span>•</span>
           <a href="#smart-farming" className="hover:text-[#009688] whitespace-nowrap transition-colors">Smart Farming</a>
           <span>•</span>
@@ -794,10 +794,10 @@ export default function VeterinaryLivestockServicePage() {
               </h2>
               <div className="h-[3px] w-14 bg-[#009688]" />
               <p className="text-base sm:text-lg text-[#042E3A]/90 leading-relaxed font-normal">
-                Modern livestock development requires more than individual veterinary products. Effective animal production depends on coordinating disease prevention, diagnostics, vaccination, nutrition, breeding, farm management, hygiene, biosecurity, technology, and cold-chain systems.
+                Modern livestock development requires more than individual veterinary products. Effective animal production depends on coordinating disease prevention, diagnostics, vaccination, nutrition, breeding, farm management, hygiene, biosecurity, technology, and cold chain systems.
               </p>
               <p className="text-base sm:text-lg text-[#042E3A]/90 leading-relaxed font-normal">
-                ROYSONS positions its Veterinary &amp; Livestock division as an integrated platform covering the full spectrum of animal health and productivity—from veterinary medicines and vaccines to technology-enabled farm management and biosecurity.
+                ROYSONS positions its Veterinary &amp; Livestock division as an integrated platform covering the full spectrum of animal health and productivity, from veterinary medicines and vaccines to technology enabled farm management and biosecurity.
               </p>
             </div>
 
@@ -818,7 +818,7 @@ export default function VeterinaryLivestockServicePage() {
                   "Improved reproductive performance",
                   "Better farm biosecurity",
                   "Reliable biological handling",
-                  "Technology-enabled decisions",
+                  "Technology enabled decisions",
                   "Sustainable farm operations",
                 ].map((obj, i) => (
                   <div key={i} className="flex items-center gap-2 bg-[#f0fdfa] px-3 py-2 rounded-sm border border-[#009688]/20">
@@ -844,7 +844,7 @@ export default function VeterinaryLivestockServicePage() {
             </h2>
             <div className="mx-auto h-[3px] w-16 bg-[#042E3A] mb-3" />
             <p className="text-base sm:text-lg text-[#042E3A]/85 leading-relaxed font-normal">
-              Supported by broader animal-health, dairy-development, precision nutrition, and biosecurity solutions across every phase of livestock production.
+              Supported by broader animal health, dairy development, precision nutrition, and biosecurity solutions across every phase of livestock production.
             </p>
           </div>
 
@@ -912,7 +912,7 @@ export default function VeterinaryLivestockServicePage() {
             </h2>
             <div className="mx-auto h-[3px] w-16 bg-[#009688] mb-3" />
             <p className="text-base sm:text-lg text-[#042E3A]/85 leading-relaxed">
-              Instead of treating each capability in isolation, ROYSONS presents integrated, project-ready solution packages designed for commercial and institutional scale.
+              Instead of treating each capability in isolation, ROYSONS presents integrated, project ready solution packages designed for commercial and institutional scale.
             </p>
           </div>
 
@@ -968,7 +968,7 @@ export default function VeterinaryLivestockServicePage() {
             </h2>
             <div className="mx-auto h-[3px] w-14 bg-[#042E3A] mb-3" />
             <p className="text-base sm:text-lg text-[#042E3A]/85 leading-relaxed font-normal">
-              Organized across core clinical, surgical, dairy, digital, and cold-chain categories verified by ROYSONS.
+              Organized across core clinical, surgical, dairy, digital, and cold chain categories verified by ROYSONS.
             </p>
           </div>
 
@@ -1039,11 +1039,11 @@ export default function VeterinaryLivestockServicePage() {
               SYSTEMATIC METHODOLOGY
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight text-[#042E3A] mb-2.5">
-              The 8-Stage Livestock Development Lifecycle
+              The 8 Stage Livestock Development Lifecycle
             </h2>
             <div className="mx-auto h-[3px] w-16 bg-[#042E3A] mb-3" />
             <p className="text-base sm:text-lg text-[#042E3A]/85 leading-relaxed">
-              From baseline diagnostic audit to perpetual operational telemetry, our phased methodology ensures predictable, long-term farm viability.
+              From baseline diagnostic audit to perpetual operational telemetry, our phased methodology ensures predictable, long term farm viability.
             </p>
           </div>
 
@@ -1075,7 +1075,7 @@ export default function VeterinaryLivestockServicePage() {
             <div className="lg:col-span-6 space-y-3.5">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-[#009688]/15 text-[#009688] text-sm sm:text-base font-bold uppercase tracking-wider">
                 <Cpu size={14} />
-                <span>Technology-Enabled Animal Management</span>
+                <span>Technology Enabled Animal Management</span>
               </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight text-[#042E3A] leading-tight">
                 Digital Livestock &amp; Smart Farming
@@ -1131,7 +1131,7 @@ export default function VeterinaryLivestockServicePage() {
                   "Automated feeding & TMR operations",
                   "Herd fertility & estrus notifications",
                   "Milking parlor equipment performance",
-                  "Vaccine cold-chain temperatures",
+                  "Vaccine cold chain temperatures",
                   "Water quality & consumption metrics",
                 ].map((item, idx) => (
                   <div 
@@ -1179,7 +1179,7 @@ export default function VeterinaryLivestockServicePage() {
               PREVENTION AS THE FIRST LINE OF DEFENSE
             </span>
             <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-[#042E3A] mb-2">
-              The 5-Stage Biosecurity Framework
+              The 5 Stage Biosecurity Framework
             </h2>
             <div className="mx-auto h-[3px] w-14 bg-[#042E3A]" />
           </div>
@@ -1192,11 +1192,11 @@ export default function VeterinaryLivestockServicePage() {
               },
               {
                 stage: "02. DETECT",
-                desc: "Routine rapid on-farm diagnostics, ELISA serology, disease surveillance, and symptom alert logging.",
+                desc: "Routine rapid on farm diagnostics, ELISA serology, disease surveillance, and symptom alert logging.",
               },
               {
                 stage: "03. CONTAIN",
-                desc: "Isolated quarantine pens for new or sick animals, segregated boot baths, and negative-pressure wards.",
+                desc: "Isolated quarantine pens for new or sick animals, segregated boot baths, and negative pressure wards.",
               },
               {
                 stage: "04. RESPOND",
@@ -1236,7 +1236,7 @@ export default function VeterinaryLivestockServicePage() {
               </h2>
               <div className="h-[3px] w-14 bg-[#009688]" />
               <p className="text-base sm:text-lg text-[#042E3A]/90 leading-relaxed font-normal">
-                ROYSONS delivers veterinary and livestock solutions to an extensive portfolio of commercial agribusinesses, clinical practices, and public-sector institutions.
+                ROYSONS delivers veterinary and livestock solutions to an extensive portfolio of commercial agribusinesses, clinical practices, and public sector institutions.
               </p>
               <div className="pt-2">
                 <Link

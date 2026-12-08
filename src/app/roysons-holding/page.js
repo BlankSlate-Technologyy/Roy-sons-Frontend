@@ -8,7 +8,7 @@ import CorporateNewsDesk from "@/components/ui/news-section";
 import CorporateFooter from "@/components/ui/footer";
 
 export const metadata = {
-  title: "ROYSONS Holding – Main Corporate Holding Group",
+  title: "ROYSONS Holding | Main Corporate Holding Group",
   description:
     "The parent holding enterprise overseeing strategic group companies, corporate governance, global investments, and national partnerships.",
 };

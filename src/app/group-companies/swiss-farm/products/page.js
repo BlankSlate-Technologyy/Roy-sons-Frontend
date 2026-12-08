@@ -68,7 +68,7 @@ export default function SwissFarmProductsPage() {
               className="text-[16px] sm:text-[17.5px] font-medium leading-relaxed mb-7"
               style={{ color: theme.textMuted }}
             >
-              Supplying pure, tested raw milk in temperature-controlled bulk tankers, high-yield breeding cattle, sexed semen genetics, and premium whole-crop corn silage across Pakistan.
+              Supplying pure, tested raw milk in temperature controlled bulk tankers, high yield breeding cattle, sexed semen genetics, and premium whole crop corn silage across Pakistan.
             </p>
 
             {/* Live Search */}

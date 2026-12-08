@@ -20,9 +20,9 @@ import {
 const CATEGORIES = [
   "All",
   "Utility Solar Farms",
-  "High-Voltage Substations",
+  "High Voltage Substations",
   "Battery Storage (BESS)",
-  "Co-Generation & Mine Power",
+  "Co Generation & Mine Power",
   "Switchgear & SCADA",
 ];
 
@@ -31,9 +31,9 @@ const POWER_SOLUTIONS = [
     name: "MaxSolar Utility 100MW Photovoltaic Farm EPC",
     category: "Utility Solar Farms",
     specs: [
-      "Capacity: 50MW – 200MW Utility Scale",
-      "Modules: Tier-1 Bifacial N-Type Monocrystalline",
-      "Tracking: AI Smart Single-Axis Trackers",
+      "Capacity: 50MW to 200MW Utility Scale",
+      "Modules: Tier 1 Bifacial N Type Monocrystalline",
+      "Tracking: AI Smart Single Axis Trackers",
     ],
     desc: "Complete turnkey design, procurement, civil construction, and 132kV grid connection for mega utility solar parks across Bahawalpur, Sindh, and Balochistan.",
     image: "/desertdev/renewable_solar_park.jpg",
@@ -41,51 +41,51 @@ const POWER_SOLUTIONS = [
   },
   {
     name: "MaxGrid 220kV / 132kV AIS & GIS Substation Package",
-    category: "High-Voltage Substations",
+    category: "High Voltage Substations",
     specs: [
       "Voltage: 132kV / 220kV / 500kV NTDC Compliant",
-      "Transformers: Up to 250 MVA Step-Up Auto-Transformers",
+      "Transformers: Up to 250 MVA Step Up Auto Transformers",
       "Protection: Redundant IEC 61850 Numerical Relays",
     ],
-    desc: "Engineered high-voltage transmission substations and mine electrification feeders featuring air-insulated (AIS) or compact gas-insulated (GIS) switchgear.",
+    desc: "Engineered high voltage transmission substations and mine electrification feeders featuring air insulated (AIS) or compact gas insulated (GIS) switchgear.",
     image: "/maxpak/electrical_switchgear_substation.jpg",
-    tag: "High-Voltage Substations",
+    tag: "High Voltage Substations",
   },
   {
     name: "MaxStorage PowerVault 20MWh Containerized BESS",
     category: "Battery Storage (BESS)",
     specs: [
-      "Capacity: 5 MWh – 50 MWh Modular LFP",
-      "Cycle Life: 6,000+ Deep Cycles (Liquid-Cooled)",
+      "Capacity: 5 MWh · 50 MWh Modular LFP",
+      "Cycle Life: 6,000+ Deep Cycles (Liquid Cooled)",
       "Response: < 20ms Primary Frequency Regulation",
     ],
-    desc: "Utility and mining-grade containerized battery storage engineered for NEPRA's 10%+ firm-capacity mandate, solar duck-curve management, and zero-interruption islanding.",
+    desc: "Utility and mining grade containerized battery storage engineered for NEPRA's 10%+ firm capacity mandate, solar duck curve management, and zero interruption islanding.",
     image: "/maxpak/hero_heavy_industry.jpg",
-    tag: "Utility-Scale BESS",
+    tag: "Utility Scale BESS",
   },
   {
-    name: "MaxGen 50MW Captive & Mine-Mouth Co-Generation Plant",
-    category: "Co-Generation & Mine Power",
+    name: "MaxGen 50MW Captive & Mine Mouth Co Generation Plant",
+    category: "Co Generation & Mine Power",
     specs: [
-      "Configuration: Combined-Cycle Gas / Coal Co-Gen",
+      "Configuration: Combined Cycle Gas / Coal Co Gen",
       "Efficiency: ≥ 85% Total Combined Thermal",
       "Steam: Heat Recovery Steam Generator (HRSG)",
     ],
-    desc: "High-efficiency captive and mine-site power blocks built for mineral processing complexes, cement plants, textile estates, and heavy steel furnaces.",
+    desc: "High efficiency captive and mine site power blocks built for mineral processing complexes, cement plants, textile estates, and heavy steel furnaces.",
     image: "/industry.png",
-    tag: "Industrial & Mine Co-Gen",
+    tag: "Industrial & Mine Co Gen",
   },
   {
     name: "MaxSwitch 11kV / 33kV Vacuum Circuit Breaker Switchgear",
     category: "Switchgear & SCADA",
     specs: [
-      "Rating: 11kV – 33kV, 630A – 4000A Busbar",
-      "Short-Circuit: 31.5 kA for 3 Seconds",
-      "Standard: IEC 62271-200 Type-Tested",
+      "Rating: 11kV · 33kV, 630A · 4000A Busbar",
+      "Short Circuit: 31.5 kA for 3 Seconds",
+      "Standard: IEC 62271 to 200 Type Tested",
     ],
-    desc: "Metal-clad indoor and outdoor vacuum switchgear cabinets engineered for extreme industrial duty, mining crusher feeders, and substation distribution.",
+    desc: "Metal clad indoor and outdoor vacuum switchgear cabinets engineered for extreme industrial duty, mining crusher feeders, and substation distribution.",
     image: "/maxpak/electrical_switchgear.jpg",
-    tag: "Medium-Voltage Switchgear",
+    tag: "Medium Voltage Switchgear",
   },
   {
     name: "MaxSCADA Enterprise Grid Telemetry Platform",
@@ -95,7 +95,7 @@ const POWER_SOLUTIONS = [
       "Telemetry: Redundant Fiber Optic & Satellite Links",
       "Analytics: AI Load Forecasting & Fault Isolation",
     ],
-    desc: "Centralized plant and regional grid SCADA platform delivering real-time power quality telemetry, automated generation dispatch, and predictive relay diagnostics.",
+    desc: "Centralized plant and regional grid SCADA platform delivering real time power quality telemetry, automated generation dispatch, and predictive relay diagnostics.",
     image: "/images/digitalzone/sustainability_datacenter.jpg",
     tag: "Grid SCADA Automation",
   },
@@ -139,7 +139,7 @@ export default function MaxPowerSolutionsPage() {
               className="text-base sm:text-lg font-normal leading-relaxed mb-6"
               style={{ color: theme.textMuted }}
             >
-              Supplying utility solar packages, 132kV–500kV substations, containerized BESS battery systems, captive mine-site co-gen blocks, and IEC-certified medium-voltage switchgear.
+              Supplying utility solar packages, 132kV 500kV substations, containerized BESS battery systems, captive mine site co gen blocks, and IEC-certified medium voltage switchgear.
             </p>
 
             {/* Live Search */}
@@ -269,10 +269,10 @@ export default function MaxPowerSolutionsPage() {
                 CUSTOM POWER PACKAGES &amp; TENDER BIDDING
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navy }}>
-                Require Specialized High-Voltage Equipment Supply?
+                Require Specialized High Voltage Equipment Supply?
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-2xl" style={{ color: theme.textMuted }}>
-                We provide OEM and turnkey EPC equipment packages for NTDC, DISCOs, K-Electric, mining operators, and private independent power producers (IPPs).
+                We provide OEM and turnkey EPC equipment packages for NTDC, DISCOs, K Electric, mining operators, and private independent power producers (IPPs).
               </p>
             </div>
 

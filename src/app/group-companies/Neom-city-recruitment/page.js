@@ -605,7 +605,7 @@ export default function NeomRecruitmentHomePage() {
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                   </div>
                   <p className="text-xs font-bold text-[#07152B]">
-                    Certified 6G Welders, High-Voltage Electricians &amp; HVAC Technicians Tested Daily
+                    Certified 6G Welders, High Voltage Electricians &amp; HVAC Technicians Tested Daily
                   </p>
                 </div>
               </div>
@@ -613,7 +613,7 @@ export default function NeomRecruitmentHomePage() {
 
             {/* Right Content */}
             <div className="lg:col-span-6 space-y-5">
-              <SectionLabel>Vetted Hands-On Verification</SectionLabel>
+              <SectionLabel>Vetted Hands On Verification</SectionLabel>
               <SectionHeading>
                 Accredited Trade Testing Workshops &amp; Skill Verification
               </SectionHeading>
@@ -650,10 +650,10 @@ export default function NeomRecruitmentHomePage() {
                   <ShieldCheck size={22} className="text-[#0F2B5B] flex-shrink-0 mt-0.5" />
                   <div>
                     <h5 className="text-xs sm:text-sm font-black uppercase text-[#07152B]">
-                      90-Day Unconditional Replacement Guarantee
+                      90 Day Unconditional Replacement Guarantee
                     </h5>
                     <p className="text-xs text-slate-500 mt-0.5">
-                      We offer a 3-month comprehensive warranty. Any candidate deemed unsuitable is replaced swiftly without recruitment charges.
+                      We offer a 3 month comprehensive warranty. Any candidate deemed unsuitable is replaced swiftly without recruitment charges.
                     </p>
                   </div>
                 </div>
@@ -679,7 +679,7 @@ export default function NeomRecruitmentHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-14">
             <SectionLabel center>Targeted Manpower Disciplines</SectionLabel>
             <SectionHeading center>
-              Industry-Specific Global Workforce Solutions
+              Industry Specific Global Workforce Solutions
             </SectionHeading>
             <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-3">
               Supplying specialized talent tailored to the precise regulatory, technical, and operational needs of key economic sectors.
@@ -727,9 +727,9 @@ export default function NeomRecruitmentHomePage() {
       <section className="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50 border-b" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-7xl">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <SectionLabel center>Step-by-Step Excellence</SectionLabel>
+            <SectionLabel center>Step by Step Excellence</SectionLabel>
             <SectionHeading center>
-              Our 6-Stage Mobilization Process
+              Our 6 Stage Mobilization Process
             </SectionHeading>
             <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-3">
               A disciplined, transparent recruitment lifecycle from initial requisition to candidate workplace integration.
@@ -814,7 +814,7 @@ export default function NeomRecruitmentHomePage() {
             Partner with Pakistan&apos;s Premier Overseas Employment Promoter
           </h2>
           <p className="text-xs sm:text-sm md:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-            Whether you require a C-level executive, a contingent of 2,000 certified construction specialists, or board-certified hospital doctors, Neom City Recruitment Consultants ensures compliant, rapid mobilization.
+            Whether you require a C level executive, a contingent of 2,000 certified construction specialists, or board certified hospital doctors, Neom City Recruitment Consultants ensures compliant, rapid mobilization.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button

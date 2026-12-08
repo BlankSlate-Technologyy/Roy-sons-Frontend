@@ -66,7 +66,7 @@ export const NAV_LINKS = [
 
 export const FOOTER_SERVICES = [
   { label: "Strategic Advisory & Policy Development", href: "/group-companies/pakistan-consultancy/services#strategy" },
-  { label: "Techno-Economic Feasibility Studies", href: "/group-companies/pakistan-consultancy/services#feasibility" },
+  { label: "Techno Economic Feasibility Studies", href: "/group-companies/pakistan-consultancy/services#feasibility" },
   { label: "PMO & Program Governance", href: "/group-companies/pakistan-consultancy/services#pmo" },
   { label: "Investment & PPP Transaction Advisory", href: "/group-companies/pakistan-consultancy/services#investment" },
   { label: "Infrastructure & Engineering Advisory", href: "/group-companies/pakistan-consultancy/services#infrastructure" },
@@ -314,8 +314,8 @@ export function PakConsultFooter() {
 
             <p className="text-[13px] text-slate-600 leading-relaxed max-w-sm">
               Pakistan Consultancy Services delivers institutional advisory,
-              techno-economic feasibility, PPP transaction structuring, engineering governance,
-              and sustainability consulting for landmark public and private sector programs across Pakistan.
+ techno economic feasibility, PPP transaction structuring, engineering governance,
+ and sustainability consulting for landmark public and private sector programs across Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-2 pt-1">
@@ -439,7 +439,7 @@ export function PakConsultTeamSection({ bg = "bg-[#F8FAFC]" }) {
             Senior Partners &amp; Practice Leaders
           </SectionHeading>
           <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
-            Chartered financial economists, Planning Commission PC-I specialists, FIDIC procurement attorneys, and PMO directors spearheading national initiatives.
+            Chartered financial economists, Planning Commission PC I specialists, FIDIC procurement attorneys, and PMO directors spearheading national initiatives.
           </p>
         </div>
 

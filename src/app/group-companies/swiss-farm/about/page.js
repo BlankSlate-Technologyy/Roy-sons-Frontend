@@ -36,22 +36,22 @@ const CORE_VALUES = [
   {
     icon: ShieldCheck,
     title: "Purity & Hygiene First",
-    desc: "Maintaining automated, untouched-by-hand milking systems and instant 4°C rapid chilling tanks to ensure zero bacterial contamination.",
+    desc: "Maintaining automated, untouched by hand milking systems and instant 4°C rapid chilling tanks to ensure zero bacterial contamination.",
   },
   {
     icon: HeartPulse,
     title: "Strict Animal Welfare",
-    desc: "Providing temperature-controlled sand-bedded loafing sheds, precision computerized nutritional rations, and 24/7 veterinary supervision.",
+    desc: "Providing temperature controlled sand bedded loafing sheds, precision computerized nutritional rations, and 24/7 veterinary supervision.",
   },
   {
     icon: Leaf,
     title: "Sustainable Farm Ecology",
-    desc: "Converting bovine manure into renewable biogas and high-potency organic compost while utilizing closed-loop wash water treatment systems.",
+    desc: "Converting bovine manure into renewable biogas and high potency organic compost while utilizing closed loop wash water treatment systems.",
   },
   {
     icon: Award,
     title: "Superior Dairy Genetics",
-    desc: "Continual genetic enhancement through imported pedigree Holstein-Friesian semen, delivering high-butterfat, nutrient-rich milk yields.",
+    desc: "Continual genetic enhancement through imported pedigree Holstein Friesian semen, delivering high butterfat, nutrient rich milk yields.",
   },
 ];
 
@@ -83,7 +83,7 @@ export default function SwissFarmAboutPage() {
                 className="text-[16px] sm:text-[17.5px] font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Swiss Farms is a premier commercial dairy enterprise and livestock breeding corporation. Operating modern automated milking parlors, scientifically formulated animal nutrition programs, and certified cold-chain networks, we supply over 120 million liters of pure, unadulterated milk annually to leading national food processors and institutions.
+                Swiss Farms is a premier commercial dairy enterprise and livestock breeding corporation. Operating modern automated milking parlors, scientifically formulated animal nutrition programs, and certified cold chain networks, we supply over 120 million liters of pure, unadulterated milk annually to leading national food processors and institutions.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -114,7 +114,7 @@ export default function SwissFarmAboutPage() {
               >
                 <Image
                   src="/vetvac_about_ai.jpg"
-                  alt="Swiss Farms On-Site Dairy Quality Laboratory and Herd Monitoring"
+                  alt="Swiss Farms On Site Dairy Quality Laboratory and Herd Monitoring"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -211,7 +211,7 @@ export default function SwissFarmAboutPage() {
                     Dairy Infrastructure
                   </span>
                   <h4 className="text-[17px] font-extrabold text-white">
-                    State-Of-The-Art Automated Rotary Milking &amp; Pasture Estates
+                    State Of The Art Automated Rotary Milking &amp; Pasture Estates
                   </h4>
                 </div>
               </div>
@@ -237,7 +237,7 @@ export default function SwissFarmAboutPage() {
                   className="text-[15.5px] sm:text-[16.5px] font-medium leading-relaxed"
                   style={{ color: theme.textMuted }}
                 >
-                  To be Pakistan&apos;s gold-standard dairy and livestock conglomerate, recognized internationally for genetic excellence, strict food safety governance, and sustainable agricultural stewardship.
+                  To be Pakistan&apos;s gold standard dairy and livestock conglomerate, recognized internationally for genetic excellence, strict food safety governance, and sustainable agricultural stewardship.
                 </p>
               </div>
             </div>

@@ -40,7 +40,7 @@ const SUSTAINABILITY_STATS = [
   },
   {
     value: "25+",
-    label: "Years of Eco-Engineering\nUrban Leadership",
+    label: "Years of Eco Engineering\nUrban Leadership",
     icon: Award,
   },
 ];
@@ -48,10 +48,10 @@ const SUSTAINABILITY_STATS = [
 const SUSTAINABILITY_PILLARS = [
   {
     icon: Building2,
-    title: "LEED Platinum Net-Zero Energy Buildings",
-    desc: "We engineer commercial towers and residential complexes with high-efficiency envelopes, passive thermal ventilation, solar photovoltaic facade glass, and centralized district cooling.",
+    title: "LEED Platinum Net Zero Energy Buildings",
+    desc: "We engineer commercial towers and residential complexes with high efficiency envelopes, passive thermal ventilation, solar photovoltaic facade glass, and centralized district cooling.",
     features: [
-      "High-efficiency building envelopes cutting thermal cooling loads by over 40%",
+      "High efficiency building envelopes cutting thermal cooling loads by over 40%",
       "Solar facade and rooftop photovoltaic arrays generating localized clean power",
       "Building Information Modeling (BIM) lifecycle carbon footprint tracking",
     ],
@@ -59,9 +59,9 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Sun,
     title: "100% Clean Energy Microgrids & BESS",
-    desc: "Our smart cities integrate localized renewable energy generation with utility-scale Battery Energy Storage Systems (BESS) and AI-synchronized demand-response microgrid controllers.",
+    desc: "Our smart cities integrate localized renewable energy generation with utility scale Battery Energy Storage Systems (BESS) and AI synchronized demand response microgrid controllers.",
     features: [
-      "Rooftop and ground-mount solar PV arrays integrated across public facilities",
+      "Rooftop and ground mount solar PV arrays integrated across public facilities",
       "Smart microgrid frequency stabilization and automated peak shaving",
       "Transitioning municipal transit and maintenance fleets to 100% electric",
     ],
@@ -69,17 +69,17 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Droplet,
     title: "Sponge City Stormwater & Water Recycling",
-    desc: "Transforming urban surfaces into absorbent sponge ecosystems with permeable pavements, bioswales, retention reservoirs, and closed-loop membrane wastewater treatment.",
+    desc: "Transforming urban surfaces into absorbent sponge ecosystems with permeable pavements, bioswales, retention reservoirs, and closed loop membrane wastewater treatment.",
     features: [
       "Permeable concrete walkways and natural bioswales recharging local aquifers",
       "Urban retention lakes preventing flash flooding during extreme monsoon downpours",
-      "100% tertiary-treated effluent recycled for urban forest and park irrigation",
+      "100% tertiary treated effluent recycled for urban forest and park irrigation",
     ],
   },
   {
     icon: Trees,
-    title: "Zero-Emission Mobility & Biophilic Green Belts",
-    desc: "Designing 15-minute walkable cities connected by grade-separated electric transit, dedicated cycling highways, and continuous shaded linear urban parks.",
+    title: "Zero Emission Mobility & Biophilic Green Belts",
+    desc: "Designing 15 minute walkable cities connected by grade separated electric transit, dedicated cycling highways, and continuous shaded linear urban parks.",
     features: [
       "Dedicated electric Bus Rapid Transit (BRT) and autonomous feeder loops",
       "Continuous shaded urban forest greenways cutting urban heat island effect by 3.5°C",
@@ -108,11 +108,11 @@ export default function NeomCitySustainabilityPage() {
                 style={{ color: theme.navyDark }}
               >
                 Smart Sustainable Cities For A{" "}
-                <span style={{ color: theme.teal }}>Carbon-Neutral Future</span>
+                <span style={{ color: theme.teal }}>Carbon Neutral Future</span>
               </h1>
 
               <p className="text-[15.5px] sm:text-lg font-medium leading-relaxed mb-6 text-slate-600">
-                At Neom City Corporation, environmental sustainability is the foundation of modern urban engineering. Through LEED Platinum architecture, utility solar microgrids, sponge city hydrology, and zero-emission transit, we craft cities where humanity and nature thrive.
+                At Neom City Corporation, environmental sustainability is the foundation of modern urban engineering. Through LEED Platinum architecture, utility solar microgrids, sponge city hydrology, and zero emission transit, we craft cities where humanity and nature thrive.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -280,7 +280,7 @@ export default function NeomCitySustainabilityPage() {
                 ELEVATE YOUR METROPOLIS WITH SUSTAINABLE MASTER PLANNING
               </span>
               <h2 className="text-2xl sm:text-3xl font-black mb-2 text-white">
-                Switch To Certified Smart Eco-Infrastructure
+                Switch To Certified Smart Eco Infrastructure
               </h2>
               <p className="text-[15px] font-medium max-w-xl text-slate-200 leading-relaxed">
                 Receive full LEED Platinum compliance scoping, sponge stormwater modeling, and utility solar microgrid integration studies.

@@ -32,21 +32,21 @@ export const GATEWAY_INDUSTRIES = [
       "Gateway provides strategic regulatory support for pharmaceutical formulation and active pharmaceutical ingredient (API) manufacturers. From initial Drug Manufacturing Licensing (DML) and cleanroom facility design vetting to commercial product registration (Form 7) and WHO-cGMP compliance audits, we ensure seamless operational readiness.",
     metrics: [
       { label: "Manufacturing Plants Advised", value: "85+" },
-      { label: "Compliance Benchmark", value: "WHO / PIC-S" },
+      { label: "Compliance Benchmark", value: "WHO / PIC S" },
       { label: "Product Approvals", value: "500+" },
       { label: "Dossier Acceptance", value: "98.8%" },
     ],
     applications: [
       "Drug Manufacturing License (Form 1 & Form 2) application, site plan layout review, and CLB approval",
       "Finished generic product marketing authorization (Solid oral tablets, capsules, sterile vials, ampoules)",
-      "WHO-cGMP, PIC/S, and DRAP statutory pre-inspection gap audits and mock regulatory inspections",
+      "WHO-cGMP, PIC/S, and DRAP statutory pre inspection gap audits and mock regulatory inspections",
       "Site Master File (SMF), Validation Master Plan (VMP), and HVAC qualification compliance packages",
       "Process validation, cleaning validation, and analytical method transfer advisory",
-      "Post-approval variations, manufacturing site transfers, and API source additions",
+      "Post approval variations, manufacturing site transfers, and API source additions",
     ],
     technologies: [
       { key: "Dosage Forms Supported", value: "Tablets, Hard/Soft Gelatin Capsules, Dry Syrups, Liquid Injectables, Ophthalmic, Aerosols" },
-      { key: "Sterile Engineering Standards", value: "ISO 14644-1 Cleanroom Grades A to D, Differential Pressure Cascades, Isolator Systems" },
+      { key: "Sterile Engineering Standards", value: "ISO 14644 to 1 Cleanroom Grades A to D, Differential Pressure Cascades, Isolator Systems" },
       { key: "Validation Frameworks", value: "IQ/OQ/PQ protocols, Media Fills, Endotoxin limits (LAL), Sterility Testing (USP/BP)" },
       { key: "Quality Systems", value: "21 CFR Part 11, Data Integrity ALCOA+, QMS Deviation Management, OOS/OOT investigation" },
       { key: "Statutory Approvals", value: "Central Licensing Board (CLB), Registration Board (RB), Pricing Committee (DPC)" },
@@ -59,11 +59,11 @@ export const GATEWAY_INDUSTRIES = [
       },
       {
         title: "ICH CTD Dossier Compilation",
-        desc: "Turnkey authoring of Modules 1 through 5, including Quality Overall Summary (QOS) and multi-media dissolution profiles.",
+        desc: "Turnkey authoring of Modules 1 through 5, including Quality Overall Summary (QOS) and multi media dissolution profiles.",
         icon: FileCheck,
       },
       {
-        title: "Regulatory Pre-Audit Drills",
+        title: "Regulatory Pre Audit Drills",
         desc: "Simulating official cGMP inspections to identify and close documentation and physical plant vulnerabilities.",
         icon: ShieldCheck,
       },
@@ -80,10 +80,10 @@ export const GATEWAY_INDUSTRIES = [
       },
       {
         q: "How does Gateway assist with manufacturing site transfers?",
-        a: "We manage the complete variation package including comparative dissolution data, 3-batch process validation, stability testing commitments, and statutory board filing.",
+        a: "We manage the complete variation package including comparative dissolution data, 3 batch process validation, stability testing commitments, and statutory board filing.",
       },
       {
-        q: "Do you provide on-site cGMP audit readiness training?",
+        q: "Do you provide on site cGMP audit readiness training?",
         a: "Yes. Our former regulatory auditors train production, QA, and QC personnel on official audit etiquette, logbook maintenance, and deviation investigations.",
       },
     ],
@@ -98,16 +98,16 @@ export const GATEWAY_INDUSTRIES = [
     heroImage: "/gateway/industry_biotech.jpg",
     image: "/gateway/industry_biotech.jpg",
     overview:
-      "Gateway provides high-level regulatory guidance for biotechnology enterprises developing vaccines, recombinant therapeutic proteins, monoclonal antibodies, and biosimilars. We navigate complex biological registration frameworks, clinical comparability protocols, cold-chain validation, and specialized biosafety mandates.",
+      "Gateway provides high level regulatory guidance for biotechnology enterprises developing vaccines, recombinant therapeutic proteins, monoclonal antibodies, and biosimilars. We navigate complex biological registration frameworks, clinical comparability protocols, cold chain validation, and specialized biosafety mandates.",
     metrics: [
       { label: "Biological Submissions", value: "60+" },
-      { label: "Cold-Chain Integrity", value: "100% GDP" },
+      { label: "Cold Chain Integrity", value: "100% GDP" },
       { label: "Biosafety Level", value: "BSL-1 to 3" },
       { label: "Approval Success", value: "96.5%" },
     ],
     applications: [
       "Biosimilar product marketing authorization and clinical comparability trial evaluation",
-      "Vaccine licensing, cold-chain distribution validation, and national lot release protocols",
+      "Vaccine licensing, cold chain distribution validation, and national lot release protocols",
       "Biological Drug Manufacturing License (Biological Section) establishment and validation",
       "National Biosafety Committee (NBC) clearance for genetically modified organisms (GMOs)",
       "Cell line characterization, viral clearance studies, and purity profile regulatory vetting",
@@ -116,7 +116,7 @@ export const GATEWAY_INDUSTRIES = [
     technologies: [
       { key: "Product Classes", value: "Monoclonal Antibodies (mAbs), Recombinant Insulins, EPO, Interferons, Vaccines, Blood Products" },
       { key: "Biosafety Standards", value: "BSL-2 / BSL-3 Cleanroom Containment, HEPA filtration, Autoclave Effluent Decontamination" },
-      { key: "Comparability Studies", value: "Physicochemical (HPLC, Mass Spec, CD), In-Vitro Bioassays, Clinical Pharmacokinetics (PK/PD)" },
+      { key: "Comparability Studies", value: "Physicochemical (HPLC, Mass Spec, CD), In Vitro Bioassays, Clinical Pharmacokinetics (PK/PD)" },
       { key: "Cold Chain Framework", value: "2°C to 8°C / -20°C / -80°C Continuous Datalogger Validation (WHO GDP TRS 961)" },
       { key: "Regulatory Pathway", value: "Biological Registration Board & National Lot Release Laboratory (Federal Lab)" },
     ],
@@ -137,15 +137,15 @@ export const GATEWAY_INDUSTRIES = [
         icon: Award,
       },
       {
-        title: "Cold-Chain GDP Compliance",
-        desc: "Validation of thermal packaging, temperature-mapped cold rooms, and refrigerated transit dataloggers.",
+        title: "Cold Chain GDP Compliance",
+        desc: "Validation of thermal packaging, temperature mapped cold rooms, and refrigerated transit dataloggers.",
         icon: Package,
       },
     ],
     faqs: [
       {
         q: "What is the regulatory pathway for biosimilar approval?",
-        a: "Biosimilar registration requires proving biosimilarity through extensive analytical, non-clinical, and comparative clinical pharmacokinetic (PK/PD) studies against an approved reference biologic.",
+        a: "Biosimilar registration requires proving biosimilarity through extensive analytical, non clinical, and comparative clinical pharmacokinetic (PK/PD) studies against an approved reference biologic.",
       },
       {
         q: "How are biological manufacturing cleanrooms different from standard pharma?",
@@ -167,7 +167,7 @@ export const GATEWAY_INDUSTRIES = [
     heroImage: "/gateway/industry_meddevice.jpg",
     image: "/gateway/industry_meddevice.jpg",
     overview:
-      "Gateway delivers end-to-end regulatory advisory under the Medical Devices Rules for manufacturers, importers, and distributors of medical devices and In-Vitro Diagnostic (IVD) reagents. We handle Device Master Records (DMR), Medical Device Establishment Licenses (MDEL), conformity assessments, and product registrations across Class A through Class D.",
+      "Gateway delivers end to end regulatory advisory under the Medical Devices Rules for manufacturers, importers, and distributors of medical devices and In Vitro Diagnostic (IVD) reagents. We handle Device Master Records (DMR), Medical Device Establishment Licenses (MDEL), conformity assessments, and product registrations across Class A through Class D.",
     metrics: [
       { label: "Devices Registered", value: "300+" },
       { label: "Classification Scope", value: "Class A to D" },
@@ -176,14 +176,14 @@ export const GATEWAY_INDUSTRIES = [
     ],
     applications: [
       "Medical Device Establishment License (MDEL) for Importers, Wholesalers, and Manufacturers",
-      "Medical Device & IVD product registration dossiers (Class A Non-invasive to Class D High-risk implants)",
+      "Medical Device & IVD product registration dossiers (Class A Non invasive to Class D High risk implants)",
       "Technical Documentation preparation: Device Master File (DMF), Essential Principles Checklist, Risk Analysis",
-      "ISO 13485 Medical Device Quality Management System (QMS) implementation and pre-audit readiness",
-      "Post-market surveillance, vigilance reporting, and field safety corrective action (FSCA) management",
+      "ISO 13485 Medical Device Quality Management System (QMS) implementation and pre audit readiness",
+      "Post market surveillance, vigilance reporting, and field safety corrective action (FSCA) management",
       "Customs import NOCs and sample testing clearance for specialized surgical equipment",
     ],
     technologies: [
-      { key: "Risk Classifications", value: "Class A (Low Risk), Class B (Low-Moderate), Class C (Moderate-High), Class D (High Risk / Implants)" },
+      { key: "Risk Classifications", value: "Class A (Low Risk), Class B (Low Moderate), Class C (Moderate High), Class D (High Risk / Implants)" },
       { key: "IVD Categorization", value: "Class A (General Lab IVD), Class B (Clinical Chemistry), Class C (Blood Glucose/HIV), Class D (Blood Screening)" },
       { key: "Quality Framework", value: "ISO 13485:2016, ISO 14971 (Risk Management), IEC 60601 (Electrical Safety)" },
       { key: "Technical Dossier", value: "Essential Principles Conformity, Clinical Evaluation Report (CER), Biocompatibility (ISO 10993)" },
@@ -202,11 +202,11 @@ export const GATEWAY_INDUSTRIES = [
       },
       {
         title: "Establishment Licensing (MDEL)",
-        desc: "Securing warehouse storage approvals, temperature-controlled device licenses, and authorized representative agreements.",
+        desc: "Securing warehouse storage approvals, temperature controlled device licenses, and authorized representative agreements.",
         icon: Building2,
       },
       {
-        title: "Post-Market Vigilance & Recalls",
+        title: "Post Market Vigilance & Recalls",
         desc: "Establishing mandatory incident reporting procedures, customer complaint registries, and advisory notices.",
         icon: ShieldCheck,
       },
@@ -254,9 +254,9 @@ export const GATEWAY_INDUSTRIES = [
     technologies: [
       { key: "Statutory Rules", value: "Health & OTC (Enlistment) Rules and Guidelines for Alternative Medicines" },
       { key: "Product Domains", value: "Vitamins, Minerals, Botanical Extracts, Amino Acids, Probiotics, Unani/Tibb, Homeopathy" },
-      { key: "Safety Testing Protocols", value: "ICP-MS for Heavy Metals (Lead, Cadmium, Mercury, Arsenic), TLC/HPLC for active markers" },
-      { key: "Labeling Rules", value: "Mandatory statutory health statements, non-medicinal claim disclaimers, allergen warnings" },
-      { key: "Board Jurisdiction", value: "Health and Over-the-Counter Division (Health & OTC Board)" },
+      { key: "Safety Testing Protocols", value: "ICP MS for Heavy Metals (Lead, Cadmium, Mercury, Arsenic), TLC/HPLC for active markers" },
+      { key: "Labeling Rules", value: "Mandatory statutory health statements, non medicinal claim disclaimers, allergen warnings" },
+      { key: "Board Jurisdiction", value: "Health and Over the Counter Division (Health & OTC Board)" },
     ],
     pillars: [
       {
@@ -276,7 +276,7 @@ export const GATEWAY_INDUSTRIES = [
       },
       {
         title: "Labeling & Claim Defense",
-        desc: "Drafting substantiated structure-function claims that satisfy regulatory advertising and packaging scrutinies.",
+        desc: "Drafting substantiated structure function claims that satisfy regulatory advertising and packaging scrutinies.",
         icon: Award,
       },
     ],
@@ -291,7 +291,7 @@ export const GATEWAY_INDUSTRIES = [
       },
       {
         q: "Can health claims be printed on nutraceutical packaging?",
-        a: "Only approved structure-function claims substantiated by clinical literature may be used, accompanied by the mandatory statutory disclaimer.",
+        a: "Only approved structure function claims substantiated by clinical literature may be used, accompanied by the mandatory statutory disclaimer.",
       },
     ],
   },
@@ -299,13 +299,13 @@ export const GATEWAY_INDUSTRIES = [
     id: "trade",
     slug: "import-export-pharma-businesses",
     title: "Import / Export Pharma Businesses",
-    eyebrow: "Cross-Border Quota & Commercial Indenting",
+    eyebrow: "Cross Border Quota & Commercial Indenting",
     tag: "Trade & Logistics",
     icon: Globe,
     heroImage: "/gateway/industry_trade.jpg",
     image: "/gateway/industry_trade.jpg",
     overview:
-      "Gateway empowers pharmaceutical commercial indenters, international traders, raw material importers, and export houses to navigate cross-border trade regulations seamlessly. We handle commercial import permits, raw material quotas, WHO CoPPs, and port customs clearance authorizations.",
+      "Gateway empowers pharmaceutical commercial indenters, international traders, raw material importers, and export houses to navigate cross border trade regulations seamlessly. We handle commercial import permits, raw material quotas, WHO CoPPs, and port customs clearance authorizations.",
     metrics: [
       { label: "Shipments Cleared", value: "1,200+" },
       { label: "Quota Approvals", value: "99.2%" },
@@ -318,7 +318,7 @@ export const GATEWAY_INDUSTRIES = [
       "Controlled raw material quota allocations (Narcotics, Psychotropics, Precursor Chemicals)",
       "Certificate of Pharmaceutical Product (CoPP) and Free Sale Certificates for export markets",
       "Port customs clearance support, sample drawing coordination, and release orders (RO)",
-      "Bonded warehouse licensing, temperature-mapped storage compliance, and GDP audits",
+      "Bonded warehouse licensing, temperature mapped storage compliance, and GDP audits",
     ],
     technologies: [
       { key: "Statutory Certifications", value: "WHO Certification Scheme on Quality of Pharmaceutical Products, Free Sale Certificates (FSC)" },
@@ -344,7 +344,7 @@ export const GATEWAY_INDUSTRIES = [
         icon: ShieldCheck,
       },
       {
-        title: "Cold-Chain GDP Logistics",
+        title: "Cold Chain GDP Logistics",
         desc: "Auditing cold storage warehouses and reefer transport containers against international Good Distribution Practices.",
         icon: TrendingUp,
       },
@@ -382,10 +382,10 @@ export const GATEWAY_INDUSTRIES = [
       { label: "IVD Categories", value: "Clinical, Molecular" },
     ],
     applications: [
-      "In-Vitro Diagnostic (IVD) reagent kit registration and medical laboratory analyzer approvals",
+      "In Vitro Diagnostic (IVD) reagent kit registration and medical laboratory analyzer approvals",
       "Clinical reference laboratory biosafety licensing, hazardous waste management, and zoning compliance",
       "ISO 15189 Medical Laboratories Quality Management System drafting and audit readiness",
-      "Molecular diagnostics (Real-Time PCR, NGS sequencing kits) validation and statutory import NOCs",
+      "Molecular diagnostics (Real Time PCR, NGS sequencing kits) validation and statutory import NOCs",
       "Blood bank establishment licensing, transfusion safety protocols, and testing compliance",
       "Proficiency testing (PT) and External Quality Assessment Scheme (EQAS) alignment",
     ],
@@ -425,11 +425,11 @@ export const GATEWAY_INDUSTRIES = [
       },
       {
         q: "How does Gateway assist laboratories in achieving ISO 15189 accreditation?",
-        a: "We develop the complete laboratory quality manual, validate analytical testing methods, calibrate equipment, and conduct pre-accreditation mock audits.",
+        a: "We develop the complete laboratory quality manual, validate analytical testing methods, calibrate equipment, and conduct pre accreditation mock audits.",
       },
       {
         q: "What are the requirements for molecular PCR testing laboratories?",
-        a: "Molecular labs require a strict 3-room layout (Reagent prep, Sample extraction, Amplification) with negative air pressure gradients to prevent cross-contamination.",
+        a: "Molecular labs require a strict 3 room layout (Reagent prep, Sample extraction, Amplification) with negative air pressure gradients to prevent cross contamination.",
       },
     ],
   },
@@ -443,26 +443,26 @@ export const GATEWAY_INDUSTRIES = [
     heroImage: "/gateway/industry_distributors.jpg",
     image: "/gateway/industry_distributors.jpg",
     overview:
-      "Gateway guides pharmaceutical wholesalers, nationwide medical distributors, and third-party logistics (3PL) providers through statutory wholesale licensing (Form 9), cold-chain storage validation, temperature mapping, and Good Distribution Practices (GDP) compliance.",
+      "Gateway guides pharmaceutical wholesalers, nationwide medical distributors, and third party logistics (3PL) providers through statutory wholesale licensing (Form 9), cold chain storage validation, temperature mapping, and Good Distribution Practices (GDP) compliance.",
     metrics: [
       { label: "Warehouses Licensed", value: "150+" },
       { label: "GDP Compliance", value: "100%" },
-      { label: "Cold-Chain Validation", value: "Continuous" },
+      { label: "Cold Chain Validation", value: "Continuous" },
       { label: "Network Covered", value: "Nationwide" },
     ],
     applications: [
       "Wholesale Drug License (Form 9) application, pharmacist vetting, and warehouse inspection clearance",
       "Pharmaceutical warehouse temperature mapping (summer/winter seasonal mapping) and sensor validation",
       "Good Distribution Practices (WHO GDP TRS 957) quality manual creation and staff training",
-      "Cold-chain storage facility qualification (2°C-8°C walk-in chillers, backup generators, automated alerts)",
+      "Cold chain storage facility qualification (2°C-8°C walk in chillers, backup generators, automated alerts)",
       "Recalled and expired medicines quarantine and statutory destruction protocols",
       "Electronic inventory management system (ERP) validation with batch tracking and serialization",
     ],
     technologies: [
       { key: "Licensing Statutes", value: "Provincial Drug Rules (Form 9 Wholesale/Distribution Licenses), Central Cold Storage Rules" },
       { key: "GDP Guidelines", value: "WHO Good Distribution Practices for Pharmaceutical Products (TRS 957), USP <1079>" },
-      { key: "Temperature Mapping", value: "Multi-point wireless datalogger thermal profiling under full load and empty conditions" },
-      { key: "Cold Chain Infrastructure", value: "Dual redundant refrigeration units, automatic phase-transfer switches, SMS alert systems" },
+      { key: "Temperature Mapping", value: "Multi point wireless datalogger thermal profiling under full load and empty conditions" },
+      { key: "Cold Chain Infrastructure", value: "Dual redundant refrigeration units, automatic phase transfer switches, SMS alert systems" },
       { key: "Security & Traceability", value: "GS1 Barcode 2D DataMatrix scanning, access control, pest management protocols" },
     ],
     pillars: [
@@ -473,12 +473,12 @@ export const GATEWAY_INDUSTRIES = [
       },
       {
         title: "Warehouse Temperature Mapping",
-        desc: "Executing 7-day continuous multi-sensor temperature and humidity mapping to establish hot and cold spots.",
+        desc: "Executing 7 day continuous multi sensor temperature and humidity mapping to establish hot and cold spots.",
         icon: Activity,
       },
       {
-        title: "Turnkey Cold-Chain Chillers",
-        desc: "Designing and validating walk-in cold rooms with dual refrigeration compressors and automated monitoring.",
+        title: "Turnkey Cold Chain Chillers",
+        desc: "Designing and validating walk in cold rooms with dual refrigeration compressors and automated monitoring.",
         icon: Package,
       },
       {
@@ -490,15 +490,15 @@ export const GATEWAY_INDUSTRIES = [
     faqs: [
       {
         q: "What is required to obtain a Wholesale Drug License (Form 9)?",
-        a: "Requirements include a suitable commercial premise, a full-time registered Category-A Pharmacist, pest control, air-conditioned storage, and formal inspection clearance.",
+        a: "Requirements include a suitable commercial premise, a full time registered Category A Pharmacist, pest control, air conditioned storage, and formal inspection clearance.",
       },
       {
         q: "Why is warehouse temperature mapping mandatory?",
-        a: "Temperature mapping proves that all areas inside the warehouse remain consistently within the required storage temperature range (e.g., 15°C–25°C or 2°C–8°C) even during extreme seasonal weather.",
+        a: "Temperature mapping proves that all areas inside the warehouse remain consistently within the required storage temperature range (e.g., 15°C to 25°C or 2°C to 8°C) even during extreme seasonal weather.",
       },
       {
         q: "What are the rules for storing biologicals and vaccines in distribution centers?",
-        a: "Biologicals must be stored in validated 2°C–8°C cold rooms with continuous dataloggers, backup generator power, and audible temperature breach alarms.",
+        a: "Biologicals must be stored in validated 2°C to 8°C cold rooms with continuous dataloggers, backup generator power, and audible temperature breach alarms.",
       },
     ],
   },

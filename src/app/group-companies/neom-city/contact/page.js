@@ -195,7 +195,7 @@ export default function NeomCityContactPage() {
                       className="text-[12.5px] font-black uppercase tracking-wider mb-1"
                       style={{ color: theme.teal }}
                     >
-                      24-Hour Executive Response
+                      24 Hour Executive Response
                     </p>
                     <p
                       className="text-[15px] font-bold"
@@ -226,7 +226,7 @@ export default function NeomCityContactPage() {
                   Regional Planning Offices
                 </SectionHeading>
                 <p className="text-[15px] font-medium leading-relaxed text-slate-600">
-                  Our planning bureaus feature GIS cartography terminals, 3D architectural scale-model labs, and PPP transaction advisory desks.
+                  Our planning bureaus feature GIS cartography terminals, 3D architectural scale model labs, and PPP transaction advisory desks.
                 </p>
               </div>
 
@@ -537,10 +537,10 @@ export default function NeomCityContactPage() {
                           Under 100 Hectares
                         </option>
                         <option value="100 to 1,000 Hectares Phase 1">
-                          100 – 1,000 Hectares
+                          100 to 1,000 Hectares
                         </option>
                         <option value="1,000 to 5,000+ Hectares Megacity">
-                          1,000 – 5,000+ Hectares
+                          1,000 to 5,000+ Hectares
                         </option>
                         <option value="Metropolitan Concession">
                           Metropolitan Concession
@@ -563,7 +563,7 @@ export default function NeomCityContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, message: e.target.value })
                       }
-                      placeholder="Please specify site coordinates, target population, planned land-use mix (residential, commercial, industrial), and required timeline..."
+                      placeholder="Please specify site coordinates, target population, planned land use mix (residential, commercial, industrial), and required timeline..."
                       className="w-full px-4 py-3 rounded-xl border text-[15px] font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#008080]/30 focus:border-[#008080] bg-white"
                       style={{ borderColor: theme.border }}
                     />

@@ -30,7 +30,7 @@ import ServiceHeroSlider from "@/components/ui/ServiceHeroSlider";
 const HERO_SLIDES = [
   {
     src: "/services/renewable-1.jpg",
-    alt: "Utility-Scale Solar Farm and Wind Turbines",
+    alt: "Utility Scale Solar Farm and Wind Turbines",
     tag: "Solar & Wind Clean Energy",
     title: "Commercial Solar Farms & Integrated Wind Energy Generation",
   },
@@ -38,7 +38,7 @@ const HERO_SLIDES = [
     src: "/services/renewable-2.jpg",
     alt: "Battery Energy Storage Systems Facility",
     tag: "BESS & Grid Storage",
-    title: "Utility-Scale Battery Storage, Inverters & Microgrid Engineering",
+    title: "Utility Scale Battery Storage, Inverters & Microgrid Engineering",
   },
 ];
 
@@ -118,15 +118,15 @@ function AnimatedStatValue({ value }) {
 
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
-  { icon: Sun,       title: "Solar Power Systems",         description: "On-grid, off-grid, and hybrid solar systems designed for residential, commercial, and industrial applications." },
+  { icon: Sun,       title: "Solar Power Systems",         description: "On grid, off grid, and hybrid solar systems designed for residential, commercial, and industrial applications." },
   { icon: Building2, title: "Commercial Solar",            description: "Rooftop and carport solar installations for offices, shopping centers, hospitals, and institutions." },
-  { icon: Factory,   title: "Industrial Solar",            description: "Large-scale solar solutions for manufacturing plants, processing facilities, and industrial parks." },
-  { icon: Layers,    title: "Solar Farms",                 description: "Utility-scale solar farm development, grid interconnection, and long-term performance monitoring." },
+  { icon: Factory,   title: "Industrial Solar",            description: "Large scale solar solutions for manufacturing plants, processing facilities, and industrial parks." },
+  { icon: Layers,    title: "Solar Farms",                 description: "Utility scale solar farm development, grid interconnection, and long term performance monitoring." },
   { icon: Wind,      title: "Wind Energy Solutions",       description: "Small and medium wind turbine systems for remote locations, agriculture, and hybrid installations." },
   { icon: Battery,   title: "Energy Storage",              description: "Battery energy storage systems (BESS) for load shifting, backup power, and grid stability support." },
-  { icon: Zap,       title: "Hybrid Energy Systems",       description: "Solar-wind-diesel-battery hybrid systems ensuring reliable 24/7 power for off-grid and weak-grid sites." },
-  { icon: Droplets,  title: "Solar Water Pumping",         description: "Solar-powered irrigation and water supply pumping systems for agriculture and rural communities." },
-  { icon: BarChart2, title: "Energy Management",           description: "Smart energy monitoring, demand-side management, and automated control for optimized consumption." },
+  { icon: Zap,       title: "Hybrid Energy Systems",       description: "Solar wind diesel battery hybrid systems ensuring reliable 24/7 power for off grid and weak grid sites." },
+  { icon: Droplets,  title: "Solar Water Pumping",         description: "Solar powered irrigation and water supply pumping systems for agriculture and rural communities." },
+  { icon: BarChart2, title: "Energy Management",           description: "Smart energy monitoring, demand side management, and automated control for optimized consumption." },
   { icon: Lightbulb, title: "Renewable Energy Consultancy",description: "Feasibility studies, resource assessment, financial modeling, and regulatory advisory for renewable projects." },
   { icon: Wrench,    title: "EPC Solutions",               description: "Full Engineering, Procurement, and Construction services for turnkey renewable energy project delivery." },
 ];
@@ -134,7 +134,7 @@ const CAPABILITIES = [
 const APPROACH_STEPS = [
   { step: "01", title: "Energy Assessment",      description: "Site surveys, load analysis, solar irradiance studies, and resource mapping to determine project viability." },
   { step: "02", title: "Solution Design",         description: "Custom system sizing, technology selection, yield modeling, and financial return analysis." },
-  { step: "03", title: "Procurement & Supply",    description: "International sourcing of Tier-1 solar panels, inverters, batteries, and balance-of-system components." },
+  { step: "03", title: "Procurement & Supply",    description: "International sourcing of Tier 1 solar panels, inverters, batteries, and balance of system components." },
   { step: "04", title: "Installation & Commissioning", description: "Supervised installation, grid interconnection, system testing, and performance verification." },
 ];
 
@@ -144,7 +144,7 @@ const SECTORS = [
   { icon: Landmark,  label: "Government" },
   { icon: Sprout,    label: "Agriculture" },
   { icon: Droplets,  label: "Water & Utilities" },
-  { icon: Globe,     label: "Off-Grid Communities" },
+  { icon: Globe,     label: "Off Grid Communities" },
 ];
 
 /* ─── Page ──────────────────────────────────────────────────────── */
@@ -194,7 +194,7 @@ export default function RenewableEnergyPage() {
               <div className="h-[3px] w-20 bg-gradient-to-r from-cyan-400 to-[#0a7a8c] mb-6" />
 
               <p className="text-[16px] sm:text-[17.5px] text-neutral-100 leading-relaxed font-normal max-w-2xl">
-                ROYSONS develops sustainable energy solutions designed to reduce dependence on conventional energy sources while improving energy efficiency and long-term operational sustainability.
+                ROYSONS develops sustainable energy solutions designed to reduce dependence on conventional energy sources while improving energy efficiency and long term operational sustainability.
               </p>
             </div>
 
@@ -223,7 +223,7 @@ export default function RenewableEnergyPage() {
             </div>
             <div className="border-l-2 border-[#0a7a8c] pl-4 py-0.5">
               <AnimatedStatValue value="100%" />
-              <p className="text-xs font-bold uppercase tracking-wider text-neutral-500 mt-1.5">Tier-1 Components</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-neutral-500 mt-1.5">Tier 1 Components</p>
             </div>
           </div>
         </div>
@@ -237,7 +237,7 @@ export default function RenewableEnergyPage() {
             <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3">Our Capabilities</h2>
             <div className="mx-auto h-[3px] w-14 bg-neutral-950 mb-4" />
             <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal">
-              From rooftop solar and solar farms to wind energy, battery storage, and hybrid systems — comprehensive renewable solutions tailored to your needs.
+              From rooftop solar and solar farms to wind energy, battery storage, and hybrid systems, comprehensive renewable solutions tailored to your needs.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -267,7 +267,7 @@ export default function RenewableEnergyPage() {
             <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3">Our Approach</h2>
             <div className="mx-auto h-[3px] w-14 bg-neutral-950 mb-4" />
             <p className="text-base sm:text-lg text-neutral-700 leading-relaxed font-normal">
-              We assess energy requirements, develop customized solutions, manage procurement and installation, and support long-term system performance.
+              We assess energy requirements, develop customized solutions, manage procurement and installation, and support long term system performance.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">

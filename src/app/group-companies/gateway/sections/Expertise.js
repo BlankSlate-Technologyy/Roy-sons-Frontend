@@ -9,7 +9,7 @@ export default function Expertise() {
   const highlights = [
     { title: "DRAP Liaison & Clearances", desc: "Proven track record with the Drug Regulatory Authority of Pakistan." },
     { title: "CTD/eCTD Dossier Execution", desc: "Expert structuring of Technical Dossier Modules for global clearances." },
-    { title: "WHO & GMP Facility Alignment", desc: "Pre-audit checks, quality risk management, and facility planning." },
+    { title: "WHO & GMP Facility Alignment", desc: "Pre audit checks, quality risk management, and facility planning." },
   ];
 
   return (
@@ -101,7 +101,7 @@ export default function Expertise() {
                     Accredited Technical Advisory
                   </p>
                   <p className="text-xs text-slate-600 font-medium mt-0.5">
-                    CTD Modules 1–5 &amp; Formulations Compliance
+                    CTD Modules 1 to 5 &amp; Formulations Compliance
                   </p>
                 </div>
               </div>

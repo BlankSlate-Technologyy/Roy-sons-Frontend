@@ -30,7 +30,7 @@ export const GATEWAY_SERVICES = [
     heroImage: "/gateway/service_licensing.jpg",
     image: "/gateway/service_licensing.jpg",
     overview:
-      "Gateway Pharmaceuticals provides comprehensive end-to-end guidance for pharmaceutical licensing requirements, applications, statutory documentation, site selection, and official authority liaison. We ensure seamless approvals for manufacturing, compounding, wholesale distribution, and specialized storage facilities under DRAP, WHO-GMP, and international health authority frameworks.",
+      "Gateway Pharmaceuticals provides comprehensive end to end guidance for pharmaceutical licensing requirements, applications, statutory documentation, site selection, and official authority liaison. We ensure seamless approvals for manufacturing, compounding, wholesale distribution, and specialized storage facilities under DRAP, WHO-GMP, and international health authority frameworks.",
     metrics: [
       { label: "Approval Rate", value: "99.4%" },
       { label: "Licenses Granted", value: "500+" },
@@ -39,24 +39,24 @@ export const GATEWAY_SERVICES = [
     ],
     deliverables: [
       "Drug Manufacturing License (Form 1 & Form 2) application and approval management",
-      "Wholesale, Distribution, and Cold-Chain Storage facility licensing mandates",
-      "Pharmaceutical Import / Export quotas, NOCs, and cross-border statutory permissions",
+      "Wholesale, Distribution, and Cold Chain Storage facility licensing mandates",
+      "Pharmaceutical Import / Export quotas, NOCs, and cross border statutory permissions",
       "Site Master File (SMF) compilation, facility layout vetting, and cleanroom classification",
       "Statutory license renewals, name amendments, and site modification filings",
-      "Official inspection readiness audit and pre-licensing gap closure",
+      "Official inspection readiness audit and pre licensing gap closure",
     ],
     technicalSpecs: [
       { key: "Regulatory Body Coverage", value: "DRAP (Drug Regulatory Authority of Pakistan), WHO, Regional MoH" },
       { key: "License Classifications", value: "Formulation, Basic Synthesis, Biologicals, Sterile Liquids, Solid Oral" },
-      { key: "Facility Standards", value: "cGMP, ISO 14644 Cleanrooms (Grade A-D), US-FDA/PIC-S Guidance" },
+      { key: "Facility Standards", value: "cGMP, ISO 14644 Cleanrooms (Grade A D), US FDA/PIC S Guidance" },
       { key: "Documentation Package", value: "Layout Drawings, Site Master File, Validation Master Plan, Validation Dossiers" },
       { key: "Liaison Mechanism", value: "Direct representation before Central Licensing Board (CLB)" },
-      { key: "Renewal Cycles", value: "Standard 3 to 5-year proactive compliance and variation filing" },
+      { key: "Renewal Cycles", value: "Standard 3 to 5 year proactive compliance and variation filing" },
     ],
     pillars: [
       {
         title: "Facility Layout & HVAC Vetting",
-        desc: "Reviewing architectural drawings, personnel/material flow, pressure differentials, and HVAC zoning to ensure zero-contamination compliance before inspection.",
+        desc: "Reviewing architectural drawings, personnel/material flow, pressure differentials, and HVAC zoning to ensure zero contamination compliance before inspection.",
         icon: Building2,
       },
       {
@@ -65,20 +65,20 @@ export const GATEWAY_SERVICES = [
         icon: FileText,
       },
       {
-        title: "Pre-Audit Simulation",
+        title: "Pre Audit Simulation",
         desc: "Conducting mock regulatory audits mimicking official CLB inspections to identify and resolve gaps in documentation and engineering.",
         icon: ShieldCheck,
       },
       {
-        title: "Fast-Track Authority Liaison",
-        desc: "Continuous desk follow-up with regulatory secretariats to clear queries promptly and expedite issuance of formal licenses.",
+        title: "Fast Track Authority Liaison",
+        desc: "Continuous desk follow up with regulatory secretariats to clear queries promptly and expedite issuance of formal licenses.",
         icon: Clock,
       },
     ],
     workflow: [
       { step: "01", title: "Feasibility & Site Audit", desc: "Assessing proposed facility blueprints, zoning permissions, and regulatory requirements." },
       { step: "02", title: "Dossier & Layout Submission", desc: "Compiling legal dossiers, machinery catalogs, Site Master Files, and submitting official Form applications." },
-      { step: "03", title: "Inspection Readiness & Mock Audit", desc: "Preparing facility staff, calibration logs, SOPs, and conducting pre-inspection dry runs." },
+      { step: "03", title: "Inspection Readiness & Mock Audit", desc: "Preparing facility staff, calibration logs, SOPs, and conducting pre inspection dry runs." },
       { step: "04", title: "Grant & Compliance Handover", desc: "Accompanying official inspectors, closing observations, and securing the final statutory license." },
     ],
     faqs: [
@@ -88,11 +88,11 @@ export const GATEWAY_SERVICES = [
       },
       {
         q: "How does Gateway assist with manufacturing facility design?",
-        a: "Our senior pharmaceutical engineers review cleanroom zoning, HVAC differential pressures, cross-contamination barriers, and equipment placement to ensure compliance with cGMP standards before building or filing.",
+        a: "Our senior pharmaceutical engineers review cleanroom zoning, HVAC differential pressures, cross contamination barriers, and equipment placement to ensure compliance with cGMP standards before building or filing.",
       },
       {
         q: "What is the typical timeframe for acquiring a new manufacturing license?",
-        a: "While statutory board meeting schedules vary, our thorough pre-submission vetting eliminates deficiency letters, reducing the typical timeline from 12+ months down to the fastest possible board approval window.",
+        a: "While statutory board meeting schedules vary, our thorough pre submission vetting eliminates deficiency letters, reducing the typical timeline from 12+ months down to the fastest possible board approval window.",
       },
     ],
   },
@@ -106,26 +106,26 @@ export const GATEWAY_SERVICES = [
     heroImage: "/gateway/service_registration.jpg",
     image: "/gateway/service_registration.jpg",
     overview:
-      "Gateway Pharmaceuticals steers pharmaceutical formulations, biologicals, medical devices, and nutraceutical products through the complete marketing authorization lifecycle. We prepare and submit robust Common Technical Documents (CTD/eCTD) ensuring rapid registration with zero non-compliance bottlenecks.",
+      "Gateway Pharmaceuticals steers pharmaceutical formulations, biologicals, medical devices, and nutraceutical products through the complete marketing authorization lifecycle. We prepare and submit robust Common Technical Documents (CTD/eCTD) ensuring rapid registration with zero non compliance bottlenecks.",
     metrics: [
       { label: "Products Registered", value: "200+" },
       { label: "Dossier Format", value: "CTD / eCTD" },
-      { label: "First-Cycle Approval", value: "96%" },
+      { label: "First Cycle Approval", value: "96%" },
       { label: "Product Categories", value: "Rx, OTC, Biologics" },
     ],
     deliverables: [
       "Finished generic pharmaceutical formulation registrations (Solid dosage, Parenterals, Topicals)",
       "New Chemical Entity (NCE) and New Biological Entity (NBE) regulatory submission pathways",
       "Common Technical Document (CTD) Modules 1 through 5 preparation and technical authoring",
-      "Medical devices & In-Vitro Diagnostic (IVD) reagents classification, safety testing, and registration",
+      "Medical devices & In Vitro Diagnostic (IVD) reagents classification, safety testing, and registration",
       "Nutraceutical, dietary supplement, and herbal/homeopathic registration dossiers",
-      "Post-approval variation submissions, label updates, and pack size extensions",
+      "Post approval variation submissions, label updates, and pack size extensions",
     ],
     technicalSpecs: [
-      { key: "Dossier Structure", value: "ICH CTD Format (Modules 1 - 5: Regional, QOS, Quality, Nonclinical, Clinical)" },
+      { key: "Dossier Structure", value: "ICH CTD Format (Modules 1 to 5: Regional, QOS, Quality, Nonclinical, Clinical)" },
       { key: "Target Markets", value: "Pakistan (DRAP Registration Board), Middle East, Central Asia, ASEAN, Africa" },
       { key: "Formulation Coverage", value: "Tablets, Capsules, Lyophilized Vials, IV Infusions, Ophthalmic, Inhalers" },
-      { key: "Stability Standards", value: "Zone IVa & Zone IVb Accelerated and Long-Term Stability Protocols (ICH Q1A)" },
+      { key: "Stability Standards", value: "Zone IVa & Zone IVb Accelerated and Long Term Stability Protocols (ICH Q1A)" },
       { key: "Bioequivalence Vetting", value: "BE Study protocols, dissolution profiling (f1/f2 metrics), and CRO audit reports" },
       { key: "Labeling Guidelines", value: "SmPC, Patient Information Leaflets (PIL), primary/secondary packaging artwork" },
     ],
@@ -137,12 +137,12 @@ export const GATEWAY_SERVICES = [
       },
       {
         title: "Bioequivalence & Dissolution Profiling",
-        desc: "Comparative multi-media dissolution profiles and bioequivalence trial documentation to satisfy stringent generic registration boards.",
+        desc: "Comparative multi media dissolution profiles and bioequivalence trial documentation to satisfy stringent generic registration boards.",
         icon: Activity,
       },
       {
-        title: "Clinical / Non-Clinical Overviews",
-        desc: "Evidence-based Module 2/4/5 summaries authored by certified pharmacologists to justify clinical efficacy and safety.",
+        title: "Clinical / Non Clinical Overviews",
+        desc: "Evidence based Module 2/4/5 summaries authored by certified pharmacologists to justify clinical efficacy and safety.",
         icon: HeartPulse,
       },
       {
@@ -164,7 +164,7 @@ export const GATEWAY_SERVICES = [
       },
       {
         q: "Do you handle medical devices and diagnostic kit registrations?",
-        a: "Yes, we handle Class A, B, C, and D medical devices as well as In-Vitro Diagnostic (IVD) reagents under the Medical Device Rules with full technical dossier preparation.",
+        a: "Yes, we handle Class A, B, C, and D medical devices as well as In Vitro Diagnostic (IVD) reagents under the Medical Device Rules with full technical dossier preparation.",
       },
       {
         q: "How does Gateway manage stability testing data requirements?",
@@ -191,19 +191,19 @@ export const GATEWAY_SERVICES = [
     ],
     deliverables: [
       "Dedicated representation and technical liaison with national and provincial regulatory boards",
-      "Major & Minor Post-Marketing Variation filings (site changes, shelf-life extensions, pack variations)",
+      "Major & Minor Post Marketing Variation filings (site changes, shelf life extensions, pack variations)",
       "Maximum Retail Price (MRP) fixation, hardship case reviews, and pricing deregulation advisory",
       "Statutory labeling and packaging text harmonization with official pharmacopoeias",
       "Pharmaceutical patent and data exclusivity regulatory landscape analysis",
       "Proactive regulatory intelligence monitoring and regulatory change alerts",
     ],
     technicalSpecs: [
-      { key: "Service Scope", value: "Full-Time Outsourced Regulatory Affairs / Project-Based Representation" },
+      { key: "Service Scope", value: "Full Time Outsourced Regulatory Affairs / Project Based Representation" },
       { key: "Variation Management", value: "Type IA, Type IB, and Type II Variations (Site transfer, API source, Formulation change)" },
       { key: "Pricing Submissions", value: "Drug Pricing Committee (DPC) filings under National Drug Pricing Policy" },
-      { key: "Regulatory Intelligence", value: "Real-time updates on SROs, statutory notifications, and policy directives" },
+      { key: "Regulatory Intelligence", value: "Real time updates on SROs, statutory notifications, and policy directives" },
       { key: "Artwork Review", value: "Barcoding, 2D DataMatrix compliance, bilingual labeling, cautionary statements" },
-      { key: "Audit Representation", value: "Accompanying statutory inspectors during routine and for-cause audits" },
+      { key: "Audit Representation", value: "Accompanying statutory inspectors during routine and for cause audits" },
     ],
     pillars: [
       {
@@ -223,7 +223,7 @@ export const GATEWAY_SERVICES = [
       },
       {
         title: "2D DataMatrix & Artwork Compliance",
-        desc: "Ensuring secondary packaging and serial numbers strictly adhere to anti-counterfeit serialization mandates.",
+        desc: "Ensuring secondary packaging and serial numbers strictly adhere to anti counterfeit serialization mandates.",
         icon: Award,
       },
     ],
@@ -236,10 +236,10 @@ export const GATEWAY_SERVICES = [
     faqs: [
       {
         q: "Can Gateway serve as our company's full regulatory affairs department?",
-        a: "Yes. Many multinational and national companies rely on Gateway as their end-to-end outsourced regulatory division, reducing overhead while gaining decades of senior expertise.",
+        a: "Yes. Many multinational and national companies rely on Gateway as their end to end outsourced regulatory division, reducing overhead while gaining decades of senior expertise.",
       },
       {
-        q: "How do you handle post-approval manufacturing site transfers?",
+        q: "How do you handle post approval manufacturing site transfers?",
         a: "We compile the complete site transfer variation dossier including comparative batch analysis, process validation, and stability commitment for rapid board approval.",
       },
       {
@@ -258,11 +258,11 @@ export const GATEWAY_SERVICES = [
     heroImage: "/gateway/service_compliance.jpg",
     image: "/gateway/service_compliance.jpg",
     overview:
-      "We deliver high-level consultancy to help pharmaceutical manufacturing units achieve and maintain compliance with WHO-cGMP, PIC/S, US-FDA, and national statutory standards. Our former senior regulatory auditors perform comprehensive gap analysis, quality system upgrades, and pre-inspection readiness drills.",
+      "We deliver high level consultancy to help pharmaceutical manufacturing units achieve and maintain compliance with WHO-cGMP, PIC/S, US FDA, and national statutory standards. Our former senior regulatory auditors perform comprehensive gap analysis, quality system upgrades, and pre inspection readiness drills.",
     metrics: [
       { label: "Audits Conducted", value: "180+" },
       { label: "Standards", value: "WHO, PIC/S, cGMP" },
-      { label: "Zero-Observation Rate", value: "94%" },
+      { label: "Zero Observation Rate", value: "94%" },
       { label: "Facility Types", value: "Oral, Sterile, Biotech" },
     ],
     deliverables: [
@@ -274,17 +274,17 @@ export const GATEWAY_SERVICES = [
       "CAPA (Corrective and Preventive Action) formulation, monitoring, and regulatory submission",
     ],
     technicalSpecs: [
-      { key: "Audit Methodologies", value: "ISO 19011 compliant auditing, risk-based quality scoring, mock inspection" },
-      { key: "Cleanroom Classification", value: "ISO 14644-1 Classes 5 through 8 (EU GMP Grades A, B, C, D)" },
+      { key: "Audit Methodologies", value: "ISO 19011 compliant auditing, risk based quality scoring, mock inspection" },
+      { key: "Cleanroom Classification", value: "ISO 14644 to 1 Classes 5 through 8 (EU GMP Grades A, B, C, D)" },
       { key: "Sterilization Validation", value: "Moist heat, dry heat, ethylene oxide, gamma radiation, aseptic processing" },
       { key: "Data Integrity Framework", value: "21 CFR Part 11, GAMP 5, PIC/S Guidance on Data Integrity in GMP/GDP" },
       { key: "Utilities Validation", value: "HVAC Differential Pressures, Purified Water (PW), WFI, Pure Steam, Compressed Air" },
-      { key: "Remediation Plans", value: "Root Cause Analysis (Fishbone/5-Whys), CAPA tracking, effectiveness verification" },
+      { key: "Remediation Plans", value: "Root Cause Analysis (Fishbone/5 Whys), CAPA tracking, effectiveness verification" },
     ],
     pillars: [
       {
-        title: "Mock Inspection Dry-Runs",
-        desc: "Simulating unannounced regulatory audits to stress-test your personnel, logbooks, QA records, and warehouse procedures.",
+        title: "Mock Inspection Dry Runs",
+        desc: "Simulating unannounced regulatory audits to stress test your personnel, logbooks, QA records, and warehouse procedures.",
         icon: ShieldCheck,
       },
       {
@@ -304,15 +304,15 @@ export const GATEWAY_SERVICES = [
       },
     ],
     workflow: [
-      { step: "01", title: "Diagnostic Gap Assessment", desc: "On-site comprehensive inspection of production, warehouse, HVAC, QC laboratories, and documentation." },
+      { step: "01", title: "Diagnostic Gap Assessment", desc: "On site comprehensive inspection of production, warehouse, HVAC, QC laboratories, and documentation." },
       { step: "02", title: "Risk Prioritization & Remediation Roadmap", desc: "Issuing detailed gap report categorizing critical, major, and minor observations with corrective milestones." },
       { step: "03", title: "System Implementation & Training", desc: "Overhauling SOPs, training facility personnel, and executing validation protocols." },
-      { step: "04", title: "Final Readiness Verification", desc: "Conducting post-remediation audit to certify complete regulatory inspection readiness." },
+      { step: "04", title: "Final Readiness Verification", desc: "Conducting post remediation audit to certify complete regulatory inspection readiness." },
     ],
     faqs: [
       {
         q: "How does Gateway prepare our factory for official cGMP inspections?",
-        a: "We conduct an intensive 360-degree mock audit covering production lines, HVAC differential pressures, water systems, QC testing records, and warehouse storage to fix all vulnerabilities before statutory inspectors arrive.",
+        a: "We conduct an intensive 360 degree mock audit covering production lines, HVAC differential pressures, water systems, QC testing records, and warehouse storage to fix all vulnerabilities before statutory inspectors arrive.",
       },
       {
         q: "What is your approach to Data Integrity compliance?",
@@ -320,7 +320,7 @@ export const GATEWAY_SERVICES = [
       },
       {
         q: "Can you help resolve warning letters or official compliance observations?",
-        a: "Yes. We specialize in root-cause investigation, robust CAPA design, and direct response authoring to satisfy regulatory boards and restore compliant status.",
+        a: "Yes. We specialize in root cause investigation, robust CAPA design, and direct response authoring to satisfy regulatory boards and restore compliant status.",
       },
     ],
   },
@@ -334,7 +334,7 @@ export const GATEWAY_SERVICES = [
     heroImage: "/gateway/service_quality.jpg",
     image: "/gateway/service_quality.jpg",
     overview:
-      "Gateway delivers expert pharmaceutical technical writing and dossier compilation services in CTD, eCTD, and ACTD formats. Our regulatory scientists transform raw analytical data, batch records, and clinical literature into structured, error-free dossiers that meet the highest international submission standards.",
+      "Gateway delivers expert pharmaceutical technical writing and dossier compilation services in CTD, eCTD, and ACTD formats. Our regulatory scientists transform raw analytical data, batch records, and clinical literature into structured, error free dossiers that meet the highest international submission standards.",
     metrics: [
       { label: "Dossiers Compiled", value: "400+" },
       { label: "eCTD Validation", value: "100% Pass" },
@@ -383,12 +383,12 @@ export const GATEWAY_SERVICES = [
       { step: "01", title: "Source Document Ingestion", desc: "Collecting batch records, analytical validation reports, stability data, and raw material COAs." },
       { step: "02", title: "Gap Review & Technical Writing", desc: "Drafting Module 2 and Module 3 sections, creating summaries, and formatting tables to ICH standards." },
       { step: "03", title: "eCTD Publishing & Hyperlinking", desc: "Executing electronic pagination, hyperlinking references, generating XML backbone, and running validation tools." },
-      { step: "04", title: "Final Dispatch & Archival", desc: "Delivering submission-ready eCTD package and maintaining version control for future lifecycle updates." },
+      { step: "04", title: "Final Dispatch & Archival", desc: "Delivering submission ready eCTD package and maintaining version control for future lifecycle updates." },
     ],
     faqs: [
       {
         q: "What is the difference between CTD and eCTD?",
-        a: "CTD is the standardized Common Technical Document structure, while eCTD is its electronic XML-based publishing format with strict hyperlinking and lifecycle metadata. We provide both.",
+        a: "CTD is the standardized Common Technical Document structure, while eCTD is its electronic XML based publishing format with strict hyperlinking and lifecycle metadata. We provide both.",
       },
       {
         q: "Can you compile dossiers from raw manufacturing and QC data?",
@@ -418,12 +418,12 @@ export const GATEWAY_SERVICES = [
       { label: "Market Reach", value: "Global" },
     ],
     deliverables: [
-      "High-level regulatory risk assessments for mergers, acquisitions, and plant expansions",
+      "High level regulatory risk assessments for mergers, acquisitions, and plant expansions",
       "Appellate advocacy and formal dispute resolution before statutory appellate tribunals",
-      "Novel Drug Delivery System (NDDS) and modified-release registration pathways",
-      "Drug Master File (DMF) technical queries, closed-part evaluation, and deficiency rectification",
+      "Novel Drug Delivery System (NDDS) and modified release registration pathways",
+      "Drug Master File (DMF) technical queries, closed part evaluation, and deficiency rectification",
       "Contract manufacturing (Toll manufacturing) statutory authorization and oversight",
-      "Cross-border regulatory alignment for export-oriented manufacturing plants",
+      "Cross border regulatory alignment for export oriented manufacturing plants",
     ],
     technicalSpecs: [
       { key: "Advisory Domain", value: "Commercial Pharma, Biosimilars, Vaccine Facilities, Specialty Injectables" },
@@ -431,12 +431,12 @@ export const GATEWAY_SERVICES = [
       { key: "Due Diligence", value: "Regulatory compliance vetting for M&A transactions and licensing acquisitions" },
       { key: "Contract Manufacturing", value: "Form 2A permissions, technical agreements, quality oversight mandates" },
       { key: "DMF Management", value: "Type II (Drug Substance), Type III (Packaging), Type IV (Excipients)" },
-      { key: "Confidentiality", value: "Strict non-disclosure agreements (NDA) and secure data handling" },
+      { key: "Confidentiality", value: "Strict non disclosure agreements (NDA) and secure data handling" },
     ],
     pillars: [
       {
         title: "Appellate Board Advocacy",
-        desc: "Drafting rigorous legal-scientific appeals against board rejections or conditional deferrals to achieve successful overturning.",
+        desc: "Drafting rigorous legal scientific appeals against board rejections or conditional deferrals to achieve successful overturning.",
         icon: Scale,
       },
       {
@@ -457,14 +457,14 @@ export const GATEWAY_SERVICES = [
     ],
     workflow: [
       { step: "01", title: "Challenge Diagnostic", desc: "Analyzing regulatory dispute, board minutes, deficiency letter, or commercial objective." },
-      { step: "02", title: "Strategic Roadmap Formulation", desc: "Crafting multi-tier technical, scientific, and statutory arguments supported by precedent and guidelines." },
+      { step: "02", title: "Strategic Roadmap Formulation", desc: "Crafting multi tier technical, scientific, and statutory arguments supported by precedent and guidelines." },
       { step: "03", title: "Execution & Board Representation", desc: "Filing formal petitions, attending personal hearings, and presenting evidence before the tribunal." },
       { step: "04", title: "Favorable Ruling & Integration", desc: "Securing formal clearance and integrating regulatory permissions into standard operational workflows." },
     ],
     faqs: [
       {
         q: "How does Gateway assist when an application is rejected by the registration board?",
-        a: "We conduct an in-depth scientific and legal review of the rejection grounds, gather supplemental comparative evidence, and file a formal Appeal before the Appellate Board.",
+        a: "We conduct an in depth scientific and legal review of the rejection grounds, gather supplemental comparative evidence, and file a formal Appeal before the Appellate Board.",
       },
       {
         q: "What is involved in toll/contract manufacturing regulatory approval?",
@@ -480,13 +480,13 @@ export const GATEWAY_SERVICES = [
     id: "pharmacovigilance",
     slug: "pharmacovigilance-support",
     title: "Pharmacovigilance & Safety Surveillance",
-    eyebrow: "Drug Safety & Post-Market Surveillance",
+    eyebrow: "Drug Safety & Post Market Surveillance",
     tag: "Safety & Vigilance",
     icon: TrendingUp,
     heroImage: "/gateway/service_supply_chain.jpg",
     image: "/gateway/service_supply_chain.jpg",
     overview:
-      "Gateway establishes and manages compliant Pharmacovigilance (PV) systems for pharmaceutical manufacturers and marketing authorization holders. We deliver full-spectrum drug safety monitoring, Adverse Event (AE) reporting, Periodic Safety Update Reports (PSUR/PBRER), and risk management plans.",
+      "Gateway establishes and manages compliant Pharmacovigilance (PV) systems for pharmaceutical manufacturers and marketing authorization holders. We deliver full spectrum drug safety monitoring, Adverse Event (AE) reporting, Periodic Safety Update Reports (PSUR/PBRER), and risk management plans.",
     metrics: [
       { label: "PSURs Submitted", value: "200+" },
       { label: "QPPV Network", value: "Certified" },
@@ -499,12 +499,12 @@ export const GATEWAY_SERVICES = [
       "Individual Case Safety Report (ICSR) collection, triage, medical evaluation, and statutory reporting",
       "Periodic Safety Update Report (PSUR / PBRER) authoring and submission scheduling",
       "Risk Management Plans (RMP) formulation and risk minimization measure implementation",
-      "Literature screening, safety signal detection, and post-market safety advisory",
+      "Literature screening, safety signal detection, and post market safety advisory",
     ],
     technicalSpecs: [
-      { key: "PV Guidelines", value: "Good Pharmacovigilance Practices (GVP), DRAP PV Guidelines, CIOMS, ICH E2A-E2F" },
+      { key: "PV Guidelines", value: "Good Pharmacovigilance Practices (GVP), DRAP PV Guidelines, CIOMS, ICH E2A E2F" },
       { key: "Safety Databases", value: "Validated safety database solutions, MedDRA coding, WHO-Drug dictionaries" },
-      { key: "Reporting Timelines", value: "Expedited 15-day reporting for serious adverse events (SAEs) and periodic reporting" },
+      { key: "Reporting Timelines", value: "Expedited 15 day reporting for serious adverse events (SAEs) and periodic reporting" },
       { key: "Literature Screening", value: "Weekly screening of national and international medical journals and databases" },
       { key: "Safety Communication", value: "Dear Healthcare Professional Letters (DHPC), safety label updates" },
       { key: "PV Inspections", value: "Audit readiness, CAPA management, and internal PV quality audits" },
@@ -522,7 +522,7 @@ export const GATEWAY_SERVICES = [
       },
       {
         title: "PSUR / PBRER Authoring",
-        desc: "Comprehensive benefit-risk evaluation reports synthesized from global clinical literature and local sales exposure.",
+        desc: "Comprehensive benefit risk evaluation reports synthesized from global clinical literature and local sales exposure.",
         icon: FileText,
       },
       {
@@ -548,7 +548,7 @@ export const GATEWAY_SERVICES = [
       },
       {
         q: "What is a Periodic Safety Update Report (PSUR)?",
-        a: "A PSUR is a formal pharmacovigilance document evaluating the ongoing benefit-risk balance of a registered drug over defined post-authorization intervals.",
+        a: "A PSUR is a formal pharmacovigilance document evaluating the ongoing benefit risk balance of a registered drug over defined post authorization intervals.",
       },
     ],
   },
@@ -556,13 +556,13 @@ export const GATEWAY_SERVICES = [
     id: "importexport",
     slug: "import-export-licensing",
     title: "Import & Export Licensing",
-    eyebrow: "Cross-Border Trade & Quotas",
+    eyebrow: "Cross Border Trade & Quotas",
     tag: "Trade & Quotas",
     icon: Globe2,
     heroImage: "/gateway/service_market_entry.jpg",
     image: "/gateway/service_market_entry.jpg",
     overview:
-      "We facilitate international pharmaceutical trade by securing statutory import permits, export permissions, raw material quotas, and Certificate of Pharmaceutical Product (CoPP) documentation. We ensure your cross-border shipments clear customs and health inspection gates smoothly.",
+      "We facilitate international pharmaceutical trade by securing statutory import permits, export permissions, raw material quotas, and Certificate of Pharmaceutical Product (CoPP) documentation. We ensure your cross border shipments clear customs and health inspection gates smoothly.",
     metrics: [
       { label: "Customs Clearances", value: "1,000+" },
       { label: "Quota Approvals", value: "99%" },
@@ -574,14 +574,14 @@ export const GATEWAY_SERVICES = [
       "Active Pharmaceutical Ingredient (API) and precursor chemical import quota approvals",
       "Certificate of Pharmaceutical Product (CoPP) according to WHO Certification Scheme",
       "Free Sale Certificates (FSC) and Good Manufacturing Practice (GMP) certificates for export markets",
-      "Special import permits for life-saving drugs, clinical trial batches, and reference standards",
+      "Special import permits for life saving drugs, clinical trial batches, and reference standards",
       "Customs port clearance liaison, sample release certificates, and bonded warehouse compliance",
     ],
     technicalSpecs: [
       { key: "Statutory Scheme", value: "WHO Certification Scheme on the Quality of Pharmaceutical Products Moving in International Commerce" },
-      { key: "Permit Categories", value: "Commercial Import, Clinical Trial Material (CTM), Named-Patient Emergency Import, Commercial Export" },
-      { key: "Controlled Substances", value: "Narcotic, psychotropic, and dual-use precursor chemical quota allocations" },
-      { key: "Port Operations", value: "Airports, seaports, dry ports with cold-chain temperature verification (GDP)" },
+      { key: "Permit Categories", value: "Commercial Import, Clinical Trial Material (CTM), Named Patient Emergency Import, Commercial Export" },
+      { key: "Controlled Substances", value: "Narcotic, psychotropic, and dual use precursor chemical quota allocations" },
+      { key: "Port Operations", value: "Airports, seaports, dry ports with cold chain temperature verification (GDP)" },
       { key: "Documentation", value: "Form 4 permissions, Form 7 registration certificates, legalized CoPPs, Analysis Certificates" },
       { key: "Customs Integration", value: "Single Window (PSW) filings, customs tariff classification, valuation advisory" },
     ],
@@ -597,8 +597,8 @@ export const GATEWAY_SERVICES = [
         icon: Package,
       },
       {
-        title: "Emergency & Named-Patient Permits",
-        desc: "Expediting fast-track import authorizations for unapproved life-saving oncology and orphan drugs for hospital use.",
+        title: "Emergency & Named Patient Permits",
+        desc: "Expediting fast track import authorizations for unapproved life saving oncology and orphan drugs for hospital use.",
         icon: HeartPulse,
       },
       {
@@ -611,7 +611,7 @@ export const GATEWAY_SERVICES = [
       { step: "01", title: "Trade Classification & Quota Audit", desc: "Verifying tariff codes, product registration status, and annual manufacturing requirement calculations." },
       { step: "02", title: "Statutory Application Filing", desc: "Submitting import/export applications, invoices, stability certificates, and manufacturing authorizations." },
       { step: "03", title: "Quota & Permit Issuance", desc: "Liaising with the statutory committee to obtain official NOCs and import/export licenses." },
-      { step: "04", title: "Port Clearance & Post-Import Filings", desc: "Coordinating port testing, clearing customs gates, and filing statutory utilization reports." },
+      { step: "04", title: "Port Clearance & Post Import Filings", desc: "Coordinating port testing, clearing customs gates, and filing statutory utilization reports." },
     ],
     faqs: [
       {
@@ -624,7 +624,7 @@ export const GATEWAY_SERVICES = [
       },
       {
         q: "Can you assist with importing unregistered medicines for hospital patients?",
-        a: "Yes. We handle Named-Patient Emergency Import permits for life-saving medications requiring urgent hospital administration.",
+        a: "Yes. We handle Named Patient Emergency Import permits for life saving medications requiring urgent hospital administration.",
       },
     ],
   },

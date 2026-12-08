@@ -34,7 +34,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Concierge 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Concierge 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -43,7 +43,7 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.hospitality@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Hotels Open 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Hotels Open 24/7)",
     tag: "Capital City Concierge",
   },
   {
@@ -63,7 +63,7 @@ export default function SwissHutsContactPage() {
     email: "",
     phone: "",
     destination: "Swiss Alpine Chalets & Spa (Naran Valley)",
-    roomType: "A-Frame Luxury Mountain Chalet",
+    roomType: "A Frame Luxury Mountain Chalet",
     guests: "2 Adults (1 Room)",
     checkIn: "",
     checkOut: "",
@@ -89,7 +89,7 @@ export default function SwissHutsContactPage() {
           email: formData.email,
           phone: formData.phone,
           subject: `Resort Reservation: ${formData.roomType} (${formData.destination})`,
-          message: formData.message || `Guests: ${formData.guests}, Check-in: ${formData.checkIn}, Check-out: ${formData.checkOut}`,
+          message: formData.message || `Guests: ${formData.guests}, Check in: ${formData.checkIn}, Check out: ${formData.checkOut}`,
           additionalFields: {
             destination: formData.destination,
             roomType: formData.roomType,
@@ -111,7 +111,7 @@ export default function SwissHutsContactPage() {
           email: "",
           phone: "",
           destination: "Swiss Alpine Chalets & Spa (Naran Valley)",
-          roomType: "A-Frame Luxury Mountain Chalet",
+          roomType: "A Frame Luxury Mountain Chalet",
           guests: "2 Adults (1 Room)",
           checkIn: "",
           checkOut: "",
@@ -182,7 +182,7 @@ export default function SwissHutsContactPage() {
                 <SectionLabel>Resort &amp; Chalet Network</SectionLabel>
                 <SectionHeading className="mb-4">Regional Concierge Desks</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  Our reservation suites in Lahore and Islamabad coordinate directly with on-site resort managers across northern valleys to ensure 5-star hospitality.
+                  Our reservation suites in Lahore and Islamabad coordinate directly with on site resort managers across northern valleys to ensure 5 star hospitality.
                 </p>
               </div>
 
@@ -319,7 +319,7 @@ export default function SwissHutsContactPage() {
                       >
                         <option value="Swiss Alpine Chalets & Spa (Naran Valley)">Swiss Alpine Chalets &amp; Spa (Naran Valley)</option>
                         <option value="Swiss Crest Boutique Hotel (Islamabad)">Swiss Crest Boutique Hotel (Islamabad)</option>
-                        <option value="Lakeview Eco-Resort & Marina (Khanpur)">Lakeview Eco-Resort &amp; Marina (Khanpur)</option>
+                        <option value="Lakeview Eco Resort & Marina (Khanpur)">Lakeview Eco Resort &amp; Marina (Khanpur)</option>
                         <option value="Swiss Executive Grand Suites (Lahore)">Swiss Executive Grand Suites (Lahore)</option>
                         <option value="Serene Valleys Mountain Lodge (Kalam, Swat)">Serene Valleys Mountain Lodge (Swat)</option>
                         <option value="Hunza Heights Heritage Resort (Hunza)">Hunza Heights Heritage Resort (Hunza)</option>
@@ -338,10 +338,10 @@ export default function SwissHutsContactPage() {
                         className="w-full px-3 py-3 rounded-xl border text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C5A059] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="A-Frame Luxury Mountain Chalet">A-Frame Luxury Chalet</option>
+                        <option value="A Frame Luxury Mountain Chalet">A Frame Luxury Chalet</option>
                         <option value="Presidential Waterfront Villa">Waterfront Presidential Villa</option>
-                        <option value="Executive 1-Bed Serviced Apartment">Executive 1-Bed Apartment</option>
-                        <option value="Deluxe Mountain-View Suite">Deluxe Mountain Suite</option>
+                        <option value="Executive 1 Bed Serviced Apartment">Executive 1 Bed Apartment</option>
+                        <option value="Deluxe Mountain View Suite">Deluxe Mountain Suite</option>
                         <option value="Conference Banquet Hall Booking">Conference Banquet Hall</option>
                       </select>
                     </div>
@@ -359,14 +359,14 @@ export default function SwissHutsContactPage() {
                         <option value="1 Adult (Single Occupancy)">1 Adult (Single)</option>
                         <option value="2 Adults (1 Room)">2 Adults (1 Room)</option>
                         <option value="Family: 2 Adults + 2 Children">Family: 2 Adults + 2 Kids</option>
-                        <option value="Group: 5 - 15 Guests">Group: 5 – 15 Guests</option>
+                        <option value="Group: 5 to 15 Guests">Group: 5 to 15 Guests</option>
                         <option value="Corporate Group (20+ Guests)">Corporate Group (20+)</option>
                       </select>
                     </div>
 
                     <div>
                       <label className="block text-xs font-bold uppercase tracking-wider mb-2" style={{ color: theme.slate }}>
-                        Check-In Date
+                        Check In Date
                       </label>
                       <input
                         type="date"

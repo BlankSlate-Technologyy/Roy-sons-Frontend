@@ -43,12 +43,12 @@ const CORE_VALUES = [
   {
     icon: Hammer,
     title: "Master Joinery & Craftsmanship",
-    desc: "Combining centuries-old traditional mortise-and-tenon joinery with 5-axis CNC machining precision for indestructible structural integrity.",
+    desc: "Combining centuries old traditional mortise and tenon joinery with 5 axis CNC machining precision for indestructible structural integrity.",
   },
   {
     icon: Palette,
     title: "Timeless Architectural Aesthetics",
-    desc: "Collaborating with leading interior architects to formulate bespoke veneer compositions, organic curved silhouettes, and multi-tone lacquer finishes.",
+    desc: "Collaborating with leading interior architects to formulate bespoke veneer compositions, organic curved silhouettes, and multi tone lacquer finishes.",
   },
   {
     icon: ShieldCheck,
@@ -57,8 +57,8 @@ const CORE_VALUES = [
   },
   {
     icon: Home,
-    title: "End-to-End Turnkey Delivery",
-    desc: "From architectural space planning and 3D photorealistic rendering to factory fabrication, white-glove site delivery, and expert installation.",
+    title: "End to End Turnkey Delivery",
+    desc: "From architectural space planning and 3D photorealistic rendering to factory fabrication, white glove site delivery, and expert installation.",
   },
 ];
 
@@ -80,7 +80,7 @@ export default function MaxWoodAboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                Max Wood Corporation is a premier furniture manufacturing and turnkey interior solutions enterprise. Operating advanced CNC wood fabrication facilities, computerized kiln drying chambers, and artisanal finishing ateliers, we craft bespoke luxury furniture and architectural woodwork for prestigious residences, executive corporate headquarters, and 5-star hospitality resorts.
+                Max Wood Corporation is a premier furniture manufacturing and turnkey interior solutions enterprise. Operating advanced CNC wood fabrication facilities, computerized kiln drying chambers, and artisanal finishing ateliers, we craft bespoke luxury furniture and architectural woodwork for prestigious residences, executive corporate headquarters, and 5 star hospitality resorts.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -193,7 +193,7 @@ export default function MaxWoodAboutPage() {
                 <SectionLabel>Design Horizon</SectionLabel>
                 <SectionHeading className="mb-4">Our Vision</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be South Asia&apos;s most celebrated luxury furniture atelier and architectural woodwork contractor, recognized globally for bespoke custom joinery, eco-certified timber stewardship, and turnkey interior excellence.
+                  To be South Asia&apos;s most celebrated luxury furniture atelier and architectural woodwork contractor, recognized globally for bespoke custom joinery, eco certified timber stewardship, and turnkey interior excellence.
                 </p>
               </div>
             </div>

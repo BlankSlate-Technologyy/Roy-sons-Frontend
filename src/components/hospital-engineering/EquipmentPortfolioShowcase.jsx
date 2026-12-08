@@ -54,7 +54,7 @@ export default function EquipmentPortfolioShowcase({ onRequestConsultation }) {
           </h2>
           <div className="mx-auto h-[3px] w-16 bg-[#0a7a8c] mb-5" />
           <p className="text-[17px] sm:text-[18px] text-slate-700 leading-relaxed font-normal">
-            Turnkey hospital infrastructure, modular clean-room architecture, specialized HVAC distribution, and precision environmental control equipment engineered for compliance and operational reliability.
+            Turnkey hospital infrastructure, modular clean room architecture, specialized HVAC distribution, and precision environmental control equipment engineered for compliance and operational reliability.
           </p>
         </div>
 

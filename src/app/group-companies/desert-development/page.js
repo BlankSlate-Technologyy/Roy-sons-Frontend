@@ -60,7 +60,7 @@ import {
 const HERO_SLIDES = [
   {
     image: "/desertdev/hero_afforestation.jpg",
-    tag: "Great Cholistan Mega-Afforestation",
+    tag: "Great Cholistan Mega Afforestation",
     title: "50,000 Hectares · 4.5M Native Trees · UNCCD LDN Aligned",
     metric: "14.2M m³ Water Conserved Annually",
     href: "/group-companies/desert-development/solutions",
@@ -69,7 +69,7 @@ const HERO_SLIDES = [
     image: "/desertdev/sand_dune_fixation.jpg",
     tag: "Mechanical Straw Dune Fixation",
     title: "10,000 Hectares · 99.2% Drift Arrest · Highway Defense",
-    metric: "Protects 220+ km Trans-Desert Corridors",
+    metric: "Protects 220+ km Trans Desert Corridors",
     href: "/group-companies/desert-development/solutions",
   },
   {
@@ -81,14 +81,14 @@ const HERO_SLIDES = [
   },
   {
     image: "/desertdev/renewable_solar_park.jpg",
-    tag: "100MW Agrivoltaic Agro-Energy Park",
+    tag: "100MW Agrivoltaic Agro Energy Park",
     title: "Bifacial Solar Trackers · Aloe Vera & Saffron Shade Farming",
     metric: "185 GWh Clean Energy + 40% Evaporation Cut",
     href: "/group-companies/desert-development/solutions",
   },
   {
     image: "/desertdev/arid_agriculture.jpg",
-    tag: "Commercial Olive & Date Agro-Estates",
+    tag: "Commercial Olive & Date Agro Estates",
     title: "650,000 Picual Olives · Laser Contouring · GlobalGAP",
     metric: "95,000 Tons Annual Carbon Offset",
     href: "/group-companies/desert-development/solutions",
@@ -196,7 +196,7 @@ export default function DesertDevHomePage() {
                 className="text-base sm:text-lg font-medium leading-relaxed mb-8 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Welcome to Desert Development Corporation. We pioneer large-scale scientific desert rehabilitation, precision land reclamation, deep solar hydrology, mega-afforestation green corridors, and utility agrivoltaic parks. Turning extreme arid wastelands into thriving, climate-resilient economic assets.
+                Welcome to Desert Development Corporation. We pioneer large scale scientific desert rehabilitation, precision land reclamation, deep solar hydrology, mega afforestation green corridors, and utility agrivoltaic parks. Turning extreme arid wastelands into thriving, climate resilient economic assets.
               </p>
 
               {/* Action Buttons */}
@@ -374,7 +374,7 @@ export default function DesertDevHomePage() {
             <SectionLabel center>Engineering Capabilities</SectionLabel>
             <SectionHeading center>Pioneering Land Development &amp; Ecological Solutions</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-4" style={{ color: theme.textMuted }}>
-              From stabilizing shifting desert dunes to deploying high-yield agrivoltaics, we execute complete turnkey land reclamation backed by satellite telemetry and accredited carbon offset standards.
+              From stabilizing shifting desert dunes to deploying high yield agrivoltaics, we execute complete turnkey land reclamation backed by satellite telemetry and accredited carbon offset standards.
             </p>
           </div>
 
@@ -628,7 +628,7 @@ export default function DesertDevHomePage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Turnkey Execution</SectionLabel>
-            <SectionHeading center>6-Step Scientific Reclamation Methodology</SectionHeading>
+            <SectionHeading center>6 Step Scientific Reclamation Methodology</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
               From airborne LiDAR topography to Verra VCS international carbon credit auditing, every project follows a strict scientific and engineering protocol.
             </p>
@@ -836,7 +836,7 @@ export default function DesertDevHomePage() {
 
               <div className="p-4 rounded-2xl border bg-emerald-50/50 text-xs font-bold flex items-center justify-between" style={{ borderColor: theme.border }}>
                 <span style={{ color: theme.darkGreen }}>Direct Project Desk: +92 (51) 844-3200</span>
-                <span className="text-[#2D7D62]">24-Hour Initial Feasibility Review</span>
+                <span className="text-[#2D7D62]">24 Hour Initial Feasibility Review</span>
               </div>
             </div>
 
@@ -933,7 +933,7 @@ export default function DesertDevHomePage() {
                       <option>Desert Rehabilitation &amp; Sand Dune Fixation</option>
                       <option>Arid Land Reclamation &amp; Earthworks</option>
                       <option>Deep Aquifer &amp; Solar Water Hydrology</option>
-                      <option>Mega-Afforestation &amp; Green Corridors</option>
+                      <option>Mega Afforestation &amp; Green Corridors</option>
                       <option>Desert Renewable Energy &amp; Agrivoltaics</option>
                       <option>Airborne LiDAR &amp; GIS Topographical Survey</option>
                     </select>

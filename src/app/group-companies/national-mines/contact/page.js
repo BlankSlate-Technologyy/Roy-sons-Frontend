@@ -33,7 +33,7 @@ const OFFICES = [
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Commercial Desk 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Commercial Desk 24/7)",
     tag: "Principal HQ",
     icon: Building2,
   },
@@ -44,7 +44,7 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "balochistan@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 5:00 PM (Field Concessions 24/7)",
+    timing: "Mon to Sat: 8:00 AM to 5:00 PM (Field Concessions 24/7)",
     tag: "Field Command Hub",
     icon: Mountain,
   },
@@ -55,7 +55,7 @@ const OFFICES = [
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "export@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Vessel Dispatch 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Vessel Dispatch 24/7)",
     tag: "Export Terminal Desk",
     icon: Truck,
   },
@@ -64,17 +64,17 @@ const OFFICES = [
 const COMMERCIAL_HIGHLIGHTS = [
   {
     title: "SGS / ISO Certified Assays",
-    desc: "Every bulk consignment is accompanied by independent third-party chemical purity and grade assay certificates.",
+    desc: "Every bulk consignment is accompanied by independent third party chemical purity and grade assay certificates.",
     icon: FlaskConical,
   },
   {
     title: "Direct Concession Provenance",
-    desc: "100% legally licensed provincial mining concessions with full chain-of-custody and SIFC/GSP compliance.",
+    desc: "100% legally licensed provincial mining concessions with full chain of custody and SIFC/GSP compliance.",
     icon: FileCheck2,
   },
   {
     title: "Flexible Incoterms 2020",
-    desc: "Seamless trade execution covering FOB Karachi/Gwadar/Port Qasim, CIF global ports, or Ex-Works mine pitheads.",
+    desc: "Seamless trade execution covering FOB Karachi/Gwadar/Port Qasim, CIF global ports, or Ex Works mine pitheads.",
     icon: Scale,
   },
 ];
@@ -86,7 +86,7 @@ export default function NationalMinesContactPage() {
     phone: "",
     company: "",
     mineralType: "Copper Concentrate (Cu)",
-    volume: "500 - 2,000 Metric Tons",
+    volume: "500 to 2,000 Metric Tons",
     deliveryTerm: "FOB Karachi / Port Qasim",
     destination: "Domestic Pakistan",
     message: "",
@@ -149,7 +149,7 @@ export default function NationalMinesContactPage() {
           phone: "",
           company: "",
           mineralType: "Copper Concentrate (Cu)",
-          volume: "500 - 2,000 Metric Tons",
+          volume: "500 to 2,000 Metric Tons",
           deliveryTerm: "FOB Karachi / Port Qasim",
           destination: "Domestic Pakistan",
           message: "",
@@ -179,7 +179,7 @@ export default function NationalMinesContactPage() {
         <div className="absolute inset-0 z-0 opacity-25 pointer-events-none">
           <Image
             src="/inverseunion/hero_maritime_freight.jpg"
-            alt="Deep-Sea Bulk Mineral Export Port Terminal"
+            alt="Deep Sea Bulk Mineral Export Port Terminal"
             fill
             className="object-cover"
             priority
@@ -192,7 +192,7 @@ export default function NationalMinesContactPage() {
             Direct Concession <span style={{ color: theme.goldLight }}>Mineral Sourcing</span>
           </h1>
           <p className="max-w-2xl mx-auto text-base sm:text-lg font-normal leading-relaxed text-slate-200 mb-7">
-            Connect directly with our commercial trading desk for certified SGS grade assays, bulk commodity pricing, rail/port logistics, and institutional off-take contracts.
+            Connect directly with our commercial trading desk for certified SGS grade assays, bulk commodity pricing, rail/port logistics, and institutional off take contracts.
           </p>
 
           <div className="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-6 px-5 py-4 rounded-xl border border-white/15 bg-white/10 backdrop-blur-sm text-sm font-medium">
@@ -335,9 +335,9 @@ export default function NationalMinesContactPage() {
                         <option value="Copper Concentrate (Cu)">Copper Concentrate (Chagai)</option>
                         <option value="Gold Bullion / Ore (Au)">Gold Ore / Doré Bullion</option>
                         <option value="Himalayan Pink Rock Salt (NaCl)">Himalayan Pink Rock Salt (Khewra)</option>
-                        <option value="Iron Ore 62-65% (Fe)">Iron Ore (Chiniot / Kalabagh)</option>
+                        <option value="Iron Ore 62 to 65% (Fe)">Iron Ore (Chiniot / Kalabagh)</option>
                         <option value="Industrial Coal (Thar / Salt Range)">Industrial Coal (Thar / Salt Range)</option>
-                        <option value="Chromite Ore 46-48% (Cr2O3)">Chromite Ore (Muslim Bagh)</option>
+                        <option value="Chromite Ore 46 to 48% (Cr2O3)">Chromite Ore (Muslim Bagh)</option>
                         <option value="Limestone 94% (CaCO3)">Limestone (Margalla / Salt Range)</option>
                         <option value="Gypsum 92% (CaSO4)">Gypsum (Daudkhel / Kohat)</option>
                         <option value="Marble & Green Onyx Blocks">Marble &amp; Green Onyx</option>
@@ -356,10 +356,10 @@ export default function NationalMinesContactPage() {
                         className="w-full px-3.5 py-3 rounded-lg border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#0F3826]/30 bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="Trial Batch (100 - 500 Tons)">100 – 500 MT (Trial)</option>
-                        <option value="500 - 2,000 Metric Tons">500 – 2,000 MT</option>
-                        <option value="2,000 - 10,000 Metric Tons">2,000 – 10,000 MT</option>
-                        <option value="10,000+ Tons (Monthly Contract)">10,000+ MT (Long-Term Contract)</option>
+                        <option value="Trial Batch (100 to 500 Tons)">100 to 500 MT (Trial)</option>
+                        <option value="500 to 2,000 Metric Tons">500 to 2,000 MT</option>
+                        <option value="2,000 to 10,000 Metric Tons">2,000 to 10,000 MT</option>
+                        <option value="10,000+ Tons (Monthly Contract)">10,000+ MT (Long Term Contract)</option>
                       </select>
                     </div>
                   </div>
@@ -376,8 +376,8 @@ export default function NationalMinesContactPage() {
                         style={{ borderColor: theme.border }}
                       >
                         <option value="FOB Karachi / Port Qasim">FOB Karachi / Port Qasim</option>
-                        <option value="FOB Gwadar Port">FOB Gwadar Deep-Sea Port</option>
-                        <option value="Ex-Works Mine Site">Ex-Works Mine Pithead</option>
+                        <option value="FOB Gwadar Port">FOB Gwadar Deep Sea Port</option>
+                        <option value="Ex Works Mine Site">Ex Works Mine Pithead</option>
                         <option value="Delivered At Place (DAP)">Delivered (DAP Factory)</option>
                         <option value="CIF International Port">CIF Export Port</option>
                       </select>
@@ -406,7 +406,7 @@ export default function NationalMinesContactPage() {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Specify required chemical assay purity (e.g. Cu 28-32%, Cr2O3 46%, Fe 62%, NaCl 98%), particle sizing, preferred schedule, or specific port..."
+                      placeholder="Specify required chemical assay purity (e.g. Cu 28 to 32%, Cr2O3 46%, Fe 62%, NaCl 98%), particle sizing, preferred schedule, or specific port..."
                       className="w-full px-4 py-3 rounded-lg border text-sm sm:text-[15px] font-normal focus:outline-none focus:ring-2 focus:ring-[#0F3826]/30 bg-white transition-colors"
                       style={{ borderColor: theme.border }}
                     />

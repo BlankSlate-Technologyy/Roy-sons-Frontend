@@ -62,7 +62,7 @@ const HERO_SLIDES = [
     alt: "BioMax Automated Genomics & DNA Sequencing Platforms",
     badge: "Genomics & Automated Sequencing",
     title: "Automated Robotic Pipetting Workstations",
-    desc: "Automated liquid handling with sub-microliter precision for genomics and molecular diagnostics.",
+    desc: "Automated liquid handling with sub microliter precision for genomics and molecular diagnostics.",
     specBadge: "Precision Verified",
     specValue: "99.98% Robotic Precision",
     icon: Dna,
@@ -74,7 +74,7 @@ const HERO_SLIDES = [
     alt: "BioMax Clinical Pathology & Diagnostic Analyzers",
     badge: "Clinical Pathology Systems",
     title: "Automated Diagnostic Analyzers & Spectrophotometry",
-    desc: "Continuous multi-channel pathology testing for hospital and commercial diagnostic hubs.",
+    desc: "Continuous multi channel pathology testing for hospital and commercial diagnostic hubs.",
     specBadge: "Clinical Standard",
     specValue: "ISO 13485 • Rapid Turnaround",
     icon: HeartPulse,
@@ -86,7 +86,7 @@ const HERO_SLIDES = [
     alt: "BioMax Molecular Biology & Cellular Imaging",
     badge: "Advanced Optics & Imaging",
     title: "Confocal Fluorescence Microscopy Systems",
-    desc: "Sub-micron optical resolution and microfluidic testing for university research laboratories.",
+    desc: "Sub micron optical resolution and microfluidic testing for university research laboratories.",
     specBadge: "Advanced Optics",
     specValue: "4K Laser Confocal Optics",
     icon: Microscope,
@@ -98,7 +98,7 @@ const HERO_SLIDES = [
     alt: "BioMax Turnkey Scientific Laboratory Solutions",
     badge: "Turnkey Lab Infrastructure",
     title: "Integrated Laboratory Instrumentation & Cleanrooms",
-    desc: "End-to-end laboratory design, sterile cleanroom systems, and analytical benches.",
+    desc: "End to end laboratory design, sterile cleanroom systems, and analytical benches.",
     specBadge: "Turnkey Excellence",
     specValue: "150+ Systems • Full Deployment",
     icon: FlaskConical,
@@ -112,7 +112,7 @@ const TRUSTED_SECTORS = [
     title: "Research Laboratories",
     badge: "50+ R&D Centers",
     tagline: "Genomics, Proteomics & Materials",
-    description: "Equipping molecular biology and analytical chemistry labs with high-precision instrumentation and sterile testing workflows.",
+    description: "Equipping molecular biology and analytical chemistry labs with high precision instrumentation and sterile testing workflows.",
     stats: "Turnkey R&D Setup",
     metric: "50+ Active Labs",
   },
@@ -121,7 +121,7 @@ const TRUSTED_SECTORS = [
     title: "Diagnostic Centers",
     badge: "120+ Diagnostic Labs",
     tagline: "Hematology & Biochemistry",
-    description: "Automated pathology analyzers delivering rapid turnaround with clinical precision and high-throughput reliability.",
+    description: "Automated pathology analyzers delivering rapid turnaround with clinical precision and high throughput reliability.",
     stats: "Rapid Precision",
     metric: "120+ Diagnostic Units",
   },
@@ -129,8 +129,8 @@ const TRUSTED_SECTORS = [
     icon: Building2,
     title: "Hospitals & Clinical Labs",
     badge: "80+ Hospital Systems",
-    tagline: "Point-of-Care & Critical Care",
-    description: "High-uptime, 24/7 reliable diagnostic equipment supporting emergency, surgical, and critical patient workflows.",
+    tagline: "Point of Care & Critical Care",
+    description: "High uptime, 24/7 reliable diagnostic equipment supporting emergency, surgical, and critical patient workflows.",
     stats: "24/7 Clinical Grade",
     metric: "80+ Hospital Systems",
   },
@@ -176,21 +176,21 @@ const CORE_VALUES = [
 const SOLUTIONS = [
   { icon: Microscope,       title: "Laboratory Equipment",              desc: "Advanced instruments and machinery for research, testing, and analysis.", href: "/group-companies/biomax/solutions/lab-equipment" },
   { icon: HeartPulse,       title: "Diagnostic Systems",                desc: "Precise diagnostic technologies for accurate clinical and research results.", href: "/group-companies/biomax/solutions/diagnostic-equipment" },
-  { icon: Dna,              title: "Biotechnology Solutions",           desc: "Innovative biological tools and reagents supporting cutting-edge research.", href: "/group-companies/biomax/solutions/biotech-solutions" },
+  { icon: Dna,              title: "Biotechnology Solutions",           desc: "Innovative biological tools and reagents supporting cutting edge research.", href: "/group-companies/biomax/solutions/biotech-solutions" },
   { icon: TestTube,         title: "Molecular & Genetic Testing Equipment", desc: "Specialized systems for PCR, sequencing, and genetic analysis.", href: "/group-companies/biomax/solutions/biotech-solutions" },
-  { icon: FlaskConical,     title: "Laboratory Consumables & Reagents", desc: "High-quality supplies for consistent and reliable lab operations.", href: "/group-companies/biomax/solutions/consumables" },
+  { icon: FlaskConical,     title: "Laboratory Consumables & Reagents", desc: "High quality supplies for consistent and reliable lab operations.", href: "/group-companies/biomax/solutions/consumables" },
   { icon: Target,           title: "Research Instruments",              desc: "Precision tools designed for academic and scientific research institutions.", href: "/group-companies/biomax/solutions/scientific-instruments" },
   { icon: Building2,        title: "Clinical Laboratory Solutions",     desc: "Complete systems supporting hospital and diagnostic laboratory workflows.", href: "/group-companies/biomax/solutions/diagnostic-equipment" },
-  { icon: Settings,         title: "Calibration & Maintenance Services",desc: "Ensuring equipment accuracy and long-term operational reliability.", href: "/group-companies/biomax/solutions/lab-equipment" },
+  { icon: Settings,         title: "Calibration & Maintenance Services",desc: "Ensuring equipment accuracy and long term operational reliability.", href: "/group-companies/biomax/solutions/lab-equipment" },
 ];
 
 const WHY_CHOOSE = [
   { title: "International Quality Standards", desc: "Every product meets strict global quality benchmarks." },
-  { title: "Research-Driven Innovation",      desc: "Continuous investment in the latest biotechnology advancements." },
+  { title: "Research Driven Innovation",      desc: "Continuous investment in the latest biotechnology advancements." },
   { title: "Expert Technical Team",           desc: "Scientists and engineers with deep industry expertise." },
   { title: "Accurate & Reliable Systems",     desc: "Equipment tested for precision and consistent performance." },
   { title: "Nationwide Supply Network",       desc: "Timely delivery and installation across all regions." },
-  { title: "Dedicated Technical Support",     desc: "Ongoing consultation, training, and after-sales service." },
+  { title: "Dedicated Technical Support",     desc: "Ongoing consultation, training, and after sales service." },
 ];
 
 const INDUSTRIES = [
@@ -208,9 +208,9 @@ const PROCESS_STEPS = [
   { step: "01", title: "Consultation",        desc: "Understanding client requirements and lab needs." },
   { step: "02", title: "Product Sourcing",    desc: "Selecting the right equipment and solutions." },
   { step: "03", title: "Quality Verification",desc: "Ensuring international compliance standards." },
-  { step: "04", title: "Installation & Setup",desc: "Professional on-site setup and calibration." },
+  { step: "04", title: "Installation & Setup",desc: "Professional on site setup and calibration." },
   { step: "05", title: "Training & Support",  desc: "Staff training for optimal equipment use." },
-  { step: "06", title: "After-Sales Service", desc: "Ongoing maintenance and technical assistance." },
+  { step: "06", title: "After Sales Service", desc: "Ongoing maintenance and technical assistance." },
 ];
 
 const STATS = [
@@ -232,16 +232,16 @@ const QUALITY_POINTS = [
 
 const TESTIMONIALS = [
   { name: "Dr. Sara Malik",  role: "Research Director",        quote: "BIO MAX CORPORATION's equipment has significantly improved the efficiency of our research processes." },
-  { name: "Ahmed Raza",      role: "Lab Manager, Diagnostic Center", quote: "Professional support and dependable equipment — exactly what our lab needed." },
+  { name: "Ahmed Raza",      role: "Lab Manager, Diagnostic Center", quote: "Professional support and dependable equipment, exactly what our lab needed." },
   { name: "Prof. Bilal Khan",role: "University Research Head",  quote: "Their technical team is knowledgeable and always available for guidance." },
 ];
 
 const FAQS = [
   { q: "What products do you offer?", a: "We supply laboratory equipment, diagnostic systems, biotechnology solutions, molecular testing equipment, consumables, and calibration services." },
   { q: "Which industries do you serve?", a: "We serve research laboratories, hospitals, universities, pharmaceutical companies, government health institutions, and forensic labs." },
-  { q: "Do you provide installation support?", a: "Yes, our technical team provides full on-site installation, calibration, and staff training." },
+  { q: "Do you provide installation support?", a: "Yes, our technical team provides full on site installation, calibration, and staff training." },
   { q: "Are your products internationally certified?", a: "All products meet international quality and regulatory compliance standards." },
-  { q: "Do you offer maintenance services?", a: "Yes, we provide ongoing calibration, maintenance, and after-sales technical support." },
+  { q: "Do you offer maintenance services?", a: "Yes, we provide ongoing calibration, maintenance, and after sales technical support." },
 ];
 
 const FOOTER_LINKS = {
@@ -490,7 +490,7 @@ function HeroSection() {
             </h1>
 
             <p className="text-[16px] sm:text-[18px] lg:text-[19px] font-medium leading-relaxed max-w-2xl text-slate-100/95 drop-shadow-xs">
-              Supplying advanced scientific equipment, high-precision laboratory systems, and biotechnology solutions for research, healthcare, and diagnostic institutions.
+              Supplying advanced scientific equipment, high precision laboratory systems, and biotechnology solutions for research, healthcare, and diagnostic institutions.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -661,7 +661,7 @@ function TrustedBySection() {
             <span>Trusted Institutional Ecosystem</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight" style={{ color: COLORS.primary }}>
-            Powering High-Impact Laboratories Across 6 Core Sectors
+            Powering High Impact Laboratories Across 6 Core Sectors
           </h2>
           <p className="text-[14px] sm:text-[15px] font-medium mt-3 leading-relaxed" style={{ color: COLORS.muted }}>
             Bio Max Corporation instruments, reagents, and engineering workflows are deployed across Pakistan’s leading healthcare networks, accredited research institutes, and clinical laboratories.
@@ -759,7 +759,7 @@ function TrustedBySection() {
             </div>
             <div className="text-left">
               <p className="text-[17px] font-black text-[#165B7E]">24/7 Field Support</p>
-              <p className="text-[11.5px] font-bold text-[#1F4E68]">On-Site Calibration &amp; Engineering Teams</p>
+              <p className="text-[11.5px] font-bold text-[#1F4E68]">On Site Calibration &amp; Engineering Teams</p>
             </div>
           </div>
         </div>
@@ -770,10 +770,10 @@ function TrustedBySection() {
 
 function AboutSection() {
   const whyChoosePoints = [
-    { title: "Reliable Scientific Equipment", icon: Microscope, desc: "High-precision instrumentation and laboratory analyzers tested for durability." },
-    { title: "Laboratory & Diagnostic Solutions", icon: HeartPulse, desc: "End-to-end diagnostic systems and workflow optimizations." },
+    { title: "Reliable Scientific Equipment", icon: Microscope, desc: "High precision instrumentation and laboratory analyzers tested for durability." },
+    { title: "Laboratory & Diagnostic Solutions", icon: HeartPulse, desc: "End to end diagnostic systems and workflow optimizations." },
     { title: "Technical Expertise", icon: Users, desc: "Engineers and scientific specialists providing calibration and protocol guidance." },
-    { title: "Quality-Focused Products", icon: ShieldCheck, desc: "International compliance with ISO, CE, and rigorous laboratory benchmarks." },
+    { title: "Quality Focused Products", icon: ShieldCheck, desc: "International compliance with ISO, CE, and rigorous laboratory benchmarks." },
     { title: "Professional Customer Support", icon: CheckCircle2, desc: "Responsive technical assistance, installation, and ongoing maintenance." },
     { title: "Solutions for Multiple Industries", icon: Building2, desc: "Serving research, healthcare, academic, diagnostic, and industrial sectors." },
   ];
@@ -785,7 +785,7 @@ function AboutSection() {
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7">
             <span className="text-[13px] sm:text-[14px] font-extrabold uppercase tracking-widest block mb-2.5" style={{ color: COLORS.primary }}>
-              02 — ABOUT US
+              02 · ABOUT US
             </span>
             <h2 className="text-2xl lg:text-3xl font-extrabold mb-4" style={{ color: COLORS.accent }}>
               About Bio Max Corporation
@@ -835,7 +835,7 @@ function AboutSection() {
               </h3>
             </div>
             <p className="text-[14px] leading-relaxed" style={{ color: COLORS.muted }}>
-              To provide high-quality biotechnology and laboratory solutions that support scientific research, diagnostics, education, and industrial development.
+              To provide high quality biotechnology and laboratory solutions that support scientific research, diagnostics, education, and industrial development.
             </p>
           </div>
 
@@ -1048,8 +1048,8 @@ function CommitmentStatsSection() {
           <h3 className="text-3xl sm:text-4xl font-black mb-4" style={{ color: COLORS.accent }}>Driving Scientific Progress</h3>
           <p className="text-[13.5px] leading-relaxed" style={{ color: COLORS.muted }}>
             We believe reliable laboratory infrastructure is the foundation of scientific discovery. Our
-            commitment goes beyond supplying equipment — we partner with institutions to strengthen research
-            capabilities, improve diagnostic accuracy, and support the advancement of science and healthcare.
+ commitment goes beyond supplying equipment, we partner with institutions to strengthen research
+ capabilities, improve diagnostic accuracy, and support the advancement of science and healthcare.
           </p>
         </div>
 
@@ -1099,7 +1099,7 @@ function RndQualitySection() {
             </span>
             <h3 className="text-2xl sm:text-3xl font-black mb-3" style={{ color: COLORS.accent }}>Quality You Can Trust</h3>
             <p className="text-[14px] sm:text-[14.5px] leading-relaxed mb-5" style={{ color: COLORS.muted }}>
-              Our quality-focused approach extends from product selection and sourcing to technical support and customer service.
+              Our quality focused approach extends from product selection and sourcing to technical support and customer service.
             </p>
             <div className="grid grid-cols-5 gap-2 sm:gap-2.5 mb-6">
               {QUALITY_POINTS.map(({ icon: Icon, label }) => (
@@ -1204,17 +1204,17 @@ function TestimonialsFaqSection() {
         <div className="lg:col-span-5">
           <SectionHeading eyebrow="FAQ" title="Frequently Asked Questions" />
           <style>{`
-            .faq-body {
-              display: grid;
-              grid-template-rows: 0fr;
-              transition: grid-template-rows: 0.4s ease, opacity 0.35s ease;
-              opacity: 0;
-            }
-            .faq-body.open {
-              grid-template-rows: 1fr;
-              opacity: 1;
-            }
-            .faq-body > div { overflow: hidden; }
+            .faq body {
+ display: grid;
+ grid template rows: 0fr;
+ transition: grid template rows: 0.4s ease, opacity 0.35s ease;
+ opacity: 0;
+ }
+ .faq body.open {
+ grid template rows: 1fr;
+ opacity: 1;
+ }
+ .faq body > div { overflow: hidden; }
           `}</style>
           <div className="space-y-3">
             {FAQS.map(({ q, a }, idx) => {
@@ -1445,22 +1445,22 @@ export default function BioMaxCorporationPage() {
     <main className="min-h-screen biomax-theme bg-white" style={{ backgroundColor: COLORS.white, color: COLORS.primary }}>
       <style>{`
         @keyframes sectionFadeUp {
-          from {
-            opacity: 0;
-            transform: translateY(55px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-        .section-animate {
-          opacity: 0;
-          will-change: transform, opacity;
-        }
-        .animate-section-fade {
-          animation: sectionFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
+ from {
+ opacity: 0;
+ transform: translateY(55px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+ .section animate {
+ opacity: 0;
+ will change: transform, opacity;
+ }
+ .animate section fade {
+ animation: sectionFadeUp 0.85s cubic bezier(0.16, 1, 0.3, 1) forwards;
+ }
       `}</style>
       <ScrollProgress color={COLORS.accent} />
       <BiomaxNavbar />

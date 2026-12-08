@@ -26,35 +26,35 @@ const SUSTAINABILITY_STATS = [
   { value: "150+", label: "Sustainable Healthcare\nFacilities Delivered", icon: Building2 },
   { value: "40%", label: "HVAC Energy Savings via\nHeat Recovery Chilling", icon: Leaf },
   { value: "99.9%", label: "Sterile Air Particulate\nFiltration via H14 HEPA", icon: Wind },
-  { value: "100%", label: "HTM 02-01 Zero Gas Leak\nValidation Standard", icon: ShieldCheck },
+  { value: "100%", label: "HTM 02 to 01 Zero Gas Leak\nValidation Standard", icon: ShieldCheck },
 ];
 
 const SUSTAINABILITY_PILLARS = [
   {
     icon: Wind,
     title: "Energy Efficiency & Smart HVAC",
-    desc: "We integrate specialized hygienic run-around heat recovery coils and variable-speed EC plug fans in hospital AHUs, reducing thermal energy consumption by up to 40% while maintaining 100% sterile fresh air ventilation in surgical suites.",
+    desc: "We integrate specialized hygienic run around heat recovery coils and variable speed EC plug fans in hospital AHUs, reducing thermal energy consumption by up to 40% while maintaining 100% sterile fresh air ventilation in surgical suites.",
     features: [
-      "Zero cross-contamination run-around heat recovery loop systems",
-      "Demand-controlled airflow and automated night setback cycles",
-      "Substantially reducing operating electricity consumption for multi-bed hospitals",
+      "Zero cross contamination run around heat recovery loop systems",
+      "Demand controlled airflow and automated night setback cycles",
+      "Substantially reducing operating electricity consumption for multi bed hospitals",
     ],
     image: "/biomax_header_rnd_ai.jpg",
   },
   {
     icon: Leaf,
-    title: "Eco-Friendly & Non-VOC Cleanroom Materials",
-    desc: "Our cleanroom wall partitions and hospital cladding utilize zero-VOC, formaldehyde-free polyurethane cores and silver-ion antimicrobial coatings that actively inhibit bacterial growth without toxic chemical off-gassing.",
+    title: "Eco Friendly & Non VOC Cleanroom Materials",
+    desc: "Our cleanroom wall partitions and hospital cladding utilize zero VOC, formaldehyde free polyurethane cores and silver ion antimicrobial coatings that actively inhibit bacterial growth without toxic chemical off gassing.",
     features: [
-      "Non-porous, seamless coved joints resistant to harsh hospital disinfectants",
-      "Silver-ion nanotechnology preventing MRSA and microbial colonization",
-      "100% recyclable aluminum mounting systems and lead-free radiation shielding glass",
+      "Non porous, seamless coved joints resistant to harsh hospital disinfectants",
+      "Silver ion nanotechnology preventing MRSA and microbial colonization",
+      "100% recyclable aluminum mounting systems and lead free radiation shielding glass",
     ],
     image: "/pakmedical-card5.png",
   },
   {
     icon: Gauge,
-    title: "Zero-Leak Medical Gas Conservation",
+    title: "Zero Leak Medical Gas Conservation",
     desc: "Every medical gas pipeline we install undergoes vacuum retention and helium leak detection to guarantee zero oxygen or nitrous oxide escape, protecting clinical staff and conserving costly medical gases.",
     features: [
       "Microprocessor telemetry monitoring line pressure loss down to 0.01 bar",
@@ -66,10 +66,10 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Droplets,
     title: "Water Efficiency & Clinical Waste Reduction",
-    desc: "We engineer low-flow sensor scrub sinks, continuous thermal water sterilization loops preventing legionella, and specialized segregation channels for cytotoxic and infectious wastewater.",
+    desc: "We engineer low flow sensor scrub sinks, continuous thermal water sterilization loops preventing legionella, and specialized segregation channels for cytotoxic and infectious wastewater.",
     features: [
       "Automatic infrared surgical scrub sinks with 60% water conservation",
-      "Point-of-use ultraviolet sterilization for sterile processing CSSD water loops",
+      "Point of use ultraviolet sterilization for sterile processing CSSD water loops",
       "Dedicated neutralization sumps prior to municipal wastewater discharge",
     ],
     image: "/gateway/gateway_header_services.jpg",
@@ -97,7 +97,7 @@ export default function PakMedicalSustainabilityPage() {
               </p>
 
               <p className="text-[16px] sm:text-[17.5px] font-medium leading-relaxed mb-7 max-w-2xl" style={{ color: theme.textMuted }}>
-                At Pakistan Medical Supplies, sustainable healthcare engineering means designing hospital environments that are sterile, energy-efficient, safe for healthcare workers, and compliant with the highest international environmental and clinical protocols.
+                At Pakistan Medical Supplies, sustainable healthcare engineering means designing hospital environments that are sterile, energy efficient, safe for healthcare workers, and compliant with the highest international environmental and clinical protocols.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -121,7 +121,7 @@ export default function PakMedicalSustainabilityPage() {
               <div className="relative w-full max-w-[520px] h-[320px] sm:h-[380px] rounded-3xl overflow-hidden shadow-xl border border-[#D2E4F5] group bg-white">
                 <Image
                   src="/gateway/industry_biotech.jpg"
-                  alt="High-Efficiency ISO Cleanroom Bio-Suite and Sustainable Containment"
+                  alt="High Efficiency ISO Cleanroom Bio Suite and Sustainable Containment"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   priority
@@ -133,7 +133,7 @@ export default function PakMedicalSustainabilityPage() {
                       Green Healthcare Architecture
                     </p>
                     <p className="text-[15px] font-extrabold text-[#0A2540]">
-                      Energy-Efficient HVAC · Zero-VOC Materials
+                      Energy Efficient HVAC · Zero VOC Materials
                     </p>
                   </div>
                 </div>
@@ -203,7 +203,7 @@ export default function PakMedicalSustainabilityPage() {
                       Smart Building Management (BMS)
                     </p>
                     <p className="text-[14.5px] font-semibold text-[#0A2540]">
-                      Real-time telemetry of hospital energy, pressure, and air cascades
+                      Real time telemetry of hospital energy, pressure, and air cascades
                     </p>
                   </div>
                 </div>
@@ -217,7 +217,7 @@ export default function PakMedicalSustainabilityPage() {
                 Modern hospital facilities operate 24 hours a day, 365 days a year. Our integrated building management systems (BMS) continuously audit surgical air pressures, chiller plant loads, and medical gas pipeline pressures.
               </p>
               <p className="text-[15.5px] sm:text-[16.5px] font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                By pairing high-efficiency equipment with smart automation, we assist hospitals in cutting lifecycle operational costs while guaranteeing uninterrupted patient safety and pristine indoor air quality.
+                By pairing high efficiency equipment with smart automation, we assist hospitals in cutting lifecycle operational costs while guaranteeing uninterrupted patient safety and pristine indoor air quality.
               </p>
 
               <div className="grid grid-cols-2 gap-4">

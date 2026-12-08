@@ -43,16 +43,16 @@ const HERO_SLIDES = [
     image: "/images/digitalzone/hero_enterprise_software.jpg",
     tag: "Custom Enterprise Software",
     title: "Engineered For Uncompromising Scale & Performance",
-    desc: "Architecting high-concurrency microservices, distributed cloud backends, and multi-tenant SaaS platforms that accelerate corporate velocity.",
+    desc: "Architecting high concurrency microservices, distributed cloud backends, and multi tenant SaaS platforms that accelerate corporate velocity.",
     href: "/group-companies/digitalzone/services#custom-software",
     cta: "View Software Engineering",
   },
   {
     id: 3,
     image: "/images/digitalzone/hero_cloud_infra.jpg",
-    tag: "Cloud & High-Availability Infrastructure",
-    title: "Mission-Critical Multi-Cloud & DevOps Architecture",
-    desc: "Deploying resilient Kubernetes clusters, automated CI/CD pipelines, and hybrid cloud infrastructure engineered for 99.99% uptime and zero-downtime releases.",
+    tag: "Cloud & High Availability Infrastructure",
+    title: "Mission Critical Multi Cloud & DevOps Architecture",
+    desc: "Deploying resilient Kubernetes clusters, automated CI/CD pipelines, and hybrid cloud infrastructure engineered for 99.99% uptime and zero downtime releases.",
     href: "/group-companies/digitalzone/services#cloud-computing",
     cta: "Explore Cloud DevOps",
   },
@@ -61,7 +61,7 @@ const HERO_SLIDES = [
     image: "/images/digitalzone/hero_ai_transformation.jpg",
     tag: "AI Strategy & Business Transformation",
     title: "Translating Advanced AI Into Measurable Enterprise ROI",
-    desc: "Partnering with executive boards and technology leaders to integrate intelligent document workflows, autonomous AI agents, and real-time operational telemetry.",
+    desc: "Partnering with executive boards and technology leaders to integrate intelligent document workflows, autonomous AI agents, and real time operational telemetry.",
     href: "/group-companies/digitalzone/contact",
     cta: "Talk to an Architect",
   },
@@ -88,7 +88,7 @@ const SERVICES = [
     icon: Code2,
     title: "Custom Enterprise Software",
     tag: "Software Engineering",
-    desc: "Scalable microservices, distributed SaaS platforms, high-concurrency database backends, and responsive Next.js enterprise web applications.",
+    desc: "Scalable microservices, distributed SaaS platforms, high concurrency database backends, and responsive Next.js enterprise web applications.",
     href: "/group-companies/digitalzone/services#custom-software",
     img: "/images/digitalzone/service_custom_software.jpg",
   },
@@ -96,7 +96,7 @@ const SERVICES = [
     icon: Layers,
     title: "Enterprise ERP Systems",
     tag: "ERP Solutions",
-    desc: "Unified ERP platforms covering financial general ledgers, multi-warehouse inventory, automated procurement, HRMS, and manufacturing BOM.",
+    desc: "Unified ERP platforms covering financial general ledgers, multi warehouse inventory, automated procurement, HRMS, and manufacturing BOM.",
     href: "/group-companies/digitalzone/services#erp-solutions",
     img: "/images/digitalzone/service_erp.jpg",
   },
@@ -104,13 +104,13 @@ const SERVICES = [
     icon: Cloud,
     title: "Cloud Computing & DevOps",
     tag: "Cloud & DevOps",
-    desc: "Auto-scaling Kubernetes infrastructure across AWS, Azure, and GCP with automated CI/CD pipelines, GitOps, and 24/7 telemetry monitoring.",
+    desc: "Auto scaling Kubernetes infrastructure across AWS, Azure, and GCP with automated CI/CD pipelines, GitOps, and 24/7 telemetry monitoring.",
     href: "/group-companies/digitalzone/services#cloud-computing",
     img: "/images/digitalzone/service_cloud_devops.jpg",
   },
   {
     icon: ShieldCheck,
-    title: "Zero-Trust Cybersecurity",
+    title: "Zero Trust Cybersecurity",
     tag: "Cyber Defense",
     desc: "SOC-2 Type II and ISO 27001 certified security architecture, penetration testing (VAPT), 24/7 SIEM monitoring, and mutual TLS API security.",
     href: "/group-companies/digitalzone/services#cybersecurity",
@@ -120,7 +120,7 @@ const SERVICES = [
     icon: Smartphone,
     title: "Mobile Application Development",
     tag: "Mobile Apps",
-    desc: "Native iOS Swift, Android Kotlin, and high-performance React Native / Flutter apps with offline-first synchronization and enterprise security.",
+    desc: "Native iOS Swift, Android Kotlin, and high performance React Native / Flutter apps with offline first synchronization and enterprise security.",
     href: "/group-companies/digitalzone/services#mobile-apps",
     img: "/images/digitalzone/service_mobile_apps.jpg",
   },
@@ -130,32 +130,32 @@ const PLATFORMS_PREVIEW = [
   {
     name: "DigitalZone CoreERP Platform",
     tag: "Enterprise ERP Suite",
-    desc: "Centralized general ledger, automated multi-warehouse barcoded inventory, HRMS payroll, procurement workflows, and manufacturing BOM.",
+    desc: "Centralized general ledger, automated multi warehouse barcoded inventory, HRMS payroll, procurement workflows, and manufacturing BOM.",
     img: "/images/digitalzone/solution_core_erp.jpg",
     specs: ["General Ledger & Accounting", "Inventory & Warehouse Telemetry", "Supply Chain & Manufacturing BOM"],
   },
   {
     name: "DigitalZone CortexAI Engine",
     tag: "Enterprise AI Engine",
-    desc: "Fine-tuned LLM document extraction, automated customer support agents, predictive telemetry, and private on-premises inference pipelines.",
+    desc: "Fine tuned LLM document extraction, automated customer support agents, predictive telemetry, and private on premises inference pipelines.",
     img: "/images/digitalzone/solution_cortex_ai.jpg",
-    specs: ["Private On-Premises LLM Inference", "RAG Document Knowledge Graph", "Automated Cognitive Agent Workflows"],
+    specs: ["Private On Premises LLM Inference", "RAG Document Knowledge Graph", "Automated Cognitive Agent Workflows"],
   },
   {
     name: "DigitalZone ZeroTrust CyberShield",
-    tag: "Zero-Trust Cyber Defense",
-    desc: "Real-time SIEM event correlation, mutual TLS API security gateway, biometric IAM authorization, and automated incident containment.",
+    tag: "Zero Trust Cyber Defense",
+    desc: "Real time SIEM event correlation, mutual TLS API security gateway, biometric IAM authorization, and automated incident containment.",
     img: "/images/digitalzone/solution_zero_trust.jpg",
-    specs: ["24/7 Real-Time SIEM Correlation", "Mutual TLS & Micro-Segmentation", "SOC-2 Type II & ISO 27001 Alignment"],
+    specs: ["24/7 Real Time SIEM Correlation", "Mutual TLS & Micro Segmentation", "SOC-2 Type II & ISO 27001 Alignment"],
   },
 ];
 
 const PROCESS_STEPS = [
   { num: "01", title: "Technical Discovery & Scope", desc: "Analyzing user workflows, business objectives, existing database schemas, and architectural scale mandates." },
-  { num: "02", title: "Cloud Architecture & UI/UX", desc: "Designing microservices diagrams, database schemas, interactive high-fidelity prototypes, and API contracts." },
-  { num: "03", title: "Agile Sprint Development", desc: "Executing 2-week agile sprint iterations with peer code reviews, continuous automated unit testing, and Git branching." },
-  { num: "04", title: "Security & Performance QA", desc: "Conducting automated load testing, vulnerability scans (VAPT), SOC-2 compliance checks, and end-to-end regression tests." },
-  { num: "05", title: "Zero-Downtime Deployment", desc: "Provisioning auto-scaling Kubernetes clusters, blue-green deployments, automated database migrations, and CI/CD pipelines." },
+  { num: "02", title: "Cloud Architecture & UI/UX", desc: "Designing microservices diagrams, database schemas, interactive high fidelity prototypes, and API contracts." },
+  { num: "03", title: "Agile Sprint Development", desc: "Executing 2 week agile sprint iterations with peer code reviews, continuous automated unit testing, and Git branching." },
+  { num: "04", title: "Security & Performance QA", desc: "Conducting automated load testing, vulnerability scans (VAPT), SOC-2 compliance checks, and end to end regression tests." },
+  { num: "05", title: "Zero Downtime Deployment", desc: "Provisioning auto scaling Kubernetes clusters, blue green deployments, automated database migrations, and CI/CD pipelines." },
   { num: "06", title: "24/7 SRE & Continuous Scaling", desc: "Providing 24/7 Site Reliability Engineering (SRE) monitoring, performance telemetry logging, and dedicated SLA support." },
 ];
 
@@ -166,15 +166,15 @@ const FAQS = [
   },
   {
     q: "Can Digital Zoning develop custom ERP platforms tailored to complex workflows?",
-    a: "Yes. We engineer customized ERP systems with tailored general ledger accounting, multi-warehouse barcoded inventory, HRMS payroll, procurement approval workflows, and manufacturing bills of materials (BOM) designed for your specific business logic.",
+    a: "Yes. We engineer customized ERP systems with tailored general ledger accounting, multi warehouse barcoded inventory, HRMS payroll, procurement approval workflows, and manufacturing bills of materials (BOM) designed for your specific business logic.",
   },
   {
     q: "How does Digital Zoning ensure data security, privacy and compliance?",
-    a: "We enforce zero-trust security architectures, end-to-end AES-256 and mutual TLS encryption, automated vulnerability penetration testing (VAPT), role-based access control (RBAC), and full compliance readiness for ISO 27001, SOC-2 Type II, and GDPR.",
+    a: "We enforce zero trust security architectures, end to end AES-256 and mutual TLS encryption, automated vulnerability penetration testing (VAPT), role based access control (RBAC), and full compliance readiness for ISO 27001, SOC-2 Type II, and GDPR.",
   },
   {
-    q: "Does Digital Zoning offer on-premises air-gapped AI deployment?",
-    a: "Yes. We deploy custom large language models (LLMs) and computer vision inference pipelines on private on-premises GPU clusters or dedicated virtual private clouds (VPC) with zero external data leakage or public cloud dependency.",
+    q: "Does Digital Zoning offer on premises air gapped AI deployment?",
+    a: "Yes. We deploy custom large language models (LLMs) and computer vision inference pipelines on private on premises GPU clusters or dedicated virtual private clouds (VPC) with zero external data leakage or public cloud dependency.",
   },
 ];
 
@@ -359,11 +359,11 @@ export default function DigitalZoneHomePage() {
             <div className="lg:col-span-6 flex flex-col justify-center">
               <SectionLabel>Scalable Digital Ecosystem</SectionLabel>
               <SectionHeading className="mb-3.5">
-                Intelligent Digital Systems Engineered For Real-World Scale
+                Intelligent Digital Systems Engineered For Real World Scale
               </SectionHeading>
 
               <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed mb-5 font-normal">
-                Digital Zoning Corporation operates as a premier software engineering, AI model engineering, cloud modernization, and zero-trust cybersecurity institution across Lahore, Islamabad, and Karachi. We build robust digital ecosystems that empower corporations, FinTechs, and government bodies to automate workflows and accelerate decisions.
+                Digital Zoning Corporation operates as a premier software engineering, AI model engineering, cloud modernization, and zero trust cybersecurity institution across Lahore, Islamabad, and Karachi. We build robust digital ecosystems that empower corporations, FinTechs, and government bodies to automate workflows and accelerate decisions.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
@@ -377,7 +377,7 @@ export default function DigitalZoneHomePage() {
                 </div>
                 <div className="flex items-center gap-2.5 p-3.5 rounded-xl border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#00A8E8] flex-shrink-0" />
-                  <span className="text-sm sm:text-[15px] font-semibold text-slate-800">Private On-Premises AI LLMs</span>
+                  <span className="text-sm sm:text-[15px] font-semibold text-slate-800">Private On Premises AI LLMs</span>
                 </div>
                 <div className="flex items-center gap-2.5 p-3.5 rounded-xl border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#00A8E8] flex-shrink-0" />
@@ -405,7 +405,7 @@ export default function DigitalZoneHomePage() {
               <SectionLabel>Technology Practice Areas</SectionLabel>
               <SectionHeading>Technology That Moves Business Forward</SectionHeading>
               <p className="text-[15px] sm:text-base text-slate-600 mt-2 max-w-2xl leading-relaxed">
-                From intelligent AI systems to enterprise ERP, cloud infrastructure and zero-trust security, we engineer digital solutions designed for performance, scale and long-term growth.
+                From intelligent AI systems to enterprise ERP, cloud infrastructure and zero trust security, we engineer digital solutions designed for performance, scale and long term growth.
               </p>
             </div>
 
@@ -481,7 +481,7 @@ export default function DigitalZoneHomePage() {
               <SectionLabel>Enterprise Product Suites</SectionLabel>
               <SectionHeading>Our Technology. Your Competitive Advantage.</SectionHeading>
               <p className="text-[15px] sm:text-base text-slate-600 mt-2 max-w-2xl leading-relaxed">
-                Purpose-built enterprise platforms designed to automate operations, accelerate decisions and protect critical digital infrastructure.
+                Purpose built enterprise platforms designed to automate operations, accelerate decisions and protect critical digital infrastructure.
               </p>
             </div>
 
@@ -559,7 +559,7 @@ export default function DigitalZoneHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-8">
             <SectionLabel center>Engineering Discipline</SectionLabel>
             <SectionHeading center className="mb-2.5">
-              The 6-Stage Engineering Lifecycle
+              The 6 Stage Engineering Lifecycle
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-600 font-normal leading-relaxed">
               A structured, rigorous software delivery framework ensuring every platform and AI model operates with zero defects and maximum resilience.

@@ -20,12 +20,12 @@ const defenseProjects = [
     location: "Western Sovereign Border Region",
     category: "Border & Frontier Security",
     image: "/highway.png",
-    stats: "380 km Coverage • 18 Radar Nodes • Sub-Second Alerting",
-    desc: "A contiguous 380 km multi-sensor frontier monitoring perimeter integrating high-resolution ground radar nodes, underground distributed acoustic sensing (DAS) fiber lines, and automatic slew-to-cue electro-optical camera towers.",
+    stats: "380 km Coverage • 18 Radar Nodes • Sub Second Alerting",
+    desc: "A contiguous 380 km multi sensor frontier monitoring perimeter integrating high resolution ground radar nodes, underground distributed acoustic sensing (DAS) fiber lines, and automatic slew to cue electro optical camera towers.",
     deliverables: [
-      "18 Solid-State S-Band Ground Surveillance Radar Nodes with 360° situational tracking",
-      "Buried distributed acoustic fiber-optic intrusion detection system spanning frontier line",
-      "Long-range thermal MWIR and visible-light EO turrets slaved to radar threat vectors",
+      "18 Solid State S Band Ground Surveillance Radar Nodes with 360° situational tracking",
+      "Buried distributed acoustic fiber optic intrusion detection system spanning frontier line",
+      "Long range thermal MWIR and visible light EO turrets slaved to radar threat vectors",
       "Fully encrypted microwave backbone connecting outposts to Regional Tactical Operations Command",
     ],
   },
@@ -35,27 +35,27 @@ const defenseProjects = [
     location: "National Defense Headquarters Sector",
     category: "C4ISR & Unified Command",
     image: "/project-roysons-infrastructure.jpg",
-    stats: "24 Ultra-HD Displays • Geospatial GIS • 99.999% SLA",
-    desc: "A turnkey Tier-IV hardened tactical operations complex featuring a 24-panel ultra-HD visualization array, real-time GIS situational awareness, integrated tactical radio bridges, and EMP physical shielding.",
+    stats: "24 Ultra HD Displays • Geospatial GIS • 99.999% SLA",
+    desc: "A turnkey Tier IV hardened tactical operations complex featuring a 24 panel ultra HD visualization array, real time GIS situational awareness, integrated tactical radio bridges, and EMP physical shielding.",
     deliverables: [
-      "Centralized 24-display LED video wall visualizing real-time air, land, and maritime sensor telemetry",
+      "Centralized 24 display LED video wall visualizing real time air, land, and maritime sensor telemetry",
       "Geospatial GIS intelligence mapping layer integrating GPS assets and automated incident tracking",
-      "Air-gapped military encrypted communications suite with redundant fallback links",
+      "Air gapped military encrypted communications suite with redundant fallback links",
       "TEMPEST and EMP hardened architectural housing ensuring continuous mission uptime",
     ],
   },
   {
-    title: "International Airport Perimeter Matrix & Counter-UAS",
+    title: "International Airport Perimeter Matrix & Counter UAS",
     client: "Civil & Military Aviation Defense Authority",
     location: "International Gateway Airport",
     category: "Airports & Aviation Defense",
     image: "/neomcity/hero_transit_infrastructure.jpg",
-    stats: "28 km Perimeter • RF Jamming Grid • Zero False-Alarm Logic",
-    desc: "A comprehensive multi-layered perimeter and airspace security architecture protecting a major international aviation hub, featuring automated runway thermal intrusion detection and counter-drone defense.",
+    stats: "28 km Perimeter • RF Jamming Grid • Zero False Alarm Logic",
+    desc: "A comprehensive multi layered perimeter and airspace security architecture protecting a major international aviation hub, featuring automated runway thermal intrusion detection and counter drone defense.",
     deliverables: [
-      "28 km intelligent taut-wire and microwave sensor barrier with real-time zone pinpointing",
+      "28 km intelligent taut wire and microwave sensor barrier with real time zone pinpointing",
       "Automated runway and taxiway FOD (Foreign Object Debris) radar scanning grid",
-      "Counter-UAS RF drone detection sensors paired with directional GPS/RF mitigation jammers",
+      "Counter UAS RF drone detection sensors paired with directional GPS/RF mitigation jammers",
       "Direct integration with Airport Emergency Operations Center and military airbase defense",
     ],
   },
@@ -66,9 +66,9 @@ const defenseProjects = [
     category: "Critical Infrastructure",
     image: "/services/electrical-1.jpg",
     stats: "1,200 Hectares • 450 ATEX Cameras • Automated Mantrap Entry",
-    desc: "Full-perimeter ATEX explosion-proof surveillance, automated vehicle undercarriage scanning, and PAS 68 crash-rated hydraulic bollard barriers protecting sovereign energy refinery assets.",
+    desc: "Full perimeter ATEX explosion proof surveillance, automated vehicle undercarriage scanning, and PAS 68 crash rated hydraulic bollard barriers protecting sovereign energy refinery assets.",
     deliverables: [
-      "450 ATEX-certified flameproof thermal and visible cameras for explosive gas atmospheres",
+      "450 ATEX certified flameproof thermal and visible cameras for explosive gas atmospheres",
       "PAS 68 certified hydraulic bollard matrix capable of arresting heavy hostile vehicle attacks",
       "Automatic vehicle license plate and undercarriage inspection system with anomaly flagging",
       "Unified cybersecurity segmentation protecting operational SCADA networks from intrusion",
@@ -84,7 +84,7 @@ const defenseProjects = [
     desc: "A unified waterside and landside security ecosystem safeguarding deepwater berths, container terminal storage, and naval harbor zones compliant with ISPS international maritime security standards.",
     deliverables: [
       "Coastal vessel traffic monitoring radar with automated AIS transponder correlation",
-      "High-definition cooled thermal cameras monitoring waterside harbor approaches 24/7",
+      "High definition cooled thermal cameras monitoring waterside harbor approaches 24/7",
       "Underwater active diver detection sonar mesh securing critical naval berthing areas",
       "Automated biometric gate access for 8,000+ daily port workers and logistical transport vehicles",
     ],
@@ -95,13 +95,13 @@ const defenseProjects = [
     location: "Federal Government District",
     category: "Access Control & Sovereign Security",
     image: "/logos/Construction & Infrastructure.jpg.jpeg",
-    stats: "85 Biometric Portals • Mantrap Interlocks • Zero-Trust PKI",
-    desc: "High-security physical identity governance for federal ministries utilizing contactless 3D facial recognition, iris-scanning mantrap airlocks, and under-vehicle automated threat scanners.",
+    stats: "85 Biometric Portals • Mantrap Interlocks • Zero Trust PKI",
+    desc: "High security physical identity governance for federal ministries utilizing contactless 3D facial recognition, iris scanning mantrap airlocks, and under vehicle automated threat scanners.",
     deliverables: [
-      "Contactless 3D facial and dual-iris scanning with active 3D liveness detection",
-      "Anti-tailgating laser mantrap airlocks securing classified data center suites",
-      "Automated Under-Vehicle Inspection Systems with real-time AI anomaly detection",
-      "Centralized PKI encrypted credential database with instant single-click revocation",
+      "Contactless 3D facial and dual iris scanning with active 3D liveness detection",
+      "Anti tailgating laser mantrap airlocks securing classified data center suites",
+      "Automated Under Vehicle Inspection Systems with real time AI anomaly detection",
+      "Centralized PKI encrypted credential database with instant single click revocation",
     ],
   },
 ];
@@ -140,10 +140,10 @@ export default function AlphaMatrixProjectsPage() {
           <div className="grid lg:grid-cols-12 gap-10 items-end">
             <div className="lg:col-span-8">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white mb-6 uppercase leading-[1.1]">
-                Mission-Critical Projects &amp; Field Deployments
+                Mission Critical Projects &amp; Field Deployments
               </h1>
               <p className="text-base sm:text-lg font-medium leading-relaxed max-w-3xl" style={{ color: "#E2E8F0" }}>
-                A verified track record of designing, deploying, and sustaining large-scale defense surveillance grids, command &amp; control centers, and hardened perimeter shields for sovereign governments and strategic operators.
+                A verified track record of designing, deploying, and sustaining large scale defense surveillance grids, command &amp; control centers, and hardened perimeter shields for sovereign governments and strategic operators.
               </p>
             </div>
 

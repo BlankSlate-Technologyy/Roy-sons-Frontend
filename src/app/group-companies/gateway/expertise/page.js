@@ -118,7 +118,7 @@ const EXPERTISE_AREAS = [
     tag: "Authority Communications",
     capabilities: [
       "Direct technical liaison with DRAP, MOH, and international bodies",
-      "Post-marketing variation filings (Type IA, IB, and Type II)",
+      "Post marketing variation filings (Type IA, IB, and Type II)",
       "Pharmacovigilance (PV) and safety monitoring submissions",
       "Product labeling, artwork, and packaging compliance reviews",
     ],
@@ -127,13 +127,13 @@ const EXPERTISE_AREAS = [
     id: "compliance-management",
     title: "Compliance Management",
     description:
-      "Helping organizations understand regulatory obligations and develop appropriate compliance-focused approaches.",
+      "Helping organizations understand regulatory obligations and develop appropriate compliance focused approaches.",
     icon: ShieldCheck,
     tag: "cGMP & Standards",
     capabilities: [
       "WHO-cGMP, PIC/S, and national standard gap audits",
       "Quality Management Systems (QMS) structuring & audits",
-      "Pre-inspection mock audits and readiness programs",
+      "Pre inspection mock audits and readiness programs",
       "Data integrity, validation protocols, and cleanroom compliance",
     ],
   },
@@ -159,7 +159,7 @@ const EXPERTISE_AREAS = [
     icon: Compass,
     tag: "Strategic Pathways",
     capabilities: [
-      "Multi-country regulatory roadmapping & fast-track pathways",
+      "Multi country regulatory roadmapping & fast track pathways",
       "Formulation classification & regulatory feasibility studies",
       "Lifecycle extension and patent transition strategies",
       "Risk assessment and timeline acceleration frameworks",
@@ -215,7 +215,7 @@ const APPROACH_STAGES = [
     step: "05",
     name: "Comply",
     title: "Achieve & Maintain Full Compliance",
-    desc: "Securing official approvals, licenses, and product registrations while implementing long-term systems to ensure continuous statutory compliance.",
+    desc: "Securing official approvals, licenses, and product registrations while implementing long term systems to ensure continuous statutory compliance.",
     icon: Award,
   },
 ];
@@ -263,22 +263,22 @@ export default function GatewayExpertisePage() {
     >
       <style>{`
         @keyframes sectionFadeUp {
-          from {
-            opacity: 0;
-            transform: translateY(45px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-        .section-animate {
-          opacity: 0;
-          will-change: transform, opacity;
-        }
-        .animate-section-fade {
-          animation: sectionFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
+ from {
+ opacity: 0;
+ transform: translateY(45px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+ .section animate {
+ opacity: 0;
+ will change: transform, opacity;
+ }
+ .animate section fade {
+ animation: sectionFadeUp 0.85s cubic bezier(0.16, 1, 0.3, 1) forwards;
+ }
       `}</style>
 
       {/* Navbar */}
@@ -351,7 +351,7 @@ export default function GatewayExpertisePage() {
                   href="#our-approach"
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold border border-white/30 backdrop-blur-md bg-white/10 text-white transition-all duration-300 hover:bg-white/20 cursor-pointer"
                 >
-                  <span>Our 5-Stage Approach</span>
+                  <span>Our 5 Stage Approach</span>
                 </a>
               </div>
             </div>
@@ -574,7 +574,7 @@ export default function GatewayExpertisePage() {
               className="text-xs font-extrabold uppercase tracking-widest block mb-2"
               style={{ color: COLORS.secondary }}
             >
-              5-STAGE METHODOLOGY
+              5 STAGE METHODOLOGY
             </span>
             <h2
               className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4"

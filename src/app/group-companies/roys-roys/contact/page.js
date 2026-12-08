@@ -166,7 +166,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-bold text-[#0f2b48]">Business Hours</p>
-                    <p>Monday – Saturday: 9:00 AM – 6:00 PM (PKT)</p>
+                    <p>Monday to Saturday: 9:00 AM to 6:00 PM (PKT)</p>
                   </div>
                 </div>
               </div>

@@ -38,9 +38,9 @@ export const INDUSTRIES_LIST = [
     heroImage: "/images/roys/hospital_tertiary_hero.jpg",
     aboutImage: "/roysons-trust-building.png",
     overview: [
-      "Hospitals represent the most complex operational environments in healthcare, requiring flawless integration between medical technology, sterile architecture, and continuous MEP engineering. Roys & Roys International is a trusted partner for 50-bed community hospitals to 1,000+ bed tertiary multi-specialty medical centers.",
+      "Hospitals represent the most complex operational environments in healthcare, requiring flawless integration between medical technology, sterile architecture, and continuous MEP engineering. Roys & Roys International is a trusted partner for 50 bed community hospitals to 1,000+ bed tertiary multi specialty medical centers.",
       "We deliver turnkey solutions covering Diagnostic Radiology (MRI, CT, DR, Ultrasound), Critical Care & ICUs, Modular Operating Theaters, Medical Gas Pipeline Systems (MGPS), Central Sterile Services (CSSD), and hospital furniture.",
-      "Our hospital solutions adhere strictly to HTM 02-01, NFPA 99, and ISO 13485 standards, ensuring clinical safety, maximum equipment uptime, and seamless workflow efficiency for healthcare professionals."
+      "Our hospital solutions adhere strictly to HTM 02 to 01, NFPA 99, and ISO 13485 standards, ensuring clinical safety, maximum equipment uptime, and seamless workflow efficiency for healthcare professionals."
     ],
     stats: [
       { value: "250+", label: "Hospitals Supported" },
@@ -51,44 +51,44 @@ export const INDUSTRIES_LIST = [
     keyPillars: [
       {
         title: "Modular Surgical Theatres & ICUs",
-        desc: "Turnkey modular operating rooms with antibacterial wall cladding, laminar airflow ceilings, surgical lighting, electro-hydraulic tables, and anesthesia delivery stations.",
+        desc: "Turnkey modular operating rooms with antibacterial wall cladding, laminar airflow ceilings, surgical lighting, electro hydraulic tables, and anesthesia delivery stations.",
         icon: BriefcaseMedical,
       },
       {
         title: "Advanced Diagnostic Radiology",
-        desc: "Complete imaging suites including 1.5T/3T MRI scanners, 64/128-slice CT machines, digital radiography X-ray rooms, and Doppler ultrasound systems.",
+        desc: "Complete imaging suites including 1.5T/3T MRI scanners, 64/128 slice CT machines, digital radiography X ray rooms, and Doppler ultrasound systems.",
         icon: Activity,
       },
       {
         title: "Medical Gas Pipeline Systems (MGPS)",
-        desc: "Centralized medical oxygen, vacuum, medical air, and nitrous oxide pipeline networks with HTM 02-01 compliant plant skids and bedhead consoles.",
+        desc: "Centralized medical oxygen, vacuum, medical air, and nitrous oxide pipeline networks with HTM 02 to 01 compliant plant skids and bedhead consoles.",
         icon: Zap,
       },
       {
         title: "Central Sterile Services (CSSD)",
-        desc: "Comprehensive sterilization suites with double-door pass-through steam autoclaves, low-temperature plasma sterilizers, and automated washer-disinfectors.",
+        desc: "Comprehensive sterilization suites with double door pass through steam autoclaves, low temperature plasma sterilizers, and automated washer disinfectors.",
         icon: Layers,
       },
       {
         title: "Inpatient & Critical Ward Furniture",
-        desc: "Multi-function electric ICU beds, hydraulic ward beds, pediatric cots, overbed tables, bedside lockers, and ergonomic patient transfer stretchers.",
+        desc: "Multi function electric ICU beds, hydraulic ward beds, pediatric cots, overbed tables, bedside lockers, and ergonomic patient transfer stretchers.",
         icon: Stethoscope,
       },
       {
         title: "Hospital Waste & Effluent Treatment",
-        desc: "Biomedical infectious waste shredder-autoclaves and wastewater chemical neutralization effluent treatment plants (ETP).",
+        desc: "Biomedical infectious waste shredder autoclaves and wastewater chemical neutralization effluent treatment plants (ETP).",
         icon: ShieldCheck,
       },
     ],
     technologies: [
       "Digital Radiography (DR) & Fluoroscopy Systems",
-      "Multi-Slice Computed Tomography (CT) & 1.5T/3T MRI",
-      "ICU Invasive & Non-Invasive Mechanical Ventilators",
-      "Multi-Parameter Patient Monitors & Central Telemetry Stations",
-      "HTM 02-01 Medical Gas Plants & Bedhead Units",
-      "Modular Anti-Microbial Operating Theatres",
-      "Double-Door Pass-Through Steam & Plasma Sterilizers",
-      "Electric 5-Function ICU Beds with CPR Release",
+      "Multi Slice Computed Tomography (CT) & 1.5T/3T MRI",
+      "ICU Invasive & Non Invasive Mechanical Ventilators",
+      "Multi Parameter Patient Monitors & Central Telemetry Stations",
+      "HTM 02 to 01 Medical Gas Plants & Bedhead Units",
+      "Modular Anti Microbial Operating Theatres",
+      "Double Door Pass Through Steam & Plasma Sterilizers",
+      "Electric 5 Function ICU Beds with CPR Release",
       "IP-Based Nurse Call & Emergency Intercom Networks",
       "Isolated Power Supply (IPS) Panels with Insulation Monitors",
     ],
@@ -106,16 +106,16 @@ export const INDUSTRIES_LIST = [
       {
         step: "03",
         title: "Procurement & Turnkey Installation",
-        desc: "Global sourcing of tier-1 medical machinery, certified logistics, and factory-trained biomedical installation.",
+        desc: "Global sourcing of tier 1 medical machinery, certified logistics, and factory trained biomedical installation.",
       },
       {
         step: "04",
         title: "Commissioning & AMC Lifecycle Support",
-        desc: "Full clinical calibration, operator training, and 24/7 round-the-clock maintenance agreements.",
+        desc: "Full clinical calibration, operator training, and 24/7 round the clock maintenance agreements.",
       },
     ],
     benefits: [
-      "Single-source turnkey partner eliminating multi-contractor conflicts",
+      "Single source turnkey partner eliminating multi contractor conflicts",
       "Strict compliance with HTM, NFPA, CE, and FDA healthcare guidelines",
       "Guaranteed fast spare parts availability and 24/7 biomedical technical support",
       "Customizable financing, phased deliveries, and institutional payment terms",
@@ -131,16 +131,16 @@ export const INDUSTRIES_LIST = [
     ],
     faqs: [
       {
-        q: "Can you supply complete turnkey equipment for a new 100-500 bed hospital?",
+        q: "Can you supply complete turnkey equipment for a new 100 to 500 bed hospital?",
         a: "Yes, we handle complete turnkey hospital projects from architectural MEP planning and medical gas lines to heavy diagnostic imaging and ICU furniture.",
       },
       {
         q: "Do you provide training for hospital doctors and biomedical engineers?",
-        a: "Yes, comprehensive on-site clinical application and technical maintenance training is provided for all installed equipment.",
+        a: "Yes, comprehensive on site clinical application and technical maintenance training is provided for all installed equipment.",
       },
       {
         q: "How do you manage ongoing maintenance for active hospitals?",
-        a: "We offer comprehensive Annual Maintenance Contracts (AMC/CMC) with guaranteed uptime SLAs and dedicated 24/7 on-call engineering teams.",
+        a: "We offer comprehensive Annual Maintenance Contracts (AMC/CMC) with guaranteed uptime SLAs and dedicated 24/7 on call engineering teams.",
       },
     ],
   },
@@ -157,9 +157,9 @@ export const INDUSTRIES_LIST = [
     heroImage: "/federal_ministries_hero.jpg",
     aboutImage: "/provincial_gov_hero.jpg",
     overview: [
-      "Government public institutions and ministries demand institutional accountability, rigorous regulatory compliance, transparent public procurement, and large-scale delivery capabilities. Roys & Roys International is an accredited partner for federal and provincial healthcare ministries and municipal health authorities.",
-      "We specialize in managing large-scale national tenders, equipping District Headquarter (DHQ) and Tehsil Headquarter (THQ) hospitals, rural health centers (RHC), and regional medical emergency fleets.",
-      "Our team provides comprehensive documentation, regulatory import compliance, performance security guarantees, and multi-year lifecycle maintenance agreements tailored to public sector frameworks."
+      "Government public institutions and ministries demand institutional accountability, rigorous regulatory compliance, transparent public procurement, and large scale delivery capabilities. Roys & Roys International is an accredited partner for federal and provincial healthcare ministries and municipal health authorities.",
+      "We specialize in managing large scale national tenders, equipping District Headquarter (DHQ) and Tehsil Headquarter (THQ) hospitals, rural health centers (RHC), and regional medical emergency fleets.",
+      "Our team provides comprehensive documentation, regulatory import compliance, performance security guarantees, and multi year lifecycle maintenance agreements tailored to public sector frameworks."
     ],
     stats: [
       { value: "$50M+", label: "Public Procurement Delivered" },
@@ -170,22 +170,22 @@ export const INDUSTRIES_LIST = [
     keyPillars: [
       {
         title: "National & Provincial Healthcare Tenders",
-        desc: "Full management of multi-million dollar government tenders with transparent technical documentation, bid bonds, and regulatory clearance.",
+        desc: "Full management of multi million dollar government tenders with transparent technical documentation, bid bonds, and regulatory clearance.",
         icon: FileCheck,
       },
       {
         title: "DHQ & THQ Hospital Modernization",
-        desc: "Turnkey equipment supply for district and sub-district public hospital upgrades including emergency wards, OTs, and diagnostic labs.",
+        desc: "Turnkey equipment supply for district and sub district public hospital upgrades including emergency wards, OTs, and diagnostic labs.",
         icon: Building2,
       },
       {
         title: "Public Health Disease Control Programs",
-        desc: "Procurement of diagnostic kits, vaccine cold-chain equipment, viral testing analyzers, and mobile health screening units.",
+        desc: "Procurement of diagnostic kits, vaccine cold chain equipment, viral testing analyzers, and mobile health screening units.",
         icon: HeartPulse,
       },
       {
         title: "Primary Healthcare & Rural Health Centers",
-        desc: "Cost-effective, robust medical devices, maternal-child health equipment, and solar-compatible clinic solutions for remote rural centers.",
+        desc: "Cost effective, robust medical devices, maternal child health equipment, and solar compatible clinic solutions for remote rural centers.",
         icon: Users,
       },
       {
@@ -195,19 +195,19 @@ export const INDUSTRIES_LIST = [
       },
       {
         title: "Public Biomedical Maintenance Frameworks",
-        desc: "Centralized biomedical asset tagging, state-wide calibration programs, and preventive maintenance for public sector hospital assets.",
+        desc: "Centralized biomedical asset tagging, state wide calibration programs, and preventive maintenance for public sector hospital assets.",
         icon: ShieldCheck,
       },
     ],
     technologies: [
-      "PSA Medical Oxygen Generation Skid Systems (50–500 Nm³/h)",
-      "High-Volume Digital Radiography Systems for Public Hospitals",
+      "PSA Medical Oxygen Generation Skid Systems (50 to 500 Nm³/h)",
+      "High Volume Digital Radiography Systems for Public Hospitals",
       "District Hospital Surgical Suites & Anesthesia Units",
-      "Solar-Powered Blood Bank & Vaccine Refrigerators (WHO PQS)",
+      "Solar Powered Blood Bank & Vaccine Refrigerators (WHO PQS)",
       "Trauma Center Critical Care Ventilators & Monitors",
-      "Point-of-Care Diagnostic Analyzers for Rural Clinics",
-      "Mobile Medical Screening & X-Ray Vans",
-      "Cold-Chain Logistics Vehicles with GPS Temperature Loggers",
+      "Point of Care Diagnostic Analyzers for Rural Clinics",
+      "Mobile Medical Screening & X Ray Vans",
+      "Cold Chain Logistics Vehicles with GPS Temperature Loggers",
       "Modular Emergency Treatment Units for Disaster Preparedness",
       "Computerized Health Inventory & Asset Management Software",
     ],
@@ -220,24 +220,24 @@ export const INDUSTRIES_LIST = [
       {
         step: "02",
         title: "OEM Sourcing & Price Optimization",
-        desc: "Leveraging direct tier-1 manufacturer agreements to offer the most competitive pricing for public taxpayers.",
+        desc: "Leveraging direct tier 1 manufacturer agreements to offer the most competitive pricing for public taxpayers.",
       },
       {
         step: "03",
-        title: "Supply Chain & Multi-District Logistics",
+        title: "Supply Chain & Multi District Logistics",
         desc: "Consolidated international import, customs clearance, and coordinated nationwide distribution to district hospital sites.",
       },
       {
         step: "04",
         title: "Inspection, Acceptance & Handover",
-        desc: "Joint inspection with government technical committees, third-party verification, and signed institutional handover.",
+        desc: "Joint inspection with government technical committees, third party verification, and signed institutional handover.",
       },
     ],
     benefits: [
       "Extensive experience with PPRA and international public procurement rules",
       "Strong financial capacity to support performance bonds and Letter of Credit terms",
       "Direct OEM warranties backed by local service centers across major cities",
-      "Proven track record of on-time delivery across large geographic areas",
+      "Proven track record of on time delivery across large geographic areas",
       "Dedicated government relations and regulatory compliance specialists",
     ],
     targetDepts: [
@@ -259,7 +259,7 @@ export const INDUSTRIES_LIST = [
       },
       {
         q: "Do you supply WHO-prequalified equipment for public health immunization and maternal health?",
-        a: "Yes, all our cold-chain, vaccine storage, and diagnostic equipment options meet WHO PQS standards.",
+        a: "Yes, all our cold chain, vaccine storage, and diagnostic equipment options meet WHO PQS standards.",
       },
     ],
   },
@@ -276,8 +276,8 @@ export const INDUSTRIES_LIST = [
     heroImage: "/armed_forces_hero.jpg",
     aboutImage: "/services/defense-2.jpg",
     overview: [
-      "Military healthcare operations and defense installations demand rugged durability, extreme reliability, rapid deployability, and highest security standards. Roys & Roys International has a long-standing history of equipping military hospitals, garrison medical centers, and rapid-deployment field trauma units.",
-      "We deliver heavy medical systems for Combined Military Hospitals (CMH), tactical transportable medical containers, ruggedized patient monitors, battlefield resuscitation kits, and high-field diagnostic imaging suites.",
+      "Military healthcare operations and defense installations demand rugged durability, extreme reliability, rapid deployability, and highest security standards. Roys & Roys International has a long standing history of equipping military hospitals, garrison medical centers, and rapid deployment field trauma units.",
+      "We deliver heavy medical systems for Combined Military Hospitals (CMH), tactical transportable medical containers, ruggedized patient monitors, battlefield resuscitation kits, and high field diagnostic imaging suites.",
       "Our defense solutions are engineered to withstand demanding environments, power fluctuations, and tactical relocations while ensuring uncompromised clinical excellence for armed forces personnel and their families."
     ],
     stats: [
@@ -293,13 +293,13 @@ export const INDUSTRIES_LIST = [
         icon: Building2,
       },
       {
-        title: "Tactical & Rapid-Deployment Field Hospitals",
-        desc: "Containerized and tent-based mobile operating rooms, intensive care units, and triage stations with onboard power generation and water purification.",
+        title: "Tactical & Rapid Deployment Field Hospitals",
+        desc: "Containerized and tent based mobile operating rooms, intensive care units, and triage stations with onboard power generation and water purification.",
         icon: ShieldCheck,
       },
       {
         title: "Trauma, Emergency & Combat Casualty Care",
-        desc: "Ruggedized portable defibrillators, ultrasound scanners, tactical suction units, and life-support ventilators for aeromedical and field evacuation.",
+        desc: "Ruggedized portable defibrillators, ultrasound scanners, tactical suction units, and life support ventilators for aeromedical and field evacuation.",
         icon: HeartPulse,
       },
       {
@@ -309,25 +309,25 @@ export const INDUSTRIES_LIST = [
       },
       {
         title: "Rugged Medical Power & Gas Generators",
-        desc: "Containerized PSA oxygen generators and heavy-duty UPS power filtration units built for extreme climates and military base environments.",
+        desc: "Containerized PSA oxygen generators and heavy duty UPS power filtration units built for extreme climates and military base environments.",
         icon: Zap,
       },
       {
-        title: "Classified & High-Security Medical Tech",
-        desc: "Encrypted telemedicine links, secure health records systems, and RF-shielded medical diagnostic rooms conforming to defense standards.",
+        title: "Classified & High Security Medical Tech",
+        desc: "Encrypted telemedicine links, secure health records systems, and RF shielded medical diagnostic rooms conforming to defense standards.",
         icon: Layers,
       },
     ],
     technologies: [
-      "Ruggedized Portable Point-of-Care Ultrasound Scanners",
-      "Military-Grade Emergency Transport Ventilators (MIL-STD-810G)",
+      "Ruggedized Portable Point of Care Ultrasound Scanners",
+      "Military Grade Emergency Transport Ventilators (MIL-STD-810G)",
       "Containerized Mobile Surgical & Triage Pods",
-      "Advanced Multi-Slice CT & MRI Suites for CMHs",
-      "High-Energy Surgical Cautery & Electrosurgical Workstations",
-      "Heavy-Duty Hydraulic Combat Fracture Operating Tables",
-      "Tactical Multi-Parameter Vital Signs Monitors",
-      "Containerized High-Output Medical Oxygen Generation Plants",
-      "Emergency Blood Bank & Plasma Storage Cryo-Units",
+      "Advanced Multi Slice CT & MRI Suites for CMHs",
+      "High Energy Surgical Cautery & Electrosurgical Workstations",
+      "Heavy Duty Hydraulic Combat Fracture Operating Tables",
+      "Tactical Multi Parameter Vital Signs Monitors",
+      "Containerized High Output Medical Oxygen Generation Plants",
+      "Emergency Blood Bank & Plasma Storage Cryo Units",
       "Aeromedical Evacuation Intensive Care Transport Modules",
     ],
     workflow: [
@@ -344,7 +344,7 @@ export const INDUSTRIES_LIST = [
       {
         step: "03",
         title: "Secure Delivery & Base Installation",
-        desc: "Delivery to military installations with security-vetted engineers and precision site commissioning.",
+        desc: "Delivery to military installations with security vetted engineers and precision site commissioning.",
       },
       {
         step: "04",
@@ -353,11 +353,11 @@ export const INDUSTRIES_LIST = [
       },
     ],
     benefits: [
-      "Long-term registered vendor with military and defense procurement directorates",
-      "Ruggedized, military-spec equipment built for harsh operational conditions",
+      "Long term registered vendor with military and defense procurement directorates",
+      "Ruggedized, military spec equipment built for harsh operational conditions",
       "Dedicated priority biomedical response team for armed forces hospitals",
       "Absolute confidentiality and adherence to defense procurement protocols",
-      "Complete inventory of defense-certified spare parts and replacement units",
+      "Complete inventory of defense certified spare parts and replacement units",
     ],
     targetDepts: [
       "Combined Military Hospitals (CMH) & Armed Forces Medical Colleges",
@@ -378,7 +378,7 @@ export const INDUSTRIES_LIST = [
       },
       {
         q: "What priority service level do you provide for military hospitals?",
-        a: "We maintain 24/7 dedicated military priority lines with rapid on-site replacement modules and certified biomedical engineering support.",
+        a: "We maintain 24/7 dedicated military priority lines with rapid on site replacement modules and certified biomedical engineering support.",
       },
     ],
   },
@@ -396,8 +396,8 @@ export const INDUSTRIES_LIST = [
     aboutImage: "/biomax_header_rnd_ai.jpg",
     overview: [
       "Scientific research and molecular discovery require extraordinary analytical sensitivity, repeatable precision, and strict contamination containment. Roys & Roys International partners with leading national research institutes, biotechnology centers, and clinical trial organizations.",
-      "We supply advanced research instrumentation including Real-Time PCR thermal cyclers, High-Performance Liquid Chromatography (HPLC), mass spectrometers, high-speed refrigerated centrifuges, -86°C ultra-low freezers, and Class II/III biosafety containment hoods.",
-      "Our team provides end-to-end scientific laboratory design, clean utility integration (18.2 MΩ·cm pure water, gas generators), IQ/OQ validation protocols, and specialized application training for principal scientists and researchers."
+      "We supply advanced research instrumentation including Real Time PCR thermal cyclers, High Performance Liquid Chromatography (HPLC), mass spectrometers, high speed refrigerated centrifuges, -86°C ultra low freezers, and Class II/III biosafety containment hoods.",
+      "Our team provides end to end scientific laboratory design, clean utility integration (18.2 MΩ·cm pure water, gas generators), IQ/OQ validation protocols, and specialized application training for principal scientists and researchers."
     ],
     stats: [
       { value: "60+", label: "Research Labs Built" },
@@ -408,12 +408,12 @@ export const INDUSTRIES_LIST = [
     keyPillars: [
       {
         title: "Molecular Biology & Genomics",
-        desc: "Automated nucleic acid extraction systems, real-time quantitative PCR (qPCR), capillary sequencers, and UV transilluminators.",
+        desc: "Automated nucleic acid extraction systems, real time quantitative PCR (qPCR), capillary sequencers, and UV transilluminators.",
         icon: FlaskConical,
       },
       {
         title: "Analytical Chromatography & Mass Spectrometry",
-        desc: "HPLC systems, Gas Chromatography (GC), double-beam UV-Vis spectrophotometers, and atomic absorption spectrometers.",
+        desc: "HPLC systems, Gas Chromatography (GC), double beam UV Vis spectrophotometers, and atomic absorption spectrometers.",
         icon: Activity,
       },
       {
@@ -423,27 +423,27 @@ export const INDUSTRIES_LIST = [
       },
       {
         title: "Biobanking & Cryogenic Preservation",
-        desc: "-86°C ultra-low temperature freezers, liquid nitrogen cryo-storage tanks, and automated temperature monitoring telemetry.",
+        desc: "-86°C ultra low temperature freezers, liquid nitrogen cryo storage tanks, and automated temperature monitoring telemetry.",
         icon: Layers,
       },
       {
         title: "Cell Culture & Incubator Suites",
-        desc: "CO2 incubators with high-temp decontamination, inverted fluorescent microscopes, and sterile laminar flow hoods.",
+        desc: "CO2 incubators with high temp decontamination, inverted fluorescent microscopes, and sterile laminar flow hoods.",
         icon: Sparkles,
       },
       {
         title: "Pure Water & Clean Utility Systems",
-        desc: "Type 1 Ultra-Pure water systems (18.2 MΩ·cm), laboratory gas generators (N2, H2, Zero Air), and chemical fume hoods.",
+        desc: "Type 1 Ultra Pure water systems (18.2 MΩ·cm), laboratory gas generators (N2, H2, Zero Air), and chemical fume hoods.",
         icon: Zap,
       },
     ],
     technologies: [
-      "Real-Time qPCR Thermal Cyclers (96 & 384 Well Formats)",
-      "High-Performance Liquid Chromatography (HPLC) Systems",
+      "Real Time qPCR Thermal Cyclers (96 & 384 Well Formats)",
+      "High Performance Liquid Chromatography (HPLC) Systems",
       "Class II Type A2 & B2 Biosafety Containment Cabinets",
-      "High-Speed Refrigerated Centrifuges (Up to 30,000 x g)",
-      "Double-Beam UV-Vis Scanning Spectrophotometers",
-      "-86°C Ultra-Low Freezers with Dual Compressors",
+      "High Speed Refrigerated Centrifuges (Up to 30,000 x g)",
+      "Double Beam UV Vis Scanning Spectrophotometers",
+      "-86°C Ultra Low Freezers with Dual Compressors",
       "CO2 Incubators with Infrared Sensors & 180°C Sterilization",
       "Type 1 Ultrapure Water Systems with UV & Ultrafiltration",
       "Digital Inverted Research Epifluorescence Microscopes",
@@ -458,25 +458,25 @@ export const INDUSTRIES_LIST = [
       {
         step: "02",
         title: "Laboratory Spatial & MEP Planning",
-        desc: "Designing anti-vibration benching, dedicated pure water loops, exhaust ducting, and localized HEPA filtration.",
+        desc: "Designing anti vibration benching, dedicated pure water loops, exhaust ducting, and localized HEPA filtration.",
       },
       {
         step: "03",
         title: "Instrument Installation & IQ/OQ",
-        desc: "Uncrating, setup, baseline validation, multi-point calibration, and comprehensive Installation & Operational Qualification.",
+        desc: "Uncrating, setup, baseline validation, multi point calibration, and comprehensive Installation & Operational Qualification.",
       },
       {
         step: "04",
         title: "Application Support & Reagent Supply",
-        desc: "Protocol optimization support from PhD application specialists and reliable cold-chain reagent supply contracts.",
+        desc: "Protocol optimization support from PhD application specialists and reliable cold chain reagent supply contracts.",
       },
     ],
     benefits: [
-      "Partnership with world-leading scientific instrumentation manufacturers",
+      "Partnership with world leading scientific instrumentation manufacturers",
       "NIST-traceable calibration ensuring maximum experimental reproducibility",
       "Turnkey BSL-2 and BSL-3 cleanroom and containment engineering",
       "Specialist application scientists assisting in protocol setup",
-      "Continuous consumable and high-purity chemical reagent availability",
+      "Continuous consumable and high purity chemical reagent availability",
     ],
     targetDepts: [
       "National Biotechnology & Genetic Engineering Institutes",
@@ -496,8 +496,8 @@ export const INDUSTRIES_LIST = [
         a: "Yes, all our analytical instruments come with certified manufacturer qualification documentation conforming to GLP/GMP standards.",
       },
       {
-        q: "Do you support ongoing cold-chain delivery of specialized research reagents?",
-        a: "Yes, we maintain temperature-monitored cold-chain shipping for enzymes, antibodies, primers, and molecular biology master mixes.",
+        q: "Do you support ongoing cold chain delivery of specialized research reagents?",
+        a: "Yes, we maintain temperature monitored cold chain shipping for enzymes, antibodies, primers, and molecular biology master mixes.",
       },
     ],
   },
@@ -508,15 +508,15 @@ export const INDUSTRIES_LIST = [
     label: "Educational Institutions",
     title: "Educational Institutions",
     eyebrow: "INDUSTRIES WE SERVE",
-    tagline: "Supporting universities and educational institutions with modern technology, infrastructure, and solutions for future-ready learning.",
+    tagline: "Supporting universities and educational institutions with modern technology, infrastructure, and solutions for future ready learning.",
     icon: GraduationCap,
     badge: "Medical Colleges & Academia",
     heroImage: "/trust/trust_education.jpg",
     aboutImage: "/images/tdrc/service_applied_research.jpg",
     overview: [
-      "Educating the next generation of physicians, surgeons, engineers, and healthcare scientists requires advanced educational infrastructure, clinical simulation centers, and multi-user diagnostic equipment. Roys & Roys International works closely with universities, teaching institutes, and nursing colleges.",
-      "We design and equip advanced high-fidelity clinical skills simulation labs, anatomy dissecting suites, digital pathology teaching stations, and full-scale teaching hospital wards.",
-      "Our solutions bridge the gap between academic theory and practical clinical reality, giving students hands-on experience with modern medical systems used in world-class institutions."
+      "Educating the next generation of physicians, surgeons, engineers, and healthcare scientists requires advanced educational infrastructure, clinical simulation centers, and multi user diagnostic equipment. Roys & Roys International works closely with universities, teaching institutes, and nursing colleges.",
+      "We design and equip advanced high fidelity clinical skills simulation labs, anatomy dissecting suites, digital pathology teaching stations, and full scale teaching hospital wards.",
+      "Our solutions bridge the gap between academic theory and practical clinical reality, giving students hands on experience with modern medical systems used in world class institutions."
     ],
     stats: [
       { value: "35+", label: "Medical Colleges Equipped" },
@@ -527,17 +527,17 @@ export const INDUSTRIES_LIST = [
     keyPillars: [
       {
         title: "Clinical Simulation & Skills Labs",
-        desc: "High-fidelity patient simulators, virtual reality (VR) surgical trainers, CPR mannequins, and automated feedback clinical skill stations.",
+        desc: "High fidelity patient simulators, virtual reality (VR) surgical trainers, CPR mannequins, and automated feedback clinical skill stations.",
         icon: Stethoscope,
       },
       {
-        title: "Digital Pathology & Multi-Head Microscopy",
-        desc: "Multi-head teaching microscopes with 4K camera projection, virtual slide scanners, and digital histology classroom software.",
+        title: "Digital Pathology & Multi Head Microscopy",
+        desc: "Multi head teaching microscopes with 4K camera projection, virtual slide scanners, and digital histology classroom software.",
         icon: Microscope,
       },
       {
         title: "Teaching Hospital Ward Equipment",
-        desc: "Hospital-grade teaching beds, ICU demonstration stations, anesthesia simulator workstations, and multi-parameter monitors.",
+        desc: "Hospital grade teaching beds, ICU demonstration stations, anesthesia simulator workstations, and multi parameter monitors.",
         icon: Building2,
       },
       {
@@ -551,18 +551,18 @@ export const INDUSTRIES_LIST = [
         icon: Layers,
       },
       {
-        title: "Medical IT & Audio-Visual Classrooms",
-        desc: "Live OT video streaming systems for lecture halls, PACS educational archiving, and integrated medical e-learning auditoriums.",
+        title: "Medical IT & Audio Visual Classrooms",
+        desc: "Live OT video streaming systems for lecture halls, PACS educational archiving, and integrated medical e learning auditoriums.",
         icon: Zap,
       },
     ],
     technologies: [
-      "High-Fidelity Adult, Pediatric & Obstetric Mannequin Simulators",
+      "High Fidelity Adult, Pediatric & Obstetric Mannequin Simulators",
       "Virtual Reality Laparoscopic & Endoscopic Surgical Trainers",
-      "Multi-Head 5/10-User Optical & Digital Teaching Microscopes",
+      "Multi Head 5/10 User Optical & Digital Teaching Microscopes",
       "3D Interactive Virtual Dissection Anatomy Display Tables",
-      "Live 4K OT-to-Auditorium Surgical Broadcasting Systems",
-      "Multi-Channel Human Physiology Student Data Recorders",
+      "Live 4K OT to Auditorium Surgical Broadcasting Systems",
+      "Multi Channel Human Physiology Student Data Recorders",
       "Anatomy Cadaver Dissection & Preservation Stations",
       "Benchtop Automated Clinical Chemistry Training Analyzers",
       "Simulated ICU Bedhead Consoles with Medical Gas Simulators",
@@ -577,7 +577,7 @@ export const INDUSTRIES_LIST = [
       {
         step: "02",
         title: "Simulation Lab Architectural Design",
-        desc: "Designing multi-station skills labs with one-way observation glass, control rooms, and debriefing audio-visual systems.",
+        desc: "Designing multi station skills labs with one way observation glass, control rooms, and debriefing audio visual systems.",
       },
       {
         step: "03",
@@ -587,14 +587,14 @@ export const INDUSTRIES_LIST = [
       {
         step: "04",
         title: "Faculty Training & Workshop Delivery",
-        desc: "Hands-on training for professors and lab instructors to maximize simulation teaching impact.",
+        desc: "Hands on training for professors and lab instructors to maximize simulation teaching impact.",
       },
     ],
     benefits: [
       "Compliant with international WFME, PMDC, and Higher Education guidelines",
-      "State-of-the-art simulation preparing students for real-world clinical practice",
+      "State of the art simulation preparing students for real world clinical practice",
       "Modular classroom designs adaptable to expanding class sizes",
-      "Long-term warranty and curriculum-aligned equipment replacement plans",
+      "Long term warranty and curriculum aligned equipment replacement plans",
       "Direct technical support for university examination cycles (OSCE/OSPE)",
     ],
     targetDepts: [
@@ -612,7 +612,7 @@ export const INDUSTRIES_LIST = [
       },
       {
         q: "Can live surgeries from the teaching hospital OT be streamed to lecture halls?",
-        a: "Yes, we install integrated 4K surgical camera systems with two-way audio streaming to university lecture auditoriums for student learning.",
+        a: "Yes, we install integrated 4K surgical camera systems with two way audio streaming to university lecture auditoriums for student learning.",
       },
       {
         q: "Do you supply maintenance packages for student laboratories?",
@@ -633,30 +633,30 @@ export const INDUSTRIES_LIST = [
     heroImage: "/images/pharma/cleanroom-facility.jpg",
     aboutImage: "/images/pharma/qc-laboratory.jpg",
     overview: [
-      "Pharmaceutical manufacturing facilities demand absolute sterility, zero cross-contamination, precise HVAC air balancing, and continuous compliance with WHO-GMP and PIC/S standards. Roys & Roys International is an engineering partner for finished dosage formulation (FDF), active pharmaceutical ingredient (API), and biotechnology plants.",
-      "We design, fabricate, and validate EU GMP Class A, B, C, and D cleanroom environments, modular sandwich panels, purified water and Water-for-Injection (WFI) generation loops, pure steam generators, and automated packaging lines.",
+      "Pharmaceutical manufacturing facilities demand absolute sterility, zero cross contamination, precise HVAC air balancing, and continuous compliance with WHO-GMP and PIC/S standards. Roys & Roys International is an engineering partner for finished dosage formulation (FDF), active pharmaceutical ingredient (API), and biotechnology plants.",
+      "We design, fabricate, and validate EU GMP Class A, B, C, and D cleanroom environments, modular sandwich panels, purified water and Water for Injection (WFI) generation loops, pure steam generators, and automated packaging lines.",
       "Our pharma engineering specialists guide clients through every phase: Site Master Plan (SMP), Design Qualification (DQ), Installation & Operational Qualification (IQ/OQ), Performance Qualification (PQ), and regulatory audit defense."
     ],
     stats: [
       { value: "40+", label: "Pharma Facilities Built" },
       { value: "100%", label: "WHO-GMP Audit Pass Rate" },
       { value: "ISO 14644", label: "Cleanroom Validation" },
-      { value: "Zero", label: "Cross-Contamination Record" },
+      { value: "Zero", label: "Cross Contamination Record" },
     ],
     keyPillars: [
       {
-        title: "Cleanroom Construction (EU GMP Class A-D)",
-        desc: "Modular partition panels, flush walk-on ceilings, epoxy flooring, hermetic doors, dynamic pass boxes, and personnel air showers.",
+        title: "Cleanroom Construction (EU GMP Class A D)",
+        desc: "Modular partition panels, flush walk on ceilings, epoxy flooring, hermetic doors, dynamic pass boxes, and personnel air showers.",
         icon: Layers,
       },
       {
         title: "HVAC & Differential Air Pressure Control",
-        desc: "Hygienic AHUs, terminal HEPA H14 filters, desiccant dehumidifiers, and BMS differential pressure cascades preventing cross-contamination.",
+        desc: "Hygienic AHUs, terminal HEPA H14 filters, desiccant dehumidifiers, and BMS differential pressure cascades preventing cross contamination.",
         icon: Zap,
       },
       {
         title: "Purified Water & WFI Generation Systems",
-        desc: "RO + EDI Purified Water plants, Multiple Effect WFI Distillation Stills, Pure Steam Generators, and orbital-welded SS316L distribution loops.",
+        desc: "RO + EDI Purified Water plants, Multiple Effect WFI Distillation Stills, Pure Steam Generators, and orbital welded SS316L distribution loops.",
         icon: FlaskConical,
       },
       {
@@ -666,25 +666,25 @@ export const INDUSTRIES_LIST = [
       },
       {
         title: "Aseptic Sterile Injectable Processing",
-        desc: "Class A Laminar Air Flow (LAF) filling stations, depyrogenation tunnels, vial washing, and pass-through terminal sterilizers.",
+        desc: "Class A Laminar Air Flow (LAF) filling stations, depyrogenation tunnels, vial washing, and pass through terminal sterilizers.",
         icon: ShieldCheck,
       },
       {
         title: "Quality Control (QC) Laboratory Setup",
-        desc: "Complete QC analytical lab setup including HPLC, GC, UV-Vis, stability chambers, dissolution testers, and microbiological testing suites.",
+        desc: "Complete QC analytical lab setup including HPLC, GC, UV Vis, stability chambers, dissolution testers, and microbiological testing suites.",
         icon: Microscope,
       },
     ],
     technologies: [
-      "Modular Anti-Microbial Cleanroom Wall & Ceiling Sandwich Panels",
+      "Modular Anti Microbial Cleanroom Wall & Ceiling Sandwich Panels",
       "H14 HEPA Terminal Filtration Units with Gel Seal Frames",
-      "RO + EDI Purified Water Generation Systems (500L – 5,000L/hr)",
-      "Multi-Effect Water-for-Injection (WFI) Distillation Units",
-      "Pure Steam Generators with Pyrogen-Free Steam Output",
-      "Orbital-Welded SS316L Sanitary Piping Loops with Zero Dead Legs",
+      "RO + EDI Purified Water Generation Systems (500L to 5,000L/hr)",
+      "Multi Effect Water for Injection (WFI) Distillation Units",
+      "Pure Steam Generators with Pyrogen Free Steam Output",
+      "Orbital Welded SS316L Sanitary Piping Loops with Zero Dead Legs",
       "Dynamic Pass Boxes & Mist Decontamination Showers",
-      "Automated High-Speed Rotary Tablet Press & Blister Packaging Lines",
-      "Walk-In Stability Chambers adhering to ICH Q1A Guidelines",
+      "Automated High Speed Rotary Tablet Press & Blister Packaging Lines",
+      "Walk In Stability Chambers adhering to ICH Q1A Guidelines",
       "Class A Laminar Air Flow (LAF) Sterile Filling Booths",
     ],
     workflow: [
@@ -701,7 +701,7 @@ export const INDUSTRIES_LIST = [
       {
         step: "03",
         title: "Fabrication, Installation & Orbital Welding",
-        desc: "On-site construction by certified cleanroom technicians with boroscopic inspection of SS316L orbital welds.",
+        desc: "On site construction by certified cleanroom technicians with boroscopic inspection of SS316L orbital welds.",
       },
       {
         step: "04",
@@ -710,10 +710,10 @@ export const INDUSTRIES_LIST = [
       },
     ],
     benefits: [
-      "End-to-end turnkey capability from greenfield design to regulatory GMP certification",
+      "End to end turnkey capability from greenfield design to regulatory GMP certification",
       "Expertise in sanitary SS316L piping and validated clean utilities (PW, WFI, PS)",
       "Guaranteed particle count and microbiological cleanroom validation (ISO 14644)",
-      "Energy-efficient HVAC design reducing plant operating expenses by up to 30%",
+      "Energy efficient HVAC design reducing plant operating expenses by up to 30%",
       "Complete validation dossier ready for national and international health audits",
     ],
     targetDepts: [
@@ -752,9 +752,9 @@ export const INDUSTRIES_LIST = [
     heroImage: "/biomax_header_about_ai.jpg",
     aboutImage: "/biomax_header_industries_ai.jpg",
     overview: [
-      "Clinical diagnostic laboratories are under constant pressure to deliver faster turnaround times, flawless analytical accuracy, and high-throughput sample processing while reducing operating cost per test. Roys & Roys International equips standalone pathology labs, hospital diagnostic hubs, and multi-branch laboratory chains.",
-      "We provide automated clinical chemistry analyzers (up to 1,200 tests/hour), 5-part differential hematology systems, real-time PCR molecular platforms, automated ELISA processors, and biosafety cleanrooms.",
-      "Beyond instrumentation, we ensure dependable cold-chain reagent replenishment contracts, NIST-traceable calibration, Laboratory Information Management System (LIMS) connectivity, and compliance with ISO 15189 accreditation standards."
+      "Clinical diagnostic laboratories are under constant pressure to deliver faster turnaround times, flawless analytical accuracy, and high throughput sample processing while reducing operating cost per test. Roys & Roys International equips standalone pathology labs, hospital diagnostic hubs, and multi branch laboratory chains.",
+      "We provide automated clinical chemistry analyzers (up to 1,200 tests/hour), 5 part differential hematology systems, real time PCR molecular platforms, automated ELISA processors, and biosafety cleanrooms.",
+      "Beyond instrumentation, we ensure dependable cold chain reagent replenishment contracts, NIST-traceable calibration, Laboratory Information Management System (LIMS) connectivity, and compliance with ISO 15189 accreditation standards."
     ],
     stats: [
       { value: "300+", label: "Diagnostic Labs Equipped" },
@@ -765,17 +765,17 @@ export const INDUSTRIES_LIST = [
     keyPillars: [
       {
         title: "Automated Clinical Chemistry",
-        desc: "High-throughput open and closed clinical chemistry analyzers, electrolyte modules, and automated sample loading carousels.",
+        desc: "High throughput open and closed clinical chemistry analyzers, electrolyte modules, and automated sample loading carousels.",
         icon: FlaskConical,
       },
       {
         title: "Hematology & Coagulation Systems",
-        desc: "Laser flow cytometry 5-part differential hematology analyzers, automated reticulocyte counting, and optical/mechanical coagulometers.",
+        desc: "Laser flow cytometry 5 part differential hematology analyzers, automated reticulocyte counting, and optical/mechanical coagulometers.",
         icon: Activity,
       },
       {
         title: "Molecular Biology & PCR Workstations",
-        desc: "Real-time qPCR systems, automated magnetic bead nucleic acid extractors, PCR clean hoods, and UV crosslinkers.",
+        desc: "Real time qPCR systems, automated magnetic bead nucleic acid extractors, PCR clean hoods, and UV crosslinkers.",
         icon: Microscope,
       },
       {
@@ -790,19 +790,19 @@ export const INDUSTRIES_LIST = [
       },
       {
         title: "Cold Chain & Reagent Supply Network",
-        desc: "Temperature-monitored blood bank refrigerators, -20°C/-86°C freezers, and scheduled cold-chain delivery of validated diagnostic reagents.",
+        desc: "Temperature monitored blood bank refrigerators, -20°C/-86°C freezers, and scheduled cold chain delivery of validated diagnostic reagents.",
         icon: Layers,
       },
     ],
     technologies: [
-      "Automated Clinical Chemistry Analyzers (400 – 1,200 tests/hour)",
-      "5-Part Differential Laser Hematology Analyzers with Autoloader",
-      "Automated Magnetic-Bead Viral RNA/DNA Extraction Systems",
-      "Real-Time Quantitative PCR (qPCR) Diagnostics Platforms",
-      "Chemiluminescence Immunoassay (CLIA) Multi-Channel Systems",
+      "Automated Clinical Chemistry Analyzers (400 to 1,200 tests/hour)",
+      "5 Part Differential Laser Hematology Analyzers with Autoloader",
+      "Automated Magnetic Bead Viral RNA/DNA Extraction Systems",
+      "Real Time Quantitative PCR (qPCR) Diagnostics Platforms",
+      "Chemiluminescence Immunoassay (CLIA) Multi Channel Systems",
       "Automated Microbial Blood Culture Incubation Systems",
-      "Microprocessor-Controlled Class II Type A2 Biosafety Hoods",
-      "High-Speed Refrigerated Laboratory Centrifuges",
+      "Microprocessor Controlled Class II Type A2 Biosafety Hoods",
+      "High Speed Refrigerated Laboratory Centrifuges",
       "Digital Pathology Slide Scanners with Cloud Remote Viewing",
       "Laboratory Information Management System (LIMS) Barcode Scanners",
     ],
@@ -815,25 +815,25 @@ export const INDUSTRIES_LIST = [
       {
         step: "02",
         title: "Laboratory Spatial & Water Purification Setup",
-        desc: "Installing chemical-resistant modular benches, pure Type 1 water systems, UPS power, and localized biosafety exhaust.",
+        desc: "Installing chemical resistant modular benches, pure Type 1 water systems, UPS power, and localized biosafety exhaust.",
       },
       {
         step: "03",
         title: "Analyzer Commissioning & Calibration",
-        desc: "Precision installation, multi-level control calibration, precision verification, and LIMS bidirectional software interfacing.",
+        desc: "Precision installation, multi level control calibration, precision verification, and LIMS bidirectional software interfacing.",
       },
       {
         step: "04",
         title: "Reagent Agreement & Quality Assurance",
-        desc: "Locking in guaranteed cost-per-test pricing, scheduled reagent deliveries, and external quality assessment (EQAS) support.",
+        desc: "Locking in guaranteed cost per test pricing, scheduled reagent deliveries, and external quality assessment (EQAS) support.",
       },
     ],
     benefits: [
-      "Lower cost-per-test through direct OEM reagent and analyzer contracts",
+      "Lower cost per test through direct OEM reagent and analyzer contracts",
       "Bidirectional LIMS interfacing eliminating manual data entry errors",
       "Full ISO 15189 compliance documentation and calibration certification",
-      "Uninterrupted cold-chain reagent logistics preventing stockouts",
-      "Certified biomedical application engineers providing on-site support",
+      "Uninterrupted cold chain reagent logistics preventing stockouts",
+      "Certified biomedical application engineers providing on site support",
     ],
     targetDepts: [
       "Clinical Pathology & Diagnostic Laboratory Chains",
@@ -850,11 +850,11 @@ export const INDUSTRIES_LIST = [
       },
       {
         q: "What is your turnaround time for reagent restocking?",
-        a: "We maintain regional warehouse stock and provide guaranteed 24 to 48-hour cold-chain reagent delivery to contracted laboratories.",
+        a: "We maintain regional warehouse stock and provide guaranteed 24 to 48 hour cold chain reagent delivery to contracted laboratories.",
       },
       {
         q: "Do you offer equipment placement agreements based on reagent consumption?",
-        a: "Yes, we provide flexible reagent-rental and outright purchase models based on your projected test volume.",
+        a: "Yes, we provide flexible reagent rental and outright purchase models based on your projected test volume.",
       },
     ],
   },
@@ -871,9 +871,9 @@ export const INDUSTRIES_LIST = [
     heroImage: "/project-industrial-plant.jpg",
     aboutImage: "/neomrecruitment/hero_executive_boardroom.jpg",
     overview: [
-      "Modern industrial manufacturing facilities and corporate headquarters require sophisticated infrastructure, reliable MEP utilities, high-efficiency power networks, and occupational health systems. Roys & Roys International delivers robust turnkey engineering, facility systems, and institutional supply frameworks tailored for enterprise scale.",
+      "Modern industrial manufacturing facilities and corporate headquarters require sophisticated infrastructure, reliable MEP utilities, high efficiency power networks, and occupational health systems. Roys & Roys International delivers robust turnkey engineering, facility systems, and institutional supply frameworks tailored for enterprise scale.",
       "From heavy industrial plants, clean fabrication hubs, and warehouse complexes to prestigious corporate headquarters, we design and execute integrated solutions that optimize operational uptime, worker safety, energy consumption, and corporate wellness.",
-      "Our corporate and industrial solutions comply with international OSHA, ISO 9001, ISO 14001, and LEED green building standards, empowering leading enterprises to achieve maximum productivity and long-term sustainable growth."
+      "Our corporate and industrial solutions comply with international OSHA, ISO 9001, ISO 14001, and LEED green building standards, empowering leading enterprises to achieve maximum productivity and long term sustainable growth."
     ],
     stats: [
       { value: "180+", label: "Corporate & Plants Served" },
@@ -884,7 +884,7 @@ export const INDUSTRIES_LIST = [
     keyPillars: [
       {
         title: "Industrial Plant Engineering & MEP",
-        desc: "Heavy-duty electrical switchgear, industrial HVAC ventilation, compressed air piping, and process utility integration for manufacturing hubs.",
+        desc: "Heavy duty electrical switchgear, industrial HVAC ventilation, compressed air piping, and process utility integration for manufacturing hubs.",
         icon: Factory,
       },
       {
@@ -893,13 +893,13 @@ export const INDUSTRIES_LIST = [
         icon: Building,
       },
       {
-        title: "Occupational Health & On-Site Medical Units",
-        desc: "Equipping workplace first-aid stations, industrial emergency trauma clinics, employee health screening suites, and medical kits.",
+        title: "Occupational Health & On Site Medical Units",
+        desc: "Equipping workplace first aid stations, industrial emergency trauma clinics, employee health screening suites, and medical kits.",
         icon: HeartPulse,
       },
       {
         title: "Clean Industrial & Controlled Facilities",
-        desc: "Specialized precision engineering, dust-free assembly spaces, anti-static ESD flooring, and high-efficiency particulate containment.",
+        desc: "Specialized precision engineering, dust free assembly spaces, anti static ESD flooring, and high efficiency particulate containment.",
         icon: Layers,
       },
       {
@@ -916,11 +916,11 @@ export const INDUSTRIES_LIST = [
     technologies: [
       "Integrated Industrial Building Management Systems (BMS)",
       "Heavy Commercial Central HVAC Chillers & Air Filtration",
-      "High-Voltage Switchgear & Redundant UPS Backup Infrastructure",
-      "Occupational Health Clinic Medical Devices & First-Aid Trauma Kits",
+      "High Voltage Switchgear & Redundant UPS Backup Infrastructure",
+      "Occupational Health Clinic Medical Devices & First Aid Trauma Kits",
       "Cleanroom Modular Wall Paneling & Positive Pressure Zoning",
-      "Addressable Fire Alarm & Automated Clean-Agent Sprinkler Skids",
-      "Energy Consumption Telemetry & IoT Cloud Sub-Metering",
+      "Addressable Fire Alarm & Automated Clean Agent Sprinkler Skids",
+      "Energy Consumption Telemetry & IoT Cloud Sub Metering",
       "Ergonomic Corporate Office Technical Furniture & Workstations",
       "Industrial Wastewater Neutralization & Effluent Treatment (ETP)",
       "Access Control, RFID Turnstiles & Integrated Security Monitoring",
@@ -939,7 +939,7 @@ export const INDUSTRIES_LIST = [
       {
         step: "03",
         title: "Procurement & Precision Installation",
-        desc: "Coordinating delivery of industrial-grade equipment, certified on-site rigging, and turnkey MEP commissioning.",
+        desc: "Coordinating delivery of industrial grade equipment, certified on site rigging, and turnkey MEP commissioning.",
       },
       {
         step: "04",
@@ -948,24 +948,24 @@ export const INDUSTRIES_LIST = [
       },
     ],
     benefits: [
-      "Single-source turnkey contractor for civil, MEP, power, and medical infrastructure",
+      "Single source turnkey contractor for civil, MEP, power, and medical infrastructure",
       "Proven reduction in operational energy costs and plant utility downtimes",
-      "Turnkey on-site occupational healthcare clinics safeguarding workforce productivity",
+      "Turnkey on site occupational healthcare clinics safeguarding workforce productivity",
       "Adherence to OSHA, ISO 9001, ISO 14001, and international environmental codes",
-      "Rapid-response engineering maintenance teams available 24/7",
+      "Rapid response engineering maintenance teams available 24/7",
     ],
     targetDepts: [
       "Heavy Manufacturing & Assembly Plants",
       "Multinational Corporate Headquarters & Business Parks",
       "Logistics Hubs & Automated Distribution Centers",
       "Electronics, Engineering & Precision Tooling Facilities",
-      "Enterprise Data Centers & High-Tech Campuses",
+      "Enterprise Data Centers & High Tech Campuses",
       "Corporate Employee Health & Wellness Centers",
     ],
     faqs: [
       {
-        q: "Can you set up turnkey on-site medical and occupational clinics for our industrial plant?",
-        a: "Yes, we design, furnish, and equip complete factory medical centers with emergency trauma beds, ECG, defibrillators, point-of-care diagnostics, and medical supplies.",
+        q: "Can you set up turnkey on site medical and occupational clinics for our industrial plant?",
+        a: "Yes, we design, furnish, and equip complete factory medical centers with emergency trauma beds, ECG, defibrillators, point of care diagnostics, and medical supplies.",
       },
       {
         q: "Do you provide energy efficiency audits and BMS automation for corporate headquarters?",

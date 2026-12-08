@@ -310,7 +310,7 @@ export function NationalAgriculturalFooter() {
             </Link>
 
             <p className="text-sm font-normal leading-relaxed mb-4" style={{ color: theme.textMuted }}>
-              An established leader in commercial agribusiness, smart irrigation, high-yield dairy genetics, mechanized farm development, and sustainable rural economic growth across Pakistan.
+              An established leader in commercial agribusiness, smart irrigation, high yield dairy genetics, mechanized farm development, and sustainable rural economic growth across Pakistan.
             </p>
 
             <div className="flex items-center gap-2 flex-wrap">

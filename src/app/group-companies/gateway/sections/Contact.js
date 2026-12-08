@@ -453,11 +453,11 @@ export default function Contact() {
 
       {/* Responsive styles */}
       <style jsx>{`
-        @media (max-width: 768px) {
-          .gateway-contact-grid {
-            grid-template-columns: 1fr !important;
-          }
-        }
+        @media (max width: 768px) {
+ .gateway contact grid {
+ grid template columns: 1fr !important;
+ }
+ }
       `}</style>
     </section>
   );

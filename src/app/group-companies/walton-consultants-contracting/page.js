@@ -46,27 +46,27 @@ const HERO_SLIDES = [
     headline: "ENGINEERING WHAT'S NEXT",
     subheadline: "BUILT ON ENGINEERING. DRIVEN BY IMPACT.",
     description:
-      "We deliver intelligent engineering, infrastructure and development solutions that transform ambitious ideas into high-performance, sustainable projects.",
+      "We deliver intelligent engineering, infrastructure and development solutions that transform ambitious ideas into high performance, sustainable projects.",
     primaryCta: { label: "Explore Projects", href: "/group-companies/walton-consultants-contracting/projects" },
     secondaryCta: { label: "Our Divisions", href: "/group-companies/walton-consultants-contracting/services" },
   },
   {
     image: "/images/walton/hero_engineering_team.jpg",
-    eyebrow: "PEC Category C-A (No Limit) Constructor",
+    eyebrow: "PEC Category C A (No Limit) Constructor",
     headline: "EXPERTISE AT EVERY SCALE",
     subheadline: "PRECISION EXECUTION. UNCOMPROMISING SAFETY.",
     description:
-      "Our multidisciplinary civil structural engineers, project directors, and technical consultants supervise complex builds with single-point accountability.",
+      "Our multidisciplinary civil structural engineers, project directors, and technical consultants supervise complex builds with single point accountability.",
     primaryCta: { label: "Technical Capabilities", href: "/group-companies/walton-consultants-contracting/services" },
     secondaryCta: { label: "About Our Enterprise", href: "/group-companies/walton-consultants-contracting/about" },
   },
   {
     image: "/images/walton/hero_modern_architecture.jpg",
-    eyebrow: "Commercial & Mixed-Use Superstructures",
+    eyebrow: "Commercial & Mixed Use Superstructures",
     headline: "SHAPING MODERN CITIES",
     subheadline: "ARCHITECTURAL VISION. STRUCTURAL INTEGRITY.",
     description:
-      "From high-rise commercial headquarters to integrated civic districts, we engineer iconic landmarks with post-tensioned floor systems and seismic resilience.",
+      "From high rise commercial headquarters to integrated civic districts, we engineer iconic landmarks with post tensioned floor systems and seismic resilience.",
     primaryCta: { label: "Commercial Solutions", href: "/group-companies/walton-consultants-contracting/solutions" },
     secondaryCta: { label: "View Portfolio", href: "/group-companies/walton-consultants-contracting/projects" },
   },
@@ -76,7 +76,7 @@ const HERO_SLIDES = [
     headline: "CONNECTING REGIONS & COMMERCE",
     subheadline: "HEAVY CIVIL ROADWORKS & EXPRESSWAY NETWORKS.",
     description:
-      "Building high-capacity highway interchanges, prestressed concrete river bridges, and multi-modal transit corridors that power regional economic productivity.",
+      "Building high capacity highway interchanges, prestressed concrete river bridges, and multi modal transit corridors that power regional economic productivity.",
     primaryCta: { label: "Transportation Works", href: "/group-companies/walton-consultants-contracting/services" },
     secondaryCta: { label: "Contact Engineering Desk", href: "/group-companies/walton-consultants-contracting/contact" },
   },
@@ -86,7 +86,7 @@ const HERO_SLIDES = [
     headline: "INFRASTRUCTURE FOR THE FUTURE",
     subheadline: "SUSTAINABLE ENGINEERING. RESILIENT COMMUNITIES.",
     description:
-      "Combining solar renewable generation, water-sensitive drainage systems, green building envelopes, and smart urban infrastructure for generations to come.",
+      "Combining solar renewable generation, water sensitive drainage systems, green building envelopes, and smart urban infrastructure for generations to come.",
     primaryCta: { label: "Sustainability Focus", href: "/group-companies/walton-consultants-contracting/sustainability" },
     secondaryCta: { label: "Request Proposal", href: "/group-companies/walton-consultants-contracting/contact" },
   },
@@ -97,34 +97,34 @@ const STATS = [
   { icon: Building2, value: "350+", label: "Completed Civil &\nInfrastructure Projects" },
   { icon: Users2, value: "1200+", label: "Engineers & Technical\nSpecialists on Staff" },
   { icon: HardHat, value: "50+", label: "Industrial & Government\nCorporate Clients" },
-  { icon: ShieldCheck, value: "99%", label: "On-Time Milestone\nDelivery Success" },
+  { icon: ShieldCheck, value: "99%", label: "On Time Milestone\nDelivery Success" },
 ];
 
 const PROCESS_STEPS = [
-  { num: "01", title: "Geotechnical & Soil Profiling", desc: "Core drilling, plate load bearing tests, and seismic hazard micro-zonation analysis." },
-  { num: "02", title: "Architectural & 3D BIM Modeling", desc: "Developing structural models in ETABS and Revit with multi-discipline clash resolution." },
-  { num: "03", title: "Procurement & Quality Sourcing", desc: "Certified ASTM Grade-60 steel rebar, high-grade Portland cement, and precast elements." },
-  { num: "04", title: "Heavy Civil & Superstructure Build", desc: "Rotary bored piling, mass concrete foundation pours, and hydraulic self-climbing forms." },
-  { num: "05", title: "Non-Destructive Testing (NDT)", desc: "Compressive concrete cylinder tests, ultrasonic steel weld inspection, and MEP commissioning." },
-  { num: "06", title: "Handover & Lifecycle Support", desc: "As-built drawings, statutory completion certifications, and structural warranty operations." },
+  { num: "01", title: "Geotechnical & Soil Profiling", desc: "Core drilling, plate load bearing tests, and seismic hazard micro zonation analysis." },
+  { num: "02", title: "Architectural & 3D BIM Modeling", desc: "Developing structural models in ETABS and Revit with multi discipline clash resolution." },
+  { num: "03", title: "Procurement & Quality Sourcing", desc: "Certified ASTM Grade 60 steel rebar, high grade Portland cement, and precast elements." },
+  { num: "04", title: "Heavy Civil & Superstructure Build", desc: "Rotary bored piling, mass concrete foundation pours, and hydraulic self climbing forms." },
+  { num: "05", title: "Non Destructive Testing (NDT)", desc: "Compressive concrete cylinder tests, ultrasonic steel weld inspection, and MEP commissioning." },
+  { num: "06", title: "Handover & Lifecycle Support", desc: "As built drawings, statutory completion certifications, and structural warranty operations." },
 ];
 
 const FAQS = [
   {
     q: "What Pakistan Engineering Council (PEC) licensing does Walton hold?",
-    a: "Walton Consultants & Contracting holds Category C-A (No Limit) constructor licensing from the Pakistan Engineering Council, authorizing the execution of civil and infrastructure works of unlimited financial value.",
+    a: "Walton Consultants & Contracting holds Category C A (No Limit) constructor licensing from the Pakistan Engineering Council, authorizing the execution of civil and infrastructure works of unlimited financial value.",
   },
   {
     q: "Does Walton execute turnkey EPC industrial projects?",
-    a: "Yes. We take single-point responsibility for industrial facilities, including front-end engineering design, heavy equipment dynamic foundations, pre-engineered steel erection, 132kV substations, and integrated commissioning.",
+    a: "Yes. We take single point responsibility for industrial facilities, including front end engineering design, heavy equipment dynamic foundations, pre engineered steel erection, 132kV substations, and integrated commissioning.",
   },
   {
-    q: "Can Walton engineer high-rise towers in high seismic zones?",
-    a: "Yes. Our structural design teams implement ductile dual shear wall core systems, post-tensioned beam-less slabs, and deep bored cast-in-place piling in full compliance with ACI 318 and Building Code of Pakistan (BCP) Seismic Zones 2B, 3, and 4.",
+    q: "Can Walton engineer high rise towers in high seismic zones?",
+    a: "Yes. Our structural design teams implement ductile dual shear wall core systems, post tensioned beam less slabs, and deep bored cast in place piling in full compliance with ACI 318 and Building Code of Pakistan (BCP) Seismic Zones 2B, 3, and 4.",
   },
   {
     q: "How does Walton ensure quality control during large concrete pours?",
-    a: "We maintain on-site computer-controlled batching plants with liquid nitrogen or flake ice chillers for mass pours, continuous slump/temperature verification, and third-party laboratory compressive testing at 7, 14, and 28 days.",
+    a: "We maintain on site computer controlled batching plants with liquid nitrogen or flake ice chillers for mass pours, continuous slump/temperature verification, and third party laboratory compressive testing at 7, 14, and 28 days.",
   },
 ];
 
@@ -463,7 +463,7 @@ export default function WaltonHomePage() {
                 PROJECTS BUILT TO MAKE AN IMPACT
               </SectionHeading>
               <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
-                Landmark bridges, highway interchanges, high-rise commercial superstructures, and industrial manufacturing plants executed across Pakistan.
+                Landmark bridges, highway interchanges, high rise commercial superstructures, and industrial manufacturing plants executed across Pakistan.
               </p>
             </div>
 
@@ -540,7 +540,7 @@ export default function WaltonHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-10">
             <SectionLabel center>Disciplined Protocol</SectionLabel>
             <SectionHeading center className="mb-3">
-              6-Stage Construction Lifecycle
+              6 Stage Construction Lifecycle
             </SectionHeading>
             <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
               From geotechnical soil investigation to 3D BIM clash resolution, heavy structural build, and final statutory commissioning.
@@ -661,7 +661,7 @@ export default function WaltonHomePage() {
                 className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider border border-white/30 text-white flex items-center gap-2 transition-all hover:bg-white/10"
               >
                 <Phone size={15} />
-                <span>+92 42 3892-4737</span>
+                <span>+92 42 3892 to 4737</span>
               </a>
             </div>
           </div>

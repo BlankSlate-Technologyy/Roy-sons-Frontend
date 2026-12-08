@@ -350,7 +350,7 @@ export default function BiomaxIndustryDetailPage({ params }) {
               DEPLOYMENT ROADMAP
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-[#165B7E] tracking-tight">
-              4-Stage Sector Implementation Protocol
+              4 Stage Sector Implementation Protocol
             </h2>
             <p className="text-[14px] text-[#1F4E68]">
               Seamless installation, LIS validation, and certified technical training.

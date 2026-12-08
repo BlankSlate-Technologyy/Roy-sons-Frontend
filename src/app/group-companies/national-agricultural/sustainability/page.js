@@ -24,7 +24,7 @@ import {
 
 const SUSTAINABILITY_STATS = [
   { value: "50%", label: "Irrigation Water\nSaved via Drip", icon: Droplets },
-  { value: "100%", label: "Solar-Powered\nFarm Tube-Wells", icon: Sun },
+  { value: "100%", label: "Solar Powered\nFarm Tube Wells", icon: Sun },
   { value: "50K+", label: "Tons Organic\nCompost Produced", icon: Sprout },
   { value: "0%", label: "Toxic Chemical\nRunoff", icon: ShieldCheck },
 ];
@@ -34,44 +34,44 @@ const SUSTAINABILITY_PILLARS = [
     icon: Sprout,
     title: "Sustainable Agriculture",
     subtitle: "Precision Agronomy & Natural Crop Rotation",
-    desc: "Implementing precision crop rotation schedules, cover cropping, and biological pest management that optimize crop productivity while safeguarding long-term agro-ecosystem vitality.",
+    desc: "Implementing precision crop rotation schedules, cover cropping, and biological pest management that optimize crop productivity while safeguarding long term agro ecosystem vitality.",
     features: [
       "Precision seed singulation and calibrated seed placement",
       "Biological crop protection reducing reliance on synthetic pesticides",
-      "Integrated crop-livestock farming cycles maximizing nutrient efficiency",
+      "Integrated crop livestock farming cycles maximizing nutrient efficiency",
     ],
   },
   {
     icon: Droplets,
     title: "Water Conservation",
-    subtitle: "High-Efficiency Solar Drip & Laser Grading",
-    desc: "Addressing water scarcity across Pakistan's agricultural belts through precision laser leveling, subsurface drip lines, and geomembrane-lined rainwater collection ponds.",
+    subtitle: "High Efficiency Solar Drip & Laser Grading",
+    desc: "Addressing water scarcity across Pakistan's agricultural belts through precision laser leveling, subsurface drip lines, and geomembrane lined rainwater collection ponds.",
     features: [
-      "Subsurface and pressure-compensated drip lines cutting water demand by 50%",
-      "Precision GPS laser grading eliminating irrigation water pooling and run-off",
+      "Subsurface and pressure compensated drip lines cutting water demand by 50%",
+      "Precision GPS laser grading eliminating irrigation water pooling and run off",
       "IoT capacitive soil moisture monitoring for scheduled automated watering",
     ],
   },
   {
     icon: Leaf,
     title: "Soil Health",
-    subtitle: "Regenerative Soil Care & Bio-Nutrition",
-    desc: "Restoring depleted soil organic carbon and microflora through humic bio-fertilizers, organic cattle compost, subsoil decompaction, and regular on-site soil assays.",
+    subtitle: "Regenerative Soil Care & Bio Nutrition",
+    desc: "Restoring depleted soil organic carbon and microflora through humic bio fertilizers, organic cattle compost, subsoil decompaction, and regular on site soil assays.",
     features: [
       "Application of organic compost revitalizing beneficial mycorrhizal fungi",
       "Subsoil chisel plowing shattering dense subsurface hardpans",
-      "Scientific 8-parameter mobile soil testing preventing chemical over-application",
+      "Scientific 8 parameter mobile soil testing preventing chemical over application",
     ],
   },
   {
     icon: Sun,
     title: "Renewable Energy",
-    subtitle: "Zero-Emission Solar Pumping & Dairy Biogas",
-    desc: "Replacing diesel generators with high-efficiency bifacial solar pumping systems and converting livestock manure into clean renewable biogas for rural energy security.",
+    subtitle: "Zero Emission Solar Pumping & Dairy Biogas",
+    desc: "Replacing diesel generators with high efficiency bifacial solar pumping systems and converting livestock manure into clean renewable biogas for rural energy security.",
     features: [
-      "Off-grid MPPT variable frequency solar tubewells with zero diesel fuel costs",
+      "Off grid MPPT variable frequency solar tubewells with zero diesel fuel costs",
       "Commercial anaerobic dairy manure biogas digesters generating clean power",
-      "Solar-assisted milk chillers preserving cold chain integrity during grid outages",
+      "Solar assisted milk chillers preserving cold chain integrity during grid outages",
     ],
   },
   {
@@ -101,7 +101,7 @@ export default function NationalAgriculturalSustainabilityPage() {
               <SectionLabel>Environmental Responsibility</SectionLabel>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-tight mb-4" style={{ color: theme.navy }}>
-                Climate-Resilient &amp; <span style={{ color: theme.primaryMid }}>Sustainable Agriculture</span>
+                Climate Resilient &amp; <span style={{ color: theme.primaryMid }}>Sustainable Agriculture</span>
               </h1>
 
               <p className="text-[15px] sm:text-lg font-normal leading-relaxed mb-6 max-w-2xl" style={{ color: theme.textMuted }}>
@@ -133,7 +133,7 @@ export default function NationalAgriculturalSustainabilityPage() {
               <div className="relative w-full max-w-[500px] h-[300px] sm:h-[360px] rounded-2xl overflow-hidden shadow-md border agri-card bg-white" style={{ borderColor: theme.border }}>
                 <Image
                   src="/national-agricultural/sustainability-hero-solar.png"
-                  alt="Solar-Powered Eco-Sustainable Farm and Clean Pasture Ecosystem"
+                  alt="Solar Powered Eco Sustainable Farm and Clean Pasture Ecosystem"
                   fill
                   className="object-cover"
                   priority
@@ -252,7 +252,7 @@ export default function NationalAgriculturalSustainabilityPage() {
                 Clean Agricultural Transition
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold mb-2" style={{ color: theme.navy }}>
-                Transition Your Farm to Climate-Smart Practices
+                Transition Your Farm to Climate Smart Practices
               </h2>
               <p className="text-[15px] sm:text-base font-normal max-w-xl leading-relaxed" style={{ color: theme.textMuted }}>
                 Connect with our environmental engineers to calculate water savings, solar ROI, and organic certification pathways.

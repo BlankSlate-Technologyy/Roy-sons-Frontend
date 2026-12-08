@@ -68,7 +68,7 @@ export default function PakMedicalSolutionsPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/85 via-transparent to-transparent flex items-end p-5">
                   <span className="text-[13.5px] font-extrabold text-white uppercase tracking-wider">
-                    ISO 14644 · HTM 02-01 · IEC 60601 Certified Packages
+                    ISO 14644 · HTM 02 to 01 · IEC 60601 Certified Packages
                   </span>
                 </div>
               </div>
@@ -220,7 +220,7 @@ export default function PakMedicalSolutionsPage() {
               href="/group-companies/pak-janitorial/contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-extrabold text-[#0A2540] bg-white hover:bg-[#F4F8FD] transition-all cursor-pointer shrink-0"
             >
-              <span>Consult Bio-Engineer</span>
+              <span>Consult Bio Engineer</span>
               <ArrowRight size={17} />
             </Link>
           </div>

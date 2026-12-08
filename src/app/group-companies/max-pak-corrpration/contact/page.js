@@ -32,7 +32,7 @@ const OFFICES = [
     whatsapp: "0092-304-7527498",
     whatsappHref: "https://wa.me/923047527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 8:30 AM – 6:00 PM (Emergency Industrial Support 24/7)",
+    timing: "Mon to Sat: 8:30 AM to 6:00 PM (Emergency Industrial Support 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -43,18 +43,18 @@ const OFFICES = [
     whatsapp: "0092-304-7527498",
     whatsappHref: "https://wa.me/923047527498",
     email: "karachi.procurement@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Port Logistics Yard",
   },
   {
     city: "Islamabad EPC Engineering & Liaison Office",
-    address: "Commercial Blue Area, Sector F-6/F-7, Islamabad",
+    address: "Commercial Blue Area, Sector F-6/F 7, Islamabad",
     phone: "0092-42-38924737",
     phoneHref: "tel:00924238924737",
     whatsapp: "0092-304-7527498",
     whatsappHref: "https://wa.me/923047527498",
     email: "islamabad.epc@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "EPC Liaison Desk",
   },
 ];
@@ -72,7 +72,7 @@ const ORDER_SCOPE_OPTIONS = [
   "Under 500 Tons / Specialized Equipment Order",
   "500 to 5,000 Tons / Medium Infrastructure",
   "5,000+ Tons / Mega EPC Project Supply",
-  "Turnkey Plant & Multi-Unit Fleet Package",
+  "Turnkey Plant & Multi Unit Fleet Package",
   "Annual Corporate Spares & PPE Contract",
 ];
 
@@ -133,7 +133,7 @@ function ContactFormContent() {
     if (sku) refParts.push(`SKU: ${sku}`);
     if (item) refParts.push(item);
     if (topic) refParts.push(topic);
-    const refSummary = refParts.join(" — ");
+    const refSummary = refParts.join(" · ");
 
     setPrefillBadge(refSummary);
     setFormData((prev) => ({
@@ -143,7 +143,7 @@ function ContactFormContent() {
       message:
         prev.message ||
         (refSummary
-          ? `Requesting landed-cost quotation, lead time, and MTC documentation for: ${refSummary}.`
+          ? `Requesting landed cost quotation, lead time, and MTC documentation for: ${refSummary}.`
           : ""),
     }));
   }, [searchParams]);
@@ -155,7 +155,7 @@ function ContactFormContent() {
     const cleanPhone = formData.phone.trim();
     const cleanMessage =
       formData.message.trim() ||
-      `Procurement Scope: ${formData.orderScope} for ${formData.serviceDivision} — Delivery to ${formData.destination}`;
+      `Procurement Scope: ${formData.orderScope} for ${formData.serviceDivision}, Delivery to ${formData.destination}`;
 
     if (cleanName.length < 2) {
       setSubmitStatus({
@@ -635,7 +635,7 @@ function ContactFormContent() {
                     onChange={(e) =>
                       setFormData({ ...formData, message: e.target.value })
                     }
-                    placeholder="Please specify item descriptions, required ASTM/API standards, total tonnage/quantities, project milestone dates, and on-site delivery requirements..."
+                    placeholder="Please specify item descriptions, required ASTM/API standards, total tonnage/quantities, project milestone dates, and on site delivery requirements..."
                     className="w-full px-4 py-3 rounded-xl border text-[15px] font-medium focus:outline-none focus:ring-2 focus:ring-[#1B365D] bg-white"
                     style={{ borderColor: theme.border }}
                   />
@@ -691,7 +691,7 @@ export default function MaxPakContactPage() {
               className="text-[16px] sm:text-[18px] font-medium leading-relaxed mb-7"
               style={{ color: theme.textMuted }}
             >
-              Whether you require bulk ASTM Grade 60 steel rebar, heavy earthmoving equipment fleets, high-voltage switchgear, API linepipes, or turnkey EPC sourcing, our procurement engineers are ready to assist.
+              Whether you require bulk ASTM Grade 60 steel rebar, heavy earthmoving equipment fleets, high voltage switchgear, API linepipes, or turnkey EPC sourcing, our procurement engineers are ready to assist.
             </p>
 
             <div

@@ -37,17 +37,17 @@ const ABOUT_STATS = [
 const CORE_VALUES = [
   {
     icon: ShieldCheck,
-    title: "Gold-Standard Food Hygiene",
+    title: "Gold Standard Food Hygiene",
     desc: "Strict adherence to HACCP, ISO 22000, and Punjab Food Authority (PFA) standards across every kitchen station, ingredient batch, and transport vehicle.",
   },
   {
     icon: UtensilsCrossed,
-    title: "Nutritionist-Engineered Menus",
+    title: "Nutritionist Engineered Menus",
     desc: "Every institutional meal program is scientifically balanced by certified clinical dietitians to ensure optimal caloric balance, vitamins, and vitality.",
   },
   {
     icon: Truck,
-    title: "Unbroken Cold-Chain Reliability",
+    title: "Unbroken Cold Chain Reliability",
     desc: "Operating our own refrigerated fleet maintaining +2°C to +4°C continuous temperature logging to ensure absolute ingredient freshness from farm to fork.",
   },
   {
@@ -188,7 +188,7 @@ export default function NFSAboutPage() {
                 <SectionLabel>Culinary Horizon</SectionLabel>
                 <SectionHeading className="mb-4">Our Vision</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be Pakistan&apos;s undisputed benchmark in institutional gastronomy and food supply chain governance, recognized globally for zero-defect food safety, dietitian excellence, and sustainable farm-to-table sourcing.
+                  To be Pakistan&apos;s undisputed benchmark in institutional gastronomy and food supply chain governance, recognized globally for zero defect food safety, dietitian excellence, and sustainable farm to table sourcing.
                 </p>
               </div>
             </div>

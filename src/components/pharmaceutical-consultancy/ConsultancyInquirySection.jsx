@@ -90,7 +90,7 @@ export default function ConsultancyInquirySection({ selectedTopic, onClearSelect
             <div className="h-[3.5px] w-20 bg-[#0a7a8c] mb-6" />
 
             <p className="text-base sm:text-lg text-neutral-700 leading-relaxed font-normal mb-6">
-              Whether establishing a new Greenfield facility, preparing for an unannounced regulatory inspection, or implementing an ICH Q10 quality system—our senior pharmaceutical advisors are ready to support your organization.
+              Whether establishing a new Greenfield facility, preparing for an unannounced regulatory inspection, or implementing an ICH Q10 quality system, our senior pharmaceutical advisors are ready to support your organization.
             </p>
 
             <div className="space-y-4 mb-8">
@@ -98,7 +98,7 @@ export default function ConsultancyInquirySection({ selectedTopic, onClearSelect
                 <Lock className="w-5 h-5 text-[#0a7a8c] shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-sm sm:text-base font-bold uppercase tracking-wider text-neutral-950 font-serif">
-                    Non-Disclosure Protection
+                    Non Disclosure Protection
                   </h4>
                   <p className="text-sm text-neutral-600 leading-relaxed mt-1 font-normal">
                     All proprietary formulas, facility designs, and regulatory discussions are covered by formal bilateral NDAs.

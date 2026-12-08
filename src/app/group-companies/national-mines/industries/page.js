@@ -146,7 +146,7 @@ export default function NationalMinesIndustriesPage() {
           <div className="rounded-2xl p-7 sm:p-10 flex flex-col lg:flex-row gap-6 items-center justify-between border bg-[#0B1B2B] text-white shadow-sm" style={{ borderColor: theme.borderDark }}>
             <div>
               <span className="text-xs font-bold uppercase tracking-wider block mb-2" style={{ color: theme.goldLight }}>
-                Industrial Mineral Off-Take &amp; Rail Freight
+                Industrial Mineral Off Take &amp; Rail Freight
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2 text-white">
                 Need Dedicated Feedstock Deliveries for Your Plant?

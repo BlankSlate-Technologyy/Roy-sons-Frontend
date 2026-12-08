@@ -164,11 +164,16 @@
     transform: scale(1);
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  body:not(.montewest-theme) h1,
+  body:not(.montewest-theme) h2,
+  body:not(.montewest-theme) h3,
+  body:not(.montewest-theme) h4,
+  body:not(.montewest-theme) h5,
+  body:not(.montewest-theme) h6 {
     font-family: "Times New Roman", Times, serif !important;
   }
 
-  body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.neom-city-theme):not(.max-wood-theme):not(.desert-development-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme) {
+  body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.neom-city-theme):not(.max-wood-theme):not(.desert-development-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme):not(.montewest-theme) {
     background-color: #ffffff !important;
     color: #042E3A !important;
     font-family: "Times New Roman", Times, serif !important;
@@ -177,7 +182,7 @@
 
 /* --- Roy Sons White & Greenish-Bluish Theme Engine --- */
 
-body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.neom-city-theme):not(.max-wood-theme):not(.desert-development-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme) {
+body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.neom-city-theme):not(.max-wood-theme):not(.desert-development-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme):not(.montewest-theme) {
 
   /* White Backgrounds Across Roysons */
   &,
@@ -1165,7 +1170,7 @@ body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.n
 }
 
 /* ── CTA Button: Hover state (Radiant Blue-to-Green Glow & Lift) ── */
-body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.neom-city-theme):not(.max-wood-theme):not(.desert-development-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme) .rs-cta-btn:hover {
+body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.neom-city-theme):not(.max-wood-theme):not(.desert-development-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme):not(.montewest-theme) .rs-cta-btn:hover {
   background: linear-gradient(90deg, #0284c7 0%, #0891b2 50%, #10b981 100%) !important;
   border-color: rgba(255, 255, 255, 0.45) !important;
   border-radius: 8px !important;
@@ -1175,9 +1180,9 @@ body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.n
   transform: translateY(-2px) scale(1.02) !important;
 }
 
-body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme) .rs-cta-btn:hover span,
-body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme) .rs-cta-btn:hover svg,
-body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme) .rs-cta-btn:hover * {
+body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme):not(.montewest-theme) .rs-cta-btn:hover span,
+body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme):not(.montewest-theme) .rs-cta-btn:hover svg,
+body:not(.roys-roys-theme):not(.swiss-homes-theme):not(.swiss-huts-theme):not(.neom-recruitment-theme):not(.max-pak-theme):not(.inverse-union-theme):not(.national-mines-theme):not(.vetvac-pharma-theme):not(.biomax-theme):not(.alpha-matrix-theme):not(.national-guard-theme):not(.national-agricultural-theme):not(.national-agricalture-theme):not(.swiss-farm-theme):not(.swiss-farms-theme):not(.gtx-theme):not(.tdrc-theme):not(.max-power-theme):not(.pak-medical-theme):not(.pak-janitorial-theme):not(.pakistan-medical-theme):not(.walton-theme):not(.walton-consultants-theme):not(.digitalzone-theme):not(.digital-zoning-theme):not(.pakistan-consultancy-theme):not(.pak-consultancy-theme):not(.national-food-theme):not(.nfs-food-theme):not(.nfs-theme):not(.walton-mirror-food-theme):not(.walton-food-theme):not(.walton-morris-theme):not(.montewest-theme) .rs-cta-btn:hover * {
   background-image: none !important;
   background-clip: unset !important;
   -webkit-background-clip: unset !important;
@@ -3107,4 +3112,24 @@ body.roys-roys-theme .btn-white-text * {
   -webkit-text-fill-color: #ffffff !important;
   opacity: 1 !important;
   visibility: visible !important;
+}
+
+/* ─────────────────────────────────────────────────────────
+   MONTE VET SERVICES THEME ISOLATION
+────────────────────────────────────────────────────────── */
+body.monte-vet-theme {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+body.monte-vet-theme h1,
+body.monte-vet-theme h2,
+body.monte-vet-theme h3,
+body.monte-vet-theme h4,
+body.monte-vet-theme h5,
+body.monte-vet-theme h6,
+body.monte-vet-theme p,
+body.monte-vet-theme span,
+body.monte-vet-theme li {
+  text-shadow: none !important;
 }

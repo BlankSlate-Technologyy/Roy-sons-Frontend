@@ -53,9 +53,9 @@ const SECTORS_AND_SOLUTIONS = [
       "BOT, DBFOM & Annuity Concession Structuring",
       "Traffic Demand Sizing & Toll Elasticity Regressions",
       "FIDIC Red/Silver Book Contract Governance",
-      "Planning Commission PC-I & PC-II Formulations",
+      "Planning Commission PC I & PC II Formulations",
     ],
-    desc: "Structuring bankable public-private partnership concessions, economic rate of return (ERR) assessments, and independent engineer supervision for major transport corridors across Pakistan.",
+    desc: "Structuring bankable public private partnership concessions, economic rate of return (ERR) assessments, and independent engineer supervision for major transport corridors across Pakistan.",
     image: "/images/pakconsult/sector_infrastructure.jpg",
     tag: "Transport Infrastructure",
     icon: HardHat,
@@ -65,11 +65,11 @@ const SECTORS_AND_SOLUTIONS = [
     category: "Energy & Renewables",
     specs: [
       "Solar PV, Wind & Hydropower Feasibility Studies",
-      "NEPRA Tariff Petition & Cost-Plus Financial Modeling",
+      "NEPRA Tariff Petition & Cost Plus Financial Modeling",
       "Power Purchase Agreement (PPA) Legal Due Diligence",
       "Grid Evacuation & Interconnection Studies",
     ],
-    desc: "Turnkey transaction and techno-economic advisory for power generation developers and utilities including financial modeling, environmental clearances, and commercial bank syndication.",
+    desc: "Turnkey transaction and techno economic advisory for power generation developers and utilities including financial modeling, environmental clearances, and commercial bank syndication.",
     image: "/images/pakconsult/sector_energy.jpg",
     tag: "Clean Energy & Utilities",
     icon: Zap,
@@ -78,28 +78,28 @@ const SECTORS_AND_SOLUTIONS = [
     name: "Real Estate & Smart Urban Master Planning",
     category: "Infrastructure & Transport",
     specs: [
-      "Mixed-Use Commercial & Residential Viability Sizing",
+      "Mixed Use Commercial & Residential Viability Sizing",
       "Zoning Regulations & Municipal Development Approvals",
-      "20-Year Financial NPV/IRR Cash Flow Engineering",
-      "Transit-Oriented Development (TOD) Master Frameworks",
+      "20 Year Financial NPV/IRR Cash Flow Engineering",
+      "Transit Oriented Development (TOD) Master Frameworks",
     ],
-    desc: "Empirical feasibility modeling and spatial master planning for commercial towers, gated communities, and metropolitan mixed-use complexes.",
+    desc: "Empirical feasibility modeling and spatial master planning for commercial towers, gated communities, and metropolitan mixed use complexes.",
     image: "/images/pakconsult/sector_real_estate.jpg",
     tag: "Urban Development",
     icon: Building2,
   },
   {
-    name: "Agriculture & Agro-Industrial Cold Chain",
+    name: "Agriculture & Agro Industrial Cold Chain",
     category: "Industrial & SEZ",
     specs: [
       "Corporate Farming Feasibility & Land Suitability Audits",
       "Controlled Atmosphere Cold Storage & Logistics Hubs",
       "Export Value Chain Analysis & Yield Economics",
-      "High-Efficiency Drip Irrigation Engineering",
+      "High Efficiency Drip Irrigation Engineering",
     ],
-    desc: "Empowering agricultural modernization, value-added agro-processing parks, and cold-chain logistics hubs to enhance export competitiveness and reduce post-harvest losses.",
+    desc: "Empowering agricultural modernization, value added agro processing parks, and cold chain logistics hubs to enhance export competitiveness and reduce post harvest losses.",
     image: "/images/pakconsult/sector_agriculture.jpg",
-    tag: "Agro-Industry",
+    tag: "Agro Industry",
     icon: Leaf,
   },
   {
@@ -107,7 +107,7 @@ const SECTORS_AND_SOLUTIONS = [
     category: "Water & Environment",
     specs: [
       "World Bank / IFC Compliant ESIA Studies",
-      "Carbon Footprint Audits & Net-Zero Transition Plans",
+      "Carbon Footprint Audits & Net Zero Transition Plans",
       "Climate Risk Vulnerability & Adaptation Frameworks",
       "Provincial EPA Regulatory Clearances & Public Hearings",
     ],
@@ -120,10 +120,10 @@ const SECTORS_AND_SOLUTIONS = [
     name: "Water Resources, Dams & Municipal Sanitation",
     category: "Water & Environment",
     specs: [
-      "Basin-Scale Hydrological Modeling & Flood Risk Maps",
+      "Basin Scale Hydrological Modeling & Flood Risk Maps",
       "Wastewater Effluent Treatment Plant (ETP) Sizing",
       "Desalination & Municipal Drinking Water Distribution",
-      "Water Tariff Structure & Cost-Recovery Modeling",
+      "Water Tariff Structure & Cost Recovery Modeling",
     ],
     desc: "Comprehensive engineering and financial modeling for water supply networks, industrial effluent treatment, flood protection dykes, and irrigation canal rehabilitation.",
     image: "/images/pakconsult/sector_water.jpg",
@@ -137,9 +137,9 @@ const SECTORS_AND_SOLUTIONS = [
       "100 to 1,000+ Acre Industrial Estate Master Feasibilities",
       "Board of Investment (BOI) SEZ Status Filings",
       "Captive Power & Industrial Steam Utility Networks",
-      "Tenant Leasing & Tax-Holiday Financial Valuations",
+      "Tenant Leasing & Tax Holiday Financial Valuations",
     ],
-    desc: "Turnkey techno-economic feasibility studies, infrastructure layouts, and regulatory approvals for Special Economic Zones (SEZs) and manufacturing clusters.",
+    desc: "Turnkey techno economic feasibility studies, infrastructure layouts, and regulatory approvals for Special Economic Zones (SEZs) and manufacturing clusters.",
     image: "/images/pakconsult/sector_industrial.jpg",
     tag: "SEZ & Industrial",
     icon: Factory,
@@ -148,8 +148,8 @@ const SECTORS_AND_SOLUTIONS = [
     name: "Mining & Mineral Resources Extraction",
     category: "Industrial & SEZ",
     specs: [
-      "Mineral Reserve Valuation & JORC-Standard Modeling",
-      "Mine-to-Port Transport Corridor Feasibilities",
+      "Mineral Reserve Valuation & JORC Standard Modeling",
+      "Mine to Port Transport Corridor Feasibilities",
       "Environmental & Social Impact for Extractive Assets",
       "Provincial Mining Concession & Royalty Agreements",
     ],
@@ -163,11 +163,11 @@ const SECTORS_AND_SOLUTIONS = [
     category: "Public Sector & PPPs",
     specs: [
       "Viability Gap Funding (VGF) & Risk Sharing Matrices",
-      "PPRA-Compliant Tender Packaging & Bid Evaluations",
-      "State-Owned Enterprise (SOE) Restructuring Blueprints",
+      "PPRA Compliant Tender Packaging & Bid Evaluations",
+      "State Owned Enterprise (SOE) Restructuring Blueprints",
       "Capacity Building & PMO Directorate Setups",
     ],
-    desc: "Partnering with federal ministries and provincial development authorities to structure transparent public-private concessions and institutional governance frameworks.",
+    desc: "Partnering with federal ministries and provincial development authorities to structure transparent public private concessions and institutional governance frameworks.",
     image: "/images/pakconsult/sector_government.jpg",
     tag: "Sovereign PPPs",
     icon: Landmark,
@@ -178,10 +178,10 @@ const SECTORS_AND_SOLUTIONS = [
     specs: [
       "Bankable Information Memorandums (IM) for Syndicates",
       "Commercial & Technical Due Diligence for DFIs",
-      "Debt Service Coverage (DSCR) Stress-Testing",
+      "Debt Service Coverage (DSCR) Stress Testing",
       "M&A Corporate Valuation & Fairness Opinions",
     ],
-    desc: "Providing independent financial modeling, loan stress-testing, and transaction advisory for commercial banks, private equity sponsors, and international multilateral lenders.",
+    desc: "Providing independent financial modeling, loan stress testing, and transaction advisory for commercial banks, private equity sponsors, and international multilateral lenders.",
     image: "/images/pakconsult/sector_investment.jpg",
     tag: "Investment Banking",
     icon: Coins,
@@ -219,9 +219,9 @@ export default function PakConsultSolutionsPage() {
 
         <div className="relative z-20 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 w-full">
           <div className="max-w-2xl lg:max-w-3xl">
-            <SectionLabel light>Sector-Specific Solutions</SectionLabel>
+            <SectionLabel light>Sector Specific Solutions</SectionLabel>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
-              Cross-Sector Advisory &amp; Engineered Solutions
+              Cross Sector Advisory &amp; Engineered Solutions
             </h1>
             <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-normal leading-relaxed mb-6 max-w-2xl">
               Delivering bankable feasibility studies, PPP concession structuring, and PMO oversight across 10 vital sectors driving Pakistan&apos;s economic growth.

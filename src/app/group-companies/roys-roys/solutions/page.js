@@ -9,28 +9,28 @@ const TURNKEY_SOLUTIONS = [
   {
     id: "modular-ot",
     title: "Modular Operating Theatres (OT)",
-    desc: "Complete pre-fabricated modular OT suites equipped with laminar airflow, LED surgical illuminators, anesthesia pendants, and antibacterial wall panels.",
+    desc: "Complete pre fabricated modular OT suites equipped with laminar airflow, LED surgical illuminators, anesthesia pendants, and antibacterial wall panels.",
     points: ["Class 100 Laminar Airflow", "Antimicrobial Stainless & Glass Wall Panels", "Integrated Medical Gas & Telemedicine Booms"],
     image: "/images/pakmedical/project_vaccine_cleanroom.jpg",
   },
   {
     id: "icu-critical",
     title: "Integrated ICU & Critical Care Suites",
-    desc: "Multi-bed intensive care infrastructure with central patient monitoring stations, HEPA filtration isolation cubicles, and emergency power backup.",
+    desc: "Multi bed intensive care infrastructure with central patient monitoring stations, HEPA filtration isolation cubicles, and emergency power backup.",
     points: ["Centralized Telemetry Monitoring", "Negative Pressure Isolation Units", "Smart Motorized ICU Beds & Life Support"],
     image: "/nationalfood/svc_healthcare_nutrition.jpg",
   },
   {
     id: "mep-utility",
     title: "Central Medical Gas (MGPS) & Cleanroom HVAC",
-    desc: "HTM 02-01 & NFPA 99 compliant central gas plant rooms, vacuum systems, manifold networks, and AHU cleanroom climate control.",
+    desc: "HTM 02 to 01 & NFPA 99 compliant central gas plant rooms, vacuum systems, manifold networks, and AHU cleanroom climate control.",
     points: ["Automated Dual Digital Manifolds", "Continuous Pressure Alarm Telemetry", "Energy Efficient Cleanroom AHU & Chillers"],
     image: "/images/pharma/hvac-mechanical.jpg",
   },
   {
     id: "radiology-imaging",
     title: "Turnkey Diagnostic Imaging Suites",
-    desc: "1.5T MRI, 128-slice CT, ceiling fluoroscopy, and lead-lined radiation shielded architectural room execution with PACS server integration.",
+    desc: "1.5T MRI, 128 slice CT, ceiling fluoroscopy, and lead lined radiation shielded architectural room execution with PACS server integration.",
     points: ["Full Lead Radiation Shielding", "OEM Direct Calibration & SAT Handover", "DICOM / PACS Clinical Network Link"],
     image: "/biomax_rnd_hero_ai.jpg",
   },
@@ -65,7 +65,7 @@ export default function SolutionsPage() {
             data-aos-duration="700"
             className="text-[15.5px] sm:text-lg text-slate-200 leading-relaxed max-w-2xl mx-auto font-normal"
           >
-            Turnkey execution engineered for clinical safety, architectural flexibility, and fast-track institutional deployment.
+            Turnkey execution engineered for clinical safety, architectural flexibility, and fast track institutional deployment.
           </p>
         </div>
       </section>

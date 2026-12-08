@@ -42,7 +42,7 @@ export default function TermsPage() {
           <div data-aos="fade-up" data-aos-delay="100" className="p-6 sm:p-7 rounded-2xl bg-[#f8fafc] border border-slate-200">
             <h3 className="text-lg sm:text-xl font-bold text-[#0f2b48] mb-2">1. Contractual Scope &amp; Deliverables</h3>
             <p>
-              All engineering projects, turnkey hospital suites, and medical device supplies are governed by formal bilateral contracts and site-specific Acceptance Tests (SAT/FAT).
+              All engineering projects, turnkey hospital suites, and medical device supplies are governed by formal bilateral contracts and site specific Acceptance Tests (SAT/FAT).
             </p>
           </div>
 

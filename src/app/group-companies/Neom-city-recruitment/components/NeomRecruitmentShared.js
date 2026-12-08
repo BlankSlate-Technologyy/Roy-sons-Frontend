@@ -65,7 +65,7 @@ export const NAV_LINKS = [
 ];
 
 export const FOOTER_SERVICES = [
-  { label: "Executive Search & C-Suite Headhunting", href: "/group-companies/Neom-city-recruitment/services#executive-search" },
+  { label: "Executive Search & C Suite Headhunting", href: "/group-companies/Neom-city-recruitment/services#executive-search" },
   { label: "Overseas Workforce Deployment (KSA & GCC)", href: "/group-companies/Neom-city-recruitment/services#overseas-recruitment" },
   { label: "Tertiary Healthcare & Clinical Staffing", href: "/group-companies/Neom-city-recruitment/services#healthcare-staffing" },
   { label: "Technical Trade Testing & Verification", href: "/group-companies/Neom-city-recruitment/services#trade-testing" },
@@ -574,7 +574,7 @@ export function JobDetailAndApplyModal({ job, isOpen, onClose }) {
                 >
                   <option value="">Select your experience level</option>
                   <option value="1-3">1 to 3 Years</option>
-                  <option value="4-7">4 to 7 Years (Mid-Level)</option>
+                  <option value="4-7">4 to 7 Years (Mid Level)</option>
                   <option value="8-12">8 to 12 Years (Senior / Specialist)</option>
                   <option value="13+">13+ Years (Lead / Manager / Consultant)</option>
                 </select>
@@ -719,7 +719,7 @@ export function EmployerInquiryModal({ isOpen, onClose }) {
               Request International Manpower Supply
             </h3>
             <p className="text-xs text-sky-100 mt-1">
-              End-to-end recruitment, trade testing, visa clearance, and flight mobilization.
+              End to end recruitment, trade testing, visa clearance, and flight mobilization.
             </p>
           </div>
           <button
@@ -774,7 +774,7 @@ export function EmployerInquiryModal({ isOpen, onClose }) {
                     required
                     value={employerData.companyName}
                     onChange={(e) => setEmployerData({ ...employerData, companyName: e.target.value })}
-                    placeholder="e.g. Al-Bawani Contracting"
+                    placeholder="e.g. Al Bawani Contracting"
                     className="w-full px-3 py-2 rounded-lg border text-xs text-slate-900 focus:outline-none focus:border-[#0072CE]"
                     style={{ borderColor: theme.border }}
                   />
@@ -786,7 +786,7 @@ export function EmployerInquiryModal({ isOpen, onClose }) {
                     required
                     value={employerData.contactPerson}
                     onChange={(e) => setEmployerData({ ...employerData, contactPerson: e.target.value })}
-                    placeholder="e.g. Eng. Khalid Al-Mansoor"
+                    placeholder="e.g. Eng. Khalid Al Mansoor"
                     className="w-full px-3 py-2 rounded-lg border text-xs text-slate-900 focus:outline-none focus:border-[#0072CE]"
                     style={{ borderColor: theme.border }}
                   />
@@ -845,10 +845,10 @@ export function EmployerInquiryModal({ isOpen, onClose }) {
                     className="w-full px-3 py-2 rounded-lg border text-xs text-slate-900 bg-white focus:outline-none focus:border-[#0072CE]"
                     style={{ borderColor: theme.border }}
                   >
-                    <option value="1-20">1 - 20 (Executive / Specialists)</option>
-                    <option value="21-50">21 - 50 Personnel</option>
-                    <option value="51-150">51 - 150 Personnel</option>
-                    <option value="150-500">150 - 500 Personnel</option>
+                    <option value="1-20">1 to 20 (Executive / Specialists)</option>
+                    <option value="21-50">21 to 50 Personnel</option>
+                    <option value="51-150">51 to 150 Personnel</option>
+                    <option value="150-500">150 to 500 Personnel</option>
                     <option value="500+">500+ Mass Mobilization</option>
                   </select>
                 </div>
@@ -926,7 +926,7 @@ export function NeomRecruitmentFooter() {
             </Link>
 
             <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Connecting exceptional human capital with premier international opportunities. Officially licensed Overseas Employment Promoter (OEP License # 4120/ISB) specializing in executive search, mega-infrastructure engineering mobilization, tertiary clinical healthcare staffing, and certified technical trade testing across 12+ industry sectors.
+              Connecting exceptional human capital with premier international opportunities. Officially licensed Overseas Employment Promoter (OEP License # 4120/ISB) specializing in executive search, mega infrastructure engineering mobilization, tertiary clinical healthcare staffing, and certified technical trade testing across 12+ industry sectors.
             </p>
 
             <div className="flex flex-wrap items-center gap-2">
@@ -1015,7 +1015,7 @@ export function NeomRecruitmentFooter() {
               <Headphones size={24} style={{ color: theme.navy }} />
               <div>
                 <p className="text-[11px] font-bold uppercase" style={{ color: theme.navyDark }}>Saudi &amp; GCC Employer Desk</p>
-                <p className="text-[10.5px] font-medium" style={{ color: theme.textMuted }}>Fast-track overseas manpower inquiries</p>
+                <p className="text-[10.5px] font-medium" style={{ color: theme.textMuted }}>Fast track overseas manpower inquiries</p>
               </div>
             </div>
           </div>

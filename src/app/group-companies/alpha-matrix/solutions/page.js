@@ -55,7 +55,7 @@ export default function AlphaMatrixSolutionsOverviewPage() {
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#0284C7]/40 bg-[#0284C7]/15 mb-5 text-[#38BDF8] text-xs sm:text-[13px] font-bold tracking-wide">
             <span className="w-2 h-2 rounded-full bg-[#38BDF8] animate-pulse" />
-            MISSION-CRITICAL DEFENSE SUITE
+            MISSION CRITICAL DEFENSE SUITE
           </div>
 
           <div className="grid lg:grid-cols-12 gap-10 items-end">
@@ -64,7 +64,7 @@ export default function AlphaMatrixSolutionsOverviewPage() {
                 Advanced Defense &amp; Security Architectures
               </h1>
               <p className="text-base sm:text-lg font-medium leading-relaxed max-w-3xl" style={{ color: "#E2E8F0" }}>
-                Alpha Matrix engineers multi-domain tactical defense architectures for sovereign frontiers, military headquarters, secure government installations, and mission-critical infrastructure. Explore each domain below.
+                Alpha Matrix engineers multi domain tactical defense architectures for sovereign frontiers, military headquarters, secure government installations, and mission critical infrastructure. Explore each domain below.
               </p>
             </div>
 
@@ -221,7 +221,7 @@ export default function AlphaMatrixSolutionsOverviewPage() {
                 Require a Bespoke Defense Specification?
               </h2>
               <p className="text-base font-medium leading-relaxed" style={{ color: "#CBD5E1" }}>
-                Connect with our senior defense systems engineers for a confidential evaluation, site risk matrix, and turn-key operational deployment plan.
+                Connect with our senior defense systems engineers for a confidential evaluation, site risk matrix, and turn key operational deployment plan.
               </p>
             </div>
 

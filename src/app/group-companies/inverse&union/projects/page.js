@@ -43,60 +43,60 @@ const SIGNATURE_PROJECTS = [
   {
     name: "CPEC Motorway Heavy Equipment Procurement",
     category: "Construction & Infrastructure",
-    location: "Origin: Shanghai, China -> Destination: Port of Karachi & Gwadar",
-    status: "Completed – 85 Heavy Machinery Units Dispatched",
-    desc: "Turnkey procurement, pre-shipment SGS inspection, chartered breakbulk ocean vessel shipping, and customs clearance for 85 heavy hydraulic excavators, bulldozers, and asphalt paving plants.",
-    specs: ["Machinery: 85 Tier-1 Certified Earthmoving & Road Paving Units", "Shipping: Dedicated Heavy-Lift Breakbulk Ocean Vessel Charter", "Clearance: 100% Green Channel Expedited Customs Release"],
+    location: "Origin: Shanghai, China > Destination: Port of Karachi & Gwadar",
+    status: "Completed · 85 Heavy Machinery Units Dispatched",
+    desc: "Turnkey procurement, pre shipment SGS inspection, chartered breakbulk ocean vessel shipping, and customs clearance for 85 heavy hydraulic excavators, bulldozers, and asphalt paving plants.",
+    specs: ["Machinery: 85 Tier 1 Certified Earthmoving & Road Paving Units", "Shipping: Dedicated Heavy Lift Breakbulk Ocean Vessel Charter", "Clearance: 100% Green Channel Expedited Customs Release"],
     image: "/inverseunion/hero_maritime_freight.jpg",
     tag: "Heavy Machinery",
   },
   {
-    name: "National Grid 500kV High-Voltage Transformer Consignment",
+    name: "National Grid 500kV High Voltage Transformer Consignment",
     category: "Energy & Power",
-    location: "Origin: Frankfurt, Germany -> Destination: Multan & Lahore Substations",
-    status: "Completed – 12 Extra-Heavy Power Transformers",
-    desc: "Coordinating precision international heavy-lift ocean shipping and specialized multi-axle hydraulic road transport for twelve 180-ton 500kV grid transformers.",
-    specs: ["Payload: 12 Units (180 Tons Per Transformer Extra-Heavy Cargo)", "Routing: Ocean Vessel to Karachi Port -> Multi-Axle Road Convoys", "Compliance: Zero-Vibration Transport with Accelerometer Telemetry"],
+    location: "Origin: Frankfurt, Germany > Destination: Multan & Lahore Substations",
+    status: "Completed · 12 Extra Heavy Power Transformers",
+    desc: "Coordinating precision international heavy lift ocean shipping and specialized multi axle hydraulic road transport for twelve 180 ton 500kV grid transformers.",
+    specs: ["Payload: 12 Units (180 Tons Per Transformer Extra Heavy Cargo)", "Routing: Ocean Vessel to Karachi Port > Multi Axle Road Convoys", "Compliance: Zero Vibration Transport with Accelerometer Telemetry"],
     image: "/inverseunion/intermodal_rail_freight.jpg",
     tag: "Grid Power Trade",
   },
   {
     name: "Strategic Grain Food Reserve 250,000 MT Procurement",
     category: "Agriculture & Commodities",
-    location: "Origin: Constanta, Romania -> Destination: Port Qasim Silos",
-    status: "Completed – 5 Bulk Panamax Cargo Vessels",
+    location: "Origin: Constanta, Romania > Destination: Port Qasim Silos",
+    status: "Completed · 5 Bulk Panamax Cargo Vessels",
     desc: "International bulk procurement, chartering of 5 Panamax bulk cargo vessels, and rapid pneumatic discharge of 250,000 metric tons of premium milling wheat.",
-    specs: ["Volume: 250,000 Metric Tons of Grade-1 Milling Wheat", "Assay: SGS Certified Clean Protein > 12.5% & Low Moisture", "Discharge: 10,000 MT / Day High-Speed Port Pneumatic Unloading"],
+    specs: ["Volume: 250,000 Metric Tons of Grade 1 Milling Wheat", "Assay: SGS Certified Clean Protein > 12.5% & Low Moisture", "Discharge: 10,000 MT / Day High Speed Port Pneumatic Unloading"],
     image: "/inverseunion/bulk_commodity_port.jpg",
-    tag: "Bulk Agri-Grain",
+    tag: "Bulk Agri Grain",
   },
   {
     name: "Petrochemical Gas Pipeline API 5L Casing Consignment",
     category: "Oil, Gas & Petrochemicals",
-    location: "Origin: Ulsan, South Korea -> Destination: Sui Gas Field Corridor",
-    status: "Completed – 120 km High-Pressure Seamless Pipes",
-    desc: "Direct procurement of 120 kilometers of API 5L Grade X65 seamless carbon steel pipeline casing, 3-layer polyethylene anti-corrosion coating, and ultrasonic NDT testing.",
-    specs: ["Specifications: 24-inch API 5L X65 PSL-2 Seamless Steel Casings", "Testing: 100% Non-Destructive Ultrasonic & Hydrostatic Tests", "Corrosion: 3LPE High-Density External Anti-Corrosion Wrap"],
+    location: "Origin: Ulsan, South Korea > Destination: Sui Gas Field Corridor",
+    status: "Completed · 120 km High Pressure Seamless Pipes",
+    desc: "Direct procurement of 120 kilometers of API 5L Grade X65 seamless carbon steel pipeline casing, 3 layer polyethylene anti corrosion coating, and ultrasonic NDT testing.",
+    specs: ["Specifications: 24 inch API 5L X65 PSL-2 Seamless Steel Casings", "Testing: 100% Non Destructive Ultrasonic & Hydrostatic Tests", "Corrosion: 3LPE High Density External Anti Corrosion Wrap"],
     image: "/inverseunion/procurement_inspection.jpg",
     tag: "Oilfield Casings",
   },
   {
-    name: "Utility-Scale 200 MW Solar PV Module Import",
+    name: "Utility Scale 200 MW Solar PV Module Import",
     category: "Energy & Power",
-    location: "Origin: Ningbo, China -> Destination: Quaid-e-Azam Solar Park",
-    status: "Completed – 650 High-Cube Containers",
-    desc: "Consolidated ocean container shipping, freight insurance, customs tariff optimization, and container yard logistics for 380,000 Tier-1 N-Type TOPCon solar PV modules.",
-    specs: ["Capacity: 200 Megawatt High-Efficiency Solar PV Installation", "Containers: 650 x 40ft High-Cube Shipping Containers Handled", "Clearance: Duty-Free Clean Energy SRO Customs Exemption"],
+    location: "Origin: Ningbo, China > Destination: Quaid e Azam Solar Park",
+    status: "Completed · 650 High Cube Containers",
+    desc: "Consolidated ocean container shipping, freight insurance, customs tariff optimization, and container yard logistics for 380,000 Tier 1 N Type TOPCon solar PV modules.",
+    specs: ["Capacity: 200 Megawatt High Efficiency Solar PV Installation", "Containers: 650 x 40ft High Cube Shipping Containers Handled", "Clearance: Duty Free Clean Energy SRO Customs Exemption"],
     image: "/inverseunion/global_sourcing_warehouse.jpg",
     tag: "Solar Module Trade",
   },
   {
     name: "Automotive Assembly Plant CKD Kits Supply Chain",
     category: "Manufacturing & Heavy Plants",
-    location: "Origin: Yokohama, Japan -> Destination: Port Qasim Auto Cluster",
-    status: "Active Execution – Weekly Just-In-Time Container Dispatches",
-    desc: "Managing a multi-year global supply chain contract providing weekly Just-In-Time (JIT) container shipments of complete knock-down (CKD) automotive assemblies.",
-    specs: ["Cadence: 45 Containers Weekly Delivery Guarantee", "Inventory: Bonded Customs Warehousing with Barcode Batch Tracking", "Lead-Time: Zero Production Line Stoppage Over 3 Years"],
+    location: "Origin: Yokohama, Japan > Destination: Port Qasim Auto Cluster",
+    status: "Active Execution · Weekly Just In Time Container Dispatches",
+    desc: "Managing a multi year global supply chain contract providing weekly Just In Time (JIT) container shipments of complete knock down (CKD) automotive assemblies.",
+    specs: ["Cadence: 45 Containers Weekly Delivery Guarantee", "Inventory: Bonded Customs Warehousing with Barcode Batch Tracking", "Lead Time: Zero Production Line Stoppage Over 3 Years"],
     image: "/inverseunion/overland_fleet.jpg",
     tag: "Automotive CKD",
   },
@@ -130,7 +130,7 @@ export default function InverseUnionProjectsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Explore our landmark international trade achievements across mega-infrastructure machinery imports, 500kV grid transformers, bulk strategic grain supply, petrochemical pipelines, and solar power plants.
+              Explore our landmark international trade achievements across mega infrastructure machinery imports, 500kV grid transformers, bulk strategic grain supply, petrochemical pipelines, and solar power plants.
             </p>
 
             {/* Live Search */}
@@ -268,7 +268,7 @@ export default function InverseUnionProjectsPage() {
                 Partner With Pakistan&apos;s Leading Trade Facilitator
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                From verified global supplier vetting and multi-modal container charters to port customs clearance and nationwide warehouse delivery.
+                From verified global supplier vetting and multi modal container charters to port customs clearance and nationwide warehouse delivery.
               </p>
             </div>
 

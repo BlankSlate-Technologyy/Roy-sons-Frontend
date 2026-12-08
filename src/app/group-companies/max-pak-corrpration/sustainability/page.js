@@ -24,21 +24,21 @@ import {
 } from "../components/MaxPakShared";
 
 const SUSTAINABILITY_STATS = [
-  { value: "10000+", label: "Certified Eco-Efficient\nIndustrial Products", icon: Package },
-  { value: "100%", label: "Recyclable High-Yield\nStructural Steel Alloys", icon: Layers },
+  { value: "10000+", label: "Certified Eco Efficient\nIndustrial Products", icon: Package },
+  { value: "100%", label: "Recyclable High Yield\nStructural Steel Alloys", icon: Layers },
   { value: "30+", label: "Years of Responsible\nIndustrial Trading", icon: Award },
-  { value: "99%", label: "On-Time Sustainable\nSupply Chain Reliability", icon: ShieldCheck },
+  { value: "99%", label: "On Time Sustainable\nSupply Chain Reliability", icon: ShieldCheck },
 ];
 
 const SUSTAINABILITY_PILLARS = [
   {
     icon: Zap,
-    title: "Energy-Efficient IE4 Industrial Machinery",
-    desc: "We actively prioritize the supply of Super Premium Efficiency IE4 electrical motors, variable speed frequency drives (VFDs), and low-emission heavy machinery that lower plant energy consumption by up to 35%.",
+    title: "Energy Efficient IE4 Industrial Machinery",
+    desc: "We actively prioritize the supply of Super Premium Efficiency IE4 electrical motors, variable speed frequency drives (VFDs), and low emission heavy machinery that lower plant energy consumption by up to 35%.",
     features: [
-      "Supplying high-efficiency electric motors and variable-speed screw compressors",
+      "Supplying high efficiency electric motors and variable speed screw compressors",
       "Reducing factory carbon footprints and recurring industrial electricity overheads",
-      "Compliance with international eco-design directives and ISO 50001 energy standards",
+      "Compliance with international eco design directives and ISO 50001 energy standards",
     ],
   },
   {
@@ -54,20 +54,20 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Recycle,
     title: "Circular Industrial Materials & Recycling",
-    desc: "Promoting circular economy principles through 100% recyclable structural steel, reconditioned heavy machinery buy-back programs, and metal scrap recovery.",
+    desc: "Promoting circular economy principles through 100% recyclable structural steel, reconditioned heavy machinery buy back programs, and metal scrap recovery.",
     features: [
       "Supplying electric arc furnace (EAF) steel manufactured with 85%+ recycled scrap",
-      "Refurbishment and life-extension programs for heavy industrial earthmoving plants",
-      "Facilitating closed-loop industrial metal and polymer recycling for client factories",
+      "Refurbishment and life extension programs for heavy industrial earthmoving plants",
+      "Facilitating closed loop industrial metal and polymer recycling for client factories",
     ],
   },
   {
     icon: Package,
     title: "Sustainable Industrial Packaging Logistics",
-    desc: "Eliminating single-use plastics and non-biodegradable packing materials in bulk freight transit, replacing them with returnable steel crates and reusable timber dunnage.",
+    desc: "Eliminating single use plastics and non biodegradable packing materials in bulk freight transit, replacing them with returnable steel crates and reusable timber dunnage.",
     features: [
-      "FSC-certified timber pallets and returnable steel transport containers",
-      "Bio-based protective anti-corrosion barrier papers and recyclable plastic wrapping",
+      "FSC certified timber pallets and returnable steel transport containers",
+      "Bio based protective anti corrosion barrier papers and recyclable plastic wrapping",
       "Optimized freight routing reducing total diesel fuel emissions per delivered ton",
     ],
   },
@@ -102,7 +102,7 @@ export default function MaxPakSustainabilityPage() {
                 className="text-[16px] sm:text-[18px] font-medium leading-relaxed mb-7"
                 style={{ color: theme.textMuted }}
               >
-                At Max Pak Corporation, industrial excellence and environmental stewardship go hand-in-hand. Through energy-efficient IE4 machinery, ISO 14001 supply chain vetting, circular steel recycling, and sustainable packaging logistics, we help clients build cleaner, greener industrial enterprises.
+                At Max Pak Corporation, industrial excellence and environmental stewardship go hand in hand. Through energy efficient IE4 machinery, ISO 14001 supply chain vetting, circular steel recycling, and sustainable packaging logistics, we help clients build cleaner, greener industrial enterprises.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -145,7 +145,7 @@ export default function MaxPakSustainabilityPage() {
                     style={{ borderColor: theme.border }}
                   >
                     <p className="text-[13px] font-extrabold uppercase tracking-wider mb-1 text-[#16A34A]">
-                      ISO 14001 &amp; Eco-Design Aligned
+                      ISO 14001 &amp; Eco Design Aligned
                     </p>
                     <p
                       className="text-[15.5px] font-extrabold"
@@ -216,7 +216,7 @@ export default function MaxPakSustainabilityPage() {
               className="text-[16px] sm:text-[17px] font-medium leading-relaxed"
               style={{ color: theme.textMuted }}
             >
-              Energy-efficient machinery, environmentally audited steel mills, circular metal recycling, and eco-friendly freight packaging.
+              Energy efficient machinery, environmentally audited steel mills, circular metal recycling, and eco friendly freight packaging.
             </p>
           </div>
 
@@ -278,7 +278,7 @@ export default function MaxPakSustainabilityPage() {
       <MaxPakCTABanner
         eyebrow="ADVANCE YOUR INDUSTRIAL FACILITY TOWARDS ISO 14001 & 50001"
         title="Partner In Green Industrial Procurement"
-        description="Receive full lifecycle energy audits, low-emission machinery alternatives, and certified recycled steel options."
+        description="Receive full lifecycle energy audits, low emission machinery alternatives, and certified recycled steel options."
         primaryLabel="Request Green Scoping"
         primaryHref="/group-companies/max-pak-corrpration/contact?topic=Green+Industrial+Procurement+Scoping"
       />

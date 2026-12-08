@@ -35,30 +35,30 @@ const ABOUT_STATS = [
 const CORE_VALUES = [
   {
     icon: Brain,
-    title: "AI-First Architectural Innovation",
+    title: "AI First Architectural Innovation",
     desc: "Architecting intelligent software systems that automate manual operations, extract predictive insights from unstructured data, and generate defensible competitive advantages.",
   },
   {
     icon: ShieldCheck,
-    title: "Zero-Trust Security & Integrity",
-    desc: "Enforcing SOC-2 and ISO 27001 compliance, end-to-end AES-256 data encryption, automated vulnerability patching, and strict enterprise privacy standards.",
+    title: "Zero Trust Security & Integrity",
+    desc: "Enforcing SOC-2 and ISO 27001 compliance, end to end AES-256 data encryption, automated vulnerability patching, and strict enterprise privacy standards.",
   },
   {
     icon: Cloud,
-    title: "Scalable Multi-Cloud Infrastructure",
-    desc: "Designing resilient microservices on Kubernetes, serverless event streams, and multi-cloud frameworks engineered for zero downtime under hyper-scale concurrency.",
+    title: "Scalable Multi Cloud Infrastructure",
+    desc: "Designing resilient microservices on Kubernetes, serverless event streams, and multi cloud frameworks engineered for zero downtime under hyper scale concurrency.",
   },
   {
     icon: Code2,
     title: "Agile Software Engineering Rigor",
-    desc: "Deploying rapid bi-weekly sprint releases, automated CI/CD unit testing, peer code reviews, Git branching protocols, and transparent client engineering telemetry.",
+    desc: "Deploying rapid bi weekly sprint releases, automated CI/CD unit testing, peer code reviews, Git branching protocols, and transparent client engineering telemetry.",
   },
 ];
 
 const WHY_CHOOSE_US = [
   {
-    title: "Air-Gapped On-Premises AI Inference",
-    desc: "Deploy proprietary large language models and cognitive agents on private on-premises GPU infrastructure with guaranteed zero data leakage.",
+    title: "Air Gapped On Premises AI Inference",
+    desc: "Deploy proprietary large language models and cognitive agents on private on premises GPU infrastructure with guaranteed zero data leakage.",
   },
   {
     title: "SOC-2 Type II & ISO 27001 Certified",
@@ -66,11 +66,11 @@ const WHY_CHOOSE_US = [
   },
   {
     title: "Unified Enterprise ERP Ecosystems",
-    desc: "Customized ERP suites integrating general ledgers, barcoded multi-warehouse inventory, automated procurement, and manufacturing BOMs.",
+    desc: "Customized ERP suites integrating general ledgers, barcoded multi warehouse inventory, automated procurement, and manufacturing BOMs.",
   },
   {
     title: "24/7 Site Reliability Engineering (SRE)",
-    desc: "Round-the-clock proactive monitoring, automated anomaly detection, and rapid incident resolution backstopped by guaranteed SLA contracts.",
+    desc: "Round the clock proactive monitoring, automated anomaly detection, and rapid incident resolution backstopped by guaranteed SLA contracts.",
   },
 ];
 
@@ -98,7 +98,7 @@ export default function DigitalZoneAboutPage() {
               Architecting Scalable Digital Ecosystems for Global Scale
             </h1>
             <p className="text-base sm:text-lg text-slate-100 font-normal leading-relaxed mb-5 max-w-2xl">
-              Digital Zoning Corporation is an enterprise technology powerhouse specializing in AI model engineering, mission-critical custom software, integrated ERP platforms, and zero-trust cybersecurity ecosystems.
+              Digital Zoning Corporation is an enterprise technology powerhouse specializing in AI model engineering, mission critical custom software, integrated ERP platforms, and zero trust cybersecurity ecosystems.
             </p>
             <div className="flex flex-wrap items-center gap-3 text-sm text-slate-200 font-semibold">
               <span className="flex items-center gap-1.5">
@@ -151,18 +151,18 @@ export default function DigitalZoneAboutPage() {
             <div className="lg:col-span-6">
               <SectionLabel>Who We Are</SectionLabel>
               <SectionHeading className="mb-4">
-                Engineers, Architects &amp; Researchers Building Next-Gen Systems
+                Engineers, Architects &amp; Researchers Building Next Gen Systems
               </SectionHeading>
 
               <div className="space-y-3.5 text-[15px] sm:text-base text-slate-600 leading-relaxed font-normal">
                 <p>
-                  Digital Zoning Corporation (Pvt) Ltd was established with a singular mission: to provide large-scale organizations with the software engineering rigor, mathematical data science, and cloud resilience required to lead in a software-driven global economy.
+                  Digital Zoning Corporation (Pvt) Ltd was established with a singular mission: to provide large scale organizations with the software engineering rigor, mathematical data science, and cloud resilience required to lead in a software driven global economy.
                 </p>
                 <p>
-                  Our multidisciplinary engineering council comprises senior software architects, machine learning researchers, certified Kubernetes administrators, and zero-trust cybersecurity specialists based across our innovation centers in Lahore, Islamabad, and Karachi.
+                  Our multidisciplinary engineering council comprises senior software architects, machine learning researchers, certified Kubernetes administrators, and zero trust cybersecurity specialists based across our innovation centers in Lahore, Islamabad, and Karachi.
                 </p>
                 <p>
-                  As an integral technology anchor within the Roy &amp; Sons enterprise portfolio, Digital Zoning maintains dedicated R&amp;D testbeds for generative AI inference, high-throughput microservices, and private enterprise networks.
+                  As an integral technology anchor within the Roy &amp; Sons enterprise portfolio, Digital Zoning maintains dedicated R&amp;D testbeds for generative AI inference, high throughput microservices, and private enterprise networks.
                 </p>
               </div>
 
@@ -228,7 +228,7 @@ export default function DigitalZoneAboutPage() {
                       Architecture Blueprinting
                     </span>
                     <p className="text-base font-semibold">
-                      Microservices, event-driven streaming, and zero-trust API gateways.
+                      Microservices, event driven streaming, and zero trust API gateways.
                     </p>
                   </div>
                 </div>
@@ -242,19 +242,19 @@ export default function DigitalZoneAboutPage() {
               </SectionHeading>
 
               <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed font-normal">
-                We believe modern enterprise software must be engineered like critical infrastructure: fault-tolerant, horizontally scalable, and self-healing. Our architecture teams favor clean microservices, automated CI/CD test coverage, and strict API governance.
+                We believe modern enterprise software must be engineered like critical infrastructure: fault tolerant, horizontally scalable, and self healing. Our architecture teams favor clean microservices, automated CI/CD test coverage, and strict API governance.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
                 <div className="p-5 rounded-xl border border-slate-200 bg-[#F8FAFC] shadow-xs">
                   <Zap size={20} className="text-[#00A8E8] mb-2" />
-                  <h4 className="text-base font-bold text-[#061A30]">Event-Driven Streaming</h4>
-                  <p className="text-sm text-slate-600 mt-1 leading-relaxed">High-throughput Kafka and Redis streams handling millions of events/sec.</p>
+                  <h4 className="text-base font-bold text-[#061A30]">Event Driven Streaming</h4>
+                  <p className="text-sm text-slate-600 mt-1 leading-relaxed">High throughput Kafka and Redis streams handling millions of events/sec.</p>
                 </div>
                 <div className="p-5 rounded-xl border border-slate-200 bg-[#F8FAFC] shadow-xs">
                   <Lock size={20} className="text-[#00A8E8] mb-2" />
-                  <h4 className="text-base font-bold text-[#061A30]">Zero-Trust Authorization</h4>
-                  <p className="text-sm text-slate-600 mt-1 leading-relaxed">Mutual TLS, ephemeral cryptographic tokens, and least-privilege RBAC.</p>
+                  <h4 className="text-base font-bold text-[#061A30]">Zero Trust Authorization</h4>
+                  <p className="text-sm text-slate-600 mt-1 leading-relaxed">Mutual TLS, ephemeral cryptographic tokens, and least privilege RBAC.</p>
                 </div>
               </div>
             </div>
@@ -272,7 +272,7 @@ export default function DigitalZoneAboutPage() {
                 Mission Statement
               </h3>
               <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed font-normal">
-                To empower enterprises, financial institutions, and government bodies with intelligent AI automation, robust ERP systems, secure multi-cloud architectures, and mission-critical custom software that accelerate productivity, eliminate technical debt, and unlock continuous digital growth.
+                To empower enterprises, financial institutions, and government bodies with intelligent AI automation, robust ERP systems, secure multi cloud architectures, and mission critical custom software that accelerate productivity, eliminate technical debt, and unlock continuous digital growth.
               </p>
             </div>
 
@@ -282,7 +282,7 @@ export default function DigitalZoneAboutPage() {
                 Our Vision
               </h3>
               <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed font-normal">
-                To be South Asia&apos;s leading AI and digital engineering organization, recognized globally for pioneering ethical artificial intelligence, zero-trust cloud security, and transformative enterprise platforms that move businesses forward.
+                To be South Asia&apos;s leading AI and digital engineering organization, recognized globally for pioneering ethical artificial intelligence, zero trust cloud security, and transformative enterprise platforms that move businesses forward.
               </p>
             </div>
           </div>

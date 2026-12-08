@@ -107,8 +107,8 @@ export default function InverseUnionSolutionsPage() {
               style={{ color: theme.textMuted }}
             >
               Access our complete international portfolio: heavy capital machinery,
-              bulk commodities, chartered multimodal freight, FDA cold-chain reefers,
-              strategic government procurement, and structured trade finance.
+ bulk commodities, chartered multimodal freight, FDA cold chain reefers,
+ strategic government procurement, and structured trade finance.
             </p>
 
             {/* Live Search */}
@@ -511,7 +511,7 @@ export default function InverseUnionSolutionsPage() {
                   className="flex-1 py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider text-white flex items-center justify-center gap-2 transition-all shadow-md hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.blue }}
                 >
-                  <span>Request Landed-Cost Quotation</span>
+                  <span>Request Landed Cost Quotation</span>
                   <ArrowRight size={14} />
                 </Link>
                 <button
@@ -548,8 +548,8 @@ export default function InverseUnionSolutionsPage() {
                 className="text-sm font-medium max-w-xl"
                 style={{ color: theme.textMuted }}
               >
-                We execute verified supplier negotiations, pre-shipment inspections,
-                customs clearance, and bonded door-to-door delivery.
+                We execute verified supplier negotiations, pre shipment inspections,
+ customs clearance, and bonded door to door delivery.
               </p>
             </div>
 

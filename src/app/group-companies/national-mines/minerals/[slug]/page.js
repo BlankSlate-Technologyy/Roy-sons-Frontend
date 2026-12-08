@@ -250,7 +250,7 @@ export default function NationalMinesMineralDetailPage({ params }) {
               Extraction &amp; Processing Pillars for {mineral.name}
             </SectionHeading>
             <p className="text-base sm:text-[17px] font-normal" style={{ color: theme.textMuted }}>
-              Geological extraction, multi-stage crushing, and metallurgical refining tailored for peak commercial purity.
+              Geological extraction, multi stage crushing, and metallurgical refining tailored for peak commercial purity.
             </p>
           </div>
 

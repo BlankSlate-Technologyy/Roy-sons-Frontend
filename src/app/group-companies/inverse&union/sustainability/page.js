@@ -35,7 +35,7 @@ import {
 
 const SUSTAINABILITY_STATS = [
   { value: "40+", label: "Countries Sourced\nWith Green Compliance", icon: Globe },
-  { value: "100%", label: "Ethical Supplier Audit\n& Anti-Forced Labor Verified", icon: ShieldCheck },
+  { value: "100%", label: "Ethical Supplier Audit\n& Anti Forced Labor Verified", icon: ShieldCheck },
   { value: "100%", label: "Paperless Electronic\nPSW Customs Filing", icon: FileText },
   { value: "15+", label: "Years of Responsible\nGlobal Supply Stewardship", icon: Award },
 ];
@@ -43,42 +43,42 @@ const SUSTAINABILITY_STATS = [
 const SUSTAINABILITY_PILLARS = [
   {
     icon: Ship,
-    title: "Carbon-Optimized Ocean & Intermodal Freight",
-    desc: "We partner exclusively with leading global shipping lines utilizing modern LNG-powered eco-vessels, slow-steaming routes, and optimized container packing factors.",
+    title: "Carbon Optimized Ocean & Intermodal Freight",
+    desc: "We partner exclusively with leading global shipping lines utilizing modern LNG powered eco vessels, slow steaming routes, and optimized container packing factors.",
     features: [
-      "Prioritizing fuel-efficient ocean carrier alliances reducing maritime emissions by up to 22%",
+      "Prioritizing fuel efficient ocean carrier alliances reducing maritime emissions by up to 22%",
       "Maximizing Container Utilization Rate (CUR) to prevent redundant container shipping trips",
-      "Intermodal rail freight integration reducing long-haul heavy highway diesel consumption",
+      "Intermodal rail freight integration reducing long haul heavy highway diesel consumption",
     ],
   },
   {
     icon: ShieldCheck,
     title: "100% Ethical Supplier Audits & Fair Trade",
-    desc: "Every international manufacturing partner undergoes rigorous pre-contract ESG audits ensuring safe working conditions, fair wages, and strict environmental compliance.",
+    desc: "Every international manufacturing partner undergoes rigorous pre contract ESG audits ensuring safe working conditions, fair wages, and strict environmental compliance.",
     features: [
       "Zero tolerance for child labor, forced labor, or unsafe industrial working environments",
       "Verification of ISO 14001 environmental management and effluent treatment systems",
-      "Continuous monitoring and transparent traceability across tier-1 and tier-2 suppliers",
+      "Continuous monitoring and transparent traceability across tier 1 and tier 2 suppliers",
     ],
   },
   {
     icon: FileText,
     title: "100% Paperless Digital Trade & Customs Filing",
-    desc: "Pioneering paperless trade administration by adopting electronic Bills of Lading (e-BL), digital Letters of Credit, and automated Pakistan Single Window (PSW) customs filing.",
+    desc: "Pioneering paperless trade administration by adopting electronic Bills of Lading (e BL), digital Letters of Credit, and automated Pakistan Single Window (PSW) customs filing.",
     features: [
       "Complete elimination of physical paper documentation across global trade transactions",
-      "Real-time digital cloud repository for bills of lading, certificates, and invoices",
+      "Real time digital cloud repository for bills of lading, certificates, and invoices",
       "Instant customs clearance filing via electronic WebOC reducing port gate delays",
     ],
   },
   {
     icon: Recycle,
     title: "Sustainable Packaging & Recyclable Materials",
-    desc: "Guiding clients and manufacturers toward biodegradable dunnage, reusable steel strapping, and heat-treated recyclable wooden pallets compliant with ISPM-15.",
+    desc: "Guiding clients and manufacturers toward biodegradable dunnage, reusable steel strapping, and heat treated recyclable wooden pallets compliant with ISPM-15.",
     features: [
-      "ISPM-15 certified eco-friendly heat-treated timber pallets avoiding chemical fumigants",
+      "ISPM-15 certified eco friendly heat treated timber pallets avoiding chemical fumigants",
       "Transitioning to 100% recyclable stretch film and biodegradable carton cushioning",
-      "Zero-waste container loading guidelines minimizing packaging discarded at destination",
+      "Zero waste container loading guidelines minimizing packaging discarded at destination",
     ],
   },
 ];
@@ -101,7 +101,7 @@ export default function InverseUnionSustainabilityPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                At Inverse &amp; Union Trading, responsible commerce is at the center of international trade. Through carbon-optimized maritime routes, 100% ethical supplier auditing, paperless electronic customs filing, and eco-friendly packaging, we deliver cross-border trade that protects our planet.
+                At Inverse &amp; Union Trading, responsible commerce is at the center of international trade. Through carbon optimized maritime routes, 100% ethical supplier auditing, paperless electronic customs filing, and eco friendly packaging, we deliver cross border trade that protects our planet.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -137,7 +137,7 @@ export default function InverseUnionSustainabilityPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#071A33]/85 via-transparent to-transparent flex items-end p-6">
                   <div className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full" style={{ borderColor: theme.border }}>
                     <p className="text-xs font-black uppercase tracking-wider mb-1 text-[#00D2C8]">
-                      Eco-Maritime Logistics
+                      Eco Maritime Logistics
                     </p>
                     <p className="text-sm font-bold" style={{ color: theme.navyDark }}>
                       Paperless Trade · Ethical Sourcing · LNG Carrier Routes
@@ -185,7 +185,7 @@ export default function InverseUnionSustainabilityPage() {
             <SectionLabel center>Green Logistics Framework</SectionLabel>
             <SectionHeading center className="mb-4">Our 4 Pillars of Sustainable International Trade</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              Eco-maritime routing, 100% ethical supplier accountability, paperless customs clearance, and sustainable cargo packaging.
+              Eco maritime routing, 100% ethical supplier accountability, paperless customs clearance, and sustainable cargo packaging.
             </p>
           </div>
 
@@ -233,7 +233,7 @@ export default function InverseUnionSustainabilityPage() {
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#0080FF]">
-                TRANSITION TO LOW-CARBON GLOBAL SUPPLY CHAINS
+                TRANSITION TO LOW CARBON GLOBAL SUPPLY CHAINS
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navyDark }}>
                 Switch To Ethical &amp; Green Global Procurement

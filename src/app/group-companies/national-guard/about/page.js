@@ -44,11 +44,11 @@ const CORE_VALUES = [
   {
     icon: Target,
     title: "Vigilance & Precision",
-    desc: "Maintaining constant alert readiness with real-time GPS check-ins, hourly log registers, and automated digital supervisory audits.",
+    desc: "Maintaining constant alert readiness with real time GPS check ins, hourly log registers, and automated digital supervisory audits.",
   },
   {
     icon: GraduationCap,
-    title: "Ex-Military Training",
+    title: "Ex Military Training",
     desc: "Guards are trained by retired military and law enforcement drill instructors in weapon safety, fire drill response, and emergency defense.",
   },
   {
@@ -64,12 +64,12 @@ const PILLARS = [
     desc: "National Guard Security Services (Pvt) Ltd holds complete Ministry of Interior licensing and operates under strict compliance with all private security regulatory bodies.",
   },
   {
-    title: "Dedicated On-Site & Area Supervision",
+    title: "Dedicated On Site & Area Supervision",
     desc: "Every deployment is backed by dynamic mobile supervisors conducting surprise day & night inspections to ensure complete adherence to standard operating procedures.",
   },
   {
     title: "Tailored Security Architecture",
-    desc: "We perform full on-site threat surveys to customize physical guard placements, gate access protocols, CCTV coverage zones, and perimeter patrol routes.",
+    desc: "We perform full on site threat surveys to customize physical guard placements, gate access protocols, CCTV coverage zones, and perimeter patrol routes.",
   },
 ];
 
@@ -263,8 +263,8 @@ export default function NationalGuardAboutPage() {
                   style={{ color: theme.textMuted }}
                 >
                   To be the benchmark private security enterprise in Pakistan, renowned for
-                  impeccable guard discipline, ethical conduct, rapid crisis intervention, and
-                  client-first security governance.
+ impeccable guard discipline, ethical conduct, rapid crisis intervention, and
+ client first security governance.
                 </p>
               </div>
             </div>

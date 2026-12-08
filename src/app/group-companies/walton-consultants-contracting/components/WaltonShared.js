@@ -503,7 +503,7 @@ export function WaltonFooter() {
         <div className="mx-auto max-w-screen-xl flex flex-wrap items-center justify-between gap-4 text-xs">
           <div className="flex items-center gap-2 text-[#C5A059] font-bold uppercase tracking-wider">
             <Award size={16} />
-            <span>Pakistan Engineering Council (PEC) Category C-A (No Limit) Constructor</span>
+            <span>Pakistan Engineering Council (PEC) Category C A (No Limit) Constructor</span>
           </div>
           <div className="flex items-center gap-6 text-slate-300">
             <span className="flex items-center gap-1.5">

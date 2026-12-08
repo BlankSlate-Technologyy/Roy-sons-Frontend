@@ -274,7 +274,7 @@ export default function NeomCityHomePage() {
               Smart City Master Developments
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-600 font-medium mt-3 leading-relaxed">
-              Explore master-planned urban districts, financial business bays, zero-carbon residential enclaves, Special Economic Zones, and clean energy microgrids engineered under LEED Platinum benchmarks.
+              Explore master planned urban districts, financial business bays, zero carbon residential enclaves, Special Economic Zones, and clean energy microgrids engineered under LEED Platinum benchmarks.
             </p>
           </div>
 
@@ -501,7 +501,7 @@ export default function NeomCityHomePage() {
               Urban Planning &amp; Smart Infrastructure Services
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-600 font-medium mt-3 leading-relaxed">
-              Full-lifecycle urban delivery from GIS spatial zoning and subterranean trunk utilities to centralized district cooling and municipal digital twin operations.
+              Full lifecycle urban delivery from GIS spatial zoning and subterranean trunk utilities to centralized district cooling and municipal digital twin operations.
             </p>
           </div>
 
@@ -616,7 +616,7 @@ export default function NeomCityHomePage() {
                 Subterranean Utility Tunnels &amp; Digital Twins
               </SectionHeading>
               <p className="text-[15.5px] text-slate-600 leading-relaxed font-medium">
-                Traditional cities suffer perpetual road excavations for utility repairs. Neom City Corporation engineers walkable, multi-compartment subterranean reinforced-concrete utility conduits integrated with real-time digital twins.
+                Traditional cities suffer perpetual road excavations for utility repairs. Neom City Corporation engineers walkable, multi compartment subterranean reinforced concrete utility conduits integrated with real time digital twins.
               </p>
 
               <div className="space-y-3 pt-1">
@@ -630,7 +630,7 @@ export default function NeomCityHomePage() {
                       Walkable Underground Utility Tunnels
                     </h4>
                     <p className="text-[14px] text-slate-600 mt-1 leading-relaxed">
-                      Dedicated service bays for potable water, district cooling mains, 132kV power, and multi-tenant fiber conduits with automated sensor monitoring.
+                      Dedicated service bays for potable water, district cooling mains, 132kV power, and multi tenant fiber conduits with automated sensor monitoring.
                     </p>
                   </div>
                 </div>
@@ -645,7 +645,7 @@ export default function NeomCityHomePage() {
                       Unified Municipal Digital Twin Operations
                     </h4>
                     <p className="text-[14px] text-slate-600 mt-1 leading-relaxed">
-                      Real-time 3D telemetry of traffic flows, power microgrid load balancing, water pressure diagnostics, and air quality across every urban sector.
+                      Real time 3D telemetry of traffic flows, power microgrid load balancing, water pressure diagnostics, and air quality across every urban sector.
                     </p>
                   </div>
                 </div>
@@ -660,7 +660,7 @@ export default function NeomCityHomePage() {
                       Sponge City Stormwater Hydrology
                     </h4>
                     <p className="text-[14px] text-slate-600 mt-1 leading-relaxed">
-                      Permeable pavements and landscaped bio-retention swales capture rainwater, preventing urban flooding while recharging natural aquifers.
+                      Permeable pavements and landscaped bio retention swales capture rainwater, preventing urban flooding while recharging natural aquifers.
                     </p>
                   </div>
                 </div>
@@ -689,10 +689,10 @@ export default function NeomCityHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-8">
             <SectionLabel center>Strategic Concession Sectors</SectionLabel>
             <SectionHeading center>
-              Next-Generation Urban Master Solutions
+              Next Generation Urban Master Solutions
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-600 font-medium mt-3 leading-relaxed">
-              Engineering specialized urban districts tailored to macroeconomic investment, export-oriented industrial growth, and sustainable living standards.
+              Engineering specialized urban districts tailored to macroeconomic investment, export oriented industrial growth, and sustainable living standards.
             </p>
           </div>
 
@@ -746,7 +746,7 @@ export default function NeomCityHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-8">
             <SectionLabel center>Master Concession Roadmap</SectionLabel>
             <SectionHeading center>
-              Our 6-Stage Urban Lifecycle Model
+              Our 6 Stage Urban Lifecycle Model
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-600 font-medium mt-3 leading-relaxed">
               From topographic feasibility assessment to digital twin municipal governance, our phased methodology ensures disciplined execution and resilient capital yields.
@@ -832,7 +832,7 @@ export default function NeomCityHomePage() {
             Partner With Pakistan&apos;s Leading Smart Metropolis Developer
           </h2>
           <p className="text-[15.5px] sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-            Whether you represent a municipal authority commissioning a 10,000-hectare smart city masterplan or an institutional investor seeking commercial land concessions, Neom City Corporation delivers turnkey urban excellence.
+            Whether you represent a municipal authority commissioning a 10,000 hectare smart city masterplan or an institutional investor seeking commercial land concessions, Neom City Corporation delivers turnkey urban excellence.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button

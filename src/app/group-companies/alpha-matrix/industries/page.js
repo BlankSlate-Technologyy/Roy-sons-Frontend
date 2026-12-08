@@ -64,7 +64,7 @@ export default function AlphaMatrixIndustriesOverviewPage() {
                 Critical Sectors We Fortify &amp; Safeguard
               </h1>
               <p className="text-base sm:text-lg font-medium leading-relaxed max-w-3xl" style={{ color: "#E2E8F0" }}>
-                Alpha Matrix protects 12 mission-critical national defense, utility, transit, and sovereign industrial sectors with turnkey physical security, electronic countermeasures, and autonomous surveillance.
+                Alpha Matrix protects 12 mission critical national defense, utility, transit, and sovereign industrial sectors with turnkey physical security, electronic countermeasures, and autonomous surveillance.
               </p>
             </div>
 
@@ -107,7 +107,7 @@ export default function AlphaMatrixIndustriesOverviewPage() {
                 Specialized Sector Architectures
               </h2>
               <p className="text-base text-slate-700 font-medium mt-2 max-w-2xl leading-relaxed">
-                Select a sector to explore custom-engineered perimeter matrices, surveillance specifications, and compliance standards.
+                Select a sector to explore custom engineered perimeter matrices, surveillance specifications, and compliance standards.
               </p>
             </div>
 
@@ -220,7 +220,7 @@ export default function AlphaMatrixIndustriesOverviewPage() {
                 Fortify Your Sector Infrastructure
               </h2>
               <p className="text-base font-medium leading-relaxed" style={{ color: "#CBD5E1" }}>
-                Connect with our mission-critical defense engineers for an on-site survey, vulnerability analysis, and customized physical &amp; cyber security deployment.
+                Connect with our mission critical defense engineers for an on site survey, vulnerability analysis, and customized physical &amp; cyber security deployment.
               </p>
             </div>
 

@@ -131,7 +131,7 @@ const REGULATORY_SERVICES = [
     tag: "Affairs Management",
     deliverables: [
       "Liaison and representation before regulatory authorities (DRAP/MOH)",
-      "Post-marketing variation submissions (Major & Minor variations)",
+      "Post marketing variation submissions (Major & Minor variations)",
       "Labeling, package insert, and artwork regulatory compliance",
       "Continuous statutory regulatory intelligence and monitoring",
     ],
@@ -147,7 +147,7 @@ const REGULATORY_SERVICES = [
     deliverables: [
       "WHO-cGMP, PIC/S, and national regulatory gap analysis audits",
       "Quality Management Systems (QMS) alignment and review",
-      "Pre-inspection audits and official regulatory audit readiness",
+      "Pre inspection audits and official regulatory audit readiness",
       "Data integrity, HVAC, and cleanroom qualification oversight",
     ],
     image: "/gatwaychosse us.png",
@@ -161,7 +161,7 @@ const REGULATORY_SERVICES = [
     tag: "CTD & Dossiers",
     deliverables: [
       "CTD / eCTD Dossier compilation (Modules 1 through 5)",
-      "Quality Overall Summary (QOS) & Non-Clinical / Clinical Summaries",
+      "Quality Overall Summary (QOS) & Non Clinical / Clinical Summaries",
       "Site Master Files (SMF) and Validation Master Plans (VMP)",
       "Certificate of Pharmaceutical Product (CoPP) and Free Sale Certificates",
     ],
@@ -175,7 +175,7 @@ const REGULATORY_SERVICES = [
     icon: Award,
     tag: "Strategic Advisory",
     deliverables: [
-      "High-level regulatory risk assessments and mitigation strategies",
+      "High level regulatory risk assessments and mitigation strategies",
       "Interpretation of complex statutory guidelines and policy changes",
       "Advisory on technical drug master file (DMF) queries and rectifications",
       "Dispute resolution and formal authority appeal assistance",
@@ -205,7 +205,7 @@ const REGULATORY_SERVICES = [
     icon: TrendingUp,
     tag: "Market Planning",
     deliverables: [
-      "Multi-market regulatory roadmaps and fast-track approval planning",
+      "Multi market regulatory roadmaps and fast track approval planning",
       "Product lifecycle management and patent expiration strategy",
       "Cost, timeline, and risk optimization for new product launches",
       "Global regulatory harmonization for export target destinations",
@@ -242,7 +242,7 @@ const COMPLIANCE_STEPS = [
   {
     step: "04",
     title: "Approval, Licensing & Lifecycle Compliance",
-    desc: "Receipt of official licenses, registration certificates, and ongoing post-approval lifecycle and renewal management.",
+    desc: "Receipt of official licenses, registration certificates, and ongoing post approval lifecycle and renewal management.",
   },
 ];
 
@@ -293,22 +293,22 @@ export default function GatewayServicesPage() {
     >
       <style>{`
         @keyframes sectionFadeUp {
-          from {
-            opacity: 0;
-            transform: translateY(45px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-        .section-animate {
-          opacity: 0;
-          will-change: transform, opacity;
-        }
-        .animate-section-fade {
-          animation: sectionFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
+ from {
+ opacity: 0;
+ transform: translateY(45px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+ .section animate {
+ opacity: 0;
+ will change: transform, opacity;
+ }
+ .animate section fade {
+ animation: sectionFadeUp 0.85s cubic bezier(0.16, 1, 0.3, 1) forwards;
+ }
       `}</style>
 
       {/* Navbar */}
@@ -411,7 +411,7 @@ export default function GatewayServicesPage() {
                   <p
                     className="text-xs font-bold uppercase tracking-wider mb-1 text-[#34D399]"
                   >
-                    End-to-End Regulatory Support
+                    End to End Regulatory Support
                   </p>
                   <p className="text-sm font-bold text-white">
                     From Licensing &amp; Dossiers to Authority Compliance
@@ -656,7 +656,7 @@ export default function GatewayServicesPage() {
               className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4"
               style={{ color: COLORS.primary }}
             >
-              Our 4-Stage Regulatory Pathway
+              Our 4 Stage Regulatory Pathway
             </h2>
             <p className="text-base font-medium" style={{ color: COLORS.textGray }}>
               A disciplined, transparent workflow ensuring regulatory accuracy from initial assessment to final approval.

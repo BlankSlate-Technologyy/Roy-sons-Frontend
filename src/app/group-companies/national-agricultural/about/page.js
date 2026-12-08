@@ -39,22 +39,22 @@ const CORE_VALUES = [
   {
     icon: Sprout,
     title: "Agronomic Integrity",
-    desc: "Empowering agricultural producers with mechanized tools, high-germination certified seeds, and precision farming techniques that ensure verifiable yield increases.",
+    desc: "Empowering agricultural producers with mechanized tools, high germination certified seeds, and precision farming techniques that ensure verifiable yield increases.",
   },
   {
     icon: Droplets,
     title: "Water Stewardship",
-    desc: "Deploying high-efficiency drip and solar center-pivot irrigation networks that reduce water waste by up to 50% across arid and canal-tail regions.",
+    desc: "Deploying high efficiency drip and solar center pivot irrigation networks that reduce water waste by up to 50% across arid and canal tail regions.",
   },
   {
     icon: Leaf,
     title: "Regenerative Soil Care",
-    desc: "Balancing crop nutrition with organic compost, bio-fertilizers, and regenerative crop rotation protocols that restore long-term soil microbiomes.",
+    desc: "Balancing crop nutrition with organic compost, bio fertilizers, and regenerative crop rotation protocols that restore long term soil microbiomes.",
   },
   {
     icon: Award,
     title: "National Food Security",
-    desc: "Delivering certified disease-free livestock genetics, hygienic milk cold-chain logistics, and farm-to-processor reliability across Pakistan.",
+    desc: "Delivering certified disease free livestock genetics, hygienic milk cold chain logistics, and farm to processor reliability across Pakistan.",
   },
 ];
 
@@ -190,7 +190,7 @@ export default function NationalAgriculturalAboutPage() {
               </p>
 
               <p className="text-[15px] sm:text-base font-normal leading-relaxed mb-5" style={{ color: theme.textMuted }}>
-                Our operations encompass GPS laser land leveling fleets, high-efficiency solar drip and pivot irrigation systems, elite Holstein and pure Sahiwal dairy genetics, certified hybrid seed multiplication, and mobile on-site soil testing laboratories.
+                Our operations encompass GPS laser land leveling fleets, high efficiency solar drip and pivot irrigation systems, elite Holstein and pure Sahiwal dairy genetics, certified hybrid seed multiplication, and mobile on site soil testing laboratories.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
@@ -200,7 +200,7 @@ export default function NationalAgriculturalAboutPage() {
                 </div>
                 <div className="flex items-center gap-2.5 p-3.5 rounded-xl border bg-white shadow-xs" style={{ borderColor: theme.border }}>
                   <CheckCircle2 size={18} style={{ color: theme.primaryMid }} className="flex-shrink-0" />
-                  <span className="text-sm sm:text-[15px] font-semibold text-slate-800">Certified Disease-Free Genetics</span>
+                  <span className="text-sm sm:text-[15px] font-semibold text-slate-800">Certified Disease Free Genetics</span>
                 </div>
               </div>
 
@@ -239,7 +239,7 @@ export default function NationalAgriculturalAboutPage() {
                   Our Mission
                 </h3>
                 <p className="text-[15px] sm:text-base font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-                  To modernize Pakistan&apos;s agricultural and livestock sectors by deploying high-efficiency mechanization, water-saving irrigation, scientific herd genetics, and certified crop inputs that double farm profitability and safeguard natural resources.
+                  To modernize Pakistan&apos;s agricultural and livestock sectors by deploying high efficiency mechanization, water saving irrigation, scientific herd genetics, and certified crop inputs that double farm profitability and safeguard natural resources.
                 </p>
               </div>
             </div>

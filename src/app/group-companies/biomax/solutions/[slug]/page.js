@@ -275,7 +275,7 @@ export default function BiomaxSolutionDetailPage({ params }) {
               Four Pillars of {solution.shortTitle} Excellence
             </h2>
             <p className="text-[14px] text-[#1F4E68]">
-              Engineered with world-class components to ensure analytical precision and unyielding dependability.
+              Engineered with world class components to ensure analytical precision and unyielding dependability.
             </p>
           </div>
 
@@ -405,7 +405,7 @@ export default function BiomaxSolutionDetailPage({ params }) {
               DEPLOYMENT PROTOCOL
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-[#165B7E] tracking-tight">
-              4-Stage Quality Assurance &amp; Installation
+              4 Stage Quality Assurance &amp; Installation
             </h2>
             <p className="text-[14px] text-[#1F4E68]">
               From initial lab evaluation to certified IQ/OQ validation and annual calibration.
@@ -492,7 +492,7 @@ export default function BiomaxSolutionDetailPage({ params }) {
                 Ready to Equip Your Lab with {solution.title}?
               </h2>
               <p className="text-[14.5px] text-[#D0E2EE]/90 max-w-2xl">
-                Contact our biomedical and scientific application specialists today to request formal quotation proposals, technical tender specifications, or schedule an on-site demonstration.
+                Contact our biomedical and scientific application specialists today to request formal quotation proposals, technical tender specifications, or schedule an on site demonstration.
               </p>
             </div>
             <div className="lg:col-span-4 flex lg:justify-end gap-3 flex-wrap">

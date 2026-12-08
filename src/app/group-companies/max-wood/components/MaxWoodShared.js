@@ -58,9 +58,9 @@ export const FOOTER_SERVICES = [
   { label: "Bespoke Luxury Residential Furniture Manufacturing", href: "/group-companies/max-wood/services#custom-furniture" },
   { label: "Corporate Executive Office Fitouts & Workstations", href: "/group-companies/max-wood/services#office-furniture" },
   { label: "Turnkey Luxury Interior Architecture & Design", href: "/group-companies/max-wood/services#interior-design" },
-  { label: "Hospitality & 5-Star Hotel Furniture Fitouts", href: "/group-companies/max-wood/services#hospitality-furniture" },
+  { label: "Hospitality & 5 Star Hotel Furniture Fitouts", href: "/group-companies/max-wood/services#hospitality-furniture" },
   { label: "Architectural Wood Paneling & Fluted Ceilings", href: "/group-companies/max-wood/services#architectural-woodwork" },
-  { label: "Modular High-Gloss Kitchens & Smart Wardrobes", href: "/group-companies/max-wood/services#modular-kitchens" },
+  { label: "Modular High Gloss Kitchens & Smart Wardrobes", href: "/group-companies/max-wood/services#modular-kitchens" },
 ];
 
 export function SectionLabel({ children, center }) {
@@ -307,7 +307,7 @@ export function MaxWoodFooter() {
             </Link>
 
             <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Crafting premium furniture and transforming modern spaces. Specializing in bespoke luxury residential furniture, corporate office fitouts, 5-star hospitality interiors, architectural woodwork, and 5-axis CNC joinery across 30+ cities.
+              Crafting premium furniture and transforming modern spaces. Specializing in bespoke luxury residential furniture, corporate office fitouts, 5 star hospitality interiors, architectural woodwork, and 5 axis CNC joinery across 30+ cities.
             </p>
 
             <div className="flex items-center gap-2.5">
@@ -443,8 +443,8 @@ export function MaxWoodTeamSection({ className = "" }) {
       affiliation: "MAX Wood Production Facility",
       image: "/images/walton/team_01_tariq.jpg",
       experience: "22+ Years",
-      specialization: "5-Axis CNC Precision Milling, Kiln Dehumidification & Structural Hardwoods",
-      quote: "Achieving true millimeter joinery precision requires seasoned artisan patience alongside cutting-edge computer engineering.",
+      specialization: "5 Axis CNC Precision Milling, Kiln Dehumidification & Structural Hardwoods",
+      quote: "Achieving true millimeter joinery precision requires seasoned artisan patience alongside cutting edge computer engineering.",
     },
     {
       name: "Ar. Sara Khan",
@@ -453,7 +453,7 @@ export function MaxWoodTeamSection({ className = "" }) {
       image: "/images/walton/team_03_sara.jpg",
       experience: "12+ Years",
       specialization: "LOD 400 Spatial Modeling, Turnkey Luxury Interiors & Fluted Cladding",
-      quote: "We don't just supply furniture — we architect harmonious living environments that uplift human well-being.",
+      quote: "We don't just supply furniture, we architect harmonious living environments that uplift human well being.",
     },
   ];
 

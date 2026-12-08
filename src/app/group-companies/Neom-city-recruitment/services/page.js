@@ -34,17 +34,17 @@ import {
 const RECRUITMENT_SERVICES = [
   {
     id: "executive-search",
-    title: "Executive Search & C-Suite Headhunting",
+    title: "Executive Search & C Suite Headhunting",
     subtitle: "Boardroom Directors, CEOs, CTOs & General Managers",
-    desc: "Discreet, retained executive search and leadership advisory identifying high-impact visionary executives to drive enterprise growth and transformation.",
+    desc: "Discreet, retained executive search and leadership advisory identifying high impact visionary executives to drive enterprise growth and transformation.",
     image: "/neomrecruitment/hero_executive_search.jpg",
     tag: "Executive Search",
     icon: UserSearch,
     deliverables: [
       "Confidential market mapping and peer benchmarking across target global sectors",
-      "In-depth competency-based interviews and psychometric leadership assessments",
+      "In depth competency based interviews and psychometric leadership assessments",
       "Executive compensation benchmarking and employment contract negotiation support",
-      "90-day structured executive onboarding and leadership integration reviews",
+      "90 day structured executive onboarding and leadership integration reviews",
     ],
   },
   {
@@ -56,25 +56,25 @@ const RECRUITMENT_SERVICES = [
     tag: "Overseas Mobility",
     icon: Globe2,
     deliverables: [
-      "End-to-end embassy visa processing, medical clearance, and degree attestation",
-      "Comprehensive pre-departure technical trade testing and safety orientation",
+      "End to end embassy visa processing, medical clearance, and degree attestation",
+      "Comprehensive pre departure technical trade testing and safety orientation",
       "Full compliance with Bureau of Emigration and Overseas Employment regulations",
-      "Turnkey charter flight logistics and on-ground camp reception coordination",
+      "Turnkey charter flight logistics and on ground camp reception coordination",
     ],
   },
   {
     id: "talent-acquisition",
     title: "Enterprise Talent Acquisition & RPO",
     subtitle: "Volume Hiring, Sourcing Campaigns & Candidate Screening",
-    desc: "Recruitment Process Outsourcing (RPO) and full-cycle talent acquisition managing high-volume hiring campaigns with rapid time-to-fill turnaround.",
+    desc: "Recruitment Process Outsourcing (RPO) and full cycle talent acquisition managing high volume hiring campaigns with rapid time to fill turnaround.",
     image: "/neomrecruitment/card_tech.jpg",
     tag: "Talent Acquisition",
     icon: Users,
     deliverables: [
-      "AI-powered Applicant Tracking System (ATS) screening and candidate shortlisting",
-      "Standardized multi-tier technical interviews and domain skill testing",
-      "Comprehensive 360-degree employment background and reference verification",
-      "Structured candidate onboarding workflows ensuring zero first-day dropouts",
+      "AI powered Applicant Tracking System (ATS) screening and candidate shortlisting",
+      "Standardized multi tier technical interviews and domain skill testing",
+      "Comprehensive 360 degree employment background and reference verification",
+      "Structured candidate onboarding workflows ensuring zero first day dropouts",
     ],
   },
   {
@@ -87,21 +87,21 @@ const RECRUITMENT_SERVICES = [
     icon: MessageSquare,
     deliverables: [
       "Formulation of legally compliant corporate HR manuals and disciplinary codes",
-      "Industry-specific salary and benefits benchmarking surveys across Pakistan & GCC",
+      "Industry specific salary and benefits benchmarking surveys across Pakistan & GCC",
       "Balanced Scorecard (BSC) and Key Performance Indicator (KPI) framework design",
       "Labor law compliance audits and workplace dispute resolution advisory",
     ],
   },
   {
     id: "staffing-solutions",
-    title: "Contractual & Project-Based Staffing",
+    title: "Contractual & Project Based Staffing",
     subtitle: "Flexible Manpower, Turnaround Teams & Temporary Staff",
-    desc: "Supplying vetted contract professionals, site engineers, IT developers, and administrative personnel for project-based and seasonal enterprise requirements.",
+    desc: "Supplying vetted contract professionals, site engineers, IT developers, and administrative personnel for project based and seasonal enterprise requirements.",
     image: "/neomrecruitment/card_oilfield.jpg",
     tag: "Contract Staffing",
     icon: ClipboardList,
     deliverables: [
-      "Rapid deployment of pre-vetted technical teams within 48 to 72 hours",
+      "Rapid deployment of pre vetted technical teams within 48 to 72 hours",
       "Complete employer of record (EOR) liability management by Neom Recruitment",
       "Flexible contract duration scaling seamlessly up or down with project phases",
       "Replacement guarantee for any staff member failing to meet performance benchmarks",
@@ -111,14 +111,14 @@ const RECRUITMENT_SERVICES = [
     id: "payroll-outsourcing",
     title: "Payroll & HR Operations Outsourcing",
     subtitle: "Tax Withholdings, EOBI / Social Security & Benefits Admin",
-    desc: "Automated, cloud-based payroll processing, statutory tax compliance, employee benefits administration, and complete third-party personnel recordkeeping.",
+    desc: "Automated, cloud based payroll processing, statutory tax compliance, employee benefits administration, and complete third party personnel recordkeeping.",
     image: "/neomrecruitment/card_mobilize.jpg",
     tag: "Payroll Outsourcing",
     icon: FileCheck,
     deliverables: [
-      "Accurate multi-currency salary computation, overtime, and electronic direct deposit",
+      "Accurate multi currency salary computation, overtime, and electronic direct deposit",
       "Monthly statutory deductions: FBR Income Tax, EOBI, and Provincial Social Security (PESSI/SESSI)",
-      "Digital employee self-service (ESS) portal for payslips, tax certificates, and leave",
+      "Digital employee self service (ESS) portal for payslips, tax certificates, and leave",
       "Strict data confidentiality and GDPR / ISO 27001 security compliance",
     ],
   },
@@ -161,7 +161,7 @@ export default function NeomRecruitmentServicesPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                From C-suite executive search and mass overseas workforce deployment for giga-projects in Saudi Arabia to full-cycle talent acquisition, contractual staffing, and payroll outsourcing, Neom City Recruitment Consultants delivers world-class talent solutions.
+                From C suite executive search and mass overseas workforce deployment for giga projects in Saudi Arabia to full cycle talent acquisition, contractual staffing, and payroll outsourcing, Neom City Recruitment Consultants delivers world class talent solutions.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -353,7 +353,7 @@ export default function NeomRecruitmentServicesPage() {
                 ENTERPRISE WORKFORCE DEPLOYMENT &amp; HEADHUNTING
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navyDark }}>
-                Build Your High-Performance Workforce Today
+                Build Your High Performance Workforce Today
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
                 Speak with our senior recruitment partners to initiate talent mapping, technical trade assessments, and overseas mobilization.

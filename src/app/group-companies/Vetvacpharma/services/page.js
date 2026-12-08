@@ -47,8 +47,8 @@ const SERVICE_HIGHLIGHTS = [
   },
   {
     icon: ThermometerSnowflake,
-    title: "Unbroken 2°C–8°C Cold Chain",
-    desc: "Continuous temperature-controlled distribution networks guaranteeing peak potency from lab to farm gate.",
+    title: "Unbroken 2°C to 8°C Cold Chain",
+    desc: "Continuous temperature controlled distribution networks guaranteeing peak potency from lab to farm gate.",
   },
   {
     icon: Microscope,
@@ -109,7 +109,7 @@ export default function VetvacServicesOverviewPage() {
             </h1>
 
             <p className="text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-              Delivering pharmaceutical-grade biologics, targeted vaccines, and advanced disease management architectures across commercial poultry, livestock herds, dairy operations, veterinary clinical practices, and industrial animal farming.
+              Delivering pharmaceutical grade biologics, targeted vaccines, and advanced disease management architectures across commercial poultry, livestock herds, dairy operations, veterinary clinical practices, and industrial animal farming.
             </p>
 
             {/* Action Buttons */}
@@ -176,7 +176,7 @@ export default function VetvacServicesOverviewPage() {
                   </span>
                 </div>
                 <p className="text-xs text-slate-200 leading-relaxed font-normal">
-                  Providing full-spectrum veterinary therapeutics, live attenuated antigens, and biosecurity grids engineered for zero outbreak tolerances.
+                  Providing full spectrum veterinary therapeutics, live attenuated antigens, and biosecurity grids engineered for zero outbreak tolerances.
                 </p>
               </div>
             </div>
@@ -276,13 +276,13 @@ export default function VetvacServicesOverviewPage() {
                 </h3>
 
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-                  Tailored herd-specific autogenous vaccines, customized pharmacological premixes, and rapid epidemiological investigation for veterinary hospitals, mega-farms, and state agriculture departments.
+                  Tailored herd specific autogenous vaccines, customized pharmacological premixes, and rapid epidemiological investigation for veterinary hospitals, mega farms, and state agriculture departments.
                 </p>
 
                 <div className="pt-2 space-y-2 border-t border-white/10">
                   <div className="flex items-center gap-2 text-xs text-slate-200">
                     <Check size={14} className="text-[#6EE7B7] shrink-0" />
-                    <span>Autogenous Herd-Specific Vaccines</span>
+                    <span>Autogenous Herd Specific Vaccines</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-slate-200">
                     <Check size={14} className="text-[#6EE7B7] shrink-0" />

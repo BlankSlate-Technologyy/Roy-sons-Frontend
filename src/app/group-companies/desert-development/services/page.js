@@ -37,14 +37,14 @@ const DESERT_SERVICES = [
     id: "desert-rehabilitation",
     title: "Scientific Desert Rehabilitation & Dune Stabilization",
     subtitle: "Mechanical Checkerboards, Biological Crusts & Windbreaks",
-    desc: "Arresting desert expansion through engineered sand dune fixation, mechanical clay checkerboards, and fast-growing native botanical stabilization.",
+    desc: "Arresting desert expansion through engineered sand dune fixation, mechanical clay checkerboards, and fast growing native botanical stabilization.",
     image: "/desertdev/sand_dune_fixation.jpg",
     tag: "Dune Stabilization",
     icon: Sprout,
     deliverables: [
-      "Straw and geo-textile checkerboard grids preventing mobile dune sand drift",
-      "Application of natural bio-crust microbial inoculants to solidify topsoil",
-      "Establishment of multi-tier peripheral desert shelterbelts against dust storms",
+      "Straw and geo textile checkerboard grids preventing mobile dune sand drift",
+      "Application of natural bio crust microbial inoculants to solidify topsoil",
+      "Establishment of multi tier peripheral desert shelterbelts against dust storms",
       "Continuous satellite LiDAR monitoring of dune migration velocity and morphology",
     ],
   },
@@ -59,22 +59,22 @@ const DESERT_SERVICES = [
     deliverables: [
       "Deep gypsum subsoiling and gypsum injection to displace toxic sodium ions",
       "Biochar and mycorrhizal fungal blending boosting soil organic carbon (SOC)",
-      "High-efficiency subsoil drainage systems preventing waterlogging and salt accumulation",
+      "High efficiency subsoil drainage systems preventing waterlogging and salt accumulation",
       "Precision soil fertility mapping utilizing drone multispectral NDVI imagery",
     ],
   },
   {
     id: "sustainable-infrastructure",
     title: "Sustainable Arid Infrastructure & Earthworks",
-    subtitle: "Thermal-Resilient Roadways, Flood Diversion & Eco-Bettlements",
-    desc: "Engineering heavy civil works, access roads, eco-friendly modular structures, and flash-flood wadi diversion channels optimized for harsh desert climates.",
+    subtitle: "Thermal Resilient Roadways, Flood Diversion & Eco Bettlements",
+    desc: "Engineering heavy civil works, access roads, eco friendly modular structures, and flash flood wadi diversion channels optimized for harsh desert climates.",
     image: "/desertdev/sustainable_earthworks.jpg",
     tag: "Arid Infrastructure",
     icon: HardHat,
     deliverables: [
-      "Polymer-modified thermal asphalt paving resisting extreme 55°C surface temperatures",
-      "Wadi stone-gabion check dams and diversion canals capturing intermittent flash floods",
-      "Off-grid desert research stations and eco-lodges with passive solar cooling",
+      "Polymer modified thermal asphalt paving resisting extreme 55°C surface temperatures",
+      "Wadi stone gabion check dams and diversion canals capturing intermittent flash floods",
+      "Off grid desert research stations and eco lodges with passive solar cooling",
       "Heavy earthmoving and terrain leveling for industrial and solar energy parks",
     ],
   },
@@ -82,28 +82,28 @@ const DESERT_SERVICES = [
     id: "water-management",
     title: "Deep Aquifer & Solar Drip Water Management",
     subtitle: "Subsurface Drip, Solar Deep Wells & Aquifer Recharge",
-    desc: "Comprehensive arid water hydrology covering solar-powered deep tube wells, brackish water desalination, and zero-evaporation subsurface drip systems.",
+    desc: "Comprehensive arid water hydrology covering solar powered deep tube wells, brackish water desalination, and zero evaporation subsurface drip systems.",
     image: "/desertdev/solar_deep_well.jpg",
     tag: "Water Hydrology",
     icon: Droplets,
     deliverables: [
-      "Subsurface pressure-compensated drip irrigation delivering water directly to rootzones",
-      "Solar PV-powered deep submersible pumps extracting from 800+ ft deep aquifers",
+      "Subsurface pressure compensated drip irrigation delivering water directly to rootzones",
+      "Solar PV powered deep submersible pumps extracting from 800+ ft deep aquifers",
       "Containerized solar brackish water reverse osmosis (BWRO) desalination units",
       "Managed Aquifer Recharge (MAR) injection wells replenishing declining water tables",
     ],
   },
   {
     id: "afforestation",
-    title: "Large-Scale Afforestation & Green Belts",
+    title: "Large Scale Afforestation & Green Belts",
     subtitle: "Native Acacia, Prosopis, Tamarisk & Olive Plantation",
-    desc: "Designing and planting mega-scale green wall corridors and bio-diverse forest belts to sequester carbon, restore wildlife habitats, and cool microclimates.",
+    desc: "Designing and planting mega scale green wall corridors and bio diverse forest belts to sequester carbon, restore wildlife habitats, and cool microclimates.",
     image: "/desertdev/drone_seed_dispersion.jpg",
     tag: "Afforestation",
     icon: Trees,
     deliverables: [
       "Automated drone seed ball dispersion and nursery sapling transplanting protocols",
-      "Selection of hyper-drought-tolerant native tree species (Kikar, Kandi, Ber, Olive)",
+      "Selection of hyper drought tolerant native tree species (Kikar, Kandi, Ber, Olive)",
       "Smart IoT moisture sensor networks dynamically adjusting automated watering",
       "Verified carbon offset credits registration under international Gold Standard / VCS",
     ],
@@ -111,16 +111,16 @@ const DESERT_SERVICES = [
   {
     id: "renewable-energy",
     title: "Desert Renewable Solar & Wind Development",
-    subtitle: "Utility-Scale PV, Agrivoltaics & Off-Grid Wind Microgrids",
-    desc: "Capitalizing on high desert solar irradiation to develop utility-scale photovoltaic farms, agrivoltaic dual-use land systems, and wind energy arrays.",
+    subtitle: "Utility Scale PV, Agrivoltaics & Off Grid Wind Microgrids",
+    desc: "Capitalizing on high desert solar irradiation to develop utility scale photovoltaic farms, agrivoltaic dual use land systems, and wind energy arrays.",
     image: "/desertdev/renewable_solar_park.jpg",
     tag: "Clean Energy",
     icon: Sun,
     deliverables: [
-      "Turnkey civil and electrical EPC for 50MW+ utility-scale desert solar PV farms",
-      "Agrivoltaic raised-panel structures allowing shade-tolerant crop farming underneath",
-      "Dust-resistant automated waterless robotic solar panel cleaning systems",
-      "Hybrid solar-wind-battery microgrids powering remote desert community centers",
+      "Turnkey civil and electrical EPC for 50MW+ utility scale desert solar PV farms",
+      "Agrivoltaic raised panel structures allowing shade tolerant crop farming underneath",
+      "Dust resistant automated waterless robotic solar panel cleaning systems",
+      "Hybrid solar wind battery microgrids powering remote desert community centers",
     ],
   },
 ];
@@ -159,7 +159,7 @@ export default function DesertDevServicesPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                From scientific sand dune stabilization and soil reclamation to solar subsurface drip irrigation, 5M+ tree mega-afforestation, and desert renewable energy parks, Desert Development &amp; Rehabilitation transforms barren lands into sustainable ecosystems.
+                From scientific sand dune stabilization and soil reclamation to solar subsurface drip irrigation, 5M+ tree mega afforestation, and desert renewable energy parks, Desert Development &amp; Rehabilitation transforms barren lands into sustainable ecosystems.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -243,7 +243,7 @@ export default function DesertDevServicesPage() {
             <SectionLabel center>Our Core Divisions</SectionLabel>
             <SectionHeading center className="mb-4">Specialized Desert Engineering Divisions</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              Engineered in full compliance with UNEP guidelines, UNCCD anti-desertification protocols, and ISO 14001 environmental management.
+              Engineered in full compliance with UNEP guidelines, UNCCD anti desertification protocols, and ISO 14001 environmental management.
             </p>
 
             {/* Live Search */}

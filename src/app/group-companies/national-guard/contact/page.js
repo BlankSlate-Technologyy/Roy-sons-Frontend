@@ -22,7 +22,7 @@ import {
 const OFFICES = [
   {
     city: "Lahore (Principal Headquarters)",
-    address: "23-C, Commercial Zone, Phase 1, DHA, Lahore, Punjab, Pakistan",
+    address: "23 C, Commercial Zone, Phase 1, DHA, Lahore, Punjab, Pakistan",
     phone: "+92 321 8431665 / 0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "lahore@nationalguard.com.pk",
@@ -31,20 +31,20 @@ const OFFICES = [
   },
   {
     city: "Islamabad / Rawalpindi Regional Center",
-    address: "Plot 14-B, Executive Sector, Blue Area, Islamabad, Pakistan",
+    address: "Plot 14 B, Executive Sector, Blue Area, Islamabad, Pakistan",
     phone: "+92 321 8431665 / +92 51 2805678",
     whatsapp: "0092-304-7527498",
     email: "isb@nationalguard.com.pk",
-    timing: "Mon - Sat: 9:00 AM - 6:00 PM (Operations 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Operations 24/7)",
     tag: "Regional Center",
   },
   {
     city: "Karachi Southern Regional Command",
-    address: "Suite 402, Business Center, Shahrah-e-Faisal, Karachi, Sindh",
+    address: "Suite 402, Business Center, Shahrah e Faisal, Karachi, Sindh",
     phone: "+92 321 8431665 / +92 21 34567890",
     whatsapp: "0092-321-8431665",
     email: "karachi@nationalguard.com.pk",
-    timing: "Mon - Sat: 9:00 AM - 6:00 PM (Operations 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Operations 24/7)",
     tag: "Regional Center",
   },
 ];
@@ -66,8 +66,8 @@ export default function NationalGuardContactPage() {
     company: "",
     serviceFocus: "Manned Guarding",
     facilityType: "Corporate Office",
-    guardType: "Armed Ex-Military Guard",
-    guardCount: "1-2 Guards",
+    guardType: "Armed Ex Military Guard",
+    guardCount: "1 to 2 Guards",
     city: "Lahore",
     message: "",
   });
@@ -120,8 +120,8 @@ export default function NationalGuardContactPage() {
           company: "",
           serviceFocus: "Manned Guarding",
           facilityType: "Corporate Office",
-          guardType: "Armed Ex-Military Guard",
-          guardCount: "1-2 Guards",
+          guardType: "Armed Ex Military Guard",
+          guardCount: "1 to 2 Guards",
           city: "Lahore",
           message: "",
         });
@@ -169,8 +169,8 @@ export default function NationalGuardContactPage() {
               className="text-[16px] sm:text-[18px] font-medium leading-relaxed mb-6"
               style={{ color: theme.textMuted }}
             >
-              Whether you require rapid 24-hour guard mobilization, a confidential on-site
-              vulnerability audit, or a corporate protection quotation, our officers are ready 24/7.
+              Whether you require rapid 24 hour guard mobilization, a confidential on site
+ vulnerability audit, or a corporate protection quotation, our officers are ready 24/7.
             </p>
 
             <div
@@ -453,7 +453,7 @@ export default function NationalGuardContactPage() {
                         className="w-full px-3 py-3 rounded-xl border text-[14px] font-semibold text-[#1B365D] focus:outline-none focus:ring-2 focus:ring-[#1B365D] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="Armed Ex-Military Guard">Armed (Ex-Army)</option>
+                        <option value="Armed Ex Military Guard">Armed (Ex Army)</option>
                         <option value="Unarmed Civilian Guard">Unarmed Guard</option>
                         <option value="Mobile Patrol Squad">Mobile Patrol Unit</option>
                         <option value="Female Security Guard">Female Searcher</option>
@@ -474,9 +474,9 @@ export default function NationalGuardContactPage() {
                         className="w-full px-3 py-3 rounded-xl border text-[14px] font-semibold text-[#1B365D] focus:outline-none focus:ring-2 focus:ring-[#1B365D] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="1-2 Guards">1 – 2 Guards</option>
-                        <option value="3-5 Guards">3 – 5 Guards</option>
-                        <option value="6-10 Guards">6 – 10 Guards</option>
+                        <option value="1 to 2 Guards">1 · 2 Guards</option>
+                        <option value="3 to 5 Guards">3 · 5 Guards</option>
+                        <option value="6 to 10 Guards">6 · 10 Guards</option>
                         <option value="10+ Guards">10+ Guards</option>
                       </select>
                     </div>

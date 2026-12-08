@@ -47,7 +47,7 @@ const HERO_SLIDES = [
     src: "/services/it-ai-2.jpg",
     alt: "Cybersecurity & Cloud Operations Center",
     tag: "Cloud & Cybersecurity",
-    title: "Mission-Critical SOC Operations & Hybrid Cloud Architecture",
+    title: "Mission Critical SOC Operations & Hybrid Cloud Architecture",
   },
 ];
 
@@ -127,28 +127,28 @@ function AnimatedStatValue({ value }) {
 
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
-  { icon: Code2,         title: "Enterprise Software Development", description: "Custom-built enterprise platforms, SaaS products, microservices architectures, and API-first systems." },
+  { icon: Code2,         title: "Enterprise Software Development", description: "Custom built enterprise platforms, SaaS products, microservices architectures, and API-first systems." },
   { icon: Brain,         title: "AI Solutions",                    description: "Applied artificial intelligence solutions integrating NLP, computer vision, and generative AI into business workflows." },
   { icon: Cpu,           title: "Machine Learning",                description: "Supervised, unsupervised, and reinforcement learning models for predictive analytics and intelligent automation." },
   { icon: Layers,        title: "ERP & Business Systems",          description: "ERP implementation, configuration, and customization for finance, inventory, HR, procurement, and supply chain." },
-  { icon: Users,         title: "CRM Solutions",                   description: "Customer relationship management platforms with sales automation, lead nurturing, and omni-channel support." },
+  { icon: Users,         title: "CRM Solutions",                   description: "Customer relationship management platforms with sales automation, lead nurturing, and omni channel support." },
   { icon: Cloud,         title: "Cloud Computing",                 description: "Cloud migration, hybrid cloud architecture, DevOps pipelines, and managed cloud infrastructure on AWS, Azure, and GCP." },
   { icon: Shield,        title: "Cybersecurity",                   description: "Security assessments, penetration testing, SOC services, endpoint protection, and compliance frameworks." },
   { icon: BarChart2,     title: "Data Analytics",                  description: "Business intelligence dashboards, data warehousing, ETL pipelines, and advanced analytics platforms." },
-  { icon: Network,       title: "Network Infrastructure",          description: "Enterprise networking, SD-WAN, structured cabling, firewall configuration, and NOC/helpdesk services." },
-  { icon: Zap,           title: "Digital Transformation",          description: "Strategy-led digital transformation roadmaps, change management, and legacy system modernization." },
+  { icon: Network,       title: "Network Infrastructure",          description: "Enterprise networking, SD WAN, structured cabling, firewall configuration, and NOC/helpdesk services." },
+  { icon: Zap,           title: "Digital Transformation",          description: "Strategy led digital transformation roadmaps, change management, and legacy system modernization." },
   { icon: Settings,      title: "Automation",                      description: "Robotic Process Automation (RPA), intelligent document processing, and workflow automation solutions." },
-  { icon: Smartphone,    title: "Web & Mobile Applications",       description: "Responsive web apps, iOS & Android native and cross-platform mobile applications with robust APIs." },
-  { icon: Globe,         title: "IT Consultancy",                  description: "Technology assessments, IT strategy roadmaps, architecture reviews, and CTO-as-a-service advisory." },
+  { icon: Smartphone,    title: "Web & Mobile Applications",       description: "Responsive web apps, iOS & Android native and cross platform mobile applications with robust APIs." },
+  { icon: Globe,         title: "IT Consultancy",                  description: "Technology assessments, IT strategy roadmaps, architecture reviews, and CTO as a service advisory." },
 ];
 
 const AI_SOLUTIONS = [
-  { icon: BotMessageSquare, title: "Intelligent Automation",    description: "AI-driven bots and agents that automate complex business workflows, reducing manual effort and operational costs." },
-  { icon: LineChart,         title: "Predictive Analytics",     description: "Forecast outcomes, identify trends, and support data-driven decision-making using machine learning models." },
+  { icon: BotMessageSquare, title: "Intelligent Automation",    description: "AI driven bots and agents that automate complex business workflows, reducing manual effort and operational costs." },
+  { icon: LineChart,         title: "Predictive Analytics",     description: "Forecast outcomes, identify trends, and support data driven decision making using machine learning models." },
   { icon: Brain,             title: "AI Assistants",            description: "Conversational AI chatbots and virtual assistants trained on organizational knowledge for customer and employee support." },
   { icon: Eye,               title: "Computer Vision",          description: "Image and video analysis for quality control, surveillance, document digitization, and medical imaging support." },
-  { icon: Database,          title: "Business Intelligence",    description: "Unified BI platforms connecting real-time data sources with interactive dashboards and automated reporting." },
-  { icon: ScanSearch,        title: "Smart Decision Support",   description: "AI recommendation engines and decision-support tools providing actionable insights across departments." },
+  { icon: Database,          title: "Business Intelligence",    description: "Unified BI platforms connecting real time data sources with interactive dashboards and automated reporting." },
+  { icon: ScanSearch,        title: "Smart Decision Support",   description: "AI recommendation engines and decision support tools providing actionable insights across departments." },
 ];
 
 const INDUSTRIES = [
@@ -209,7 +209,7 @@ export default function ITAIServicePage() {
               <div className="h-[3px] w-20 bg-gradient-to-r from-cyan-400 to-[#0a7a8c] mb-6" />
 
               <p className="text-[16px] sm:text-[17.5px] text-neutral-100 leading-relaxed font-normal max-w-2xl">
-                ROYSONS provides enterprise technology and artificial intelligence solutions that help organizations modernize operations, automate processes, improve decision-making, and build scalable digital infrastructure.
+                ROYSONS provides enterprise technology and artificial intelligence solutions that help organizations modernize operations, automate processes, improve decision making, and build scalable digital infrastructure.
               </p>
             </div>
 
@@ -249,14 +249,14 @@ export default function ITAIServicePage() {
         <div className="max-w-screen-xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0a7a8c] mb-2 block">
-              FULL-SPECTRUM IT EXPERTISE
+              FULL SPECTRUM IT EXPERTISE
             </span>
             <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3">
               Our Capabilities
             </h2>
             <div className="mx-auto h-[3px] w-14 bg-neutral-950 mb-4" />
             <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal">
-              From enterprise software and AI to cloud, cybersecurity, and data analytics — end-to-end technology solutions for modern organizations.
+              From enterprise software and AI to cloud, cybersecurity, and data analytics, end to end technology solutions for modern organizations.
             </p>
           </div>
 
@@ -301,7 +301,7 @@ export default function ITAIServicePage() {
             </h2>
             <div className="mx-auto h-[3px] w-14 bg-neutral-950 mb-4" />
             <p className="text-base sm:text-lg text-neutral-700 leading-relaxed font-normal">
-              Purpose-built AI solutions that convert raw data into actionable intelligence, automating decisions and accelerating growth.
+              Purpose built AI solutions that convert raw data into actionable intelligence, automating decisions and accelerating growth.
             </p>
           </div>
 
@@ -336,7 +336,7 @@ export default function ITAIServicePage() {
         <div className="max-w-screen-xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-3xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0a7a8c] mb-2 block">
-              CROSS-INDUSTRY REACH
+              CROSS INDUSTRY REACH
             </span>
             <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3">
               Industries We Serve

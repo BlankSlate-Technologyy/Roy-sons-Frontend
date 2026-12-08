@@ -33,7 +33,7 @@ export const NATIONAL_GUARD_SERVICES = [
     icon: UserCheck,
     heroImage: "/national-guard-manned-guarding.png",
     overview:
-      "National Guard provides highly disciplined, ex-military and civilian-trained uniformed security personnel for commercial complexes, corporate headquarters, industrial estates, diplomatic missions, and premier residential communities across Pakistan. Every guard undergoes rigorous physical fitness training, weapons safety drills, and thorough NADRA biometric background clearance before deployment.",
+      "National Guard provides highly disciplined, ex military and civilian trained uniformed security personnel for commercial complexes, corporate headquarters, industrial estates, diplomatic missions, and premier residential communities across Pakistan. Every guard undergoes rigorous physical fitness training, weapons safety drills, and thorough NADRA biometric background clearance before deployment.",
     metrics: [
       { label: "Active Guards", value: "500+" },
       { label: "Background Checks", value: "100% NADRA" },
@@ -42,16 +42,16 @@ export const NATIONAL_GUARD_SERVICES = [
     ],
     deliverables: [
       "Rigorous visitor screening, physical baggage inspection, and automated logbook maintenance",
-      "Perimeter access control, entrance turnstile operation, and anti-tailgating enforcement",
-      "Armed ex-military static guards equipped with licensed 12-gauge shotguns and 9mm sidearms",
+      "Perimeter access control, entrance turnstile operation, and anti tailgating enforcement",
+      "Armed ex military static guards equipped with licensed 12 gauge shotguns and 9mm sidearms",
       "Vehicle undercarriage search mirror checks and boot inspections at main entry gates",
       "Continuous coordination with 24/7 central operations room via encrypted VHF/UHF wireless radios",
       "Emergency first response during physical trespassing, medical crises, and fire alarm triggers",
     ],
     technicalSpecs: [
       { key: "Guard Verification", value: "NADRA Biometric + Special Branch Police Clearance" },
-      { key: "Armed Guard Profile", value: "Ex-Armed Forces / SSG Veterans with licensed firearms" },
-      { key: "Shift Rotations", value: "Standard 8-hour / 12-hour shifts with zero unmonitored changeovers" },
+      { key: "Armed Guard Profile", value: "Ex Armed Forces / SSG Veterans with licensed firearms" },
+      { key: "Shift Rotations", value: "Standard 8 hour / 12 hour shifts with zero unmonitored changeovers" },
       { key: "Field Supervision", value: "Dedicated Mobile Area Officers conducting 3+ daily surprise inspections" },
       { key: "Equipment Standard", value: "Smart body armor, tactical flashlights, metal detectors, wireless comms" },
       { key: "Replacement SLA", value: "Guaranteed standby relief guard replacement within 60 minutes" },
@@ -59,12 +59,12 @@ export const NATIONAL_GUARD_SERVICES = [
     pillars: [
       {
         title: "Rigorous Vetting & Training",
-        desc: "Strict multi-stage background checks, police verifications, and monthly refresher training in firearm safety and de-escalation.",
+        desc: "Strict multi stage background checks, police verifications, and monthly refresher training in firearm safety and de escalation.",
         icon: Award,
       },
       {
         title: "Strict Gate & Access SOPs",
-        desc: "Meticulous visitor logging, ID badge issuance, vehicle search mirrors, and zero-compromise perimeter vigilance.",
+        desc: "Meticulous visitor logging, ID badge issuance, vehicle search mirrors, and zero compromise perimeter vigilance.",
         icon: Lock,
       },
       {
@@ -92,12 +92,12 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "03",
         title: "Guard Induction & Briefing",
-        desc: "Handpicked, verified guards are inducted on-site, familiarized with your facility rules, and equipped with smart gear.",
+        desc: "Handpicked, verified guards are inducted on site, familiarized with your facility rules, and equipped with smart gear.",
       },
       {
         step: "04",
         title: "Active Duty & 24/7 Oversight",
-        desc: "Continuous field operations backed by GPS-tagged checkpoint patrols and round-the-clock supervisor audits.",
+        desc: "Continuous field operations backed by GPS tagged checkpoint patrols and round the clock supervisor audits.",
       },
     ],
     faqs: [
@@ -107,7 +107,7 @@ export const NATIONAL_GUARD_SERVICES = [
       },
       {
         q: "What is the difference between armed and unarmed guarding?",
-        a: "Our armed guards are predominantly ex-military and SSG veterans trained in tactical firearm safety and perimeter defense. Unarmed guards specialize in customer-facing reception security, access turnstile management, and visitor logging.",
+        a: "Our armed guards are predominantly ex military and SSG veterans trained in tactical firearm safety and perimeter defense. Unarmed guards specialize in customer facing reception security, access turnstile management, and visitor logging.",
       },
       {
         q: "How fast can you deploy guards to our premises?",
@@ -129,38 +129,38 @@ export const NATIONAL_GUARD_SERVICES = [
     icon: Radio,
     heroImage: "/national-guard-mobile-patrol.png",
     overview:
-      "National Guard operates a fleet of high-visibility marked security cruisers, heavy-duty 4x4 response vehicles, and motorcycle squads. Designed to provide dynamic perimeter deterrence, rapid emergency response, and verified premises lockup checks, our mobile patrol units ensure complete peace of mind for spread-out facilities and housing sectors.",
+      "National Guard operates a fleet of high visibility marked security cruisers, heavy duty 4x4 response vehicles, and motorcycle squads. Designed to provide dynamic perimeter deterrence, rapid emergency response, and verified premises lockup checks, our mobile patrol units ensure complete peace of mind for spread out facilities and housing sectors.",
     metrics: [
       { label: "Patrol Cruisers", value: "25+ Fleet" },
       { label: "Emergency Response", value: "< 7 Mins" },
-      { label: "GPS Tracking", value: "Real-Time" },
+      { label: "GPS Tracking", value: "Real Time" },
       { label: "Patrol Coverage", value: "24/7/365" },
     ],
     deliverables: [
       "Scheduled and random mobile patrols across commercial zones, residential sectors, and industrial estates",
       "Rapid intervention during alarm triggers, SOS signals, and distress calls from client premises",
-      "Automated electronic NFC/GPS checkpoint tag-ins providing verifiable digital patrol audit trails",
+      "Automated electronic NFC/GPS checkpoint tag ins providing verifiable digital patrol audit trails",
       "Physical lockup verification, boundary wall inspections, and illumination assessments after business hours",
-      "Armed escort for high-value cargo transport, cash movements, and senior executive transits",
+      "Armed escort for high value cargo transport, cash movements, and senior executive transits",
       "Direct wireless interface with local law enforcement and emergency medical rescue services",
     ],
     technicalSpecs: [
-      { key: "Fleet Specifications", value: "Marked 4x4 Toyota Hilux cruisers, high-power searchlights, VHF base stations" },
+      { key: "Fleet Specifications", value: "Marked 4x4 Toyota Hilux cruisers, high power searchlights, VHF base stations" },
       { key: "Patrol Verification", value: "RFID / GPS digital wanding at predetermined perimeter checkpoints" },
-      { key: "Crew Composition", value: "Armed tactical team (Ex-SSG driver + armed response commander)" },
+      { key: "Crew Composition", value: "Armed tactical team (Ex SSG driver + armed response commander)" },
       { key: "Response Time SLA", value: "Under 7 minutes average urban response time upon panic button activation" },
       { key: "Telemetry Links", value: "Live satellite vehicle tracking integrated into central control room" },
-      { key: "Onboard Equipment", value: "Fire extinguisher, trauma first-aid kit, tactical body cameras, tactical spotlight" },
+      { key: "Onboard Equipment", value: "Fire extinguisher, trauma first aid kit, tactical body cameras, tactical spotlight" },
     ],
     pillars: [
       {
-        title: "High-Visibility Deterrence",
+        title: "High Visibility Deterrence",
         desc: "Marked patrol vehicles with strobe lights and armed crews act as powerful deterrents against opportunistic crime and vandalism.",
         icon: Shield,
       },
       {
         title: "Rapid Emergency Scramble",
-        desc: "Quick Response Teams (QRT) are strategically stationed across city sectors, enabling lightning-fast intervention on distress alarms.",
+        desc: "Quick Response Teams (QRT) are strategically stationed across city sectors, enabling lightning fast intervention on distress alarms.",
         icon: Zap,
       },
       {
@@ -169,7 +169,7 @@ export const NATIONAL_GUARD_SERVICES = [
         icon: CheckCircle2,
       },
       {
-        title: "After-Hours Lockup Checks",
+        title: "After Hours Lockup Checks",
         desc: "Patrol officers physically verify doors, windows, gates, and perimeter fencing after business closing hours.",
         icon: Lock,
       },
@@ -188,7 +188,7 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "03",
         title: "Active Patrol Execution",
-        desc: "Armed crews conduct vehicular and foot walk-arounds, wanding RFID tags and logging observations in real time.",
+        desc: "Armed crews conduct vehicular and foot walk arounds, wanding RFID tags and logging observations in real time.",
       },
       {
         step: "04",
@@ -199,15 +199,15 @@ export const NATIONAL_GUARD_SERVICES = [
     faqs: [
       {
         q: "How do we know the mobile patrol actually visited our premises?",
-        a: "Our officers carry electronic RFID/GPS patrol wands that must touch physical tags fixed to your perimeter. You receive automated digital timestamp reports confirming exact arrival and check-in times.",
+        a: "Our officers carry electronic RFID/GPS patrol wands that must touch physical tags fixed to your perimeter. You receive automated digital timestamp reports confirming exact arrival and check in times.",
       },
       {
         q: "What equipment do Mobile Patrol Quick Response Teams carry?",
-        a: "Each patrol cruiser is equipped with licensed tactical firearms, body armor, long-range searchlights, high-band VHF communication, first-aid trauma supplies, and automotive recovery gear.",
+        a: "Each patrol cruiser is equipped with licensed tactical firearms, body armor, long range searchlights, high band VHF communication, first aid trauma supplies, and automotive recovery gear.",
       },
       {
         q: "Can mobile patrol services be combined with static manned guards?",
-        a: "Absolutely. In fact, our hybrid model—combining static on-site guards with supervisory mobile patrol checks—provides the highest tier of security and operational efficiency.",
+        a: "Absolutely. In fact, our hybrid model, combining static on site guards with supervisory mobile patrol checks, provides the highest tier of security and operational efficiency.",
       },
     ],
   },
@@ -216,12 +216,12 @@ export const NATIONAL_GUARD_SERVICES = [
     slug: "cctv-monitoring",
     title: "CCTV & Central Monitoring",
     eyebrow: "Digital Surveillance & 24/7 Control Room",
-    subtitle: "Real-Time Threat Detection & Remote Video Auditing",
+    subtitle: "Real Time Threat Detection & Remote Video Auditing",
     tag: "Surveillance",
     icon: Camera,
     heroImage: "/national-guard-hero-bg.png",
     overview:
-      "National Guard operates state-of-the-art 24/7 Central Monitoring Control Rooms staffed by certified surveillance specialists. We integrate high-definition IP video feeds, AI-powered perimeter tripwire analytics, automatic license plate recognition (ANPR), and remote panic button monitoring to preempt security breaches before they occur.",
+      "National Guard operates state of the art 24/7 Central Monitoring Control Rooms staffed by certified surveillance specialists. We integrate high definition IP video feeds, AI powered perimeter tripwire analytics, automatic license plate recognition (ANPR), and remote panic button monitoring to preempt security breaches before they occur.",
     metrics: [
       { label: "Monitored Cameras", value: "2,500+" },
       { label: "Control Room Uptime", value: "99.9%" },
@@ -229,20 +229,20 @@ export const NATIONAL_GUARD_SERVICES = [
       { label: "Video Archiving", value: "Encrypted Cloud" },
     ],
     deliverables: [
-      "24/7 real-time video surveillance supervision by trained central control room dispatchers",
+      "24/7 real time video surveillance supervision by trained central control room dispatchers",
       "AI video analytics integration: virtual tripwires, unauthorized loitering, unattended baggage, and crowd gathering",
-      "Immediate audio talk-down broadcasting through on-site IP horn speakers to deter intruders live",
+      "Immediate audio talk down broadcasting through on site IP horn speakers to deter intruders live",
       "Silent panic alarm button monitoring for banks, cash registers, jewelry stores, and residences",
       "Comprehensive video auditing, incident timestamp clipping, and legal evidence compilation",
       "Scheduled virtual guard tours replacing or supplementing physical night patrols for cost efficiency",
     ],
     technicalSpecs: [
-      { key: "Control Room Structure", value: "Tier-3 resilient operations center with dual-ISP and generator redundancy" },
+      { key: "Control Room Structure", value: "Tier 3 resilient operations center with dual ISP and generator redundancy" },
       { key: "Analytics Capabilities", value: "Perimeter line crossing, license plate OCR, facial match, thermal heatmaps" },
       { key: "Bandwidth Optimization", value: "Smart H.265+ video stream compression and edge storage buffering" },
-      { key: "Remote Audio Talk-Down", value: "Two-way full-duplex VoIP audio speaker integration for live deterrence" },
+      { key: "Remote Audio Talk Down", value: "Two way full duplex VoIP audio speaker integration for live deterrence" },
       { key: "Incident Response Link", value: "Instant radio dispatch link to closest National Guard Mobile Patrol unit" },
-      { key: "Data Compliance", value: "End-to-end AES-256 encrypted video telemetry with tamper-evident audit logs" },
+      { key: "Data Compliance", value: "End to end AES-256 encrypted video telemetry with tamper evident audit logs" },
     ],
     pillars: [
       {
@@ -270,7 +270,7 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "01",
         title: "Camera & Network Audit",
-        desc: "We analyze your on-site camera angles, resolution, lighting, and secure network connection to our monitoring hub.",
+        desc: "We analyze your on site camera angles, resolution, lighting, and secure network connection to our monitoring hub.",
       },
       {
         step: "02",
@@ -285,7 +285,7 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "04",
         title: "Incident Intervention & Dispatch",
-        desc: "Upon confirmed threat, we trigger on-site audio warnings, scramble our nearest QRT squad, and notify police.",
+        desc: "Upon confirmed threat, we trigger on site audio warnings, scramble our nearest QRT squad, and notify police.",
       },
     ],
     faqs: [
@@ -295,11 +295,11 @@ export const NATIONAL_GUARD_SERVICES = [
       },
       {
         q: "How do you avoid false alarms from weather or animals?",
-        a: "We deploy AI deep-learning human/vehicle classification filters combined with human verification. Our controllers review the video clip within seconds before initiating any escalation.",
+        a: "We deploy AI deep learning human/vehicle classification filters combined with human verification. Our controllers review the video clip within seconds before initiating any escalation.",
       },
       {
         q: "What happens if our local internet connection goes down?",
-        a: "We deploy dual-SIM 4G/5G failover cellular routers and on-site edge storage buffers so recording continues uninterrupted and auto-syncs upon connection restoration.",
+        a: "We deploy dual SIM 4G/5G failover cellular routers and on site edge storage buffers so recording continues uninterrupted and auto syncs upon connection restoration.",
       },
     ],
   },
@@ -313,12 +313,12 @@ export const NATIONAL_GUARD_SERVICES = [
     icon: ClipboardCheck,
     heroImage: "/images/walton/about_conference_plans.jpg",
     overview:
-      "Led by retired senior military intelligence and police commanders, National Guard’s Risk Assessment division delivers in-depth security audits for commercial complexes, industrial plants, and multinational enterprises. We systematically identify physical entry vulnerabilities, emergency evacuation bottlenecks, electronic blind spots, and procedural flaws to create actionable security blueprints.",
+      "Led by retired senior military intelligence and police commanders, National Guard’s Risk Assessment division delivers in depth security audits for commercial complexes, industrial plants, and multinational enterprises. We systematically identify physical entry vulnerabilities, emergency evacuation bottlenecks, electronic blind spots, and procedural flaws to create actionable security blueprints.",
     metrics: [
       { label: "Audits Completed", value: "350+" },
-      { label: "Threat Coverage", value: "360-Degree" },
+      { label: "Threat Coverage", value: "360 Degree" },
       { label: "SOP Standardization", value: "ISO Aligned" },
-      { label: "Audit Turnaround", value: "3-5 Days" },
+      { label: "Audit Turnaround", value: "3 to 5 Days" },
     ],
     deliverables: [
       "Comprehensive physical perimeter, gatehouse, barrier, and lighting vulnerability inspections",
@@ -326,14 +326,14 @@ export const NATIONAL_GUARD_SERVICES = [
       "Emergency evacuation, active threat response, and fire hazard preparedness evaluation",
       "Standard Operating Procedure (SOP) design, revision, and staff emergency training modules",
       "Regulatory compliance verification with provincial Private Security Companies Ordinances",
-      "Cost-benefit analysis for optimizing guard headcount versus electronic automation systems",
+      "Cost benefit analysis for optimizing guard headcount versus electronic automation systems",
     ],
     technicalSpecs: [
       { key: "Methodology Standard", value: "ISO 31000 Risk Management principles & ASIS International guidelines" },
       { key: "Survey Team", value: "Retired Armed Forces Lieutenant Colonels & Certified Protection Professionals (CPP)" },
       { key: "Deliverable Format", value: "Executive Summary + Detailed Threat Matrix + Prioritized Action Roadmap" },
-      { key: "Audit Duration", value: "2 to 5 days on-site inspection followed by comprehensive formal report" },
-      { key: "Re-Audit Cycle", value: "Recommended bi-annual compliance audit and annual emergency drill" },
+      { key: "Audit Duration", value: "2 to 5 days on site inspection followed by comprehensive formal report" },
+      { key: "Re Audit Cycle", value: "Recommended bi annual compliance audit and annual emergency drill" },
     ],
     pillars: [
       {
@@ -348,7 +348,7 @@ export const NATIONAL_GUARD_SERVICES = [
       },
       {
         title: "Crisis & Disaster Planning",
-        desc: "Develops step-by-step contingency protocols for fire emergencies, mob trespassing, and active shooter scenarios.",
+        desc: "Develops step by step contingency protocols for fire emergencies, mob trespassing, and active shooter scenarios.",
         icon: AlertTriangle,
       },
       {
@@ -361,12 +361,12 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "01",
         title: "Initial Stakeholder Briefing",
-        desc: "We align with your leadership on facility history, critical assets, high-value inventory, and specific threat concerns.",
+        desc: "We align with your leadership on facility history, critical assets, high value inventory, and specific threat concerns.",
       },
       {
         step: "02",
         title: "Comprehensive Physical Inspection",
-        desc: "Our senior audit team conducts daylight and nighttime on-site surveys, testing physical and procedural defenses.",
+        desc: "Our senior audit team conducts daylight and nighttime on site surveys, testing physical and procedural defenses.",
       },
       {
         step: "03",
@@ -376,7 +376,7 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "04",
         title: "Actionable Blueprint Presentation",
-        desc: "We deliver a formal report with executive summaries, photographic evidence, and cost-effective remedy roadmaps.",
+        desc: "We deliver a formal report with executive summaries, photographic evidence, and cost effective remedy roadmaps.",
       },
     ],
     faqs: [
@@ -386,7 +386,7 @@ export const NATIONAL_GUARD_SERVICES = [
       },
       {
         q: "How long does a full facility security audit take?",
-        a: "A typical commercial or industrial facility audit requires 2 to 3 days of on-site survey (including day and night shifts), with the comprehensive final report delivered within 5 to 7 business days.",
+        a: "A typical commercial or industrial facility audit requires 2 to 3 days of on site survey (including day and night shifts), with the comprehensive final report delivered within 5 to 7 business days.",
       },
       {
         q: "Do you help implement the recommendations from the audit?",
@@ -399,37 +399,37 @@ export const NATIONAL_GUARD_SERVICES = [
     slug: "event-security",
     title: "Event Security & Crowd Control",
     eyebrow: "VIP Protection & Public Gathering Safety",
-    subtitle: "High-Density Event Management & Executive Escorts",
+    subtitle: "High Density Event Management & Executive Escorts",
     tag: "Events & VIP",
     icon: Users,
     heroImage: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
     overview:
-      "From high-profile international corporate conferences and diplomatic summits to private galas, concerts, and sports tournaments, National Guard delivers flawless event security. Our specialized teams manage high-density spectator queues, operate walk-through metal detection arches, coordinate VIP close protection (CPO), and maintain absolute order.",
+      "From high profile international corporate conferences and diplomatic summits to private galas, concerts, and sports tournaments, National Guard delivers flawless event security. Our specialized teams manage high density spectator queues, operate walk through metal detection arches, coordinate VIP close protection (CPO), and maintain absolute order.",
     metrics: [
       { label: "Events Secured", value: "400+" },
-      { label: "VIP Close Protection", value: "Ex-Commandos" },
-      { label: "Screening Equipment", value: "Metal & X-Ray" },
-      { label: "Crowd Safety Record", value: "100% Incident-Free" },
+      { label: "VIP Close Protection", value: "Ex Commandos" },
+      { label: "Screening Equipment", value: "Metal & X Ray" },
+      { label: "Crowd Safety Record", value: "100% Incident Free" },
     ],
     deliverables: [
-      "Multi-tiered event perimeter access control, ticket validation, and wristband/badge checking",
-      "Walk-through metal detector arches and handheld scanning wand checkpoints at all guest gates",
+      "Multi tiered event perimeter access control, ticket validation, and wristband/badge checking",
+      "Walk through metal detector arches and handheld scanning wand checkpoints at all guest gates",
       "Dedicated Close Protection Officers (CPO) and armed executive convoys for VIP dignitaries",
       "Female security officers for courteous, culturally sensitive family and female guest bag screening",
       "Stage security, backstage access restriction, and artist/speaker dressing room protection",
       "Emergency medical corridor maintenance and evacuation route management with local authorities",
     ],
     technicalSpecs: [
-      { key: "Screening Equipment", value: "Multi-zone walk-through metal gates, handheld wands, under-car search mirrors" },
+      { key: "Screening Equipment", value: "Multi zone walk through metal gates, handheld wands, under car search mirrors" },
       { key: "VIP Officer Profile", value: "Special Services Group (SSG) / Elite Force veterans trained in evasive driving & CQC" },
-      { key: "Crowd Control Gear", value: "Tactical queue management barriers, high-output megaphones, tactical radios" },
+      { key: "Crowd Control Gear", value: "Tactical queue management barriers, high output megaphones, tactical radios" },
       { key: "Liaison Protocol", value: "Direct coordination with local Police Special Branch and District Administration" },
-      { key: "Event Scales Managed", value: "From intimate 50-guest board meetings to 25,000+ attendee public festivals" },
+      { key: "Event Scales Managed", value: "From intimate 50 guest board meetings to 25,000+ attendee public festivals" },
     ],
     pillars: [
       {
         title: "Guest Screening Gates",
-        desc: "Multi-channel entry lanes equipped with metal detectors ensuring rapid guest flow without compromising thoroughness.",
+        desc: "Multi channel entry lanes equipped with metal detectors ensuring rapid guest flow without compromising thoroughness.",
         icon: ShieldCheck,
       },
       {
@@ -438,8 +438,8 @@ export const NATIONAL_GUARD_SERVICES = [
         icon: Award,
       },
       {
-        title: "Crowd Flow & De-Escalation",
-        desc: "Experienced officers trained in conflict de-escalation, preventing stampedes and maintaining a welcoming atmosphere.",
+        title: "Crowd Flow & De Escalation",
+        desc: "Experienced officers trained in conflict de escalation, preventing stampedes and maintaining a welcoming atmosphere.",
         icon: Users,
       },
       {
@@ -467,7 +467,7 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "04",
         title: "Active Event Execution",
-        desc: "Flawless gate screening, perimeter vigilance, stage protection, and smooth post-event guest dispersal.",
+        desc: "Flawless gate screening, perimeter vigilance, stage protection, and smooth post event guest dispersal.",
       },
     ],
     faqs: [
@@ -477,11 +477,11 @@ export const NATIONAL_GUARD_SERVICES = [
       },
       {
         q: "What screening equipment do you provide for large events?",
-        a: "We supply multi-zone walk-through metal detectors, handheld wand scanners, under-vehicle inspection mirrors, bag-check tables, and queue stanchion barriers.",
+        a: "We supply multi zone walk through metal detectors, handheld wand scanners, under vehicle inspection mirrors, bag check tables, and queue stanchion barriers.",
       },
       {
         q: "Can you provide armed VIP close protection (bodyguards)?",
-        a: "Yes. Our Close Protection Officers (CPOs) are ex-military commandos trained in defensive driving, executive protection, and tactical firearms handling.",
+        a: "Yes. Our Close Protection Officers (CPOs) are ex military commandos trained in defensive driving, executive protection, and tactical firearms handling.",
       },
     ],
   },
@@ -490,12 +490,12 @@ export const NATIONAL_GUARD_SERVICES = [
     slug: "facility-protection",
     title: "Facility & Corporate Protection",
     eyebrow: "Enterprise Campuses & Commercial Real Estate",
-    subtitle: "Integrated Multi-Tiered Security Architecture",
+    subtitle: "Integrated Multi Tiered Security Architecture",
     tag: "Corporate Security",
     icon: Building2,
     heroImage: "/bright-corporate-skyscraper.jpg",
     overview:
-      "National Guard delivers end-to-end facility security solutions designed specifically for corporate headquarters, IT business parks, multinational office towers, and distribution complexes. We combine front-desk security concierge services, automated turnstile badging, loading bay oversight, after-hours facility lockups, and fire safety marshaling into a synchronized security ecosystem.",
+      "National Guard delivers end to end facility security solutions designed specifically for corporate headquarters, IT business parks, multinational office towers, and distribution complexes. We combine front desk security concierge services, automated turnstile badging, loading bay oversight, after hours facility lockups, and fire safety marshaling into a synchronized security ecosystem.",
     metrics: [
       { label: "Corporate Campuses", value: "180+" },
       { label: "Turnstile Compliance", value: "100%" },
@@ -503,18 +503,18 @@ export const NATIONAL_GUARD_SERVICES = [
       { label: "Fire Safety Wardens", value: "Certified" },
     ],
     deliverables: [
-      "Polite, well-groomed security receptionists and concierge access officers managing main lobby turnstiles",
+      "Polite, well groomed security receptionists and concierge access officers managing main lobby turnstiles",
       "Loading dock inventory checking, commercial delivery vehicle seals, and driver identification logging",
-      "Executive floor access control, anti-tailgating surveillance, and visitor badge expiration management",
-      "After-hours building lockup, HVAC/electrical hazard monitoring, and night floor-by-floor inspections",
+      "Executive floor access control, anti tailgating surveillance, and visitor badge expiration management",
+      "After hours building lockup, HVAC/electrical hazard monitoring, and night floor by floor inspections",
       "Underground parking access control, automated number plate logging, and reserved bay management",
       "Certified Fire Safety and First Aid Wardens integrated into corporate emergency evacuation teams",
     ],
     technicalSpecs: [
       { key: "Guard Uniform Standard", value: "Executive corporate blazers / formal security dress with badge credentials" },
       { key: "Visitor System", value: "Digital tablet visitor management with automated SMS host notification" },
-      { key: "Loading Bay Controls", value: "Inward/outward material gate passes with dual-signatory verification" },
-      { key: "CSO Management", value: "Dedicated on-site Chief Security Officer (CSO) for large enterprise campuses" },
+      { key: "Loading Bay Controls", value: "Inward/outward material gate passes with dual signatory verification" },
+      { key: "CSO Management", value: "Dedicated on site Chief Security Officer (CSO) for large enterprise campuses" },
       { key: "Emergency Readiness", value: "Quarterly fire drills, certified CPR first responders, AED emergency kits" },
     ],
     pillars: [
@@ -530,7 +530,7 @@ export const NATIONAL_GUARD_SERVICES = [
       },
       {
         title: "Basement & Perimeter Vigilance",
-        desc: "Regular checks of parking decks, utility sub-stations, generator rooms, and emergency stairwells.",
+        desc: "Regular checks of parking decks, utility sub stations, generator rooms, and emergency stairwells.",
         icon: ShieldCheck,
       },
       {
@@ -558,7 +558,7 @@ export const NATIONAL_GUARD_SERVICES = [
       {
         step: "04",
         title: "Continuous Site Management",
-        desc: "Daily operations overseen by on-site security supervisors with periodic service reviews and emergency drill audits.",
+        desc: "Daily operations overseen by on site security supervisors with periodic service reviews and emergency drill audits.",
       },
     ],
     faqs: [
@@ -567,12 +567,12 @@ export const NATIONAL_GUARD_SERVICES = [
         a: "In addition to tactical security and emergency training, our corporate guards undergo extensive training in customer service etiquette, professional communication, visitor management software, and fire safety.",
       },
       {
-        q: "How do you handle after-hours building access for contractors or cleaners?",
-        a: "All after-hours entries must have pre-approved electronic gate passes. Our guards verify contractor IDs, log in/out times, inspect toolbags, and escort workers in sensitive zones.",
+        q: "How do you handle after hours building access for contractors or cleaners?",
+        a: "All after hours entries must have pre approved electronic gate passes. Our guards verify contractor IDs, log in/out times, inspect toolbags, and escort workers in sensitive zones.",
       },
       {
-        q: "Can you provide a dedicated on-site Security Supervisor / CSO?",
-        a: "Yes. For multi-story commercial towers and enterprise campuses, we provide a full-time on-site Chief Security Officer who coordinates all shifts, liaises with facility management, and manages emergency readiness.",
+        q: "Can you provide a dedicated on site Security Supervisor / CSO?",
+        a: "Yes. For multi story commercial towers and enterprise campuses, we provide a full time on site Chief Security Officer who coordinates all shifts, liaises with facility management, and manages emergency readiness.",
       },
     ],
   },

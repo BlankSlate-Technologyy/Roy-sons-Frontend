@@ -34,12 +34,12 @@ const SIGNATURE_PROJECTS = [
     name: "1,200 MW Combined Cycle Power Plant Equipment Package",
     category: "Power & Energy",
     location: "Delivery: Haveli Bahadur Shah & Balloki Megawatt Power Complex",
-    status: "Completed – Turnkey Switchgear & High-Pressure Pumps Supplied",
-    desc: "Complete procurement and site delivery of 132kV gas-insulated switchgear, high-pressure multistage boiler feed pumps, and 12,000 metric tons of structural steel framing.",
+    status: "Completed · Turnkey Switchgear & High Pressure Pumps Supplied",
+    desc: "Complete procurement and site delivery of 132kV gas insulated switchgear, high pressure multistage boiler feed pumps, and 12,000 metric tons of structural steel framing.",
     specs: [
       "Equipment: 132kV GIS Switchgear & 50 MVA Power Transformers",
       "Structural: 12,000 Metric Tons ASTM Structural Steel Framing",
-      "Reliability: Zero Lost-Time Incidents During 18-Month Deployment",
+      "Reliability: Zero Lost Time Incidents During 18 Month Deployment",
     ],
     image: "/maxpak/proj_power_plant.jpg",
     tag: "Power Plant Supply",
@@ -48,11 +48,11 @@ const SIGNATURE_PROJECTS = [
     name: "CPEC Gwadar Deepwater Port Cranes & Structural Steel",
     category: "Marine & Ports",
     location: "Delivery: Port Terminal & Free Zone Infrastructure, Gwadar",
-    status: "Completed – Heavy Marine Gantry Steel & Linepipe Delivered",
-    desc: "Supplying marine-grade epoxy coated structural columns, heavy container crane track rails, and API-5L Grade B carbon steel fuel linepipes for port expansion.",
+    status: "Completed · Heavy Marine Gantry Steel & Linepipe Delivered",
+    desc: "Supplying marine grade epoxy coated structural columns, heavy container crane track rails, and API-5L Grade B carbon steel fuel linepipes for port expansion.",
     specs: [
-      "Structural: 8,500 Tons Heavy Maritime-Grade Steel Profiles",
-      "Coating: Marine Splash-Zone Anti-Corrosion Barrier Epoxies",
+      "Structural: 8,500 Tons Heavy Maritime Grade Steel Profiles",
+      "Coating: Marine Splash Zone Anti Corrosion Barrier Epoxies",
       "Inspection: 100% Ultrasonic & Radiographic NDT Weld Verification",
     ],
     image: "/maxpak/proj_gwadar_port.jpg",
@@ -61,26 +61,26 @@ const SIGNATURE_PROJECTS = [
   {
     name: "National Motorway M-5 Infrastructure Rebar & Cement",
     category: "Highway & Infrastructure",
-    location: "Delivery: Sukkur-Multan Motorway Trans-Regional Highway Corridor",
-    status: "Completed – 50,000 Metric Tons ASTM Grade 60 Rebar Supplied",
-    desc: "Continuous scheduled delivery of 50,000 tons ASTM A615 Grade 60 deformed rebar, bridge expansion joints, and high-early-strength Portland cement.",
+    location: "Delivery: Sukkur Multan Motorway Trans Regional Highway Corridor",
+    status: "Completed · 50,000 Metric Tons ASTM Grade 60 Rebar Supplied",
+    desc: "Continuous scheduled delivery of 50,000 tons ASTM A615 Grade 60 deformed rebar, bridge expansion joints, and high early strength Portland cement.",
     specs: [
       "Volume: 50,000 Metric Tons Deformed Steel Rebar (Grade 60)",
-      "Logistics: Daily Scheduled Multi-Axle Fleet Drops Over 392 km",
+      "Logistics: Daily Scheduled Multi Axle Fleet Drops Over 392 km",
       "Quality: Verified by National Highway Authority (NHA) Materials Lab",
     ],
     image: "/maxpak/proj_motorway_bridge.jpg",
     tag: "Highway Rebar",
   },
   {
-    name: "Hydrocracker Oil Refinery High-Pressure Valves & Pipes",
+    name: "Hydrocracker Oil Refinery High Pressure Valves & Pipes",
     category: "Oil & Gas Petrochemical",
     location: "Delivery: Coastal Oil Refining & Processing Complex, Karachi",
-    status: "Completed – API-5L X65 Heavy-Wall Linepipe Package",
-    desc: "Procurement of API-5L Grade X65 seamless high-temperature linepipes, Class 2500 forged steel motor-operated valves, and stainless steel heat exchanger tubes.",
+    status: "Completed · API-5L X65 Heavy Wall Linepipe Package",
+    desc: "Procurement of API-5L Grade X65 seamless high temperature linepipes, Class 2500 forged steel motor operated valves, and stainless steel heat exchanger tubes.",
     specs: [
-      "Piping: 45 Kilometers API-5L Seamless Heavy-Wall Linepipe",
-      "Valves: ANSI Class 1500 & 2500 Motor-Actuated Gate & Globe Valves",
+      "Piping: 45 Kilometers API-5L Seamless Heavy Wall Linepipe",
+      "Valves: ANSI Class 1500 & 2500 Motor Actuated Gate & Globe Valves",
       "Certifications: 3.1 Mill Test Certificates & DataFlow Inspection",
     ],
     image: "/maxpak/proj_hydrocracker_refinery.jpg",
@@ -90,12 +90,12 @@ const SIGNATURE_PROJECTS = [
     name: "Automated Automotive Assembly Machinery & Robot Cells",
     category: "Automotive & Manufacturing",
     location: "Delivery: Port Qasim Automotive Industrial Zone, Karachi",
-    status: "Completed – 5-Axis Stamping & Robotic Welding Fitout",
-    desc: "Turnkey delivery, rigging, and installation supervision of 5-axis hydraulic stamping press lines, 24 robotic spot-welding cells, and overhead chain conveyor systems.",
+    status: "Completed · 5 Axis Stamping & Robotic Welding Fitout",
+    desc: "Turnkey delivery, rigging, and installation supervision of 5 axis hydraulic stamping press lines, 24 robotic spot welding cells, and overhead chain conveyor systems.",
     specs: [
-      "Machinery: 2,000-Ton Hydraulic Stamping Press & 24 Robotic Cells",
+      "Machinery: 2,000 Ton Hydraulic Stamping Press & 24 Robotic Cells",
       "Automation: Integrated Siemens PLC & SCADA Process Synchronization",
-      "Commissioning: 100% On-Time Production Ramp-Up Verification",
+      "Commissioning: 100% On Time Production Ramp Up Verification",
     ],
     image: "/maxpak/proj_automotive_robots.jpg",
     tag: "Automotive Plant",
@@ -104,12 +104,12 @@ const SIGNATURE_PROJECTS = [
     name: "Mega Chemical Plant Air Compressors & Stainless Vessels",
     category: "Chemical & Processing",
     location: "Delivery: Sundar Industrial Estate Chemical Complex, Lahore",
-    status: "Active Execution – Complete Utility Plant Supply",
-    desc: "Supply of 350 kW VFD oil-free rotary screw compressor systems, refrigerated air dryers, stainless steel 316L chemical reaction tanks, and flame-proof motors.",
+    status: "Active Execution · Complete Utility Plant Supply",
+    desc: "Supply of 350 kW VFD oil free rotary screw compressor systems, refrigerated air dryers, stainless steel 316L chemical reaction tanks, and flame proof motors.",
     specs: [
-      "Air Plant: 4 x 350 kW High-Efficiency Oil-Free Screw Compressors",
-      "Vessels: 12 x 50,000-Liter Stainless Steel 316L Chemical Reactors",
-      "Safety: ATEX / IECEx Certified Explosion-Proof Electrical Switchgear",
+      "Air Plant: 4 x 350 kW High Efficiency Oil Free Screw Compressors",
+      "Vessels: 12 x 50,000 Liter Stainless Steel 316L Chemical Reactors",
+      "Safety: ATEX / IECEx Certified Explosion Proof Electrical Switchgear",
     ],
     image: "/maxpak/proj_chemical_plant.jpg",
     tag: "Chemical Plant Supply",
@@ -352,9 +352,9 @@ export default function MaxPakProjectsPage() {
       </section>
 
       <MaxPakCTABanner
-        eyebrow="NEED HEAVY INDUSTRIAL SOURCING FOR A MEGA-DEVELOPMENT?"
+        eyebrow="NEED HEAVY INDUSTRIAL SOURCING FOR A MEGA DEVELOPMENT?"
         title="Partner With Pakistan's Foremost Industrial Trading Firm"
-        description="From verified manufacturer mill test certificates and third-party inspection to bonded freight clearance and guaranteed JIT deliveries."
+        description="From verified manufacturer mill test certificates and third party inspection to bonded freight clearance and guaranteed JIT deliveries."
         primaryLabel="Request Project Proposal"
       />
 

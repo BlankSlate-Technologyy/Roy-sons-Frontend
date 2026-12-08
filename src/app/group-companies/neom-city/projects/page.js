@@ -75,7 +75,7 @@ export default function NeomCityProjectsPage() {
               </h1>
 
               <p className="text-[15.5px] sm:text-lg font-medium leading-relaxed mb-6 text-slate-600">
-                Explore our portfolio of 12 smart city concessions, Grade-A financial bays, Special Economic Zones (SEZs), clean energy microgrids, and zero-carbon residential districts.
+                Explore our portfolio of 12 smart city concessions, Grade A financial bays, Special Economic Zones (SEZs), clean energy microgrids, and zero carbon residential districts.
               </p>
 
               {/* Prominent Live Search */}

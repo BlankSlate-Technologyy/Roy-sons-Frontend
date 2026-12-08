@@ -76,7 +76,7 @@ const QUALITY_COMMITMENTS = [
   },
   {
     icon: Search,
-    title: "Quality-Focused Sourcing",
+    title: "Quality Focused Sourcing",
   },
   {
     icon: TrendingUp,
@@ -88,7 +88,7 @@ const QUALITY_COMMITMENTS = [
   },
   {
     icon: Users,
-    title: "Customer-Centered Service",
+    title: "Customer Centered Service",
   },
   {
     icon: Settings,
@@ -148,8 +148,8 @@ const QA_PROTOCOLS = [
   },
   {
     step: "04",
-    title: "Post-Delivery Technical QA",
-    desc: "On-site installation validation (IQ/OQ), user training, and ongoing performance monitoring.",
+    title: "Post Delivery Technical QA",
+    desc: "On site installation validation (IQ/OQ), user training, and ongoing performance monitoring.",
   },
 ];
 
@@ -264,7 +264,7 @@ export default function BiomaxQualityPage() {
                   Quality and reliability are fundamental to laboratory operations. At Bio Max Corporation, we focus on providing products and solutions that meet appropriate quality and performance requirements.
                 </p>
                 <p>
-                  Our quality-focused approach extends from product selection and sourcing to technical support and customer service.
+                  Our quality focused approach extends from product selection and sourcing to technical support and customer service.
                 </p>
               </div>
 
@@ -422,7 +422,7 @@ export default function BiomaxQualityPage() {
                     Rigorous Inspection
                   </span>
                   <p className="text-[12.5px] font-semibold text-white/90">
-                    High-magnification optical verification &amp; quality calibration.
+                    High magnification optical verification &amp; quality calibration.
                   </p>
                 </div>
               </div>
@@ -522,7 +522,7 @@ export default function BiomaxQualityPage() {
               QUALITY FRAMEWORK
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black" style={{ color: COLORS.primary }}>
-              End-to-End Quality Protocols
+              End to End Quality Protocols
             </h2>
             <p className="mt-2 text-[14.5px]" style={{ color: COLORS.muted }}>
               How BioMax ensures standard adherence across every stage of supply, testing, and service.

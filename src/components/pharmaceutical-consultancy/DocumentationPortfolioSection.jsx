@@ -22,7 +22,7 @@ export default function DocumentationPortfolioSection() {
           </h2>
           <div className="mx-auto h-[3.5px] w-20 bg-[#0a7a8c] mb-5" />
           <p className="text-base sm:text-lg lg:text-xl text-neutral-700 leading-relaxed font-normal">
-            In pharmaceutical operations, if it is not documented, it did not happen. ROYSONS creates comprehensive, audit-tested documentation libraries covering regulatory, manufacturing, engineering, and laboratory spheres.
+            In pharmaceutical operations, if it is not documented, it did not happen. ROYSONS creates comprehensive, audit tested documentation libraries covering regulatory, manufacturing, engineering, and laboratory spheres.
           </p>
         </div>
 
@@ -84,7 +84,7 @@ export default function DocumentationPortfolioSection() {
               </div>
 
               <div className="mt-6 pt-3 border-t border-neutral-200 text-xs font-bold uppercase tracking-wider text-neutral-500 group-hover:text-neutral-900 transition-colors">
-                Audit-Ready Deliverables
+                Audit Ready Deliverables
               </div>
             </div>
           ))}

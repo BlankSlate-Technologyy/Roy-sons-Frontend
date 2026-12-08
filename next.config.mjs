@@ -112,6 +112,31 @@ const nextConfig = {
         destination: "/group-companies/max-pak-corrpration",
         permanent: true,
       },
+      {
+        source: "/montewest-dairy-pharma/:path*",
+        destination: "/group-companies/montewest-dairy-pharma/:path*",
+        permanent: true,
+      },
+      {
+        source: "/montewest-dairy-pharma",
+        destination: "/group-companies/montewest-dairy-pharma",
+        permanent: true,
+      },
+      {
+        source: "/montewest",
+        destination: "/group-companies/montewest-dairy-pharma",
+        permanent: true,
+      },
+      {
+        source: "/group-companies/montewest/:path*",
+        destination: "/group-companies/montewest-dairy-pharma/:path*",
+        permanent: true,
+      },
+      {
+        source: "/group-companies/montewest",
+        destination: "/group-companies/montewest-dairy-pharma",
+        permanent: true,
+      },
     ];
   },
 };

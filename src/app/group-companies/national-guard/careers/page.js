@@ -48,10 +48,10 @@ const PERKS = [
 const JOB_OPENINGS = [
   {
     id: "armed-guard",
-    title: "Armed Security Guard (Ex-Army / Frontier Corps)",
-    type: "Full-Time • Shift Based (12 Hours)",
+    title: "Armed Security Guard (Ex Army / Frontier Corps)",
+    type: "Full Time • Shift Based (12 Hours)",
     location: "Lahore, Islamabad, Karachi, Multan, Faisalabad",
-    experience: "Ex-Serviceman (Army / FC / Rangers) or Civilian with Valid Arms License",
+    experience: "Ex Serviceman (Army / FC / Rangers) or Civilian with Valid Arms License",
     responsibilities: [
       "Vigilant static post guarding at designated bank, embassy, or corporate gate",
       "Strict weapon safety handling and authorized round maintenance",
@@ -61,23 +61,23 @@ const JOB_OPENINGS = [
   {
     id: "civilian-guard",
     title: "Unarmed Corporate Security Officer",
-    type: "Full-Time • Day / Night Shifts",
+    type: "Full Time • Day / Night Shifts",
     location: "Major Commercial Plazas & Residential Societies",
-    experience: "Matriculation / Intermediate • Minimum Height: 5'8\" • Age: 22–45 Years",
+    experience: "Matriculation / Intermediate • Minimum Height: 5'8\" • Age: 22 to 45 Years",
     responsibilities: [
       "Lobby reception management and turnstile badge scanning",
-      "Operating walk-through metal detectors and hand-held search wands",
+      "Operating walk through metal detectors and hand held search wands",
       "Hourly security patrol logbook registers and premises checks",
     ],
   },
   {
     id: "field-supervisor",
     title: "Security Field Supervisor / Area Inspector",
-    type: "Full-Time • Day & Night Mobile Patrol",
+    type: "Full Time • Day & Night Mobile Patrol",
     location: "Lahore & Rawalpindi / Islamabad",
     experience: "Retired JCO (Naib Subedar / Subedar / Havildar) • Valid Driving License",
     responsibilities: [
-      "Conducting surprise night inspections and duty turn-out audits across posts",
+      "Conducting surprise night inspections and duty turn out audits across posts",
       "Managing guard shift handovers, attendance registers, and replacement rosters",
       "Serving as direct field liaison with client facility management",
     ],
@@ -85,11 +85,11 @@ const JOB_OPENINGS = [
   {
     id: "cctv-controller",
     title: "CCTV & Alarm Control Room Operator",
-    type: "Full-Time • 8-Hour Rotating Shifts",
+    type: "Full Time • 8 Hour Rotating Shifts",
     location: "Central Command Center, Lahore",
     experience: "Diploma in IT / CCTV Operations • 1+ Year Experience in Security Control Room",
     responsibilities: [
-      "Real-time video feed monitoring across 50+ remote site camera streams",
+      "Real time video feed monitoring across 50+ remote site camera streams",
       "Prompt dispatch of QRT mobile units upon unauthorized alarm triggers",
       "Maintaining digital incident logs and daily surveillance shift reports",
     ],
@@ -103,8 +103,8 @@ export default function NationalGuardCareersPage() {
     phone: "",
     cnic: "",
     city: "",
-    position: "Armed Security Guard (Ex-Army / Frontier Corps)",
-    exMilitary: "No - Civilian",
+    position: "Armed Security Guard (Ex Army / Frontier Corps)",
+    exMilitary: "No, Civilian",
     message: "",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -156,8 +156,8 @@ export default function NationalGuardCareersPage() {
           phone: "",
           cnic: "",
           city: "",
-          position: "Armed Security Guard (Ex-Army / Frontier Corps)",
-          exMilitary: "No - Civilian",
+          position: "Armed Security Guard (Ex Army / Frontier Corps)",
+          exMilitary: "No, Civilian",
           message: "",
         });
       } else {
@@ -255,7 +255,7 @@ export default function NationalGuardCareersPage() {
                       Equal Opportunity Employer
                     </p>
                     <p className="text-[15px] font-extrabold" style={{ color: theme.navy }}>
-                      Ex-Army · FC · Rangers &amp; Civilian Candidates Welcome
+                      Ex Army · FC · Rangers &amp; Civilian Candidates Welcome
                     </p>
                   </div>
                 </div>
@@ -277,8 +277,8 @@ export default function NationalGuardCareersPage() {
               Why Work With National Guard?
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
-              We ensure our security personnel are well-supported so they can perform their duties
-              with pride and absolute dedication.
+              We ensure our security personnel are well supported so they can perform their duties
+ with pride and absolute dedication.
             </p>
           </div>
 
@@ -331,8 +331,8 @@ export default function NationalGuardCareersPage() {
               Current Opportunities
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
-              Walk-in interviews conducted daily at our Regional Recruitment Centers in Lahore and
-              Rawalpindi.
+              Walk in interviews conducted daily at our Regional Recruitment Centers in Lahore and
+ Rawalpindi.
             </p>
           </div>
 
@@ -429,8 +429,8 @@ export default function NationalGuardCareersPage() {
                       Required Documents For Interview
                     </h5>
                     <p className="leading-relaxed">
-                      Original CNIC, 4 Passport Photos, Police Character Certificate, Ex-Army
-                      Discharge Book (for ex-servicemen).
+                      Original CNIC, 4 Passport Photos, Police Character Certificate, Ex Army
+ Discharge Book (for ex servicemen).
                     </p>
                   </div>
                 </div>
@@ -449,7 +449,7 @@ export default function NationalGuardCareersPage() {
                       className="font-extrabold hover:underline"
                       style={{ color: theme.navy }}
                     >
-                      +92 321 8431665 (Mon–Sat, 9AM–6PM)
+                      +92 321 8431665 (Mon to Sat, 9AM 6PM)
                     </a>
                   </div>
                 </div>
@@ -575,7 +575,7 @@ export default function NationalGuardCareersPage() {
                         className="block text-[13px] font-extrabold uppercase tracking-wider mb-1.5"
                         style={{ color: theme.navy }}
                       >
-                        Are You An Ex-Serviceman? *
+                        Are You An Ex Serviceman? *
                       </label>
                       <select
                         value={formData.exMilitary}
@@ -583,9 +583,9 @@ export default function NationalGuardCareersPage() {
                         className="w-full px-4 py-3 rounded-xl border text-[15px] font-medium text-[#1B365D] focus:outline-none focus:ring-2 focus:ring-[#1B365D] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="No - Civilian">No - Civilian Candidate</option>
-                        <option value="Yes - Pak Army">Yes - Pakistan Army</option>
-                        <option value="Yes - FC / Rangers">Yes - FC / Rangers / Police</option>
+                        <option value="No, Civilian">No, Civilian Candidate</option>
+                        <option value="Yes, Pak Army">Yes, Pakistan Army</option>
+                        <option value="Yes, FC / Rangers">Yes, FC / Rangers / Police</option>
                       </select>
                     </div>
                   </div>

@@ -210,7 +210,7 @@ export default function GatewayServiceDetailPage({ params }) {
               What We Deliver for {service.title}
             </h2>
             <p className="text-sm sm:text-base text-slate-600 mt-3 font-normal">
-              Structured methodology designed to ensure zero-defect regulatory documentation and rapid board approvals.
+              Structured methodology designed to ensure zero defect regulatory documentation and rapid board approvals.
             </p>
           </div>
 

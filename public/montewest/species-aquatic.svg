@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Aquaculture Division">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A2D4F"/>
+      <stop offset="100%" stop-color="#007A74"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="68%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#00B5A3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00B5A3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hexGrid" width="44" height="38" patternUnits="userSpaceOnUse">
+      <path d="M22 0 L44 12 L44 26 L22 38 L0 26 L0 12 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <rect width="800" height="540" fill="url(#hexGrid)"/>
+  <rect width="800" height="540" fill="url(#glow)"/>
+  <!-- Molecular nodes top-right -->
+  <g stroke="#EAF4F8" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <line x1="620" y1="70" x2="685" y2="105"/>
+    <line x1="685" y1="105" x2="740" y2="68"/>
+    <line x1="685" y1="105" x2="670" y2="175"/>
+    <line x1="670" y1="175" x2="748" y2="195"/>
+    <circle cx="620" cy="70" r="6" fill="#00B5A3" fill-opacity="0.7" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <circle cx="685" cy="105" r="8" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-opacity="0.6"/>
+    <circle cx="740" cy="68" r="5" fill="#70B544" fill-opacity="0.8"/>
+    <circle cx="670" cy="175" r="5" fill="#EAF4F8" fill-opacity="0.5"/>
+    <circle cx="748" cy="195" r="6" fill="#00B5A3" fill-opacity="0.6"/>
+  </g>
+  <!-- Soft terrain silhouette -->
+  <path d="M0 375 Q 150 350 300 375 T 600 375 T 800 365 L 800 540 L 0 540 Z" fill="#081F36" fill-opacity="0.32"/>
+  <path d="M0 445 Q 240 410 490 438 T 800 422 L 800 540 L 0 540 Z" fill="#071C31" fill-opacity="0.48"/>
+  <!-- Clinical shield ring behind specimen -->
+  <circle cx="400" cy="272" r="158" fill="#FFFFFF" fill-opacity="0.06" stroke="#EAF4F8" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="272" r="126" fill="#FFFFFF" fill-opacity="0.08"/>
+  <!-- Main Zoological Silhouette -->
+  <g transform="translate(0, 6)">
+    
+      <g>
+        <!-- Water wave accents -->
+        <path d="M180 330 Q 250 315 320 330 T 460 330 T 600 330" stroke="#EAF4F8" stroke-opacity="0.3" stroke-width="3" fill="none"/>
+        <!-- Primary farmed fish silhouette -->
+        <path d="M240 270 C295 210, 425 198, 535 262 C445 326, 305 322, 240 270 Z" fill="#FFFFFF" fill-opacity="0.96"/>
+        <path d="M252 270 L186 226 L204 270 L186 314 Z" fill="#EAF4F8" fill-opacity="0.9"/>
+        <!-- Dorsal & pectoral fins -->
+        <path d="M350 220 C384 188, 434 190, 456 222 Z" fill="#70B544" fill-opacity="0.88"/>
+        <path d="M372 296 C394 328, 426 326, 436 298 Z" fill="#EAF4F8" fill-opacity="0.72"/>
+        <circle cx="486" cy="256" r="7" fill="#103B65"/>
+        <!-- Secondary companion fish -->
+        <g transform="translate(105, -78) scale(0.45)" opacity="0.55">
+          <path d="M240 270 C295 210, 425 198, 535 262 C445 326, 305 322, 240 270 Z" fill="#EAF4F8"/>
+          <path d="M252 270 L186 226 L204 270 L186 314 Z" fill="#EAF4F8"/>
+        </g>
+      </g>
+  </g>
+  <!-- Subtle clinical metadata corner -->
+  <g transform="translate(34, 34)">
+    <rect x="0" y="0" width="230" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="19" cy="17" r="5" fill="#70B544"/>
+    <text x="34" y="21.5" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#EAF4F8">AQUACULTURE DIVISION</text>
+  </g>
+  <g transform="translate(34, 488)">
+    <text x="0" y="0" font-family="Montserrat, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4" fill="#EAF4F8" fill-opacity="0.78">AEROMONAS, STREPTOCOCCUS, VIBRIO & WATER BIOSECURITY</text>
+  </g>
+</svg>

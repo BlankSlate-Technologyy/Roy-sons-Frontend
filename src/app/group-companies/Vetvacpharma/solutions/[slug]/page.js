@@ -38,8 +38,8 @@ const VACCINE_SLIDES = [
     id: 1,
     image: "/vetvac_vaccine_slide_1.jpg",
     badge: "Active Immunization Portfolio",
-    tagline: "High-Titer Multivalent Poultry Vaccines",
-    desc: "Engineered live attenuated and oil-emulsion inactivated vaccines providing robust humoral and cellular immunity against high-consequence viral pathogens in commercial poultry.",
+    tagline: "High Titer Multivalent Poultry Vaccines",
+    desc: "Engineered live attenuated and oil emulsion inactivated vaccines providing robust humoral and cellular immunity against high consequence viral pathogens in commercial poultry.",
     highlight: "Automated Biosecure Bottling",
   },
   {
@@ -48,14 +48,14 @@ const VACCINE_SLIDES = [
     badge: "Bovine Clinical Immunization",
     tagline: "Durable Livestock Herd Protection",
     desc: "Targeted multivalent formulations safeguarding dairy and beef cattle from FMD, Clostridial infections, and acute respiratory complexes with zero growth penalties.",
-    highlight: "Field-Tested Clinical Potency",
+    highlight: "Field Tested Clinical Potency",
   },
   {
     id: 3,
     image: "/vetvac_vaccine_slide_3.jpg",
     badge: "cGMP Cleanroom Biomanufacturing",
-    tagline: "Precision Cryogenic Cold-Chain Integrity",
-    desc: "Computer-monitored bioprocess fermentation and sterile vial processing backed by continuous 2°C to 8°C cold-chain tracking from production line to field administration.",
+    tagline: "Precision Cryogenic Cold Chain Integrity",
+    desc: "Computer monitored bioprocess fermentation and sterile vial processing backed by continuous 2°C to 8°C cold chain tracking from production line to field administration.",
     highlight: "Continuous Temperature Monitored",
   },
 ];
@@ -67,15 +67,15 @@ const BIOLOGICAL_SLIDES = [
     image: "/vetvac_bio_slide_1.jpg",
     badge: "Biotechnology & Immunomodulators",
     tagline: "Advanced Bioactive Peptides & Natural Defense",
-    desc: "Formulated bioactive peptides, natural immune-response modulators, and hyperimmune serums engineered to enhance physiological defense mechanisms without inducing antimicrobial resistance.",
-    highlight: "100% Antibiotic-Free Compliant",
+    desc: "Formulated bioactive peptides, natural immune response modulators, and hyperimmune serums engineered to enhance physiological defense mechanisms without inducing antimicrobial resistance.",
+    highlight: "100% Antibiotic Free Compliant",
   },
   {
     id: 2,
     image: "/vetvac_bio_slide_2.jpg",
     badge: "Maternal Immunity Fortification",
     tagline: "Hyperimmune Colostrum & Neonatal Protection",
-    desc: "Specialized oral bio-fortifiers reinforcing the innate mucosal barrier and stabilizing gut microflora in newborn calves and young livestock during critical transition windows.",
+    desc: "Specialized oral bio fortifiers reinforcing the innate mucosal barrier and stabilizing gut microflora in newborn calves and young livestock during critical transition windows.",
     highlight: "+32% Immune Response Surge",
   },
   {
@@ -83,7 +83,7 @@ const BIOLOGICAL_SLIDES = [
     image: "/vetvac_bio_slide_3.jpg",
     badge: "Cellular Bioactivity & Fermentation",
     tagline: "Precision Bioprocess & Competitive Exclusion",
-    desc: "Computer-controlled fermentation suites cultivating high-potency beneficial microflora and biological antitoxins for maximum livability and superior weight gain.",
+    desc: "Computer controlled fermentation suites cultivating high potency beneficial microflora and biological antitoxins for maximum livability and superior weight gain.",
     highlight: "99.4% Gut Barrier Integrity",
   },
 ];
@@ -102,8 +102,8 @@ const POULTRY_SLIDES = [
     id: 2,
     image: "/vetvac_poultry_slide_2.jpg",
     badge: "Automated Hatchery Immunization",
-    tagline: "Precision Day-Old Spray Vaccination Systems",
-    desc: "Automated fine-mist spray cabinets providing uniform mucosal antigen delivery and early brooding immune priming against Newcastle Disease and Infectious Bronchitis.",
+    tagline: "Precision Day Old Spray Vaccination Systems",
+    desc: "Automated fine mist spray cabinets providing uniform mucosal antigen delivery and early brooding immune priming against Newcastle Disease and Infectious Bronchitis.",
     highlight: "99.9% Hatchery Cleanliness",
   },
   {
@@ -111,8 +111,8 @@ const POULTRY_SLIDES = [
     image: "/vetvac_poultry_slide_3.jpg",
     badge: "Advanced Avian Diagnostics & Biosecurity",
     tagline: "Gut Health Microflora & Respiratory Protection",
-    desc: "Comprehensive diagnostic monitoring, anticoccidial rotations, and non-antibiotic water bio-stabilizers ensuring optimal flock feed conversion ratio (FCR).",
-    highlight: "-0.12 pts Broiler FCR Reduction",
+    desc: "Comprehensive diagnostic monitoring, anticoccidial rotations, and non antibiotic water bio stabilizers ensuring optimal flock feed conversion ratio (FCR).",
+    highlight: " 0.12 pts Broiler FCR Reduction",
   },
 ];
 
@@ -123,15 +123,15 @@ const LIVESTOCK_SLIDES = [
     image: "/vetvac_livestock_slide_1.jpg",
     badge: "Ruminant Veterinary Care",
     tagline: "Preventive Care & Total Herd Wellbeing",
-    desc: "Specialized clinical and preventive healthcare for high-yielding dairy herds, beef cattle, sheep, and goats, focusing on infectious disease control and metabolic performance.",
-    highlight: "-78% Herd Morbidity Drop",
+    desc: "Specialized clinical and preventive healthcare for high yielding dairy herds, beef cattle, sheep, and goats, focusing on infectious disease control and metabolic performance.",
+    highlight: " 78% Herd Morbidity Drop",
   },
   {
     id: 2,
     image: "/vetvac_livestock_slide_2.jpg",
     badge: "Precision Dairy & Transition Cow Health",
     tagline: "Digital Herd Monitoring & Metabolic Care",
-    desc: "Integrated post-calving energy management, calcium balancing, and fertility support protocols maximizing longevity and peak lactation yields.",
+    desc: "Integrated post calving energy management, calcium balancing, and fertility support protocols maximizing longevity and peak lactation yields.",
     highlight: "+1.8 Lactations Longevity",
   },
   {
@@ -139,7 +139,7 @@ const LIVESTOCK_SLIDES = [
     image: "/vetvac_livestock_slide_3.jpg",
     badge: "Pasture Parasite & Disease Shield",
     tagline: "Sustainable Grazing & Comprehensive Immunity",
-    desc: "Broad-spectrum antiparasitic drenches, trace mineral chelated injectables, and multivalent clostridial protection across commercial grazing operations.",
+    desc: "Broad spectrum antiparasitic drenches, trace mineral chelated injectables, and multivalent clostridial protection across commercial grazing operations.",
     highlight: "+14% Average Daily Gain",
   },
 ];
@@ -172,7 +172,7 @@ export default function VetvacProductDetailPage({ params }) {
       image: "/vetvac_vaccine_slide_3.jpg",
       badge: "Sterile Cleanroom Standard",
       tagline: "Rigorous Safety & Potency Testing",
-      desc: "Certified free from adventitious agents with zero biological titer compromise throughout cold-chain handling.",
+      desc: "Certified free from adventitious agents with zero biological titer compromise throughout cold chain handling.",
       highlight: "cGMP & ISO Monitored",
     },
   ];
@@ -470,7 +470,7 @@ export default function VetvacProductDetailPage({ params }) {
                     </div>
                     <div>
                       <p className="text-xs font-black">{product.title} Division</p>
-                      <p className="text-[11px] text-[#4B6178]">cGMP Formulated &amp; Temperature-Logged</p>
+                      <p className="text-[11px] text-[#4B6178]">cGMP Formulated &amp; Temperature Logged</p>
                     </div>
                   </div>
                   <Link
@@ -577,7 +577,7 @@ export default function VetvacProductDetailPage({ params }) {
               MANUFACTURING &amp; RELEASE PROTOCOL
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-              4-Stage Quality Assurance Workflow
+              4 Stage Quality Assurance Workflow
             </h2>
             <p className="text-xs sm:text-sm text-slate-300">
               From antigenic strain sequencing to cleanroom cultivation, terminal sterilization, and monitored cold dispatch.

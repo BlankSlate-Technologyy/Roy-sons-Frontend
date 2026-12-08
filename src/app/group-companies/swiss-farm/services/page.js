@@ -70,7 +70,7 @@ export default function SwissFarmServicesPage() {
                 className="text-[16px] sm:text-[17.5px] font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                From high-capacity automated milking parlors and genetic herd improvement to precision animal nutrition and sustainable bio-energy generation, Swiss Farms provides unmatched dairy excellence.
+                From high capacity automated milking parlors and genetic herd improvement to precision animal nutrition and sustainable bio energy generation, Swiss Farms provides unmatched dairy excellence.
               </p>
 
               <div className="flex flex-wrap gap-3.5">

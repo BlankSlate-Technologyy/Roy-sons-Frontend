@@ -35,10 +35,10 @@ const PLATFORM_SOLUTIONS = [
     name: "DigitalZone CoreERP Enterprise Platform",
     category: "Enterprise ERP",
     specs: [
-      "Modules: Financial General Ledger, Multi-Warehouse Barcoded Inventory, HRMS, Automated Procurement",
+      "Modules: Financial General Ledger, Multi Warehouse Barcoded Inventory, HRMS, Automated Procurement",
       "Manufacturing: Production Scheduling, Bills of Materials (BOM), and Shop Floor Telemetry",
       "Integrations: REST APIs, Biometric Attendance, SAP/Oracle Connectors & Webhooks",
-      "Architecture: High-Availability Cloud PostgreSQL / Redis with Multi-Company Partitioning",
+      "Architecture: High Availability Cloud PostgreSQL / Redis with Multi Company Partitioning",
     ],
     desc: "Centralized enterprise resource planning suite connecting financial ledgers, inventory warehouses, manufacturing operations, and business intelligence into one cohesive digital ecosystem.",
     image: "/images/digitalzone/solution_core_erp.jpg",
@@ -49,10 +49,10 @@ const PLATFORM_SOLUTIONS = [
     name: "DigitalZone CortexAI Cognitive Automation Engine",
     category: "AI Platforms",
     specs: [
-      "Capabilities: Large Language Model Fine-Tuning, RAG Semantic Search, Intelligent Document OCR",
-      "Deployment: On-Premises Air-Gapped GPU Clusters or Secure Dedicated Virtual Private Cloud (VPC)",
-      "Latency: Sub-200ms Accelerated Neural Inference Pipeline with vLLM & TensorRT",
-      "Agents: Autonomous Business Workflow Orchestration with Human-in-the-Loop Safeguards",
+      "Capabilities: Large Language Model Fine Tuning, RAG Semantic Search, Intelligent Document OCR",
+      "Deployment: On Premises Air Gapped GPU Clusters or Secure Dedicated Virtual Private Cloud (VPC)",
+      "Latency: Sub 200ms Accelerated Neural Inference Pipeline with vLLM & TensorRT",
+      "Agents: Autonomous Business Workflow Orchestration with Human in the Loop Safeguards",
     ],
     desc: "Advanced enterprise AI platform empowering organizations to deploy private large language models, automate complex document processing, and power contextual conversational agents with zero data leakage.",
     image: "/images/digitalzone/solution_cortex_ai.jpg",
@@ -63,26 +63,26 @@ const PLATFORM_SOLUTIONS = [
     name: "DigitalZone ZeroTrust CyberShield Defense System",
     category: "Cyber Defense",
     specs: [
-      "Compliance: Full Alignment with SOC-2 Type II, ISO 27001, GDPR, and PCI-DSS Security Controls",
+      "Compliance: Full Alignment with SOC-2 Type II, ISO 27001, GDPR, and PCI DSS Security Controls",
       "Monitoring: 24/7 Security Operations Center (SOC) with Automated SIEM Threat Correlation",
-      "Architecture: Mutual TLS 1.3 Encryption, Ephemeral Tokens, and Micro-Segmentation",
-      "Threat Intel: Automated Anomaly Containment and Zero-Day Vulnerability Shielding",
+      "Architecture: Mutual TLS 1.3 Encryption, Ephemeral Tokens, and Micro Segmentation",
+      "Threat Intel: Automated Anomaly Containment and Zero Day Vulnerability Shielding",
     ],
-    desc: "Highly secure enterprise cybersecurity operations platform monitoring network security, identity verification, encrypted communications, and real-time threat detection across global corporate infrastructure.",
+    desc: "Highly secure enterprise cybersecurity operations platform monitoring network security, identity verification, encrypted communications, and real time threat detection across global corporate infrastructure.",
     image: "/images/digitalzone/solution_zero_trust.jpg",
-    tag: "Zero-Trust Cyber Defense",
+    tag: "Zero Trust Cyber Defense",
     icon: ShieldCheck,
   },
   {
-    name: "DigitalZone CloudMesh Multi-Cloud Kubernetes Fabric",
+    name: "DigitalZone CloudMesh Multi Cloud Kubernetes Fabric",
     category: "Cloud Infrastructure",
     specs: [
-      "Cloud Providers: Native Multi-Cloud Deployment on AWS, Microsoft Azure, and Google Cloud Platform",
-      "Orchestration: Auto-Scaling Managed Kubernetes (EKS/GKE/AKS) with GitOps CI/CD",
-      "High Availability: 99.99% Multi-Region Failover SLA and Geo-Distributed Traffic Routing",
+      "Cloud Providers: Native Multi Cloud Deployment on AWS, Microsoft Azure, and Google Cloud Platform",
+      "Orchestration: Auto Scaling Managed Kubernetes (EKS/GKE/AKS) with GitOps CI/CD",
+      "High Availability: 99.99% Multi Region Failover SLA and Geo Distributed Traffic Routing",
       "Telemetry: Distributed Jaeger Tracing, Prometheus Metric Collection, and Grafana Executive Dashboards",
     ],
-    desc: "Production-grade cloud orchestration framework delivering automated container scaling, automated security patching, distributed log tracing, and zero-downtime blue-green release pipelines.",
+    desc: "Production grade cloud orchestration framework delivering automated container scaling, automated security patching, distributed log tracing, and zero downtime blue green release pipelines.",
     image: "/images/digitalzone/solution_cloud_mesh.jpg",
     tag: "Cloud Fabric",
     icon: Cloud,
@@ -91,12 +91,12 @@ const PLATFORM_SOLUTIONS = [
     name: "DigitalZone PayCore FinTech Banking & Ledger Engine",
     category: "FinTech & Banking",
     specs: [
-      "Compliance: Tokenized PCI-DSS Level 1 Encryption Engine and Audit-Proof Financial Ledgers",
-      "Throughput: 10,000+ Real-Time Transactions Per Second (TPS) with Sub-Millisecond Latency",
+      "Compliance: Tokenized PCI DSS Level 1 Encryption Engine and Audit Proof Financial Ledgers",
+      "Throughput: 10,000+ Real Time Transactions Per Second (TPS) with Sub Millisecond Latency",
       "Capabilities: Automated KYC/AML Screening, Fraud Scoring, Digital Wallets, and Open Banking APIs",
-      "Reconciliation: Automated Real-Time Bank Settlement and Multi-Currency Treasury Management",
+      "Reconciliation: Automated Real Time Bank Settlement and Multi Currency Treasury Management",
     ],
-    desc: "High-throughput financial transaction engine and digital wallet platform built for commercial retail banks, microfinance institutions, and high-volume digital payment gateways.",
+    desc: "High throughput financial transaction engine and digital wallet platform built for commercial retail banks, microfinance institutions, and high volume digital payment gateways.",
     image: "/images/digitalzone/solution_paycore_fintech.jpg",
     tag: "FinTech Core",
     icon: Lock,
@@ -105,12 +105,12 @@ const PLATFORM_SOLUTIONS = [
     name: "DigitalZone Enterprise Mobile Connect Platform",
     category: "Enterprise ERP",
     specs: [
-      "Frameworks: Native iOS Swift, Android Kotlin, and High-Velocity React Native / Flutter",
-      "Data Sync: Offline-First SQLite / WatermelonDB Local Caching with Automatic Cloud Conflict Resolution",
+      "Frameworks: Native iOS Swift, Android Kotlin, and High Velocity React Native / Flutter",
+      "Data Sync: Offline First SQLite / WatermelonDB Local Caching with Automatic Cloud Conflict Resolution",
       "Security: Enterprise Mobile Device Management (MDM) Compatibility and Biometric Enclave",
-      "Push Messaging: Real-Time WebSockets, Apple APNS, and Google Firebase Cloud Messaging",
+      "Push Messaging: Real Time WebSockets, Apple APNS, and Google Firebase Cloud Messaging",
     ],
-    desc: "Cross-platform mobile enterprise application suite enabling field workers, plant engineers, logistics drivers, and executives to interact with core ERP workflows on smartphones and tablets.",
+    desc: "Cross platform mobile enterprise application suite enabling field workers, plant engineers, logistics drivers, and executives to interact with core ERP workflows on smartphones and tablets.",
     image: "/images/digitalzone/solution_mobile_connect.jpg",
     tag: "Mobile Enterprise",
     icon: Smartphone,
@@ -156,7 +156,7 @@ export default function DigitalZoneSolutionsPage() {
               Our Technology. Your Competitive Advantage.
             </h1>
             <p className="text-base sm:text-lg text-slate-100 font-normal leading-relaxed mb-5 max-w-2xl">
-              Purpose-built enterprise platforms designed to automate operations, accelerate decisions and protect critical digital infrastructure across Pakistan and global markets.
+              Purpose built enterprise platforms designed to automate operations, accelerate decisions and protect critical digital infrastructure across Pakistan and global markets.
             </p>
             <div className="flex flex-wrap items-center gap-3 text-sm text-slate-200 font-semibold">
               <span className="flex items-center gap-1.5">
@@ -166,7 +166,7 @@ export default function DigitalZoneSolutionsPage() {
               <span>•</span>
               <span className="flex items-center gap-1.5">
                 <ShieldCheck size={16} className="text-[#00A8E8]" />
-                <span>Air-Gapped &amp; VPC Ready</span>
+                <span>Air Gapped &amp; VPC Ready</span>
               </span>
               <span>•</span>
               <span>REST &amp; GraphQL APIs</span>
@@ -321,7 +321,7 @@ export default function DigitalZoneSolutionsPage() {
                 Ready To Deploy A Custom Enterprise Solution?
               </h2>
               <p className="text-[15px] sm:text-base text-slate-200 leading-relaxed">
-                Connect with our software architects to review licensing, API integrations, custom module development, and private on-premises GPU hosting.
+                Connect with our software architects to review licensing, API integrations, custom module development, and private on premises GPU hosting.
               </p>
             </div>
 

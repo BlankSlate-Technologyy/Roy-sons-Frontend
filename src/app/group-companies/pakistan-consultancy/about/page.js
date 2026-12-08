@@ -43,13 +43,13 @@ const ABOUT_STATS = [
 const CORE_VALUES = [
   {
     icon: FileSearch,
-    title: "Data-Driven Analytical Rigor",
-    desc: "Every recommendation, econometric model, and feasibility report is backed by verifiable empirical field data, stress-tested cash flow forecasts, and regulatory due diligence.",
+    title: "Data Driven Analytical Rigor",
+    desc: "Every recommendation, econometric model, and feasibility report is backed by verifiable empirical field data, stress tested cash flow forecasts, and regulatory due diligence.",
   },
   {
     icon: ShieldCheck,
     title: "Uncompromising Fiduciary Ethics",
-    desc: "Strict compliance with FIDIC ethical guidelines, statutory PPRA public procurement transparency rules, and unyielding conflict-of-interest firewalls.",
+    desc: "Strict compliance with FIDIC ethical guidelines, statutory PPRA public procurement transparency rules, and unyielding conflict of interest firewalls.",
   },
   {
     icon: Handshake,
@@ -59,7 +59,7 @@ const CORE_VALUES = [
   {
     icon: TrendingUp,
     title: "Measurable Economic Value Creation",
-    desc: "Focusing on tangible business outcomes, capital expenditure optimization, organizational restructuring, and sustained long-term return on capital.",
+    desc: "Focusing on tangible business outcomes, capital expenditure optimization, organizational restructuring, and sustained long term return on capital.",
   },
 ];
 
@@ -70,15 +70,15 @@ const WHY_CHOOSE_US = [
   },
   {
     title: "Multilateral Agency Benchmarks",
-    desc: "We formulate PC-I, PC-II, and feasibility documentation in full alignment with World Bank, Asian Development Bank (ADB), and Planning Commission standards.",
+    desc: "We formulate PC I, PC II, and feasibility documentation in full alignment with World Bank, Asian Development Bank (ADB), and Planning Commission standards.",
   },
   {
     title: "Bankable Financial Engineering",
-    desc: "Robust 20-year Discounted Cash Flow (DCF), sensitivity testing, WACC calibration, and Viability Gap Funding (VGF) modeling for private and sovereign sponsors.",
+    desc: "Robust 20 year Discounted Cash Flow (DCF), sensitivity testing, WACC calibration, and Viability Gap Funding (VGF) modeling for private and sovereign sponsors.",
   },
   {
     title: "Turnkey Project Management Office (PMO)",
-    desc: "From concept design through EPC contractor oversight and earned value tracking, we deliver end-to-end program governance without cost overruns.",
+    desc: "From concept design through EPC contractor oversight and earned value tracking, we deliver end to end program governance without cost overruns.",
   },
 ];
 
@@ -105,7 +105,7 @@ export default function PakConsultAboutPage() {
               Strategic Advisory &amp; Engineering Governance for Pakistan
             </h1>
             <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-normal leading-relaxed mb-6 max-w-2xl">
-              Pakistan Consultancy Services is a premier corporate advisory, techno-economic feasibility, and project governance institution operating as a flagship entity within the Roy &amp; Sons enterprise portfolio.
+              Pakistan Consultancy Services is a premier corporate advisory, techno economic feasibility, and project governance institution operating as a flagship entity within the Roy &amp; Sons enterprise portfolio.
             </p>
             <div className="flex items-center gap-3 text-xs text-slate-300 font-medium">
               <span className="flex items-center gap-1.5">
@@ -170,14 +170,14 @@ export default function PakConsultAboutPage() {
                   Over the past decade and a half, PCS has advised federal ministries, provincial departments, industrial conglomerates, and international investors on major transport corridors, special economic zones, hydropower installations, and municipal infrastructure.
                 </p>
                 <p>
-                  As part of the Roy &amp; Sons corporate ecosystem, we adhere to strict ethical codes, conflict-of-interest firewalls, and empirical research benchmarks that ensure our assessments withstand rigorous international scrutiny.
+                  As part of the Roy &amp; Sons corporate ecosystem, we adhere to strict ethical codes, conflict of interest firewalls, and empirical research benchmarks that ensure our assessments withstand rigorous international scrutiny.
                 </p>
               </div>
 
               <div className="mt-8 flex flex-wrap items-center gap-3.5">
                 <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0A2540] bg-slate-50 px-4 py-2.5 rounded-lg border border-slate-200">
                   <Award size={18} className="text-[#0D7C85]" />
-                  <span>Planning Commission PC-I Specialists</span>
+                  <span>Planning Commission PC I Specialists</span>
                 </div>
                 <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0A2540] bg-slate-50 px-4 py-2.5 rounded-lg border border-slate-200">
                   <ShieldCheck size={18} className="text-[#C5A059]" />
@@ -204,7 +204,7 @@ export default function PakConsultAboutPage() {
                       Multidisciplinary Advisory Council
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                      Chartered engineers, economists, and legal advisors directing national-scale programs.
+                      Chartered engineers, economists, and legal advisors directing national scale programs.
                     </p>
                   </div>
                 </div>
@@ -248,7 +248,7 @@ export default function PakConsultAboutPage() {
                   Mission Statement
                 </h3>
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                  To empower decision-makers across government and industry with uncompromised empirical research, techno-economic feasibility modeling, transparent procurement governance, and turnkey Project Management Office oversight that accelerate sustainable economic development across Pakistan.
+                  To empower decision makers across government and industry with uncompromised empirical research, techno economic feasibility modeling, transparent procurement governance, and turnkey Project Management Office oversight that accelerate sustainable economic development across Pakistan.
                 </p>
               </div>
 
@@ -258,7 +258,7 @@ export default function PakConsultAboutPage() {
                   Our Vision
                 </h3>
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                  To be Pakistan&apos;s definitive strategic advisory and transaction structuring partner, setting the national benchmark for public-private partnerships, institutional governance, capital efficiency, and climate-resilient engineering solutions.
+                  To be Pakistan&apos;s definitive strategic advisory and transaction structuring partner, setting the national benchmark for public private partnerships, institutional governance, capital efficiency, and climate resilient engineering solutions.
                 </p>
               </div>
             </div>
@@ -278,7 +278,7 @@ export default function PakConsultAboutPage() {
               </SectionHeading>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-6 font-normal">
-                Unlike traditional conceptual consultancies, our approach couples rigorous quantitative econometric modeling with boots-on-the-ground engineering validation. Every study is pressure-tested against regulatory mandates, market cycles, and environmental constraints.
+                Unlike traditional conceptual consultancies, our approach couples rigorous quantitative econometric modeling with boots on the ground engineering validation. Every study is pressure tested against regulatory mandates, market cycles, and environmental constraints.
               </p>
 
               <div className="space-y-4">
@@ -288,7 +288,7 @@ export default function PakConsultAboutPage() {
                   </div>
                   <div>
                     <h4 className="text-sm sm:text-base font-bold text-[#0A2540]">Econometric &amp; Sensitivity Modeling</h4>
-                    <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Stress-testing capital assumptions against inflation, currency volatility, and supply chain bottlenecks.</p>
+                    <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Stress testing capital assumptions against inflation, currency volatility, and supply chain bottlenecks.</p>
                   </div>
                 </div>
 
@@ -298,7 +298,7 @@ export default function PakConsultAboutPage() {
                   </div>
                   <div>
                     <h4 className="text-sm sm:text-base font-bold text-[#0A2540]">Independent Engineering Supervision</h4>
-                    <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Site-level technical audits preventing contractor drift, schedule slip, and unauthorized substitutions.</p>
+                    <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Site level technical audits preventing contractor drift, schedule slip, and unauthorized substitutions.</p>
                   </div>
                 </div>
 
@@ -319,7 +319,7 @@ export default function PakConsultAboutPage() {
               <div className="relative w-full h-[360px] sm:h-[430px] rounded-2xl overflow-hidden border border-slate-200 shadow-sm group">
                 <Image
                   src="/images/pakconsult/about_analysis.jpg"
-                  alt="Data-Driven Analytical Modeling and Financial Engineering"
+                  alt="Data Driven Analytical Modeling and Financial Engineering"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />

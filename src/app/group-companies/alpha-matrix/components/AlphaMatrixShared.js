@@ -271,7 +271,7 @@ export function AlphaMatrixFooter() {
             </div>
           </div>
           <p className="text-xs text-slate-400 leading-relaxed mb-6 font-normal">
-            A sovereign defense and security technology integrator engineering mission-critical surveillance grids, radar systems, automated command and control platforms, and critical infrastructure shields.
+            A sovereign defense and security technology integrator engineering mission critical surveillance grids, radar systems, automated command and control platforms, and critical infrastructure shields.
           </p>
           <div className="flex gap-2.5">
             {SOCIAL_ICONS.map(({ Icon, href, label }) => (
@@ -361,7 +361,7 @@ export function ContactForm() {
     "C4ISR Command & Control",
     "Biometric Access Control",
     "Perimeter Intrusion Shield",
-    "Cyber Defense & Zero-Trust",
+    "Cyber Defense & Zero Trust",
   ];
 
   const handleChange = (e) => {

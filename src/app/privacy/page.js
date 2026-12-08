@@ -32,7 +32,7 @@ const SECTIONS = [
   { id: "security", title: "8. Data Security" },
   { id: "retention", title: "9. Data Retention" },
   { id: "rights", title: "10. Your Privacy Rights" },
-  { id: "thirdparty", title: "11. Third-Party Websites" },
+  { id: "thirdparty", title: "11. Third Party Websites" },
   { id: "children", title: "12. Children's Privacy" },
   { id: "marketing", title: "13. Marketing Communications" },
   { id: "regulated", title: "14. Regulated Industries" },
@@ -179,7 +179,7 @@ export default function PrivacyPolicyPage() {
                   "Understanding customer requirements to provide tailored solutions.",
                   "Managing commercial relationships and partnership inquiries.",
                   "Improving website experience, technical performance, and digital resources.",
-                  "Communicating important corporate and service-related updates.",
+                  "Communicating important corporate and service related updates.",
                   "Maintaining website security, fraud prevention, and system integrity.",
                   "Complying with applicable legal and regulatory requirements."
                 ].map((item, idx) => (
@@ -323,10 +323,10 @@ export default function PrivacyPolicyPage() {
             {/* 11. Third-Party Websites */}
             <section id="thirdparty" className="mb-12 scroll-mt-28">
               <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight mb-4 flex items-center gap-2.5">
-                <span className="text-[#dfb753]">11.</span> Third-Party Websites
+                <span className="text-[#dfb753]">11.</span> Third Party Websites
               </h2>
               <p className="mb-3 text-neutral-300">
-                Our website may contain links to third-party websites, including partners, suppliers, social media channels, or regulatory agencies. ROYSONS is not responsible for the privacy practices, security, or content of third-party platforms.
+                Our website may contain links to third party websites, including partners, suppliers, social media channels, or regulatory agencies. ROYSONS is not responsible for the privacy practices, security, or content of third party platforms.
               </p>
               <p className="text-neutral-300">
                 We recommend reviewing the privacy notices of each external website you visit.
@@ -391,7 +391,7 @@ export default function PrivacyPolicyPage() {
                   <MapPin size={16} className="text-[#dfb753] mt-1 flex-shrink-0" />
                   <div>
                     <strong className="text-white">ROYSONS Pvt. Ltd.</strong>
-                    <p className="text-neutral-400">Office # 41-A, 4th Floor, DHA Plaza, DHA Phase VI Commercial, Lahore Cantonment, Pakistan</p>
+                    <p className="text-neutral-400">Office # 41 A, 4th Floor, DHA Plaza, DHA Phase VI Commercial, Lahore Cantonment, Pakistan</p>
                   </div>
                 </div>
 
@@ -424,10 +424,10 @@ export default function PrivacyPolicyPage() {
               </div>
               <h4 className="text-lg font-black text-white mb-2">Your Trust Matters to Us</h4>
               <p className="text-[13.5px] text-neutral-300 leading-relaxed mb-4">
-                At ROYSONS Pvt. Ltd., we believe responsible handling of information is an essential part of building long-term relationships. We are committed to maintaining appropriate privacy, security, and transparency as we serve our customers, partners, institutions, and stakeholders.
+                At ROYSONS Pvt. Ltd., we believe responsible handling of information is an essential part of building long term relationships. We are committed to maintaining appropriate privacy, security, and transparency as we serve our customers, partners, institutions, and stakeholders.
               </p>
               <p className="text-[12px] font-bold text-[#dfb753] tracking-wider uppercase">
-                ROYSONS Pvt. Ltd. — Building Trust Through Integrity, Innovation & Excellence.
+                ROYSONS Pvt. Ltd. Building Trust Through Integrity, Innovation & Excellence.
               </p>
             </div>
 

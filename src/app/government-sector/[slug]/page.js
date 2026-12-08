@@ -238,11 +238,11 @@ export default function GovernmentSectorDetailPage({ params }) {
                 </div>
                 <div className="flex items-center gap-3 text-xs sm:text-sm font-bold text-[#042E3A]">
                   <CheckCircle2 size={16} className="text-[#0a7a8c] shrink-0" />
-                  <span>Pre-shipment Inspection &amp; Certification</span>
+                  <span>Pre shipment Inspection &amp; Certification</span>
                 </div>
                 <div className="flex items-center gap-3 text-xs sm:text-sm font-bold text-[#042E3A]">
                   <CheckCircle2 size={16} className="text-[#0a7a8c] shrink-0" />
-                  <span>On-site Commissioning &amp; Institutional Training</span>
+                  <span>On site Commissioning &amp; Institutional Training</span>
                 </div>
               </div>
             </div>

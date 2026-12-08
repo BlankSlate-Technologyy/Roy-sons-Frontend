@@ -22,7 +22,7 @@ export default function Services() {
               Comprehensive Drug Regulatory &amp; Compliance Services
             </h2>
             <p className="text-sm sm:text-base text-slate-600 font-medium mt-3 leading-relaxed">
-              Precision-engineered professional consulting for drug licensing, CTD technical dossiers, cGMP facility readiness, and cross-border commercial clearances.
+              Precision engineered professional consulting for drug licensing, CTD technical dossiers, cGMP facility readiness, and cross border commercial clearances.
             </p>
           </div>
 

@@ -33,7 +33,7 @@ export default function FacilityAreasSection() {
           </h2>
           <div className="mx-auto h-[3.5px] w-20 bg-[#0a7a8c] mb-5" />
           <p className="text-base sm:text-lg lg:text-xl text-neutral-700 leading-relaxed font-normal">
-            From raw-material sampling airlocks and Grade A aseptic filling suites to automated packaging and utility plants, ROYSONS plans and audits every critical square foot of your pharmaceutical operation.
+            From raw material sampling airlocks and Grade A aseptic filling suites to automated packaging and utility plants, ROYSONS plans and audits every critical square foot of your pharmaceutical operation.
           </p>
 
           <div className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#0a7a8c] bg-[#0a7a8c]/10 px-4 py-1 rounded-full">

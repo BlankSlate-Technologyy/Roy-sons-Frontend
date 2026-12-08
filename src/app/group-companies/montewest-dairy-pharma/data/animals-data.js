@@ -1,0 +1,408 @@
+// All 12 Target Animal Categories for MONTEWEST DAIRY PHARMA (Pakistan Market)
+
+export const ANIMAL_CATEGORIES = [
+  {
+    slug: "dairy-cattle",
+    number: 1,
+    name: "Dairy Cattle",
+    nameUr: "ڈیری گائے",
+    subtitle: "Holstein Friesian, Jersey, Sahiwal & Crossbred Dairy Herds",
+    image: "/montewest/animal-dairy-cattle.jpg",
+    vaccineGroupId: "cattle-buffalo",
+    economicRole:
+      "Backbone of Pakistan’s commercial corporate dairy farms and rural milk economy, demanding rigorous FMD, LSD, mastitis, calf scour, and transition-cow metabolic protection.",
+    priorityDiseases: [
+      "Foot and Mouth Disease (FMD — O, A, Asia-1 & SAT1 vigilance)",
+      "Lumpy Skin Disease (LSD)",
+      "Hemorrhagic Septicemia (HS) & Black Quarter (BQ)",
+      "Bovine Mastitis & Subclinical Udder Infections",
+      "Bovine Viral Diarrhea (BVD), IBR & BRSV",
+      "Rotavirus & Coronavirus Calf Scours",
+      "Theileriosis, Babesiosis & Anaplasmosis",
+    ],
+    keyPharmaCategories: [
+      "Mastitis & Udder Healthcare",
+      "Antibiotics & Antibacterial Medicines",
+      "Reproductive & Fertility Medicines",
+      "Ketosis, Milk Fever & Heat Stress Management",
+      "Antiparasitic & Tick Control",
+    ],
+    nutritionFocus: [
+      "High-yield calcium, phosphorus & chelated trace minerals",
+      "Rumen buffers, yeast probiotics & mycotoxin binders",
+      "Summer heat-stress electrolytes & osmoprotectants",
+      "Colostrum replacers & high-protein calf milk replacers",
+    ],
+    biosecurityTips: [
+      "Verify cold-chain 2°C–8°C logs before herd FMD and LSD immunization.",
+      "Perform routine California Mastitis Test (CMT) and antibiograms prior to intramammary therapy.",
+      "Observe strict milk and meat withdrawal periods after antibiotic administration.",
+    ],
+  },
+  {
+    slug: "buffaloes",
+    number: 2,
+    name: "Buffaloes",
+    nameUr: "بھینسیں (نیلی راوی و کنڈی)",
+    subtitle: "Nili-Ravi, Kundi & Azi-Kheli Dairy Buffaloes of Punjab & Sindh",
+    image: "/montewest/species-buffaloes.svg",
+    vaccineGroupId: "cattle-buffalo",
+    economicRole:
+      "Pakistan’s flagship dairy genetic heritage producing high-butterfat milk across Punjab and Sindh. Particularly vulnerable to Hemorrhagic Septicemia (HS) during monsoon and FMD outbreaks.",
+    priorityDiseases: [
+      "Hemorrhagic Septicemia (HS — Very High priority in buffaloes)",
+      "Foot and Mouth Disease (FMD)",
+      "Brucellosis & Reproductive Infertility",
+      "Black Quarter (BQ) & Clostridial Infections",
+      "Bovine Ephemeral Fever (BEF)",
+      "Liver Fluke (Fascioliasis) & Blood Parasites",
+    ],
+    keyPharmaCategories: [
+      "Antiparasitic & Deworming Medicines (Fasciolicides)",
+      "Reproductive & Fertility Medicines (Silent Estrus Management)",
+      "Mastitis & Udder Healthcare",
+      "Vitamins & Mineral Supplements (Selenium, Zinc, Phosphorus)",
+      "Pain Relief & Anti-Inflammatory Medicines",
+    ],
+    nutritionFocus: [
+      "Phosphorus, selenium & Vitamin E fertility boosters",
+      "Rumen digestive enzymes and buffers for high-roughage rations",
+      "Anti-heat-stress electrolyte solutions for dark-coated dairy buffaloes",
+    ],
+    biosecurityTips: [
+      "Schedule pre-monsoon HS vaccination under licensed veterinary guidance.",
+      "Implement strategic fasciolicide deworming in canal-irrigated grazing belts.",
+      "Provide cooling wallows, clean drinking water, and electrolyte support in peak heat.",
+    ],
+  },
+  {
+    slug: "sheep",
+    number: 3,
+    name: "Sheep",
+    nameUr: "بھیڑیں (کجلی و لوہی)",
+    subtitle: "Kajli, Lohi, Thalli & Balochi Wool & Mutton Flocks",
+    image: "/montewest/species-sheep.svg",
+    vaccineGroupId: "sheep-goat",
+    economicRole:
+      "Vital rural asset across Punjab, Thal, and Balochistan for meat, wool, and Qurbani livestock markets, requiring systematic PPR, Enterotoxemia, and Sheep Pox immunity.",
+    priorityDiseases: [
+      "Peste des Petits Ruminants (PPR)",
+      "Enterotoxemia (ET) & Multivalent Clostridial Diseases",
+      "Sheep Pox & Foot and Mouth Disease (FMD)",
+      "Pasteurellosis & Contagious Ecthyma (Orf)",
+      "Gastrointestinal Nematodes & External Parasites",
+    ],
+    keyPharmaCategories: [
+      "Antiparasitic & Deworming Medicines",
+      "Tick & External Parasite Control (Dip/Pour-On)",
+      "Antibiotics & Respiratory Healthcare",
+      "Vitamins & Trace Mineral Supplements (Cobalt, Selenium)",
+    ],
+    nutritionFocus: [
+      "Balanced mineral licks (selenium, zinc, copper-safe ovine formulas)",
+      "Rumen probiotics for post-weaning lamb growth",
+      "Oral rehydration electrolytes for diarrheic lambs",
+    ],
+    biosecurityTips: [
+      "Quarantine newly purchased flock additions for 21 days prior to mixing.",
+      "Coordinate PPR immunization aligned with national eradication campaigns.",
+      "Rotate anthelmintic drug classes to prevent parasite resistance.",
+    ],
+  },
+  {
+    slug: "goats",
+    number: 4,
+    name: "Goats",
+    nameUr: "بکریاں (بیتل و کموری)",
+    subtitle: "Beetal, Kamori, Teddy & Barbari Commercial & Smallholder Herds",
+    image: "/montewest/species-goats.svg",
+    vaccineGroupId: "sheep-goat",
+    economicRole:
+      "Fastest-growing smallholder and commercial meat/dairy enterprise in Pakistan, highly sensitive to PPR, CCPP respiratory outbreaks, and Enterotoxemia.",
+    priorityDiseases: [
+      "Peste des Petits Ruminants (PPR)",
+      "Contagious Caprine Pleuropneumonia (CCPP)",
+      "Goat Pox & Enterotoxemia (ET)",
+      "Foot and Mouth Disease (FMD) & Tetanus",
+      "Brucellosis, Pasteurellosis & Orf",
+    ],
+    keyPharmaCategories: [
+      "Respiratory Healthcare Medicines",
+      "Antiparasitic & Deworming Medicines",
+      "Antibiotics & Antibacterial Medicines",
+      "Pain Relief & Anti-Inflammatory Medicines",
+      "Disinfectants & Farm Biosecurity",
+    ],
+    nutritionFocus: [
+      "Kid colostrum supplements and milk replacers",
+      "B-complex, Vitamin AD3E, and calcium-phosphorus boosters",
+      "Mycotoxin binders for concentrate-fed fattening bucks",
+    ],
+    biosecurityTips: [
+      "Confirm CCPP via laboratory diagnostics before selecting strain-appropriate vaccines.",
+      "Maintain dry, ventilated pens to reduce respiratory pasteurellosis and coccidiosis.",
+      "Administer clostridial boosters cleanly ahead of rapid grain diet transitions.",
+    ],
+  },
+  {
+    slug: "poultry",
+    number: 5,
+    name: "Poultry",
+    nameUr: "پولٹری (مرغبانی)",
+    subtitle: "Commercial Broilers, Layers, Breeders & Controlled-Environment Sheds",
+    image: "/montewest/animal-poultry.jpg",
+    vaccineGroupId: "poultry",
+    economicRole:
+      "One of Pakistan’s largest organized agro-industries supplying affordable animal protein nationwide, dependent on precision strain-matched viral vaccines and strict shed biosecurity.",
+    priorityDiseases: [
+      "Newcastle Disease (ND — locally circulating velogenic strains)",
+      "Infectious Bursal Disease (IBD / Gumboro)",
+      "Infectious Bronchitis (IB — regional variant serotypes)",
+      "Avian Influenza (authorized strains & control programs)",
+      "Coccidiosis, Mycoplasma, Salmonella & Fowl Adenovirus",
+      "Marek's Disease, Egg Drop Syndrome (EDS) & ILT",
+    ],
+    keyPharmaCategories: [
+      "Anticoccidial Medicines & Mycotoxin Binders",
+      "Disinfectants & Farm Biosecurity (Shed Fogging & Footbaths)",
+      "Fluid Therapy, Electrolytes & Heat Stress Management",
+      "Liver & Kidney Support Products",
+      "Respiratory Healthcare & Immunity Support",
+    ],
+    nutritionFocus: [
+      "Vitamin C, betaine & electrolyte heat-stress packs",
+      "Gut probiotics, organic acids & mycotoxin binders",
+      "Calcium-D3 shell strength and hepatoprotective tonics",
+    ],
+    biosecurityTips: [
+      "Match ND and IB vaccines to circulating regional viral variants via serology/PCR.",
+      "Enforce all-in/all-out shed disinfection and vehicle tire-dip biosecurity.",
+      "Respect egg and broiler meat withdrawal periods strictly under veterinary supervision.",
+    ],
+  },
+  {
+    slug: "horses",
+    number: 6,
+    name: "Horses",
+    nameUr: "گھوڑے اور ایکوائن",
+    subtitle: "Horses, Polo Ponies, Breeding Studs, Donkeys & Mules",
+    image: "/montewest/species-horses.svg",
+    vaccineGroupId: "equine",
+    economicRole:
+      "Encompasses Pakistan’s prized polo, racing, and tent-pegging equestrian studs alongside millions of working equids supporting rural agriculture and transport.",
+    priorityDiseases: [
+      "Equine Influenza & Equine Herpesvirus (EHV-1 & EHV-4)",
+      "Tetanus & Rabies",
+      "Strangles (Streptococcus equi)",
+      "Equine Rotavirus (Foals) & West Nile Virus (risk-based)",
+      "Colic, Equine Piroplasmosis & Joint Inflammation",
+    ],
+    keyPharmaCategories: [
+      "Pain Relief & Anti-Inflammatory Medicines (Equine NSAIDs)",
+      "Antiparasitic & Deworming Paste/Oral Medicines",
+      "Digestive Probiotics & Fluid Electrolytes",
+      "Surgical, Wound Care & Dermatology Products",
+    ],
+    nutritionFocus: [
+      "Performance electrolytes & muscle recovery Vitamin E/Selenium",
+      "Hindgut probiotics & prebiotic digestive buffers",
+      "Hoof biotin, zinc, and joint-support nutraceuticals",
+    ],
+    biosecurityTips: [
+      "Keep Tetanus and Equine Influenza immunity current before equestrian events or travel.",
+      "Isolate febrile horses immediately to prevent Strangles and EHV transmission.",
+      "Use species-approved equine NSAIDs only under veterinary dosage oversight.",
+    ],
+  },
+  {
+    slug: "camels",
+    number: 7,
+    name: "Camels",
+    nameUr: "اونٹ (چولستان و تھل)",
+    subtitle: "Cholistan, Thal, Tharparkar & Balochistan Dairy & Pastoral Camels",
+    image: "/montewest/species-camels.svg",
+    vaccineGroupId: "other-animals",
+    economicRole:
+      "Resilient desert food-security powerhouse providing nutritious camel milk and rural livelihood across Cholistan, Thal, Sindh, and Balochistan.",
+    priorityDiseases: [
+      "Camelpox & Contagious Skin Necrosis",
+      "Trypanosomiasis (Surra) & Blood Parasites",
+      "Anthrax, Tetanus & Rabies (exposure/risk-based)",
+      "Sarcoptic Mange & Tick Infestations",
+    ],
+    keyPharmaCategories: [
+      "Antiprotozoal & Blood Parasite Treatments",
+      "Tick & External Parasite Control (Mange Acaricides)",
+      "Vitamins & Trace Mineral Supplements",
+      "Antibiotics & Wound Care Medicines",
+    ],
+    nutritionFocus: [
+      "Arid-zone trace mineral blocks (salt, selenium, copper, zinc)",
+      "Electrolyte hydration and liver support formulations",
+    ],
+    biosecurityTips: [
+      "Screen herds for Trypanosoma evansi (Surra) during peak biting-fly seasons.",
+      "Verify species-specific dosage and regulatory authorization before camel treatment.",
+    ],
+  },
+  {
+    slug: "pets",
+    number: 8,
+    name: "Pets",
+    nameUr: "پالتو جانور (کتے اور بلیاں)",
+    subtitle: "Companion Dogs & Cats across Urban Veterinary Clinics in Pakistan",
+    image: "/montewest/animal-pets.jpg",
+    vaccineGroupId: "dogs",
+    secondaryVaccineGroupId: "cats",
+    economicRole:
+      "Rapidly expanding companion animal community in Lahore, Islamabad, Karachi, and major cities expecting Western clinical-grade vaccines, parasite preventives, and diagnostics.",
+    priorityDiseases: [
+      "Canine Parvovirus, Distemper, Adenovirus & Parainfluenza (DHPP / DHPP-L)",
+      "Rabies (Core zoonotic protection for both dogs & cats)",
+      "Feline Panleukopenia, Calicivirus, Herpesvirus (FVRCP) & FeLV",
+      "Bordetella (Kennel Cough), Leptospirosis & Chlamydia felis",
+      "Ticks, Fleas, Heartworm & Dermatological Allergies",
+    ],
+    keyPharmaCategories: [
+      "Tick & External Parasite Control (Flea & Tick Preventives)",
+      "Antiparasitic & Deworming Medicines",
+      "Veterinary Dermatology, Eye & Ear Care Medicines",
+      "Pain Relief, Anesthesia & Veterinary Diagnostic Kits",
+    ],
+    nutritionFocus: [
+      "Species-specific multivitamins, omega fatty acids & immunity chews",
+      "Probiotic digestive support & oral electrolyte rehydration",
+    ],
+    biosecurityTips: [
+      "Complete core puppy/kitten immunization series before public park exposure.",
+      "Maintain year-round tick and flea control to prevent canine Ehrlichiosis and Babesiosis.",
+      "Pair pharmaceutical care with licensed clinic checkups such as sister clinic MONTE VET SERVICES.",
+    ],
+  },
+  {
+    slug: "aquatic-animals",
+    number: 9,
+    name: "Aquatic Animals",
+    nameUr: "آبی حیوانات (فش فارمنگ)",
+    subtitle: "Freshwater Carp (Rohu, Mori, Thaila), Tilapia, Trout & Commercial Aquaculture",
+    image: "/montewest/species-aquatic.svg",
+    vaccineGroupId: "other-animals",
+    economicRole:
+      "Growing aquaculture sector across Punjab, Sindh, and Northern cold-water trout streams requiring water biosecurity, probiotics, and targeted bacterial vaccine evaluation.",
+    priorityDiseases: [
+      "Aeromonas hydrophila (Motile Aeromonas Septicemia)",
+      "Streptococcus & Vibrio Bacterial Outbreaks",
+      "Fungal Saprolegniasis & Parasitic Gill Flukes",
+      "Dissolved Oxygen & Ammonia Stress Syndromes",
+    ],
+    keyPharmaCategories: [
+      "Disinfectants & Pond Biosecurity Sanitizers",
+      "Immunity Support & Water/Feed Probiotics",
+      "Antifungal & Authorized Aquatic Therapeutics",
+      "Vitamin C & Mineral Aquaculture Premixes",
+    ],
+    nutritionFocus: [
+      "Stabilized Vitamin C immunity boosters and hepatoprotectors",
+      "Beneficial pond & gut probiotic consortia for water quality",
+    ],
+    biosecurityTips: [
+      "Monitor pond dissolved oxygen, pH, and unionized ammonia daily.",
+      "Use only aquaculture-authorized biologics and follow strict pre-harvest withdrawal intervals.",
+    ],
+  },
+  {
+    slug: "rabbits",
+    number: 10,
+    name: "Rabbits",
+    nameUr: "خرگوش",
+    subtitle: "Commercial Meat/Fur Rabbitries & Companion Pet Rabbits",
+    image: "/montewest/species-rabbits.svg",
+    vaccineGroupId: "other-animals",
+    economicRole:
+      "Emerging micro-livestock and companion sector requiring protection against sudden viral hemorrhagic outbreaks, coccidiosis, and summer heat stress.",
+    priorityDiseases: [
+      "Rabbit Hemorrhagic Disease (RHD / RHDV2)",
+      "Myxomatosis",
+      "Hepatic & Intestinal Coccidiosis",
+      "Pasteurellosis (Snuffles) & Ear Mites",
+    ],
+    keyPharmaCategories: [
+      "Anticoccidial Medicines (Species-Safe)",
+      "Digestive Probiotics & Heat Stress Electrolytes",
+      "Ear Care, Dermatology & Farm Biosecurity Disinfectants",
+    ],
+    nutritionFocus: [
+      "Electrolyte heat-stress formulas for summer hutch ventilation",
+      "Fiber-friendly gut probiotics and Vitamin B/E supplements",
+    ],
+    biosecurityTips: [
+      "Never use penicillins or lincomycin orally in rabbits; always consult a licensed DVM.",
+      "Screen hutches against biting insects to minimize myxomatosis vector exposure.",
+    ],
+  },
+  {
+    slug: "exotic-birds",
+    number: 11,
+    name: "Exotic Birds",
+    nameUr: "نایاب پرندے اور کبوتر",
+    subtitle: "Parrots, Macaws, Racing Pigeons, Pheasants & Aviary Collections",
+    image: "/montewest/species-exotic-birds.svg",
+    vaccineGroupId: "other-animals",
+    economicRole:
+      "Vibrant Pakistani aviculture and pigeon-keeping heritage requiring safe species-specific avian vaccines, respiratory support, and precision micronutrition.",
+    priorityDiseases: [
+      "Pigeon Paramyxovirus (PPMV-1) & Pigeon Pox",
+      "Avian Respiratory & Mycoplasma Complex",
+      "Trichomoniasis (Canker) & Coccidiosis",
+      "Nutritional Deficiencies & Feather Plucking Stress",
+    ],
+    keyPharmaCategories: [
+      "Authorized Species-Specific Avian Vaccines",
+      "Antiprotozoal & Respiratory Healthcare Medicines",
+      "Vitamins, Calcium & Immunity Support Drops",
+      "Aviary Disinfectants & Biosecurity",
+    ],
+    nutritionFocus: [
+      "Liquid Vitamin AD3E, calcium, and amino-acid feather support",
+      "Avian electrolytes and probiotic gut stabilizers",
+    ],
+    biosecurityTips: [
+      "Quarantine all newly acquired aviary birds for at least 30 days.",
+      "Keep drinking water sanitized and avoid cross-contamination between pigeon lofts and poultry.",
+    ],
+  },
+  {
+    slug: "wildlife-animals",
+    number: 12,
+    name: "Wildlife Animals",
+    nameUr: "جنگلی حیات اور تحفظ",
+    subtitle: "Zoological Parks, Safari Reserves, Deer Farms & Conservation Programs",
+    image: "/montewest/species-wildlife.svg",
+    vaccineGroupId: "other-animals",
+    economicRole:
+      "Supports Pakistan’s wildlife sanctuaries, provincial zoos, and endangered species conservation (Markhor, Urial, Chinkara, Hog Deer) through specialist vaccines and safe immobilization care.",
+    priorityDiseases: [
+      "Species-Specific Rabies & Clostridial Infections",
+      "PPR & FMD Spillover from Domestic Livestock",
+      "External/Internal Parasitism & Capture Stress",
+    ],
+    keyPharmaCategories: [
+      "Specialist Wildlife Vaccines (Regulatory Authorized)",
+      "Veterinary Anesthesia & Immobilization Support",
+      "Surgical, Wound Care & Antiparasitic Medicines",
+      "Veterinary Diagnostic Kits & Field Surveillance",
+    ],
+    nutritionFocus: [
+      "Anti-stress electrolytes, Vitamin E/Selenium (capture myopathy prevention)",
+      "Species-appropriate trace mineral blocks",
+    ],
+    biosecurityTips: [
+      "Establish vaccinated livestock buffer zones around wildlife conservation reserves.",
+      "All wildlife biologics and anesthetics must be managed exclusively by authorized wildlife veterinarians.",
+    ],
+  },
+];
+
+export function getAnimalBySlug(slug) {
+  return ANIMAL_CATEGORIES.find((a) => a.slug === slug);
+}

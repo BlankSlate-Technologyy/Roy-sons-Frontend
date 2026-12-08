@@ -50,7 +50,7 @@ export const FOOTER_SERVICES = [
   { label: "Custom Enterprise Software & SaaS", href: "/group-companies/digitalzone/services#custom-software" },
   { label: "Enterprise Resource Planning (ERP)", href: "/group-companies/digitalzone/services#erp-solutions" },
   { label: "Cloud Migration, DevOps & Kubernetes", href: "/group-companies/digitalzone/services#cloud-computing" },
-  { label: "Zero-Trust Cybersecurity & SIEM", href: "/group-companies/digitalzone/services#cybersecurity" },
+  { label: "Zero Trust Cybersecurity & SIEM", href: "/group-companies/digitalzone/services#cybersecurity" },
   { label: "Native iOS, Android & Mobile Apps", href: "/group-companies/digitalzone/services#mobile-apps" },
 ];
 
@@ -290,7 +290,7 @@ export function DigitalZoneFooter() {
             </Link>
 
             <p className="text-sm text-slate-600 leading-relaxed max-w-sm">
-              Digital Zoning Corporation engineers intelligent digital ecosystems, enterprise ERP platforms, custom SaaS architectures, multi-cloud DevOps infrastructure, and zero-trust cybersecurity frameworks for global scale.
+              Digital Zoning Corporation engineers intelligent digital ecosystems, enterprise ERP platforms, custom SaaS architectures, multi cloud DevOps infrastructure, and zero trust cybersecurity frameworks for global scale.
             </p>
 
             <div className="flex flex-wrap items-center gap-2 pt-1">

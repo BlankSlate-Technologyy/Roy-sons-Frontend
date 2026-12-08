@@ -6,16 +6,16 @@
 export const NEOM_RECRUITMENT_TEAM = [
   {
     id: "tariq-mehmood",
-    name: "Tariq Mehmood Al-Razi",
+    name: "Tariq Mehmood Al Razi",
     role: "Managing Director & Global Mobilization Head",
     credentials: "MBA (HRM) · Licensed OEP Principal # 4120/ISB",
     experience: "24+ Years Experience",
-    bio: "Pioneering strategic overseas employment, bilateral labor agreements, and giga-project workforce mobilization across Saudi Arabia, UAE, Qatar, and Kuwait with an unblemished regulatory record.",
+    bio: "Pioneering strategic overseas employment, bilateral labor agreements, and giga project workforce mobilization across Saudi Arabia, UAE, Qatar, and Kuwait with an unblemished regulatory record.",
     image: "/neomrecruitment/team_01_tariq.jpg",
     division: "Executive Leadership & Government Bilateral Affairs",
     achievements: "55,000+ Overseas Placements · 99.2% Candidate Retention",
     expertise: [
-      "Giga-Project Mass Mobilization",
+      "Giga Project Mass Mobilization",
       "Executive Search & Headhunting",
       "Ministry of Human Resources (MHRSD) Compliance",
       "Bilateral Labor Treaties & Quota Structuring",
@@ -27,7 +27,7 @@ export const NEOM_RECRUITMENT_TEAM = [
     role: "Director Technical Testing & Trade Accreditation",
     credentials: "B.Sc Mechanical Eng. · Certified Vocational Assessor (UK)",
     experience: "19+ Years Experience",
-    bio: "Overseeing state-of-the-art trade testing workshops in Lahore, Islamabad, and Karachi. Specializes in 6G welding X-ray inspections, high-voltage PLC automation, and heavy equipment simulator grading.",
+    bio: "Overseeing state of the art trade testing workshops in Lahore, Islamabad, and Karachi. Specializes in 6G welding X ray inspections, high voltage PLC automation, and heavy equipment simulator grading.",
     image: "/neomrecruitment/team_02_farhan.jpg",
     division: "Vocational Trade Testing & Skill Audits",
     achievements: "18,000+ Certified Tradesmen Vetted · 0 Site Rejections",
@@ -64,7 +64,7 @@ export const NEOM_RECRUITMENT_TEAM = [
     bio: "Managing seamless consular coordination with the Royal Embassy of Saudi Arabia, Tasheer/Etimad biometric centers, Bureau of Emigration, and GCC Chambers of Commerce for rapid visa issuance.",
     image: "/neomrecruitment/team_04_mansoor.jpg",
     division: "Embassy Liaison, Consular Affairs & Emigration",
-    achievements: "18-25 Days Average Deployment · 98.8% Visa Approvals",
+    achievements: "18 to 25 Days Average Deployment · 98.8% Visa Approvals",
     expertise: [
       "Royal Saudi Embassy Consular Liaison",
       "Tasheer / Etimad Biometric Coordination",

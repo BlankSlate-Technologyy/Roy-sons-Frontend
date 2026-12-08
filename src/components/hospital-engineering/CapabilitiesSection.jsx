@@ -23,7 +23,7 @@ export default function CapabilitiesSection({ onSelectCapability }) {
           </h2>
           <div className="mx-auto h-[3px] w-16 bg-[#042E3A] mb-5" />
           <p className="text-[17px] sm:text-[18px] text-slate-700 leading-relaxed font-normal">
-            Multidisciplinary engineering capabilities spanning architectural clinical layouts, advanced clean-room construction, specialized healthcare HVAC, medical gas pipelines, and continuous environmental control.
+            Multidisciplinary engineering capabilities spanning architectural clinical layouts, advanced clean room construction, specialized healthcare HVAC, medical gas pipelines, and continuous environmental control.
           </p>
         </div>
 

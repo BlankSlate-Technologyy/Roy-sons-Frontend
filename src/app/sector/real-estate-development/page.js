@@ -32,13 +32,13 @@ const HERO_SLIDES = [
     src: "/services/realestate-1.jpg",
     alt: "Corporate Commercial Skyscrapers and Architectural Landmarks",
     tag: "Commercial & Corporate Real Estate",
-    title: "Class-A Corporate Towers, Commercial Centers & Master-Planned Developments",
+    title: "Class A Corporate Towers, Commercial Centers & Master Planned Developments",
   },
   {
     src: "/services/realestate-2.jpg",
-    alt: "Luxury Residential Towers and Mixed-Use Complexes",
-    tag: "Residential & Mixed-Use Projects",
-    title: "Sustainable Residential Communities, Urban Mixed-Use Developments & Asset Management",
+    alt: "Luxury Residential Towers and Mixed Use Complexes",
+    tag: "Residential & Mixed Use Projects",
+    title: "Sustainable Residential Communities, Urban Mixed Use Developments & Asset Management",
   },
 ];
 
@@ -124,17 +124,17 @@ function AnimatedStatValue({ value }) {
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
   { icon: Home,          title: "Residential Development",     description: "Modern apartments, villas, and planned housing communities." },
-  { icon: Briefcase,     title: "Commercial Development",      description: "State-of-the-art office spaces, retail hubs, and mixed-use complexes." },
-  { icon: Laptop,        title: "Smart Housing",               description: "Tech-enabled, energy-efficient homes with integrated automation." },
-  { icon: Key,           title: "Property Development",        description: "End-to-end development from land acquisition to final handover." },
+  { icon: Briefcase,     title: "Commercial Development",      description: "State of the art office spaces, retail hubs, and mixed use complexes." },
+  { icon: Laptop,        title: "Smart Housing",               description: "Tech enabled, energy efficient homes with integrated automation." },
+  { icon: Key,           title: "Property Development",        description: "End to end development from land acquisition to final handover." },
   { icon: Map,           title: "Master Planning",             description: "Comprehensive urban design, zoning, and aesthetic integration." },
   { icon: Hammer,        title: "Infrastructure Development",  description: "Roads, utilities, and civic amenities to support new communities." },
-  { icon: PiggyBank,     title: "Investment Opportunities",    description: "High-yield real estate portfolios and strategic joint ventures." },
+  { icon: PiggyBank,     title: "Investment Opportunities",    description: "High yield real estate portfolios and strategic joint ventures." },
   { icon: Users,         title: "Community Development",       description: "Creating vibrant neighborhoods with parks, schools, and healthcare." },
   { icon: FileText,      title: "Real Estate Consultancy",     description: "Market analysis, feasibility studies, and regulatory advisory." },
   { icon: ClipboardList, title: "Project Management",          description: "Strict quality control, timeline management, and budget tracking." },
-  { icon: Building2,     title: "Asset & Facility Management", description: "Lifecycle property maintenance, tenant coordination, and long-term asset preservation." },
-  { icon: Leaf,          title: "Sustainable Green Buildings", description: "LEED-aligned designs, solar integration, and low-carbon architectural practices." },
+  { icon: Building2,     title: "Asset & Facility Management", description: "Lifecycle property maintenance, tenant coordination, and long term asset preservation." },
+  { icon: Leaf,          title: "Sustainable Green Buildings", description: "LEED aligned designs, solar integration, and low carbon architectural practices." },
 ];
 
 /* ─── Page ──────────────────────────────────────────────────────── */
@@ -230,7 +230,7 @@ export default function RealEstateDevelopmentPage() {
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0a7a8c] mb-2 block">OUR VISION</span>
               <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3 group-hover:text-[#009688] transition-colors">Development Philosophy</h2>
               <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal max-w-3xl">
-                Our real estate approach combines thoughtful planning, modern infrastructure, sustainable development, and long-term investment value to create communities designed for future generations.
+                Our real estate approach combines thoughtful planning, modern infrastructure, sustainable development, and long term investment value to create communities designed for future generations.
               </p>
             </div>
           </div>
@@ -241,14 +241,14 @@ export default function RealEstateDevelopmentPage() {
                 <CheckCircle2 size={16} className="text-[#0a7a8c] flex-shrink-0" />
                 Architectural Excellence
               </h4>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Contemporary aesthetics, human-centric living spaces, and top-tier structural engineering.</p>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Contemporary aesthetics, human centric living spaces, and top tier structural engineering.</p>
             </div>
             <div className="bg-white border border-neutral-200 p-5 rounded-[2px] hover:border-[#009688] transition-all duration-300">
               <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-950 mb-1.5 flex items-center gap-2">
                 <CheckCircle2 size={16} className="text-[#0a7a8c] flex-shrink-0" />
-                Eco-Smart Infrastructure
+                Eco Smart Infrastructure
               </h4>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Integrated solar power, green spaces, intelligent automation, and energy-efficient utilities.</p>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Integrated solar power, green spaces, intelligent automation, and energy efficient utilities.</p>
             </div>
             <div className="bg-white border border-neutral-200 p-5 rounded-[2px] hover:border-[#009688] transition-all duration-300">
               <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-950 mb-1.5 flex items-center gap-2">

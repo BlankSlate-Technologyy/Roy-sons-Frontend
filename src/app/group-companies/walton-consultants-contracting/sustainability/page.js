@@ -32,43 +32,43 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Leaf,
     title: "Green Construction",
-    subtitle: "LEED & Eco-Resilient Building Envelopes",
-    desc: "Implementing USGBC LEED and EDGE compliant building methods, bioclimatic orientation, high-performance thermal insulation, and passive solar daylighting to lower operational energy demands.",
+    subtitle: "LEED & Eco Resilient Building Envelopes",
+    desc: "Implementing USGBC LEED and EDGE compliant building methods, bioclimatic orientation, high performance thermal insulation, and passive solar daylighting to lower operational energy demands.",
     metrics: "Up to 32% Energy Reduction",
   },
   {
     icon: Sun,
     title: "Energy Efficiency",
     subtitle: "Rooftop Solar & Microgrid Integration",
-    desc: "Integrating commercial rooftop photovoltaic arrays, solar canopy parking, and high-efficiency variable refrigerant flow (VRF) HVAC systems into civil and industrial developments.",
+    desc: "Integrating commercial rooftop photovoltaic arrays, solar canopy parking, and high efficiency variable refrigerant flow (VRF) HVAC systems into civil and industrial developments.",
     metrics: "85 MW Solar Capacity Deployed",
   },
   {
     icon: Droplets,
     title: "Water Management",
     subtitle: "Rainwater Retention & Greywater Recycling",
-    desc: "Engineering permeable pavements, bioswales, retention reservoirs, and closed-loop biological effluent treatment plants (ETP) to recharge groundwater aquifers and eliminate industrial runoff.",
+    desc: "Engineering permeable pavements, bioswales, retention reservoirs, and closed loop biological effluent treatment plants (ETP) to recharge groundwater aquifers and eliminate industrial runoff.",
     metrics: "1.8M Gallons Recycled / Day",
   },
   {
     icon: ShieldAlert,
     title: "Climate Resilience",
     subtitle: "Flood Mitigation & Thermal Stress Protection",
-    desc: "Designing infrastructure for 100-year flood return cycles with hydrodynamic bridge piers, reinforced river embankments, high-capacity stormwater culverts, and high-temperature asphalt mixes.",
-    metrics: "100-Year Design Flood Tolerance",
+    desc: "Designing infrastructure for 100 year flood return cycles with hydrodynamic bridge piers, reinforced river embankments, high capacity stormwater culverts, and high temperature asphalt mixes.",
+    metrics: "100 Year Design Flood Tolerance",
   },
   {
     icon: Recycle,
     title: "Sustainable Materials",
-    subtitle: "Low-Carbon Cements & Recycled Aggregates",
-    desc: "Utilizing pulverized fuel ash (PFA), ground granulated blast-furnace slag (GGBS), and recycled crushed concrete aggregates to minimize embodied carbon in heavy structural concrete mixes.",
+    subtitle: "Low Carbon Cements & Recycled Aggregates",
+    desc: "Utilizing pulverized fuel ash (PFA), ground granulated blast furnace slag (GGBS), and recycled crushed concrete aggregates to minimize embodied carbon in heavy structural concrete mixes.",
     metrics: "35% Lower Embodied Carbon",
   },
   {
     icon: Cpu,
     title: "Smart Infrastructure",
     subtitle: "IoT Sensors & Building Management Systems",
-    desc: "Deploying intelligent structural health monitoring sensors, automated smart LED streetlighting networks, and real-time energy telemetry across highway networks and commercial complexes.",
+    desc: "Deploying intelligent structural health monitoring sensors, automated smart LED streetlighting networks, and real time energy telemetry across highway networks and commercial complexes.",
     metrics: "24/7 Automated Structural Telemetry",
   },
   {
@@ -107,7 +107,7 @@ export default function WaltonSustainabilityPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed mb-8">
-                At Walton Consultants &amp; Contracting, sustainable engineering is not an afterthought — it is the cornerstone of our civil design philosophy. We build eco-resilient infrastructure combining renewable energy, water conservation, climate adaptation, and green building envelopes.
+                At Walton Consultants &amp; Contracting, sustainable engineering is not an afterthought, it is the cornerstone of our civil design philosophy. We build eco resilient infrastructure combining renewable energy, water conservation, climate adaptation, and green building envelopes.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -143,7 +143,7 @@ export default function WaltonSustainabilityPage() {
                   <div className="bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-md w-full">
                     <div className="flex items-center justify-between mb-1">
                       <span className="text-xs font-black uppercase tracking-wider text-[#C5A059]">
-                        Net-Zero Engineering
+                        Net Zero Engineering
                       </span>
                       <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                     </div>
@@ -253,7 +253,7 @@ export default function WaltonSustainabilityPage() {
                 Partner With Us on Green Infrastructure
               </h2>
               <p className="text-sm text-slate-300 font-normal leading-relaxed">
-                Whether seeking LEED Gold building certification or designing climate-resilient water conveyance, our environmental engineers are ready to assist.
+                Whether seeking LEED Gold building certification or designing climate resilient water conveyance, our environmental engineers are ready to assist.
               </p>
             </div>
 

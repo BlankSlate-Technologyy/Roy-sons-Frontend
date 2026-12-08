@@ -125,7 +125,7 @@ const INDUSTRIES_DATA = [
     title: "Industrial Laboratories",
     image: "/biomax_lab_equipment_ai.jpg",
     imageAlt: "Industrial testing laboratories and quality control equipment",
-    desc: "Supporting industrial laboratories with testing, analysis, measurement, and quality-control solutions.",
+    desc: "Supporting industrial laboratories with testing, analysis, measurement, and quality control solutions.",
     tags: ["Materials Testing", "Industrial Calibration", "Process Control"],
   },
 ];
@@ -188,7 +188,7 @@ export default function BiomaxIndustriesPage() {
         <div className="absolute inset-0 z-0 select-none overflow-hidden">
           <Image
             src="/biomax_header_industries_ai.jpg"
-            alt="Multi-Industry Laboratory Capabilities"
+            alt="Multi Industry Laboratory Capabilities"
             fill
             priority
             className="object-cover object-center transform scale-105"
@@ -225,7 +225,7 @@ export default function BiomaxIndustriesPage() {
               }}
             >
               <Sparkles size={14} className="text-[#2ee6ad]" />
-              <span>MULTI-SECTOR CAPABILITIES</span>
+              <span>MULTI SECTOR CAPABILITIES</span>
               <span className="w-2 h-2 rounded-full bg-[#2ee6ad] animate-pulse" />
             </span>
 
@@ -500,17 +500,17 @@ export default function BiomaxIndustriesPage() {
                     INDUSTRY INQUIRY &amp; PROPOSALS
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-black mb-2.5" style={{ color: COLORS.primary }}>
-                    Request Industry-Specific Consultation
+                    Request Industry Specific Consultation
                   </h3>
                   <p className="text-[13.5px] leading-relaxed mb-5" style={{ color: COLORS.muted }}>
-                    Whether you require clinical diagnostics systems for hospitals, analytical instruments for universities, or quality-control machinery for pharmaceutical plants, our specialists are ready to tailor solutions.
+                    Whether you require clinical diagnostics systems for hospitals, analytical instruments for universities, or quality control machinery for pharmaceutical plants, our specialists are ready to tailor solutions.
                   </p>
 
                   <div className="space-y-3 mb-6">
                     {[
                       "Custom equipment packages configured for your sector needs",
                       "Turnkey laboratory setup, delivery, calibration & support",
-                      "Institutional procurement pricing & long-term maintenance contracts",
+                      "Institutional procurement pricing & long term maintenance contracts",
                     ].map((feat) => (
                       <div key={feat} className="flex items-center gap-3">
                         <CheckCircle2 size={19} className="flex-shrink-0" style={{ color: COLORS.accent }} />

@@ -44,7 +44,7 @@ const CORPORATE_STATS = [
   { label: "Product Portfolio", value: "1,000+", desc: "Products & enterprise services" },
   { label: "Government Clients", value: "100+", desc: "Public sector & federal ministries" },
   { label: "Annual Volume", value: "PKR 2.2+ B", desc: "Strong audited balance sheet" },
-  { label: "Pipeline FY 26-27", value: "PKR 5.0+ B", desc: "Strategic upcoming tenders" },
+  { label: "Pipeline FY 26 to 27", value: "PKR 5.0+ B", desc: "Strategic upcoming tenders" },
 ];
 
 const STRATEGIC_DIVISIONS = [
@@ -82,19 +82,19 @@ const STRATEGIC_DIVISIONS = [
     title: "Electrical & Power Systems",
     icon: Zap,
     href: "/sector/electrical-power-systems",
-    desc: "High-voltage substations, industrial switchgear, grid synchronization, and transmission.",
+    desc: "High voltage substations, industrial switchgear, grid synchronization, and transmission.",
   },
   {
     title: "Renewable Energy",
     icon: Sun,
     href: "/sector/renewable-energy",
-    desc: "Commercial & utility-scale solar PV, wind generation, and industrial battery energy storage.",
+    desc: "Commercial & utility scale solar PV, wind generation, and industrial battery energy storage.",
   },
   {
     title: "Electric Mobility",
     icon: PlugZap,
     href: "/sector/electric-mobility",
-    desc: "EV charging infrastructure, fleet electrification, and next-generation battery ecosystems.",
+    desc: "EV charging infrastructure, fleet electrification, and next generation battery ecosystems.",
   },
   {
     title: "Defense & Security",
@@ -106,7 +106,7 @@ const STRATEGIC_DIVISIONS = [
     title: "Agriculture & Dairy Development",
     icon: Sprout,
     href: "/sector/agriculture-dairy-development",
-    desc: "Precision drip irrigation, high-yield greenhouse farming, and computerized dairy processing.",
+    desc: "Precision drip irrigation, high yield greenhouse farming, and computerized dairy processing.",
   },
   {
     title: "Mining & Minerals",
@@ -136,18 +136,18 @@ const STRATEGIC_DIVISIONS = [
     title: "Real Estate & Development",
     icon: Building2,
     href: "/sector/real-estate-development",
-    desc: "Master-planned residential communities, corporate towers, and commercial developments.",
+    desc: "Master planned residential communities, corporate towers, and commercial developments.",
   },
 ];
 
 const CORE_ADVANTAGES = [
   {
-    title: "Multi-Domain Industrial Expertise",
+    title: "Multi Domain Industrial Expertise",
     desc: "Unified engineering, procurement, and deployment capabilities across 15+ vital national sectors.",
   },
   {
     title: "Government & Public Procurement Experience",
-    desc: "Proven track record delivering mission-critical tenders for federal ministries and armed forces.",
+    desc: "Proven track record delivering mission critical tenders for federal ministries and armed forces.",
   },
   {
     title: "Global Supply Chain & Partnerships",
@@ -155,7 +155,7 @@ const CORE_ADVANTAGES = [
   },
   {
     title: "Turnkey EPC & Project Execution",
-    desc: "End-to-end management from early engineering concept to procurement, commissioning, and support.",
+    desc: "End to end management from early engineering concept to procurement, commissioning, and support.",
   },
   {
     title: "Stringent Regulatory Compliance",
@@ -163,7 +163,7 @@ const CORE_ADVANTAGES = [
   },
   {
     title: "Institutional Financial Stability",
-    desc: "A multi-billion rupee balance sheet backing large-scale sovereign contracts and joint ventures.",
+    desc: "A multi billion rupee balance sheet backing large scale sovereign contracts and joint ventures.",
   },
 ];
 
@@ -219,10 +219,10 @@ export default function RoysonsPage({ isRootHome = false }) {
     >
       {/* Enforce Times New Roman font and styling across the entire page */}
       <style jsx global>{`
-        .roysons-root,
-        .roysons-root * {
-          font-family: "Times New Roman", Times, serif !important;
-        }
+        .roysons root,
+ .roysons root * {
+ font family: "Times New Roman", Times, serif !important;
+ }
       `}</style>
 
       <HeaderNavbar activeRoute={isRootHome ? "/" : "/roysons"} />
@@ -266,7 +266,7 @@ export default function RoysonsPage({ isRootHome = false }) {
               </h1>
 
               <p className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0a7a8c] leading-snug mb-6">
-                A Diversified Multi-Sector Enterprise Delivering World-Class Solutions
+                A Diversified Multi Sector Enterprise Delivering World Class Solutions
               </p>
 
               <p className="text-[19px] sm:text-[21px] lg:text-[23px] text-[#042E3A]/90 leading-[1.85] font-normal mb-8 max-w-2xl">
@@ -340,13 +340,13 @@ export default function RoysonsPage({ isRootHome = false }) {
               </h2>
 
               <p className="text-[17px] sm:text-[19px] lg:text-[21px] text-[#042E3A]/85 leading-[1.85] font-normal mb-6">
-                ROYSONS Pvt. Ltd. is a diversified multi-sector enterprise built with a vision to establish a dynamic organization capable of delivering world-class solutions across multiple industries. With a growing portfolio of specialized companies and business divisions, ROYSONS operates across healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, international trade, manufacturing, real estate, food, and consultancy.
+                ROYSONS Pvt. Ltd. is a diversified multi sector enterprise built with a vision to establish a dynamic organization capable of delivering world class solutions across multiple industries. With a growing portfolio of specialized companies and business divisions, ROYSONS operates across healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, international trade, manufacturing, real estate, food, and consultancy.
               </p>
 
               {/* Callout with Teal Bar */}
               <div className="border-l-4 border-[#0a7a8c] pl-6 py-2 bg-[#f0fdfa]/60 rounded-r-md">
                 <p className="text-[18px] sm:text-[20px] lg:text-[22px] text-[#042E3A] font-bold leading-[1.8]">
-                  Our strength lies in bringing diverse expertise together under one corporate platform. Through our specialized companies, strategic partnerships, and industry-focused teams, we deliver products, services, and integrated solutions designed to meet the evolving needs of governments, institutions, businesses, and communities.
+                  Our strength lies in bringing diverse expertise together under one corporate platform. Through our specialized companies, strategic partnerships, and industry focused teams, we deliver products, services, and integrated solutions designed to meet the evolving needs of governments, institutions, businesses, and communities.
                 </p>
               </div>
             </div>
@@ -385,7 +385,7 @@ export default function RoysonsPage({ isRootHome = false }) {
             <div className="relative w-[260px] sm:w-[320px] md:w-[360px] aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl border-2 border-[#0a7a8c]/40 bg-neutral-900 group">
               <Image
                 src="/logos/chairman.jpeg"
-                alt="Ijaz Naseer - Chairman, ROYSONS Pvt. Ltd."
+                alt="Ijaz Naseer · Chairman, ROYSONS Pvt. Ltd."
                 fill
                 sizes="(max-width: 768px) 320px, 360px"
                 className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -406,7 +406,7 @@ export default function RoysonsPage({ isRootHome = false }) {
           </div>
 
           <p className="text-[18px] sm:text-[20px] lg:text-[22px] text-[#042E3A]/85 leading-[1.85] font-normal max-w-4xl text-center mb-8">
-            Ijaz Naseer founded ROYSONS Pvt. Ltd. with a vision to establish a diversified organization capable of delivering world-class solutions across multiple industries. Today, ROYSONS stands as a multi-sector enterprise operating in healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, and international trade. With a strong commitment to innovation, quality, and sustainable growth, the company continues to expand its capabilities and build strategic partnerships both locally and internationally. Through its diverse portfolio and professional expertise, ROYSONS aims to create lasting value for its clients, partners, and communities while contributing to economic and industrial development.
+            Ijaz Naseer founded ROYSONS Pvt. Ltd. with a vision to establish a diversified organization capable of delivering world class solutions across multiple industries. Today, ROYSONS stands as a multi sector enterprise operating in healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, and international trade. With a strong commitment to innovation, quality, and sustainable growth, the company continues to expand its capabilities and build strategic partnerships both locally and internationally. Through its diverse portfolio and professional expertise, ROYSONS aims to create lasting value for its clients, partners, and communities while contributing to economic and industrial development.
           </p>
 
           <div className="w-full max-w-3xl mx-auto flex items-center justify-center gap-3 sm:gap-4 select-none">
@@ -472,7 +472,7 @@ export default function RoysonsPage({ isRootHome = false }) {
               15 Strategic Business Divisions
             </h2>
             <p className="text-[17px] sm:text-[19px] text-[#042E3A]/85 mt-4 font-normal">
-              Specialized companies engineered to deliver turnkey execution, high-grade compliance, and sovereign-grade infrastructure.
+              Specialized companies engineered to deliver turnkey execution, high grade compliance, and sovereign grade infrastructure.
             </p>
           </div>
 
@@ -545,11 +545,11 @@ export default function RoysonsPage({ isRootHome = false }) {
               </h2>
 
               <p className="text-[19px] sm:text-[22px] lg:text-[24px] font-bold text-[#0a7a8c] leading-snug mb-5">
-                A Purpose-Led Institution Behind a Diversified Enterprise
+                A Purpose Led Institution Behind a Diversified Enterprise
               </p>
 
               <p className="text-[17px] sm:text-[19px] lg:text-[20px] text-[#042E3A]/85 leading-[1.85] font-normal mb-8">
-                ROYSONS Trust is envisioned as the purpose-driven institution supporting the long-term development, stewardship, and social impact of the ROYSONS enterprise. The Trust is designed around a simple philosophy: business growth should create lasting value for people, communities, and future generations. Through its relationship with ROYSONS Pvt. Ltd., the Trust aims to support responsible enterprise development, strengthen long-term institutional ownership, and channel resources toward initiatives in education, healthcare, community development, skills, research, sustainability, and other areas of public benefit. Our ambition is to build an institution that can outlive individual businesses and generations—creating a sustainable foundation for economic development and social progress.
+                ROYSONS Trust is envisioned as the purpose driven institution supporting the long term development, stewardship, and social impact of the ROYSONS enterprise. The Trust is designed around a simple philosophy: business growth should create lasting value for people, communities, and future generations. Through its relationship with ROYSONS Pvt. Ltd., the Trust aims to support responsible enterprise development, strengthen long term institutional ownership, and channel resources toward initiatives in education, healthcare, community development, skills, research, sustainability, and other areas of public benefit. Our ambition is to build an institution that can outlive individual businesses and generations, creating a sustainable foundation for economic development and social progress.
               </p>
 
               <div className="flex flex-wrap items-center gap-4">
@@ -627,7 +627,7 @@ export default function RoysonsPage({ isRootHome = false }) {
                   Engage With ROYSONS Enterprise
                 </h3>
                 <p className="text-[16px] sm:text-[17.5px] text-neutral-100 leading-relaxed mb-8">
-                  Whether you are seeking joint venture partnerships, government tender collaboration, or multi-sector turnkey project execution, our senior leadership is ready to assist.
+                  Whether you are seeking joint venture partnerships, government tender collaboration, or multi sector turnkey project execution, our senior leadership is ready to assist.
                 </p>
 
                 <div className="space-y-4 text-[15px] sm:text-[16px] border-t border-cyan-400/30 pt-6">

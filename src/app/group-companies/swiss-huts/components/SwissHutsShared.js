@@ -73,7 +73,7 @@ export const FOOTER_SERVICES = [
   { label: "Alpine Chalet Rentals", href: "/group-companies/swiss-huts/destinations#alpine-chalets" },
   { label: "Luxury Mountain & Lake Resorts", href: "/group-companies/swiss-huts/destinations#mountain-resorts" },
   { label: "Boutique Executive Hotels", href: "/group-companies/swiss-huts/destinations#boutique-hotels" },
-  { label: "Eco-Lodges & Nature Glamping", href: "/group-companies/swiss-huts/destinations#eco-lodges" },
+  { label: "Eco Lodges & Nature Glamping", href: "/group-companies/swiss-huts/destinations#eco-lodges" },
   { label: "Guided Mountain Expeditions", href: "/group-companies/swiss-huts/services#tourism" },
   { label: "Executive Offsites & Banquets", href: "/group-companies/swiss-huts/services#events" },
 ];
@@ -340,13 +340,13 @@ export function SwissHutsFooter() {
             </Link>
 
             <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              A premier hospitality management enterprise and resort developer operating luxury mountain chalets, boutique hotels, eco-lodges, conference retreats, and tourism expeditions across Pakistan.
+              A premier hospitality management enterprise and resort developer operating luxury mountain chalets, boutique hotels, eco lodges, conference retreats, and tourism expeditions across Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-2">
               <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-[11px] font-bold bg-slate-50" style={{ borderColor: theme.border, color: theme.slate }}>
                 <ShieldCheck size={14} style={{ color: theme.accentGold }} />
-                <span>5-Star Hospitality Standard</span>
+                <span>5 Star Hospitality Standard</span>
               </div>
               <div className="flex items-center gap-1.5 px-3 py-1 rounded-full border text-[11px] font-bold bg-slate-50" style={{ borderColor: theme.border, color: theme.slate }}>
                 <Sparkles size={14} style={{ color: theme.accentGold }} />
@@ -563,7 +563,7 @@ export function BookingModal({ isOpen, onClose, preselectedStay = null }) {
                   <span className="font-bold text-slate-800">{formData.stayName}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-slate-500">Check-In / Out:</span>
+                  <span className="text-slate-500">Check In / Out:</span>
                   <span className="font-bold text-slate-800">{formData.checkIn || "Flexible"} to {formData.checkOut || "Flexible"}</span>
                 </div>
                 <div className="flex justify-between">
@@ -624,7 +624,7 @@ export function BookingModal({ isOpen, onClose, preselectedStay = null }) {
               {/* Dates & Guests Row */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div>
-                  <label className="block text-xs font-bold text-slate-700 mb-1">Check-in Date</label>
+                  <label className="block text-xs font-bold text-slate-700 mb-1">Check in Date</label>
                   <input
                     type="date"
                     value={formData.checkIn}
@@ -635,7 +635,7 @@ export function BookingModal({ isOpen, onClose, preselectedStay = null }) {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-bold text-slate-700 mb-1">Check-out Date</label>
+                  <label className="block text-xs font-bold text-slate-700 mb-1">Check out Date</label>
                   <input
                     type="date"
                     value={formData.checkOut}

@@ -22,7 +22,7 @@ export const AGRICULTURAL_TEAM = [
     badge: "Rural Development Patron",
     location: "Punjab & Nationwide",
     image: "/national-agricultural/team-zeba-ijaz.jpg",
-    bio: "Spearheading community uplift, women-in-agriculture empowerment, sustainable rural livelihoods, and farmer welfare initiatives across farming communities nationwide.",
+    bio: "Spearheading community uplift, women in agriculture empowerment, sustainable rural livelihoods, and farmer welfare initiatives across farming communities nationwide.",
     specialties: ["Rural Empowerment", "Women in Agriculture", "Sustainability"],
   },
   {
@@ -40,7 +40,7 @@ export const AGRICULTURAL_TEAM = [
     badge: "Board Director · LCCI Member",
     location: "Lahore & Regional Hubs",
     image: "/national-agricultural/team-ahsan-sardar.jpg",
-    bio: "Executive Member of LCCI and senior industry leader driving institutional agribusiness partnerships, dairy cold-chain compliance, and science-backed farm innovation.",
+    bio: "Executive Member of LCCI and senior industry leader driving institutional agribusiness partnerships, dairy cold chain compliance, and science backed farm innovation.",
     specialties: ["Institutional Trade", "Quality Standards", "Agri Partnerships"],
   },
 ];

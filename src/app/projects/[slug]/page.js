@@ -219,7 +219,7 @@ export default function ProjectDetailPage({ params }) {
               <div className="p-6 bg-[#042E3A] text-white rounded-sm border border-[#0a7a8c]/30">
                 <div className="flex items-center gap-2 text-[#0d9488] text-[11px] font-black uppercase tracking-widest mb-3">
                   <TrendingUp size={14} />
-                  <span>Socio-Economic Impact</span>
+                  <span>Socio Economic Impact</span>
                 </div>
                 <h4 className="text-lg font-black text-white mb-2">Project Impact</h4>
                 <p className="text-[13.5px] text-neutral-200 leading-relaxed">

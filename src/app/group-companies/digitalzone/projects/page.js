@@ -36,13 +36,13 @@ const FLAGSHIP_PROJECTS = [
     name: "Enterprise Digital Transformation & Architecture Modernization",
     category: "Digital Transformation",
     location: "National Corporate Conglomerate, Lahore & Karachi",
-    status: "Completed – Connected Multi-Department Ecosystem",
-    desc: "Comprehensive digital transformation replacing legacy software silos with connected microservices, automated executive reporting dashboards, and real-time business telemetry.",
+    status: "Completed · Connected Multi Department Ecosystem",
+    desc: "Comprehensive digital transformation replacing legacy software silos with connected microservices, automated executive reporting dashboards, and real time business telemetry.",
     specs: [
-      "Scope: 8 Core Departments Unified via Event-Driven Architecture",
+      "Scope: 8 Core Departments Unified via Event Driven Architecture",
       "Impact: 42% Reduction in Manual Processing & Cycle Latency",
       "Architecture: Next.js Frontend, Go Microservices, Kafka & PostgreSQL",
-      "Governance: Bi-Weekly Agile Sprints with Full Telemetry Auditing",
+      "Governance: Bi Weekly Agile Sprints with Full Telemetry Auditing",
     ],
     image: "/images/digitalzone/project_digital_transformation.jpg",
     tag: "Digital Transformation",
@@ -52,28 +52,28 @@ const FLAGSHIP_PROJECTS = [
     name: "Intelligent AI & Automated Cognitive Agent Implementation",
     category: "AI Implementation",
     location: "Commercial Enterprise Group, Islamabad",
-    status: "Live in Production – 150K Daily Inferences",
-    desc: "Deployed enterprise-grade machine learning models and fine-tuned private large language models (LLMs) to automate multi-lingual document extraction and customer query triage.",
+    status: "Live in Production · 150K Daily Inferences",
+    desc: "Deployed enterprise grade machine learning models and fine tuned private large language models (LLMs) to automate multi lingual document extraction and customer query triage.",
     specs: [
-      "Model: Fine-Tuned LLaMA-3 with Private RAG Knowledge Base",
-      "Latency: Sub-180ms Token Generation on On-Premises GPU Cluster",
-      "Security: Air-Gapped Deployment with Guaranteed Zero Data Leakage",
-      "Impact: 86% Automated First-Contact Customer Resolution Rate",
+      "Model: Fine Tuned LLaMA 3 with Private RAG Knowledge Base",
+      "Latency: Sub 180ms Token Generation on On Premises GPU Cluster",
+      "Security: Air Gapped Deployment with Guaranteed Zero Data Leakage",
+      "Impact: 86% Automated First Contact Customer Resolution Rate",
     ],
     image: "/images/digitalzone/project_ai_implementation.jpg",
     tag: "Enterprise AI",
     icon: Brain,
   },
   {
-    name: "Multi-Plant Manufacturing Enterprise ERP Implementation",
+    name: "Multi Plant Manufacturing Enterprise ERP Implementation",
     category: "ERP Implementation",
     location: "Industrial Manufacturing Corridor, Sheikhupura & Karachi",
-    status: "Operational – 6 Industrial Plants Synchronized",
-    desc: "Engineered and deployed an integrated ERP platform orchestrating production schedules, bills of materials (BOM), multi-warehouse barcoded inventory, and automated general ledger accounts.",
+    status: "Operational · 6 Industrial Plants Synchronized",
+    desc: "Engineered and deployed an integrated ERP platform orchestrating production schedules, bills of materials (BOM), multi warehouse barcoded inventory, and automated general ledger accounts.",
     specs: [
       "Scale: 6 Manufacturing Facilities & 18 Regional Distribution Centers",
-      "Modules: Financial Ledger, Multi-Warehouse Inventory, HRMS, Procurement",
-      "Telemetry: Real-Time Machine Floor IoT Integration & Scrap Tracking",
+      "Modules: Financial Ledger, Multi Warehouse Inventory, HRMS, Procurement",
+      "Telemetry: Real Time Machine Floor IoT Integration & Scrap Tracking",
       "Financials: Automated Multicurrency Tax Invoicing & Bank Reconciliation",
     ],
     image: "/images/digitalzone/project_erp_implementation.jpg",
@@ -81,14 +81,14 @@ const FLAGSHIP_PROJECTS = [
     icon: Layers,
   },
   {
-    name: "Mission-Critical Multi-Cloud Infrastructure Migration",
+    name: "Mission Critical Multi Cloud Infrastructure Migration",
     category: "Cloud Migration",
     location: "Financial Services & Payment Grid, Karachi",
-    status: "Completed – Zero-Downtime Migration (99.995% SLA)",
-    desc: "Migrated legacy on-premises servers into auto-scaling Kubernetes multi-cloud infrastructure across AWS and Microsoft Azure with automated GitOps CI/CD pipelines.",
+    status: "Completed · Zero Downtime Migration (99.995% SLA)",
+    desc: "Migrated legacy on premises servers into auto scaling Kubernetes multi cloud infrastructure across AWS and Microsoft Azure with automated GitOps CI/CD pipelines.",
     specs: [
       "Workloads: 240+ Microservices Migrated to Managed Kubernetes (EKS)",
-      "Reliability: Multi-Region Active-Active Disaster Recovery Architecture",
+      "Reliability: Multi Region Active Active Disaster Recovery Architecture",
       "DevOps: Automated GitHub Actions CI/CD with Container Security Scanning",
       "Efficiency: 34% Reduction in Monthly Cloud Compute & Storage Spend",
     ],
@@ -97,19 +97,19 @@ const FLAGSHIP_PROJECTS = [
     icon: Cloud,
   },
   {
-    name: "Zero-Trust Cybersecurity Modernization & SOC Deployment",
+    name: "Zero Trust Cybersecurity Modernization & SOC Deployment",
     category: "Cybersecurity",
     location: "Sovereign Public Sector Body, Islamabad",
-    status: "Live 24/7 – Zero Security Breaches Recorded",
-    desc: "Designed and implemented an enterprise zero-trust security architecture featuring mutual TLS micro-segmentation, biometric IAM authentication, and 24/7 SIEM monitoring.",
+    status: "Live 24/7 · Zero Security Breaches Recorded",
+    desc: "Designed and implemented an enterprise zero trust security architecture featuring mutual TLS micro segmentation, biometric IAM authentication, and 24/7 SIEM monitoring.",
     specs: [
       "Compliance: Full Alignment with SOC-2 Type II & ISO 27001 Security Controls",
       "Monitoring: 24/7 Security Operations Center with Automated Telemetry",
       "Authentication: Mutual TLS 1.3, Hardware Security Keys, and RBAC",
-      "Penetration: Comprehensive VAPT Audits with Zero High-Severity Residuals",
+      "Penetration: Comprehensive VAPT Audits with Zero High Severity Residuals",
     ],
     image: "/images/digitalzone/project_cybersecurity.jpg",
-    tag: "Zero-Trust Security",
+    tag: "Zero Trust Security",
     icon: Lock,
   },
 ];
@@ -163,7 +163,7 @@ export default function DigitalZoneProjectsPage() {
               <span>•</span>
               <span className="flex items-center gap-1.5">
                 <ShieldCheck size={16} className="text-[#00A8E8]" />
-                <span>Zero-Downtime Releases</span>
+                <span>Zero Downtime Releases</span>
               </span>
               <span>•</span>
               <span>99.99% Uptime SLAs</span>

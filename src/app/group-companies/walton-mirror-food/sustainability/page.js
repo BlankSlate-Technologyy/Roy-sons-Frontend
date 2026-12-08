@@ -36,30 +36,30 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Leaf,
     title: "Regenerative Contract Farming Partnerships",
-    desc: "We partner with over 800 local agricultural growers, providing training in precision irrigation, non-chemical pest management, and post-harvest handling.",
+    desc: "We partner with over 800 local agricultural growers, providing training in precision irrigation, non chemical pest management, and post harvest handling.",
     features: [
-      "Guaranteed farm-gate buyback agreements uplifting rural agrarian livelihoods",
+      "Guaranteed farm gate buyback agreements uplifting rural agrarian livelihoods",
       "Promotion of organic composting and minimal synthetic fertilizer usage",
-      "Rigorous pre-harvest multi-residue pesticide testing protecting consumers",
+      "Rigorous pre harvest multi residue pesticide testing protecting consumers",
     ],
   },
   {
     icon: Factory,
     title: "Clean Energy & Waste Heat Recovery",
-    desc: "Our processing plants harness rooftop solar PV generation and industrial economizers capturing waste steam from retort autoclaves to pre-heat boiler feedwater.",
+    desc: "Our processing plants harness rooftop solar PV generation and industrial economizers capturing waste steam from retort autoclaves to pre heat boiler feedwater.",
     features: [
       "2.5 MW rooftop industrial solar installations powering cold storage facilities",
-      "Closed-loop steam condensate recovery cutting boiler fuel consumption by 30%",
-      "Transitioning plant forklifts and intra-facility transport to electric battery power",
+      "Closed loop steam condensate recovery cutting boiler fuel consumption by 30%",
+      "Transitioning plant forklifts and intra facility transport to electric battery power",
     ],
   },
   {
     icon: Package,
     title: "100% Recyclable Barrier Packaging",
-    desc: "We pioneer eco-conscious retail packaging by engineering mono-material polyethylene recyclable pouches and reducing plastic film gauges by up to 25%.",
+    desc: "We pioneer eco conscious retail packaging by engineering mono material polyethylene recyclable pouches and reducing plastic film gauges by up to 25%.",
     features: [
-      "Mono-material recyclable barrier films replacing non-recyclable multi-foil laminates",
-      "FSC-certified unbleached corrugated export cartons manufactured from recycled pulp",
+      "Mono material recyclable barrier films replacing non recyclable multi foil laminates",
+      "FSC certified unbleached corrugated export cartons manufactured from recycled pulp",
       "Lightweighting PET and glass jars to minimize freight transportation carbon emissions",
     ],
   },
@@ -68,8 +68,8 @@ const SUSTAINABILITY_PILLARS = [
     title: "Zero Liquid Discharge & Effluent Treatment (ETP)",
     desc: "Operating full biological and membrane Effluent Treatment Plants (ETP) that purify 100% of vegetable washing and facility cleaning wastewater to EPA standards.",
     features: [
-      "Advanced multi-stage aerobic biological wastewater treatment facilities",
-      "Reclaimed water utilized for on-site green belt landscaping and local farming",
+      "Advanced multi stage aerobic biological wastewater treatment facilities",
+      "Reclaimed water utilized for on site green belt landscaping and local farming",
       "Zero hazardous industrial discharge into local waterways or aquifers",
     ],
   },
@@ -86,7 +86,7 @@ export default function WaltonFoodSustainabilityPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
-              <SectionLabel>Sustainable Agro-Processing &amp; ESG</SectionLabel>
+              <SectionLabel>Sustainable Agro Processing &amp; ESG</SectionLabel>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.greenDark }}>
                 Sustainable Food Processing For A <span style={{ color: theme.green }}>Greener Tomorrow</span>
@@ -175,7 +175,7 @@ export default function WaltonFoodSustainabilityPage() {
             <SectionLabel center>Our Four Environmental Pillars</SectionLabel>
             <SectionHeading center className="mb-4">Responsible Manufacturing Ecosystem</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              From regenerative contract farming to zero-effluent water purification, our manufacturing processes prioritize circular sustainability.
+              From regenerative contract farming to zero effluent water purification, our manufacturing processes prioritize circular sustainability.
             </p>
           </div>
 

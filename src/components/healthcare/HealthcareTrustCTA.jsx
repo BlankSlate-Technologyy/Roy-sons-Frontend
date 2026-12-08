@@ -65,7 +65,7 @@ export default function HealthcareTrustCTA() {
             <div>
               <h4 style={{ color: "#ffffff" }} className="text-[15px] font-bold !text-white">Facility Turnkey Supply</h4>
               <p style={{ color: "#cbd5e1" }} className="text-sm !text-slate-200 mt-1 leading-relaxed">
-                Complete department fit-outs for radiology, ICUs, OT suites, and laboratories.
+                Complete department fit outs for radiology, ICUs, OT suites, and laboratories.
               </p>
             </div>
           </div>
@@ -75,7 +75,7 @@ export default function HealthcareTrustCTA() {
             <div>
               <h4 style={{ color: "#ffffff" }} className="text-[15px] font-bold !text-white">Clinical Compliance</h4>
               <p style={{ color: "#cbd5e1" }} className="text-sm !text-slate-200 mt-1 leading-relaxed">
-                Hospital-grade equipment verified according to rigorous procurement frameworks.
+                Hospital grade equipment verified according to rigorous procurement frameworks.
               </p>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function HealthcareTrustCTA() {
             <div>
               <h4 style={{ color: "#ffffff" }} className="text-[15px] font-bold !text-white">Logistics &amp; Installation</h4>
               <p style={{ color: "#cbd5e1" }} className="text-sm !text-slate-200 mt-1 leading-relaxed">
-                Secure global freight handling, on-site commissioning, and engineering support.
+                Secure global freight handling, on site commissioning, and engineering support.
               </p>
             </div>
           </div>

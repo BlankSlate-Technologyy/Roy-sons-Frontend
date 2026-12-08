@@ -82,7 +82,7 @@ export const LEADERSHIP_TEAM = [
     name: "Capt. (R) Kamran Rashid",
     role: "Director of Field Operations & QRT",
     badge: "Tactical Supervision",
-    credentials: "Ex-Military Operations Specialist",
+    credentials: "Ex Military Operations Specialist",
     bio: "Overseeing 500+ deployed armed and unarmed guards, 24/7 Quick Response Teams, surprise field audits, and rapid emergency deployment protocols.",
     image: "/team/client_services.jpg",
   },
@@ -589,7 +589,7 @@ export function NationalGuardFooter() {
             <div className="space-y-3 text-[14px] font-medium" style={{ color: "#E2E8F0" }}>
               <div className="flex items-start gap-2.5">
                 <MapPin size={17} className="flex-shrink-0 mt-0.5" style={{ color: theme.goldBright }} />
-                <span>Head Office: 23-C, Commercial Zone, Phase 1, DHA, Lahore, Pakistan</span>
+                <span>Head Office: 23 C, Commercial Zone, Phase 1, DHA, Lahore, Pakistan</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone size={17} className="flex-shrink-0" style={{ color: theme.goldBright }} />
@@ -624,7 +624,7 @@ export function NationalGuardFooter() {
                   Need Guard Deployment?
                 </p>
                 <p className="text-[12.5px] font-medium text-slate-300">
-                  Rapid 2-hour mobilization
+                  Rapid 2 hour mobilization
                 </p>
               </div>
             </div>

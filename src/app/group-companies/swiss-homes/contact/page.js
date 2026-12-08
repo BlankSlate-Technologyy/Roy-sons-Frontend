@@ -26,7 +26,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Site Visits 7 Days Open)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Site Visits 7 Days Open)",
     tag: "Principal HQ",
   },
   {
@@ -35,16 +35,16 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.sales@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Site Offices 7 Days Open)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Site Offices 7 Days Open)",
     tag: "Capital Sales Hub",
   },
   {
     city: "Karachi Corporate Property Center",
-    address: "Financial Trade Center, Shahrah-e-Faisal / Clifton Block-4, Karachi",
+    address: "Financial Trade Center, Shahrah e Faisal / Clifton Block-4, Karachi",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.sales@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "South Region Desk",
   },
 ];
@@ -55,7 +55,7 @@ const INITIAL_FORM = {
   phone: "",
   project: "Swiss Enclave Luxury Villas",
   propertyType: "1 Kanal Executive Villa",
-  budget: "PKR 50 Million – 100 Million",
+  budget: "PKR 50 Million to 100 Million",
   city: "Lahore",
   message: "",
 };
@@ -146,7 +146,7 @@ export default function SwissHomesContactPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Whether you are looking to purchase your dream family villa, reserve a prime commercial shop, or acquire high-growth land plots, our dedicated real estate advisors provide seamless assistance.
+              Whether you are looking to purchase your dream family villa, reserve a prime commercial shop, or acquire high growth land plots, our dedicated real estate advisors provide seamless assistance.
             </p>
 
             <div className="inline-flex flex-wrap items-center justify-center gap-4 px-5 py-3.5 rounded-2xl border bg-white shadow-xs" style={{ borderColor: theme.border }}>
@@ -338,7 +338,7 @@ export default function SwissHomesContactPage() {
                         <option value="Swiss Enclave Luxury Villas">Swiss Enclave Luxury Villas</option>
                         <option value="Swiss Grand Tower Sky Penthouses">Swiss Grand Tower Sky Penthouses</option>
                         <option value="Margalla Heights Executive Residences">Margalla Heights Executive Residences</option>
-                        <option value="Swiss Enclave Eco-Smart Housing Society">Swiss Enclave Eco-Smart Housing Society</option>
+                        <option value="Swiss Enclave Eco Smart Housing Society">Swiss Enclave Eco Smart Housing Society</option>
                         <option value="Swiss Corporate Tower & Retail Arcade">Swiss Corporate Tower &amp; Retail Arcade</option>
                         <option value="Swiss Agro Countryside Farmhouses">Swiss Agro Countryside Farmhouses</option>
                       </select>
@@ -374,9 +374,9 @@ export default function SwissHomesContactPage() {
                       className="w-full px-3.5 py-3 rounded-xl border text-sm sm:text-[15px] font-medium focus:outline-none focus:ring-2 focus:ring-[#B01B2E] bg-white cursor-pointer"
                       style={{ borderColor: theme.border }}
                     >
-                      <option value="PKR 5 Million – 25 Million">PKR 5 Million – 25 Million</option>
-                      <option value="PKR 25 Million – 50 Million">PKR 25 Million – 50 Million</option>
-                      <option value="PKR 50 Million – 100 Million">PKR 50 Million – 100 Million</option>
+                      <option value="PKR 5 Million to 25 Million">PKR 5 Million to 25 Million</option>
+                      <option value="PKR 25 Million to 50 Million">PKR 25 Million to 50 Million</option>
+                      <option value="PKR 50 Million to 100 Million">PKR 50 Million to 100 Million</option>
                       <option value="PKR 100 Million+ (Luxury Estate / Commercial)">PKR 100 Million+ (Luxury Estate / Commercial)</option>
                     </select>
                   </div>
@@ -389,7 +389,7 @@ export default function SwissHomesContactPage() {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Please specify if you prefer full cash discount, 3-year installment plan, or wish to schedule an on-site visit..."
+                      placeholder="Please specify if you prefer full cash discount, 3 year installment plan, or wish to schedule an on site visit..."
                       className="w-full px-4 py-3 rounded-xl border text-sm sm:text-[15px] font-medium focus:outline-none focus:ring-2 focus:ring-[#B01B2E] bg-white"
                       style={{ borderColor: theme.border }}
                     />

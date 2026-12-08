@@ -24,7 +24,7 @@ const HERO_SLIDES = [
     category: "Sovereign Defense Systems",
     title: "Advanced Defence Technology",
     subtitle:
-      "Engineering next-generation multi-spectral sensor fusion, tactical radar tracking, and intelligent electronic countermeasures for national defense.",
+      "Engineering next generation multi spectral sensor fusion, tactical radar tracking, and intelligent electronic countermeasures for national defense.",
     image: "/armed_forces_hero.jpg",
     linkText: "Explore Defense Solutions",
     href: "/group-companies/alpha-matrix/solutions",
@@ -33,7 +33,7 @@ const HERO_SLIDES = [
     category: "C4ISR Operations & Intelligence",
     title: "Integrated Security Systems",
     subtitle:
-      "Real-time unified situational awareness, edge computer vision, and automated tactical command coordination for mission-critical installations.",
+      "Real time unified situational awareness, edge computer vision, and automated tactical command coordination for mission critical installations.",
     image: "/services/it-ai-2.jpg",
     linkText: "View Command Architecture",
     href: "/group-companies/alpha-matrix/solutions#command-control",
@@ -42,7 +42,7 @@ const HERO_SLIDES = [
     category: "Strategic Facility Defense",
     title: "Critical Infrastructure Protection",
     subtitle:
-      "Multi-layered perimeter shields, anti-drone electromagnetic mitigation, and cyber-physical resilience for refineries, airbases, and transit hubs.",
+      "Multi layered perimeter shields, anti drone electromagnetic mitigation, and cyber physical resilience for refineries, airbases, and transit hubs.",
     image: "/logos/Defense & Security.jpg.jpeg",
     linkText: "Review Infrastructure Protocols",
     href: "/group-companies/alpha-matrix/industries",
@@ -53,22 +53,22 @@ const stats = [
   { value: "15+",   label: "Years Defense\nEngineering" },
   { value: "250+",  label: "Strategic Sites\nProtected" },
   { value: "50+",   label: "Global OEM\nTechnology Partners" },
-  { value: "99.99%",label: "Mission-Critical\nSystem Availability" },
+  { value: "99.99%",label: "Mission Critical\nSystem Availability" },
   { value: "24/7",  label: "Active Tactical\nCommand Support" },
 ];
 
 const solutions = [
   {
     title: "Surveillance Systems",
-    category: "Electro-Optics & AI",
-    desc: "Multi-spectral optical and cooled thermal imaging networks with real-time edge neural video analytics.",
+    category: "Electro Optics & AI",
+    desc: "Multi spectral optical and cooled thermal imaging networks with real time edge neural video analytics.",
     image: "/services/defense-2.jpg",
     href: "/group-companies/alpha-matrix/solutions/surveillance-systems",
   },
   {
     title: "Border Security",
     category: "Frontier Defense",
-    desc: "Long-range ground radar grids, seismic geophones, fiber-optic fence sensors, and persistent monitoring.",
+    desc: "Long range ground radar grids, seismic geophones, fiber optic fence sensors, and persistent monitoring.",
     image: "/services/it-ai-1.jpg",
     href: "/group-companies/alpha-matrix/solutions/border-security",
   },
@@ -82,21 +82,21 @@ const solutions = [
   {
     title: "Access Control & Biometrics",
     category: "Identity & Physical Security",
-    desc: "High-security biometric mantraps, vehicle undercarriage scanning, and zero-trust identity authentication.",
+    desc: "High security biometric mantraps, vehicle undercarriage scanning, and zero trust identity authentication.",
     image: "/logos/alpha.png",
     href: "/group-companies/alpha-matrix/solutions/access-control",
   },
   {
     title: "Perimeter Protection",
     category: "Physical Intrusion Shield",
-    desc: "Microwave barriers, taut-wire detection lines, ATEX crash-rated bollards, and rapid-response alarms.",
+    desc: "Microwave barriers, taut wire detection lines, ATEX crash rated bollards, and rapid response alarms.",
     image: "/services/defense-1.jpg",
     href: "/group-companies/alpha-matrix/solutions/perimeter-protection",
   },
   {
     title: "Cyber Defense & Resilience",
-    category: "Zero-Trust Infrastructure",
-    desc: "Air-gapped defense networks, AES-256 tactical encryption, hardware security modules, and SOC telemetry.",
+    category: "Zero Trust Infrastructure",
+    desc: "Air gapped defense networks, AES-256 tactical encryption, hardware security modules, and SOC telemetry.",
     image: "/images/digitalzone/project_cybersecurity.jpg",
     href: "/group-companies/alpha-matrix/solutions/cyber-defense",
   },
@@ -119,9 +119,9 @@ const industries = [
 
 const techCapabilities = [
   { icon: Cpu,       title: "Neural Vision Processing", desc: "Convolutional neural networks executing at edge sensor nodes with under 25ms threat classification latency." },
-  { icon: Radar,     title: "Radar & Slew-to-Cue",       desc: "Automated slaved electro-optical tracking locking onto radar targets across terrestrial and low-altitude airspace." },
-  { icon: Satellite, title: "Multi-Spectral Optics",     desc: "Cooled thermal MWIR paired with ultra-low-light optical sensors for continuous detection in zero-visibility conditions." },
-  { icon: Lock,      title: "Zero-Trust Encryption",    desc: "End-to-end hardware-accelerated cryptographic protocols safeguarding tactical telemetry from interception." },
+  { icon: Radar,     title: "Radar & Slew to Cue",       desc: "Automated slaved electro optical tracking locking onto radar targets across terrestrial and low altitude airspace." },
+  { icon: Satellite, title: "Multi Spectral Optics",     desc: "Cooled thermal MWIR paired with ultra low light optical sensors for continuous detection in zero visibility conditions." },
+  { icon: Lock,      title: "Zero Trust Encryption",    desc: "End to end hardware accelerated cryptographic protocols safeguarding tactical telemetry from interception." },
 ];
 
 const defenseLeadership = [
@@ -129,7 +129,7 @@ const defenseLeadership = [
     name: "Ijaz Naseer",
     role: "Chairman & Chief Executive Officer",
     badge: "SOVEREIGN DEFENSE COMMAND",
-    desc: "Overseeing sovereign defense advisory, international defense procurement, and multi-domain strategic partnerships across 25+ years of defense industry leadership.",
+    desc: "Overseeing sovereign defense advisory, international defense procurement, and multi domain strategic partnerships across 25+ years of defense industry leadership.",
     image: "/logos/chairman.jpeg",
     tags: ["Strategic Procurement", "National Security Advisory", "Executive Command"],
   },
@@ -137,7 +137,7 @@ const defenseLeadership = [
     name: "Hesham Sultan Ijaz",
     role: "Executive Director & Strategic Programs",
     badge: "DEFENSE STRATEGY & ACQUISITIONS",
-    desc: "Directing next-generation C4ISR programs, international OEM defense partnerships, and turnkey high-consequence defense modernization initiatives.",
+    desc: "Directing next generation C4ISR programs, international OEM defense partnerships, and turnkey high consequence defense modernization initiatives.",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
     tags: ["C4ISR Modernization", "Global Defense Alliances", "Turnkey Deployment"],
   },
@@ -145,7 +145,7 @@ const defenseLeadership = [
     name: "Engr. Farhan Siddiqui",
     role: "Head of Defense Systems & Radar Engineering",
     badge: "RADAR & SENSOR ENGINEERING",
-    desc: "Chief architect for long-range ground surveillance radar arrays, multi-spectral electro-optics, and automated slew-to-cue sensor integration protocols.",
+    desc: "Chief architect for long range ground surveillance radar arrays, multi spectral electro optics, and automated slew to cue sensor integration protocols.",
     image: "/team/project_engineer.jpg",
     tags: ["Mil-STD-810G", "Radar Array Synthesis", "Sensor Fusion Architecture"],
   },
@@ -153,7 +153,7 @@ const defenseLeadership = [
     name: "Brig. (Retd.) Tariq Mahmood",
     role: "Senior Director, C4ISR & Tactical Operations",
     badge: "TACTICAL OPERATIONS THEATERS",
-    desc: "Leading operational theater integrations, multi-agency encrypted data bridges, and critical infrastructure hardening across high-security sovereign installations.",
+    desc: "Leading operational theater integrations, multi agency encrypted data bridges, and critical infrastructure hardening across high security sovereign installations.",
     image: "/team/technical_support.jpg",
     tags: ["Joint Command Protocols", "Operational Resiliency", "EMP Hardening"],
   },
@@ -163,28 +163,28 @@ const featuredProjects = [
   {
     title: "National Frontier Radar Grid",
     category: "Border Security",
-    desc: "380 km multi-radar border monitoring grid integrating ground radar nodes, buried acoustic fiber sensors, and automated drone response stations.",
+    desc: "380 km multi radar border monitoring grid integrating ground radar nodes, buried acoustic fiber sensors, and automated drone response stations.",
     image: "/highway.png",
-    stats: "380 km Coverage • 18 Radar Nodes • Sub-Second Alerting",
+    stats: "380 km Coverage • 18 Radar Nodes • Sub Second Alerting",
   },
   {
     title: "Strategic C4ISR Operations Theater",
     category: "Command & Control",
-    desc: "Tier-IV tactical command complex featuring 24-panel ultra-HD visualization, multi-agency encrypted radio bridges, and EMP physical shielding.",
+    desc: "Tier IV tactical command complex featuring 24 panel ultra HD visualization, multi agency encrypted radio bridges, and EMP physical shielding.",
     image: "/project-roysons-infrastructure.jpg",
-    stats: "24 Ultra-HD Displays • Geospatial GIS • 99.999% SLA",
+    stats: "24 Ultra HD Displays • Geospatial GIS • 99.999% SLA",
   },
   {
     title: "International Airport Perimeter Matrix",
     category: "Aviation Defense",
-    desc: "Comprehensive perimeter protection with foreign object debris radar, counter-UAS directional jamming, and thermal runway intrusion detection.",
+    desc: "Comprehensive perimeter protection with foreign object debris radar, counter UAS directional jamming, and thermal runway intrusion detection.",
     image: "/neomcity/hero_transit_infrastructure.jpg",
-    stats: "28 km Perimeter • RF Jamming Grid • Zero False-Alarm Logic",
+    stats: "28 km Perimeter • RF Jamming Grid • Zero False Alarm Logic",
   },
   {
     title: "Petrochemical Complex Security Shield",
     category: "Critical Infrastructure",
-    desc: "ATEX explosion-proof thermal surveillance, automated vehicle undercarriage scanning, and PAS 68 crash-rated hydraulic bollard barriers.",
+    desc: "ATEX explosion proof thermal surveillance, automated vehicle undercarriage scanning, and PAS 68 crash rated hydraulic bollard barriers.",
     image: "/services/electrical-1.jpg",
     stats: "1,200 Hectares • 450 ATEX Cameras • Automated Mantrap Entry",
   },
@@ -192,10 +192,10 @@ const featuredProjects = [
 
 const defenseLifecycle = [
   { step: "01", icon: FileSearch,    title: "Threat & Risk Survey",   desc: "Topographical terrain analysis, vulnerability modeling, and threat radius mapping." },
-  { step: "02", icon: ClipboardList, title: "Tactical Architecture", desc: "Custom defense-grade schematic engineering compliant with Mil-STD specifications." },
-  { step: "03", icon: Cpu,           title: "Sensor System Fusion",   desc: "Hardware integration across radar, electro-optics, acoustic mesh, and cyber layers." },
-  { step: "04", icon: Server,        title: "Field Commissioning",    desc: "On-site installation, end-to-end telemetry testing, and operator certification." },
-  { step: "05", icon: UserCog,       title: "24/7 Active Command",    desc: "Round-the-clock remote system diagnostics, maintenance dispatch, and firmware hardening." },
+  { step: "02", icon: ClipboardList, title: "Tactical Architecture", desc: "Custom defense grade schematic engineering compliant with Mil-STD specifications." },
+  { step: "03", icon: Cpu,           title: "Sensor System Fusion",   desc: "Hardware integration across radar, electro optics, acoustic mesh, and cyber layers." },
+  { step: "04", icon: Server,        title: "Field Commissioning",    desc: "On site installation, end to end telemetry testing, and operator certification." },
+  { step: "05", icon: UserCog,       title: "24/7 Active Command",    desc: "Round the clock remote system diagnostics, maintenance dispatch, and firmware hardening." },
 ];
 
 function AnimatedCounter({ value, duration = 1600 }) {
@@ -374,10 +374,10 @@ export default function AlphaMatrixPage() {
                   Sovereign Protection Through Advanced Technology
                 </SectionHeading>
                 <p className="text-base sm:text-[17px] font-medium text-slate-800 leading-relaxed mb-4">
-                  Alpha Matrix Defence Systems, a distinguished subsidiary of Roy &amp; Sons Holdings, delivers comprehensive defense and security technology architectures engineered for high-consequence environments.
+                  Alpha Matrix Defence Systems, a distinguished subsidiary of Roy &amp; Sons Holdings, delivers comprehensive defense and security technology architectures engineered for high consequence environments.
                 </p>
                 <p className="text-base sm:text-[17px] font-medium text-slate-700 leading-relaxed">
-                  From long-range radar networks and multi-spectral surveillance turrets to unified C4ISR operations theaters and air-gapped cyber protection, our sovereign systems empower armed forces, government ministries, international ports, and critical infrastructure operators.
+                  From long range radar networks and multi spectral surveillance turrets to unified C4ISR operations theaters and air gapped cyber protection, our sovereign systems empower armed forces, government ministries, international ports, and critical infrastructure operators.
                 </p>
               </div>
 
@@ -423,7 +423,7 @@ export default function AlphaMatrixPage() {
               Defense &amp; Security Solutions
             </SectionHeading>
             <p className="text-base sm:text-lg font-medium leading-relaxed" style={{ color: "#E2E8F0" }}>
-              Engineered for zero-failure performance across military bases, international borders, maritime facilities, and strategic energy complexes.
+              Engineered for zero failure performance across military bases, international borders, maritime facilities, and strategic energy complexes.
             </p>
           </div>
 
@@ -478,7 +478,7 @@ export default function AlphaMatrixPage() {
               Technology Capabilities
             </SectionHeading>
             <p className="text-base sm:text-lg text-slate-700 font-medium leading-relaxed">
-              Our hardware and software integration stack combines cognitive edge computing, multi-sensor intelligence, and hardened defense encryption.
+              Our hardware and software integration stack combines cognitive edge computing, multi sensor intelligence, and hardened defense encryption.
             </p>
           </div>
 

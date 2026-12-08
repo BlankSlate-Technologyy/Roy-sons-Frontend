@@ -32,13 +32,13 @@ const HERO_SLIDES = [
     src: "/services/mining-1.jpg",
     alt: "Modern Mineral Extraction and Heavy Haul Fleet",
     tag: "Extraction & Quarrying",
-    title: "Terraced Open-Pit Mining, Heavy Earthmoving & Resource Extraction",
+    title: "Terraced Open Pit Mining, Heavy Earthmoving & Resource Extraction",
   },
   {
     src: "/services/mining-2.jpg",
     alt: "Automated Flotation & Mineral Refining Facility",
     tag: "Mineral Processing & Metallurgy",
-    title: "High-Tech Flotation Cells, Beneficiation & Metallurgical Quality Testing",
+    title: "High Tech Flotation Cells, Beneficiation & Metallurgical Quality Testing",
   },
 ];
 
@@ -132,9 +132,9 @@ const CAPABILITIES = [
   { icon: Truck,         title: "Mining Equipment",            description: "Procurement, deployment, and maintenance of heavy mining machinery." },
   { icon: Building2,     title: "Infrastructure Development",  description: "Access roads, power supply, water management, and camp facilities." },
   { icon: Layers,        title: "Project Consultancy",         description: "Regulatory compliance, risk management, and strategic advisory." },
-  { icon: Activity,      title: "Resource Management",         description: "Sustainable extraction practices and long-term asset optimization." },
-  { icon: Leaf,          title: "Environmental Reclamation",   description: "Tailings management, environmental impact mitigations, and post-mining ecological restoration." },
-  { icon: HardHat,       title: "Mine Safety & Health Protocols", description: "Zero-harm safety management, air quality & gas telemetry, and worker safety training." },
+  { icon: Activity,      title: "Resource Management",         description: "Sustainable extraction practices and long term asset optimization." },
+  { icon: Leaf,          title: "Environmental Reclamation",   description: "Tailings management, environmental impact mitigations, and post mining ecological restoration." },
+  { icon: HardHat,       title: "Mine Safety & Health Protocols", description: "Zero harm safety management, air quality & gas telemetry, and worker safety training." },
 ];
 
 /* ─── Page ──────────────────────────────────────────────────────── */
@@ -230,7 +230,7 @@ export default function MiningMineralsPage() {
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0a7a8c] mb-2 block">RESPONSIBLE DEVELOPMENT</span>
               <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3 group-hover:text-[#009688] transition-colors">Our Approach</h2>
               <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal max-w-3xl">
-                We promote responsible resource development while focusing on operational efficiency, environmental responsibility, safety, and long-term economic value. From exploration to reclamation, we ensure sustainable operations.
+                We promote responsible resource development while focusing on operational efficiency, environmental responsibility, safety, and long term economic value. From exploration to reclamation, we ensure sustainable operations.
               </p>
             </div>
           </div>
@@ -241,21 +241,21 @@ export default function MiningMineralsPage() {
                 <CheckCircle2 size={16} className="text-[#0a7a8c] flex-shrink-0" />
                 Geological Rigor
               </h4>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">High-precision geophysical surveys and 3D deposit modeling ensuring accurate resource validation.</p>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">High precision geophysical surveys and 3D deposit modeling ensuring accurate resource validation.</p>
             </div>
             <div className="bg-white border border-neutral-200 p-5 rounded-[2px] hover:border-[#009688] transition-all duration-300">
               <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-950 mb-1.5 flex items-center gap-2">
                 <CheckCircle2 size={16} className="text-[#0a7a8c] flex-shrink-0" />
                 Sustainable Extraction
               </h4>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Closed-loop water recycling, modern dust suppression, and comprehensive ecological restoration.</p>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Closed loop water recycling, modern dust suppression, and comprehensive ecological restoration.</p>
             </div>
             <div className="bg-white border border-neutral-200 p-5 rounded-[2px] hover:border-[#009688] transition-all duration-300">
               <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-950 mb-1.5 flex items-center gap-2">
                 <CheckCircle2 size={16} className="text-[#0a7a8c] flex-shrink-0" />
-                Zero-Harm Safety
+                Zero Harm Safety
               </h4>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Geotechnical stability audits, real-time gas telemetry, and certified workforce safety protocols.</p>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Geotechnical stability audits, real time gas telemetry, and certified workforce safety protocols.</p>
             </div>
           </div>
         </div>

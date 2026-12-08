@@ -28,13 +28,13 @@ const HERO_SLIDES = [
     src: "/services/agriculture-1.jpg",
     alt: "Commercial Automated Dairy Facility",
     tag: "Dairy & Livestock Infrastructure",
-    title: "Automated Milking Systems, Climate-Controlled Sheds & Herd Management",
+    title: "Automated Milking Systems, Climate Controlled Sheds & Herd Management",
   },
   {
     src: "/services/agriculture-2.jpg",
     alt: "Modern Precision Agriculture & Crop Harvesting",
     tag: "Precision Agriculture",
-    title: "GPS-Guided Precision Harvesting, Pivot Irrigation & Crop Science",
+    title: "GPS Guided Precision Harvesting, Pivot Irrigation & Crop Science",
   },
 ];
 
@@ -114,16 +114,16 @@ function AnimatedStatValue({ value }) {
 
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
-  { icon: Leaf,        title: "Modern Farming Solutions",      description: "Advanced techniques for high-yield, sustainable crop production." },
+  { icon: Leaf,        title: "Modern Farming Solutions",      description: "Advanced techniques for high yield, sustainable crop production." },
   { icon: Warehouse,   title: "Dairy Farm Development",        description: "Turnkey infrastructure for commercial dairy operations and processing." },
   { icon: Activity,    title: "Livestock Management",          description: "Comprehensive health, housing, and breeding management systems." },
   { icon: Droplets,    title: "Irrigation Systems",            description: "Drip, sprinkler, and smart irrigation networks for optimized water use." },
   { icon: Truck,       title: "Agricultural Machinery",        description: "Procurement and implementation of modern mechanized farming equipment." },
   { icon: Warehouse,   title: "Farm Infrastructure",           description: "Greenhouses, silos, cold storage, and processing facilities." },
   { icon: Sun,         title: "Crop Management",               description: "Soil analysis, pest control, and seasonal crop rotation strategies." },
-  { icon: Leaf,        title: "Animal Nutrition",              description: "Formulation and supply of balanced, high-quality livestock feed." },
+  { icon: Leaf,        title: "Animal Nutrition",              description: "Formulation and supply of balanced, high quality livestock feed." },
   { icon: Lightbulb,   title: "Agricultural Consultancy",      description: "Expert advisory for farm economics, feasibility, and modernization." },
-  { icon: MonitorSmartphone, title: "Smart Agriculture",       description: "IoT sensors and data-driven insights for precision farming." },
+  { icon: MonitorSmartphone, title: "Smart Agriculture",       description: "IoT sensors and data driven insights for precision farming." },
   { icon: Settings,    title: "Farm Automation",               description: "Automated feeding, milking, and environmental control systems." },
 ];
 
@@ -220,7 +220,7 @@ export default function AgricultureDairyPage() {
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0a7a8c] mb-2 block">FUTURE OF FARMING</span>
               <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3 group-hover:text-[#009688] transition-colors">Smart Agriculture</h2>
               <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal max-w-2xl">
-                Technology-enabled agriculture can help farmers improve productivity, resource utilization, monitoring, and operational efficiency. We integrate IoT, sensors, and data analytics to optimize yields and minimize waste.
+                Technology enabled agriculture can help farmers improve productivity, resource utilization, monitoring, and operational efficiency. We integrate IoT, sensors, and data analytics to optimize yields and minimize waste.
               </p>
             </div>
           </div>

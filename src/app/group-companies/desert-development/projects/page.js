@@ -43,11 +43,11 @@ const CATEGORIES = [
 
 const SIGNATURE_PROJECTS = [
   {
-    name: "Thar Desert 100,000-Hectare Afforestation Green Wall",
+    name: "Thar Desert 100,000 Hectare Afforestation Green Wall",
     category: "Government Authorities",
     location: "Mithi, Islamkot & Chachro Corridors, Thar Desert, Sindh",
-    status: "Completed – 2.5 Million Native Trees Planted",
-    desc: "Large-scale ecological restoration project establishing a 100,000-hectare green wall barrier against desertification, supported by automated seeding drones and solar-powered subsurface drip irrigation.",
+    status: "Completed · 2.5 Million Native Trees Planted",
+    desc: "Large scale ecological restoration project establishing a 100,000 hectare green wall barrier against desertification, supported by automated seeding drones and solar powered subsurface drip irrigation.",
     specs: ["Trees: 2,500,000 Native Acacia, Kandi & Ber Saplings", "Survival: 97.4% High Plant Survival Rate Over 4 Years", "Carbon: Estimated 140,000 Tons CO2e Sequestered Annually"],
     image: "/desertdev/hero_afforestation.jpg",
     tag: "Green Wall Corridor",
@@ -56,9 +56,9 @@ const SIGNATURE_PROJECTS = [
     name: "Cholistan Deep Aquifer Solar Irrigation Grid",
     category: "Agriculture & Farming",
     location: "Derawar Fort & Rohi Basin, Cholistan Desert, Punjab",
-    status: "Completed – 18 Solar Deep Tube Wells Operational",
+    status: "Completed · 18 Solar Deep Tube Wells Operational",
     desc: "Installation of 18 solar photovoltaic deep aquifer extraction stations, brackish water reverse osmosis desalination units, and communal livestock hydration points.",
-    specs: ["Discharge: 2,200,000 Gallons Per Day Clean Potable Water", "Farming: 8,000 Hectares of Date Palm & Arid Fodder Irrigated", "Power: 100% Off-Grid 240 kW Solar PV Field Array"],
+    specs: ["Discharge: 2,200,000 Gallons Per Day Clean Potable Water", "Farming: 8,000 Hectares of Date Palm & Arid Fodder Irrigated", "Power: 100% Off Grid 240 kW Solar PV Field Array"],
     image: "/desertdev/solar_deep_well.jpg",
     tag: "Solar Hydrology",
   },
@@ -66,39 +66,39 @@ const SIGNATURE_PROJECTS = [
     name: "Gwadar Coastal Dune Stabilization & Mangrove Nursery",
     category: "Infrastructure Developers",
     location: "Marine Drive Coastal Corridor & Free Zone, Gwadar",
-    status: "Completed – 15,000 Hectares Coastal Sand Fixed",
-    desc: "Deploying mechanical straw checkerboards, biological microbial crumbing, and salt-tolerant coastal halophyte vegetation to protect Gwadar Free Zone highways and ports.",
+    status: "Completed · 15,000 Hectares Coastal Sand Fixed",
+    desc: "Deploying mechanical straw checkerboards, biological microbial crumbing, and salt tolerant coastal halophyte vegetation to protect Gwadar Free Zone highways and ports.",
     specs: ["Dunes: 15,000 Hectares of Shifting Coastal Sand Stabilized", "Flora: 400,000 Avicennia Marina Mangroves & Halophytes Planted", "Infrastructure: Zero Sand Ingress on Port Access Expressways"],
     image: "/desertdev/sand_fence_barrier.jpg",
     tag: "Coastal Stabilization",
   },
   {
-    name: "Thal Desert Arid Agro-Forestry & Olive Orchard Basin",
+    name: "Thal Desert Arid Agro Forestry & Olive Orchard Basin",
     category: "Agriculture & Farming",
     location: "Bhakkar, Layyah & Mankera Districts, Thal Desert, Punjab",
-    status: "Completed – 20,000 Hectares Reclaimed for Farming",
-    desc: "Reclaiming hypersaline desert scrubland into high-yield commercial Spanish and Italian olive orchards, date palms, and jojoba plantations utilizing organic biochar amending.",
-    specs: ["Area: 20,000 Hectares Barren Scrub Converted to Fertile Land", "Orchards: 650,000 High-Yield Olive Trees Producing Extra Virgin Oil", "Water: 80% Reduction in Water Use via Subsurface Drip"],
+    status: "Completed · 20,000 Hectares Reclaimed for Farming",
+    desc: "Reclaiming hypersaline desert scrubland into high yield commercial Spanish and Italian olive orchards, date palms, and jojoba plantations utilizing organic biochar amending.",
+    specs: ["Area: 20,000 Hectares Barren Scrub Converted to Fertile Land", "Orchards: 650,000 High Yield Olive Trees Producing Extra Virgin Oil", "Water: 80% Reduction in Water Use via Subsurface Drip"],
     image: "/desertdev/commercial_olive_orchard.jpg",
-    tag: "Olive Agro-Forestry",
+    tag: "Olive Agro Forestry",
   },
   {
     name: "Superhighway M-9 Desert Green Corridor & Windbreaks",
     category: "Infrastructure Developers",
-    location: "Karachi-Hyderabad Motorway M-9 Trans-Arid Corridor",
-    status: "Completed – 120 km Highway Linear Forest Belt",
-    desc: "Planting multi-tier continuous shelterbelts along both sides of the M-9 motorway to arrest crosswind sand drift, improve driver visibility, and lower ambient roadside temperatures.",
-    specs: ["Length: 120 Kilometers Continuous Multi-Row Shelterbelt", "Trees: 800,000 Fast-Growing Conocarpus & Tamarisk Trees", "Safety: 99% Reduction in Sand Accumulation on Highway Lanes"],
+    location: "Karachi Hyderabad Motorway M-9 Trans Arid Corridor",
+    status: "Completed · 120 km Highway Linear Forest Belt",
+    desc: "Planting multi tier continuous shelterbelts along both sides of the M-9 motorway to arrest crosswind sand drift, improve driver visibility, and lower ambient roadside temperatures.",
+    specs: ["Length: 120 Kilometers Continuous Multi Row Shelterbelt", "Trees: 800,000 Fast Growing Conocarpus & Tamarisk Trees", "Safety: 99% Reduction in Sand Accumulation on Highway Lanes"],
     image: "/desertdev/highway_green_corridor.jpg",
     tag: "Highway Shelterbelt",
   },
   {
-    name: "Chagai Copper-Gold Mining Corridor Ecological Remediation",
+    name: "Chagai Copper Gold Mining Corridor Ecological Remediation",
     category: "Mining & Industrial",
     location: "Reko Diq & Saindak Mineral Corridor, Chagai, Balochistan",
-    status: "Active Execution – Mine Buffer Zone Revegetation",
-    desc: "Comprehensive environmental remediation of heavy metal tailings, application of eco-friendly bio-polymer dust binders, and re-establishment of native desert gazelle habitats.",
-    specs: ["Remediation: Neutralizing Heavy Metal Tailings with Bio-Phytoremediation", "Dust: Bio-Polymer Eco-Sealants Suppressing 99% Airborne Particulates", "Restoration: Native Shrub & Grass Revegetation Over Disturbed Strata"],
+    status: "Active Execution · Mine Buffer Zone Revegetation",
+    desc: "Comprehensive environmental remediation of heavy metal tailings, application of eco friendly bio polymer dust binders, and re establishment of native desert gazelle habitats.",
+    specs: ["Remediation: Neutralizing Heavy Metal Tailings with Bio Phytoremediation", "Dust: Bio Polymer Eco Sealants Suppressing 99% Airborne Particulates", "Restoration: Native Shrub & Grass Revegetation Over Disturbed Strata"],
     image: "/desertdev/mining_rehabilitation.jpg",
     tag: "Mining Remediation",
   },
@@ -132,7 +132,7 @@ export default function DesertDevProjectsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Explore our landmark environmental achievements across the Thar Desert Afforestation Belt, Cholistan Solar Hydrology Grid, Gwadar Coastal Dune Stabilization, and Thal Desert Agro-Forestry Basins.
+              Explore our landmark environmental achievements across the Thar Desert Afforestation Belt, Cholistan Solar Hydrology Grid, Gwadar Coastal Dune Stabilization, and Thal Desert Agro Forestry Basins.
             </p>
 
             {/* Live Search */}
@@ -264,13 +264,13 @@ export default function DesertDevProjectsPage() {
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#2D7D62]">
-                NEED LARGE-SCALE ARID LAND RESTORATION OR ENVIRONMENTAL MITIGATION?
+                NEED LARGE SCALE ARID LAND RESTORATION OR ENVIRONMENTAL MITIGATION?
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.darkGreen }}>
                 Partner With Pakistan&apos;s Foremost Desert Engineering Firm
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                From satellite GIS topographical surveys and deep aquifer solar drilling to mega-afforestation nurseries and multi-year maintenance.
+                From satellite GIS topographical surveys and deep aquifer solar drilling to mega afforestation nurseries and multi year maintenance.
               </p>
             </div>
 

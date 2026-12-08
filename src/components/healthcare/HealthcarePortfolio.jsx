@@ -86,7 +86,7 @@ export default function HealthcarePortfolio() {
             </h2>
 
             <p className="mt-3 text-[15.5px] sm:text-[17px] text-slate-600 leading-relaxed">
-              Explore Roys &amp; Roys verified portfolio of hospital technology, advanced diagnostic modalities, intensive-care systems, and surgical infrastructure designed for modern healthcare institutions.
+              Explore Roys &amp; Roys verified portfolio of hospital technology, advanced diagnostic modalities, intensive care systems, and surgical infrastructure designed for modern healthcare institutions.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">

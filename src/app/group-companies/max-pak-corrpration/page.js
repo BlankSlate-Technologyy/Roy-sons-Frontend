@@ -43,7 +43,7 @@ import {
 const HOME_DIVISIONS = [
   {
     title: "Heavy Industrial Machinery & CNC Centers",
-    desc: "5-axis CNC milling centers, 12kW fiber laser cutters, 800-ton hydraulic deep drawing presses, and floor-type horizontal boring mills.",
+    desc: "5 axis CNC milling centers, 12kW fiber laser cutters, 800 ton hydraulic deep drawing presses, and floor type horizontal boring mills.",
     image: "/maxpak/div_machinery_hall.jpg",
     tag: "Precision Machinery",
     icon: Settings,
@@ -51,22 +51,22 @@ const HOME_DIVISIONS = [
   },
   {
     title: "ASTM Structural Steel & Deformed Rebar",
-    desc: "ASTM A615 Grade 60 rebar, wide-flange HEA/HEB H-beams, API 5L linepipes, and ASTM A516 boiler plates with EN 10204 3.1 MTCs.",
+    desc: "ASTM A615 Grade 60 rebar, wide flange HEA/HEB H beams, API 5L linepipes, and ASTM A516 boiler plates with EN 10204 3.1 MTCs.",
     image: "/maxpak/epc_plant_procurement.jpg",
     tag: "Structural Steel",
     icon: HardHat,
     category: "Structural Steel & Construction Rebar",
   },
   {
-    title: "Heavy Earthmoving & 500-Ton Cranes",
-    desc: "50-ton crawler excavators, 6.0 m³ wheel loaders, 500-ton all-terrain mobile cranes, and 32-ton heavy industrial forklifts.",
+    title: "Heavy Earthmoving & 500 Ton Cranes",
+    desc: "50 ton crawler excavators, 6.0 m³ wheel loaders, 500 ton all terrain mobile cranes, and 32 ton heavy industrial forklifts.",
     image: "/maxpak/div_fleet_yard.jpg",
     tag: "Heavy Fleet",
     icon: Truck,
     category: "Heavy Earthmoving & Lifting Fleet",
   },
   {
-    title: "Industrial High-Pressure Valves & Piping",
+    title: "Industrial High Pressure Valves & Piping",
     desc: "API 6D trunnion ball valves, smart pneumatic control valves, ASME Class 1500 forged flanges, and chemical slurry pumps.",
     image: "/maxpak/div_valves_assembly.jpg",
     tag: "Valves & Piping",
@@ -75,7 +75,7 @@ const HOME_DIVISIONS = [
   },
   {
     title: "Electrical Switchgear & Power Systems",
-    desc: "11kV vacuum switchgear, 25 MVA grid transformers, low-voltage intelligent MCC panels, and 2,000 kVA containerized generator sets.",
+    desc: "11kV vacuum switchgear, 25 MVA grid transformers, low voltage intelligent MCC panels, and 2,000 kVA containerized generator sets.",
     image: "/maxpak/electrical_switchgear_substation.jpg",
     tag: "Power Systems",
     icon: Zap,
@@ -186,7 +186,7 @@ export default function MaxPakHomePage() {
                 className="text-[16px] sm:text-[18px] font-medium leading-relaxed max-w-xl"
                 style={{ color: theme.textMuted }}
               >
-                Supplying heavy industrial machinery, ASTM construction steel, earthmoving fleets, high-pressure pipeline valves, and 11kV/132kV electrical substation switchgear across Pakistan.
+                Supplying heavy industrial machinery, ASTM construction steel, earthmoving fleets, high pressure pipeline valves, and 11kV/132kV electrical substation switchgear across Pakistan.
               </p>
 
               <div className="flex flex-wrap gap-3.5 pt-1">
@@ -345,7 +345,7 @@ export default function MaxPakHomePage() {
               { val: "10000+", label: "Industrial Products Delivered", color: theme.green },
               { val: "2500+", label: "Completed EPC Projects", color: theme.navy },
               { val: "800+", label: "Corporate Industrial Clients", color: theme.navy },
-              { val: "99.2%", label: "On-Time In-Full Delivery", color: theme.green, span: true },
+              { val: "99.2%", label: "On Time In Full Delivery", color: theme.green, span: true },
             ].map((stat, idx) => (
               <div
                 key={stat.label}
@@ -628,13 +628,13 @@ export default function MaxPakHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
             <SectionLabel center>Execution Rigor</SectionLabel>
             <SectionHeading center>
-              6-Step Turnkey Sourcing Pipeline
+              6 Step Turnkey Sourcing Pipeline
             </SectionHeading>
             <p
               className="text-[16px] sm:text-[17px] font-medium mt-3 leading-relaxed"
               style={{ color: theme.textMuted }}
             >
-              From initial engineering sizing to bonded heavy haulage and on-site mechanical commissioning, Max Pak ensures zero-defect supply delivery.
+              From initial engineering sizing to bonded heavy haulage and on site mechanical commissioning, Max Pak ensures zero defect supply delivery.
             </p>
           </div>
 
@@ -678,7 +678,7 @@ export default function MaxPakHomePage() {
               className="text-[16px] sm:text-[17px] font-medium mt-3 leading-relaxed"
               style={{ color: theme.textMuted }}
             >
-              Delivering mega-tonnage equipment and critical infrastructure supplies for national highway corridors, 500kV electrical grids, and petrochemical plants.
+              Delivering mega tonnage equipment and critical infrastructure supplies for national highway corridors, 500kV electrical grids, and petrochemical plants.
             </p>
           </div>
 
@@ -893,7 +893,7 @@ export default function MaxPakHomePage() {
                   className="mp-btn flex-1 py-3.5 rounded-xl text-[14.5px] font-extrabold uppercase tracking-wide text-white flex items-center justify-center gap-2 transition-all shadow-md hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.navy }}
                 >
-                  <span>Request Landed-Cost Quotation</span>
+                  <span>Request Landed Cost Quotation</span>
                   <ArrowRight size={16} />
                 </Link>
                 <button

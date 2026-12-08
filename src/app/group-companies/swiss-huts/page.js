@@ -73,7 +73,7 @@ const CATEGORIES = [
   "Alpine Chalets",
   "Mountain Resorts",
   "Boutique Hotels",
-  "Eco-Lodges",
+  "Eco Lodges",
   "Tourism Expeditions",
   "Culinary & Dining",
   "Corporate Retreats",
@@ -84,7 +84,7 @@ const CATEGORIES = [
 const FAQS = [
   {
     q: "What types of accommodations does Swiss Hut provide?",
-    a: "Swiss Hut manages a comprehensive hospitality portfolio including private timber alpine chalets with heated jacuzzis, high-altitude mountain resorts, 5-star boutique city hotels, wilderness eco-lodges, and luxury glamping domes across Pakistan's most scenic valleys and metropolitan centers.",
+    a: "Swiss Hut manages a comprehensive hospitality portfolio including private timber alpine chalets with heated jacuzzis, high altitude mountain resorts, 5 star boutique city hotels, wilderness eco lodges, and luxury glamping domes across Pakistan's most scenic valleys and metropolitan centers.",
   },
   {
     q: "How can I book a chalet or tour package with Swiss Hut?",
@@ -92,15 +92,15 @@ const FAQS = [
   },
   {
     q: "Does Swiss Hut provide guided mountain tourism expeditions?",
-    a: "Yes. We operate fully serviced adventure tourism packages including K2 Basecamp luxury treks, Swat & Hunza cultural safaris, and private 4x4 road tours accompanied by certified high-altitude mountain guides, chef-cooked meals, and private camp support.",
+    a: "Yes. We operate fully serviced adventure tourism packages including K2 Basecamp luxury treks, Swat & Hunza cultural safaris, and private 4x4 road tours accompanied by certified high altitude mountain guides, chef cooked meals, and private camp support.",
   },
   {
     q: "Can Swiss Hut host corporate executive retreats and destination weddings?",
-    a: "Absolutely. Our mountain properties feature pillarless banquet ballrooms, state-of-the-art audiovisual setups, breakout pine lawns, and custom multi-course dining for up to 200 guests.",
+    a: "Absolutely. Our mountain properties feature pillarless banquet ballrooms, state of the art audiovisual setups, breakout pine lawns, and custom multi course dining for up to 200 guests.",
   },
   {
-    q: "Does Swiss Hut partner with third-party hotel and resort owners?",
-    a: "Yes. We provide turnkey hospitality management contracts, revenue optimization, luxury housekeeping training, and Swiss architectural consulting for hotel owners seeking 5-star operational standards.",
+    q: "Does Swiss Hut partner with third party hotel and resort owners?",
+    a: "Yes. We provide turnkey hospitality management contracts, revenue optimization, luxury housekeeping training, and Swiss architectural consulting for hotel owners seeking 5 star operational standards.",
   },
 ];
 
@@ -342,7 +342,7 @@ export default function SwissHutsHomePage() {
               Explore Stays, Resorts &amp; <span style={{ color: theme.accentGold }}>Mountain Experiences</span>
             </SectionHeading>
             <p className="text-sm sm:text-base font-medium leading-relaxed text-slate-600">
-              From handcrafted timber chalets with roaring fireplaces to five-star mountain resorts, capital boutique suites, off-grid eco-pods, guided Karakoram treks, and fine dining hearths.
+              From handcrafted timber chalets with roaring fireplaces to five star mountain resorts, capital boutique suites, off grid eco pods, guided Karakoram treks, and fine dining hearths.
             </p>
           </div>
 
@@ -509,12 +509,12 @@ export default function SwissHutsHomePage() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <SectionLabel center>Full-Spectrum Solutions</SectionLabel>
+            <SectionLabel center>Full Spectrum Solutions</SectionLabel>
             <SectionHeading className="mb-4">
               Turnkey Hospitality &amp; <span style={{ color: theme.accentGold }}>Tourism Operations</span>
             </SectionHeading>
             <p className="text-sm sm:text-base font-medium leading-relaxed text-slate-600">
-              We engineer, develop, and operate high-performing hospitality properties with Swiss precision, unmatched guest retention, and exceptional culinary quality.
+              We engineer, develop, and operate high performing hospitality properties with Swiss precision, unmatched guest retention, and exceptional culinary quality.
             </p>
           </div>
 
@@ -567,7 +567,7 @@ export default function SwissHutsHomePage() {
                 Alpine Comfort Engineered For Unforgettable Memories
               </h2>
               <p className="text-sm sm:text-base text-slate-300 font-medium leading-relaxed mb-8">
-                Every Swiss Hut destination represents a harmonious blend of authentic regional warmth, Swiss alpine thermal craftsmanship, and five-star guest etiquette.
+                Every Swiss Hut destination represents a harmonious blend of authentic regional warmth, Swiss alpine thermal craftsmanship, and five star guest etiquette.
               </p>
 
               <button
@@ -609,7 +609,7 @@ export default function SwissHutsHomePage() {
               Frequently Asked Questions
             </SectionHeading>
             <p className="text-sm text-slate-600">
-              Clear answers regarding reservations, check-in policies, tour itineraries, and event booking.
+              Clear answers regarding reservations, check in policies, tour itineraries, and event booking.
             </p>
           </div>
 

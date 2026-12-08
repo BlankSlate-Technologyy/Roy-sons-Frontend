@@ -29,7 +29,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Emergency Hospital Support 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Emergency Hospital Support 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -38,16 +38,16 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.med@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Capital Medical Hub",
   },
   {
     city: "Karachi Regional Coastal Medical Center",
-    address: "Financial Trade Center, Shahrah-e-Faisal / Korangi Medical Zone, Karachi",
+    address: "Financial Trade Center, Shahrah e Faisal / Korangi Medical Zone, Karachi",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.med@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Coastal Medical Desk",
   },
 ];
@@ -55,7 +55,7 @@ const OFFICES = [
 const QUICK_PACKAGES = [
   "Modular Operation Theatre Suite (UltraMOT)",
   "ISO 14644 Clean Room System",
-  "Medical Gas Pipeline (MGPS) HTM 02-01",
+  "Medical Gas Pipeline (MGPS) HTM 02 to 01",
   "Hygienic Hospital HVAC & HEPA",
   "Complete Turnkey Hospital EPC",
   "Central Sterile Supply (CSSD)",
@@ -70,7 +70,7 @@ export default function PakMedicalContactPage() {
     organization: "",
     sector: "Tertiary Care Teaching Hospital",
     solution: "Modular Operation Theatre Suite (UltraMOT)",
-    scale: "2 - 5 Operation Theatres / Suites",
+    scale: "2 to 5 Operation Theatres / Suites",
     city: "Lahore",
     message: "",
   });
@@ -120,7 +120,7 @@ export default function PakMedicalContactPage() {
           organization: "",
           sector: "Tertiary Care Teaching Hospital",
           solution: "Modular Operation Theatre Suite (UltraMOT)",
-          scale: "2 - 5 Operation Theatres / Suites",
+          scale: "2 to 5 Operation Theatres / Suites",
           city: "Lahore",
           message: "",
         });
@@ -213,7 +213,7 @@ export default function PakMedicalContactPage() {
                 <SectionLabel>Direct Engineering Inquiry</SectionLabel>
                 <SectionHeading>REQUEST A TECHNICAL CONSULTATION</SectionHeading>
                 <p className="text-[15.5px] font-medium leading-relaxed mt-3 mb-5" style={{ color: theme.textMuted }}>
-                  Fill out our clinical scoping form. Our medical facility engineers will review your requirements, prepare initial layout sketches, and arrange an on-site or virtual engineering assessment.
+                  Fill out our clinical scoping form. Our medical facility engineers will review your requirements, prepare initial layout sketches, and arrange an on site or virtual engineering assessment.
                 </p>
 
                 <div className="relative w-full h-56 rounded-3xl overflow-hidden border border-[#D2E4F5] shadow-md mb-5">
@@ -235,7 +235,7 @@ export default function PakMedicalContactPage() {
                   <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[#F4F8FD] border border-[#D2E4F5]">
                     <ShieldCheck size={22} className="text-[#0D7C85] flex-shrink-0 mt-0.5" />
                     <div>
-                      <h4 className="text-[14.5px] font-extrabold text-[#0A2540] uppercase">Non-Disclosure Guaranteed</h4>
+                      <h4 className="text-[14.5px] font-extrabold text-[#0A2540] uppercase">Non Disclosure Guaranteed</h4>
                       <p className="text-[13.5px] font-medium" style={{ color: theme.textMuted }}>
                         All architectural plans and hospital schematics are kept confidential.
                       </p>
@@ -244,7 +244,7 @@ export default function PakMedicalContactPage() {
                   <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[#F4F8FD] border border-[#D2E4F5]">
                     <Headphones size={22} className="text-[#1A4FA0] flex-shrink-0 mt-0.5" />
                     <div>
-                      <h4 className="text-[14.5px] font-extrabold text-[#0A2540] uppercase">Rapid 24-Hour Engineer Callback</h4>
+                      <h4 className="text-[14.5px] font-extrabold text-[#0A2540] uppercase">Rapid 24 Hour Engineer Callback</h4>
                       <p className="text-[13.5px] font-medium" style={{ color: theme.textMuted }}>
                         Direct coordination with a certified biomedical &amp; cleanroom lead.
                       </p>
@@ -389,7 +389,7 @@ export default function PakMedicalContactPage() {
                         className="w-full px-4 py-3.5 rounded-xl border border-[#D2E4F5] text-[15px] font-semibold focus:outline-none focus:ring-2 focus:ring-[#1A4FA0] bg-white text-[#0A2540] cursor-pointer"
                       >
                         <option>Tertiary Care Teaching Hospital</option>
-                        <option>Private Multi-Specialty Surgical Center</option>
+                        <option>Private Multi Specialty Surgical Center</option>
                         <option>Pharmaceutical Manufacturing Plant</option>
                         <option>Government / Military Healthcare Unit</option>
                         <option>Biotechnology &amp; Research Lab</option>
@@ -425,12 +425,12 @@ export default function PakMedicalContactPage() {
                         onChange={(e) => setFormData({ ...formData, scale: e.target.value })}
                         className="w-full px-4 py-3.5 rounded-xl border border-[#D2E4F5] text-[15px] font-semibold focus:outline-none focus:ring-2 focus:ring-[#1A4FA0] bg-white text-[#0A2540] cursor-pointer"
                       >
-                        <option>1 - 2 Operation Theatres / Suites</option>
-                        <option>2 - 5 Operation Theatres / Suites</option>
+                        <option>1 to 2 Operation Theatres / Suites</option>
+                        <option>2 to 5 Operation Theatres / Suites</option>
                         <option>6+ Operation Theatres (Large Complex)</option>
-                        <option>100 - 250 Bed Hospital Network</option>
-                        <option>250 - 500+ Bed Hospital Network</option>
-                        <option>5,000 - 20,000+ Sq Ft Clean Room</option>
+                        <option>100 to 250 Bed Hospital Network</option>
+                        <option>250 to 500+ Bed Hospital Network</option>
+                        <option>5,000 to 20,000+ Sq Ft Clean Room</option>
                       </select>
                     </div>
 

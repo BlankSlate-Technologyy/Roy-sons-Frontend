@@ -96,7 +96,7 @@ export default function SolutionsPage() {
               style={{ color: COLORS.green, borderColor: COLORS.border }}
             >
               <Sparkles size={13} />
-              <span>03 — Products &amp; Solutions</span>
+              <span>03 · Products &amp; Solutions</span>
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-4 leading-tight" style={{ color: COLORS.green }}>
               Comprehensive Veterinary Healthcare Solutions
@@ -157,7 +157,7 @@ export default function SolutionsPage() {
                 Veterinary Vaccines
               </h2>
               <p className="text-[14.5px] leading-relaxed" style={{ color: COLORS.green }}>
-                Our vaccine solutions are designed to support preventive healthcare programs for poultry and livestock. We formulate high-potency live and inactivated vaccines that provide proven antibody response and long-lasting protection.
+                Our vaccine solutions are designed to support preventive healthcare programs for poultry and livestock. We formulate high potency live and inactivated vaccines that provide proven antibody response and long lasting protection.
               </p>
 
               <div className="space-y-3 pt-2">
@@ -169,7 +169,7 @@ export default function SolutionsPage() {
                   "Livestock vaccination (cattle, dairy, small ruminants)",
                   "Disease prevention & outbreak management",
                   "Immunization programs customized for farm cycles",
-                  "Farm-level health management and diagnostic guidance",
+                  "Farm level health management and diagnostic guidance",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
                     <CheckCircle2 size={18} style={{ color: COLORS.green }} className="flex-shrink-0" />
@@ -265,7 +265,7 @@ export default function SolutionsPage() {
 
               <div className="p-4 rounded-xl border space-y-2" style={{ backgroundColor: COLORS.white, borderColor: COLORS.border }}>
                 <h4 className="text-[14px] font-black" style={{ color: COLORS.green }}>
-                  Biosecurity &amp; Non-Antibiotic Balance
+                  Biosecurity &amp; Non Antibiotic Balance
                 </h4>
                 <p className="text-[12.5px] leading-relaxed" style={{ color: COLORS.green }}>
                   Formulated to enhance cellular immunity, optimize gut microbiome stability, and protect flocks and herds without inducing antimicrobial resistance.
@@ -317,7 +317,7 @@ export default function SolutionsPage() {
                   </Link>
                 </div>
                 <p className="text-[13.5px] leading-relaxed mb-4" style={{ color: COLORS.green }}>
-                  Modern poultry farming requires effective prevention and health-management strategies. Our poultry-focused solutions are designed to help address common health challenges and support healthier flocks and more efficient production.
+                  Modern poultry farming requires effective prevention and health management strategies. Our poultry focused solutions are designed to help address common health challenges and support healthier flocks and more efficient production.
                 </p>
                 <div
                   className="relative w-full h-48 rounded-xl overflow-hidden border mb-4"

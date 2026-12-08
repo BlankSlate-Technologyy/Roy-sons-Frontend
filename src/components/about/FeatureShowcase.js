@@ -9,9 +9,9 @@ const SHOWCASE_ITEMS = [
     id: "hesham-sultan-ijaz",
     badge: "Director",
     title: "Hesham Sultan Ijaz",
-    description: "Hesham Sultan Ijaz serves as a Director of ROYSONS Pvt. Ltd., contributing to the organization's strategic development, corporate initiatives, and business expansion. His role focuses on supporting the growth of the company's diverse portfolio while exploring new opportunities, partnerships, and emerging markets.\n\nAs part of the Board, he contributes to strategic decision-making and the continued development of ROYSONS as a modern, diversified enterprise.",
+    description: "Hesham Sultan Ijaz serves as a Director of ROYSONS Pvt. Ltd., contributing to the organization's strategic development, corporate initiatives, and business expansion. His role focuses on supporting the growth of the company's diverse portfolio while exploring new opportunities, partnerships, and emerging markets.\n\nAs part of the Board, he contributes to strategic decision making and the continued development of ROYSONS as a modern, diversified enterprise.",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    imageAlt: "Hesham Sultan Ijaz - Director ROYSONS Pvt. Ltd.",
+    imageAlt: "Hesham Sultan Ijaz · Director ROYSONS Pvt. Ltd.",
     profileHref: "https://www.heshamsultan.com/about-me",
     linkedinHref: "https://www.linkedin.com/company/wix-com/"
   },
@@ -19,9 +19,9 @@ const SHOWCASE_ITEMS = [
     id: "yahya-sultan-ijaz",
     badge: "Director",
     title: "Yahya Sultan Ijaz",
-    description: "Yahya Sultan Ijaz serves as a Director of ROYSONS Pvt. Ltd., contributing to the organization's strategic growth and corporate development. He supports initiatives focused on expanding the company's business portfolio, developing new opportunities, and strengthening ROYSONS' presence across multiple sectors.\n\nHis role within the Board contributes to the organization's long-term strategy, innovation, and continued development as a diversified enterprise.",
+    description: "Yahya Sultan Ijaz serves as a Director of ROYSONS Pvt. Ltd., contributing to the organization's strategic growth and corporate development. He supports initiatives focused on expanding the company's business portfolio, developing new opportunities, and strengthening ROYSONS' presence across multiple sectors.\n\nHis role within the Board contributes to the organization's long term strategy, innovation, and continued development as a diversified enterprise.",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    imageAlt: "Yahya Sultan Ijaz - Director ROYSONS Pvt. Ltd.",
+    imageAlt: "Yahya Sultan Ijaz · Director ROYSONS Pvt. Ltd.",
     profileHref: "",
     linkedinHref: "https://www.linkedin.com/company/roysonspvtltd"
   },
@@ -31,7 +31,7 @@ const SHOWCASE_ITEMS = [
     title: "Dr Ahsan Sardar",
     description: "Dr. Ahsan Sardar serves as a Director at Roys Group, contributing to strategic growth and business expansion across multiple sectors. He is the Senior Vice President of the Pakistan Medical Companies Association and an Executive Member of the Lahore Chamber of Commerce & Industry (LCCI). With a strong blend of medical expertise and corporate leadership, he focuses on building strategic partnerships, driving innovation, and delivering sustainable value for the organization.",
     image: "/logos/ashan sardar.jpeg",
-    imageAlt: "Dr Ahsan Sardar - Director, ROYSONS Pvt. Ltd.",
+    imageAlt: "Dr Ahsan Sardar · Director, ROYSONS Pvt. Ltd.",
     profileHref: "",
     linkedinHref: "https://www.linkedin.com/company/roysonspvtltd"
   }
@@ -52,7 +52,7 @@ export default function FeatureShowcase() {
           </h2>
           <div className="mx-auto h-[3px] w-12 bg-gradient-to-r from-[#042E3A] to-[#0a7a8c] mb-3.5" />
           <p className="text-[16px] sm:text-[18px] text-[#042E3A]/85 leading-[1.85] font-normal" style={{ fontFamily: '"Times New Roman", Times, serif', color: '#042E3A' }}>
-            The Board of Directors of ROYSONS Pvt. Ltd. provides strategic leadership and direction, guiding the organization toward sustainable growth, innovation, diversification, and long-term value creation across its expanding portfolio of businesses.
+            The Board of Directors of ROYSONS Pvt. Ltd. provides strategic leadership and direction, guiding the organization toward sustainable growth, innovation, diversification, and long term value creation across its expanding portfolio of businesses.
           </p>
         </div>
 

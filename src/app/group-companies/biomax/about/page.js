@@ -53,14 +53,14 @@ const WHY_CHOOSE_POINTS = [
     desc: "Experienced scientists and technical specialists providing consultation, protocol guidance, and equipment training.",
   },
   {
-    title: "Quality-Focused Products",
+    title: "Quality Focused Products",
     icon: ShieldCheck,
-    desc: "High-grade reagents, molecular systems, and instruments complying with international quality standards.",
+    desc: "High grade reagents, molecular systems, and instruments complying with international quality standards.",
   },
   {
     title: "Professional Customer Support",
     icon: CheckCircle2,
-    desc: "Dedicated support team ensuring prompt delivery, smooth installation, calibration, and after-sales service.",
+    desc: "Dedicated support team ensuring prompt delivery, smooth installation, calibration, and after sales service.",
   },
   {
     title: "Solutions for Multiple Industries",
@@ -99,7 +99,7 @@ const TEAM_MEMBERS = [
     dept: "Technical Support",
     role: "Lead Support & Calibration Engineer",
     image: "/team/technical_support.jpg",
-    desc: "Providing turnkey delivery, optical system calibration, preventive maintenance contracts, and on-site staff training.",
+    desc: "Providing turnkey delivery, optical system calibration, preventive maintenance contracts, and on site staff training.",
     badge: "Turnkey Calibration",
   },
 ];
@@ -163,7 +163,7 @@ export default function BiomaxAboutPage() {
               }}
             >
               <Sparkles size={14} className="text-[#2ee6ad]" />
-              <span>02 — About Bio Max Corporation</span>
+              <span>02 · About Bio Max Corporation</span>
               <span className="w-2 h-2 rounded-full bg-[#2ee6ad] animate-pulse" />
             </span>
 
@@ -221,7 +221,7 @@ export default function BiomaxAboutPage() {
               <div className="relative w-36 h-44 sm:w-44 sm:h-52 flex-shrink-0 rounded-xl overflow-hidden border shadow-inner bg-slate-900" style={{ borderColor: COLORS.border }}>
                 <Image
                   src="/logos/chairman.jpeg"
-                  alt="Ijaz Naseer - Chairman & CEO"
+                  alt="Ijaz Naseer · Chairman & CEO"
                   fill
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -238,7 +238,7 @@ export default function BiomaxAboutPage() {
                     Chairman &amp; CEO, Roysons Group &amp; Bio Max Corporation
                   </p>
                   <p className="text-[13.5px] leading-relaxed text-slate-600">
-                    Pioneering high-standard healthcare, laboratory engineering, and institutional biotechnology supply. Championing manufacturer-certified technology deployment and long-term public and private institutional partnerships.
+                    Pioneering high standard healthcare, laboratory engineering, and institutional biotechnology supply. Championing manufacturer certified technology deployment and long term public and private institutional partnerships.
                   </p>
                 </div>
                 <div className="pt-4 mt-4 border-t flex items-center justify-center sm:justify-start gap-2" style={{ borderColor: COLORS.border }}>
@@ -256,7 +256,7 @@ export default function BiomaxAboutPage() {
               <div className="relative w-36 h-44 sm:w-44 sm:h-52 flex-shrink-0 rounded-xl overflow-hidden border shadow-inner bg-slate-900" style={{ borderColor: COLORS.border }}>
                 <Image
                   src="/Hesham Sultan Ijaz.jpg.jpeg"
-                  alt="Hesham Sultan Ijaz - Executive Director"
+                  alt="Hesham Sultan Ijaz · Executive Director"
                   fill
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -360,9 +360,9 @@ export default function BiomaxAboutPage() {
               <div className="space-y-3 pt-2">
                 {[
                   "Dependable laboratory & diagnostic systems",
-                  "High-accuracy analytical instrumentation",
+                  "High accuracy analytical instrumentation",
                   "Comprehensive scientific protocol support",
-                  "End-to-end institutional workflow calibration",
+                  "End to end institutional workflow calibration",
                 ].map((point) => (
                   <div key={point} className="flex items-center gap-3">
                     <CheckCircle2 size={19} style={{ color: COLORS.accent }} className="flex-shrink-0" />
@@ -406,7 +406,7 @@ export default function BiomaxAboutPage() {
                   </h3>
                 </div>
                 <p className="text-[14.5px] leading-relaxed" style={{ color: COLORS.muted }}>
-                  To provide high-quality biotechnology and laboratory solutions that support scientific research, diagnostics, education, and industrial development.
+                  To provide high quality biotechnology and laboratory solutions that support scientific research, diagnostics, education, and industrial development.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t text-[12.5px] font-bold" style={{ borderColor: COLORS.border, color: COLORS.primary }}>

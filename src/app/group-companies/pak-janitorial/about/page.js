@@ -31,52 +31,52 @@ const ABOUT_STATS = [
   { value: "300+", label: "Completed Medical\n& Cleanroom Projects", icon: HeartPulse },
   { value: "150+", label: "Hospital Facilities\nDelivered Nationwide", icon: Building2 },
   { value: "500+", label: "Biomedical & HVAC\nEngineers on Staff", icon: Users2 },
-  { value: "99.9%", label: "ISO 14644 & HTM 02-01\nCompliance Rate", icon: ShieldCheck },
+  { value: "99.9%", label: "ISO 14644 & HTM 02 to 01\nCompliance Rate", icon: ShieldCheck },
 ];
 
 const CORE_VALUES = [
   {
     icon: ShieldCheck,
     title: "Patient Safety & Sterility First",
-    desc: "Adhering strictly to international HTM 02-01, ISO 14644, and WHO GMP regulations to ensure absolute sterility, zero cross-contamination, and fail-safe medical gas delivery.",
+    desc: "Adhering strictly to international HTM 02 to 01, ISO 14644, and WHO GMP regulations to ensure absolute sterility, zero cross contamination, and fail safe medical gas delivery.",
   },
   {
     icon: Wind,
     title: "Precision Environmental Control",
-    desc: "Engineering positive-pressure laminar airflow ceilings, multi-stage HEPA filtration, and micro-regulated temperature and humidity cascades for surgical and cleanroom environments.",
+    desc: "Engineering positive pressure laminar airflow ceilings, multi stage HEPA filtration, and micro regulated temperature and humidity cascades for surgical and cleanroom environments.",
   },
   {
     icon: Cpu,
     title: "Biomedical Innovation & Telemetry",
-    desc: "Integrating digital surgeon control panels, automated medical gas alarms, real-time pressure differential telemetry, and smart hospital building management systems (BMS).",
+    desc: "Integrating digital surgeon control panels, automated medical gas alarms, real time pressure differential telemetry, and smart hospital building management systems (BMS).",
   },
   {
     icon: Hammer,
     title: "Turnkey EPC Accountability",
-    desc: "Taking single-point responsibility from initial architectural healthcare planning and clinical MEP to cleanroom fabrication, ISO qualification, and 24/7 preventive AMC.",
+    desc: "Taking single point responsibility from initial architectural healthcare planning and clinical MEP to cleanroom fabrication, ISO qualification, and 24/7 preventive AMC.",
   },
 ];
 
 const EXPERTISE_AREAS = [
   {
     title: "Modular Operation Theatres (MOT)",
-    desc: "Pre-fabricated hermetic surgical envelopes with antimicrobial cladding, articulated ceiling pendants, and integrated digital consoles.",
+    desc: "Pre fabricated hermetic surgical envelopes with antimicrobial cladding, articulated ceiling pendants, and integrated digital consoles.",
   },
   {
     title: "ISO 14644 & cGMP Clean Rooms",
-    desc: "Turnkey cleanroom envelopes for pharmaceutical manufacturing, vaccine suites, sterile fill-finish, and clinical microbiology.",
+    desc: "Turnkey cleanroom envelopes for pharmaceutical manufacturing, vaccine suites, sterile fill finish, and clinical microbiology.",
   },
   {
     title: "Medical Gas Pipeline Systems (MGPS)",
-    desc: "Complete HTM 02-01 central cryogenic oxygen plants, medical vacuum, compressed air, and zone alarm distribution networks.",
+    desc: "Complete HTM 02 to 01 central cryogenic oxygen plants, medical vacuum, compressed air, and zone alarm distribution networks.",
   },
   {
     title: "Hospital HVAC & HEPA Filtration",
-    desc: "Hygienic air handling units with run-around coil heat recovery, variable air volume, and terminal H14 HEPA filtration.",
+    desc: "Hygienic air handling units with run around coil heat recovery, variable air volume, and terminal H14 HEPA filtration.",
   },
   {
     title: "Hospital Electrical & Isolated Power",
-    desc: "Isolated power systems (IPS), medical line isolation monitors (LIM), and fail-safe uninterruptible power for critical care surgical suites.",
+    desc: "Isolated power systems (IPS), medical line isolation monitors (LIM), and fail safe uninterruptible power for critical care surgical suites.",
   },
   {
     title: "Testing, DOP & Validation",
@@ -117,7 +117,7 @@ export default function PakMedicalAboutPage() {
                   href="/group-companies/pak-janitorial/contact"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-extrabold border-2 border-[#0A2540] bg-white text-[#0A2540] hover:bg-[#F4F8FD] transition-all cursor-pointer"
                 >
-                  <span>Consult Bio-Engineer</span>
+                  <span>Consult Bio Engineer</span>
                 </Link>
               </div>
             </div>
@@ -135,7 +135,7 @@ export default function PakMedicalAboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/90 via-transparent to-transparent flex items-end p-5">
                   <div className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border border-[#D2E4F5] shadow-lg w-full">
                     <p className="text-[13px] font-black uppercase tracking-wider mb-1 text-[#0D7C85]">
-                      ISO 14644 &amp; HTM 02-01 Certified
+                      ISO 14644 &amp; HTM 02 to 01 Certified
                     </p>
                     <p className="text-[15px] font-extrabold text-[#0A2540]">
                       150+ Hospital Facilities · Clean Room Systems
@@ -208,7 +208,7 @@ export default function PakMedicalAboutPage() {
                       Engineering Consultation &amp; Plan Review
                     </p>
                     <p className="text-[14.5px] font-semibold text-[#0A2540]">
-                      Multi-disciplinary biomedical, cleanroom, and HVAC coordination
+                      Multi disciplinary biomedical, cleanroom, and HVAC coordination
                     </p>
                   </div>
                 </div>
@@ -219,10 +219,10 @@ export default function PakMedicalAboutPage() {
               <SectionLabel>Who We Are</SectionLabel>
               <SectionHeading>CRITICAL INFRASTRUCTURE FOR MODERN MEDICINE</SectionHeading>
               <p className="text-[15.5px] sm:text-[16.5px] font-medium leading-relaxed mt-4 mb-4" style={{ color: theme.textMuted }}>
-                Pakistan Medical Supplies operates as the specialized healthcare engineering subsidiary of the Roy &amp; Sons Group. For more than two decades, we have partnered with public sector health departments, teaching hospitals, armed forces medical institutions, and leading private healthcare groups to deliver mission-critical clinical environments.
+                Pakistan Medical Supplies operates as the specialized healthcare engineering subsidiary of the Roy &amp; Sons Group. For more than two decades, we have partnered with public sector health departments, teaching hospitals, armed forces medical institutions, and leading private healthcare groups to deliver mission critical clinical environments.
               </p>
               <p className="text-[15.5px] sm:text-[16.5px] font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                Our multidisciplinary teams of biomedical engineers, cleanroom HVAC specialists, piping engineers, and certified project managers ensure every cubic meter of clinical space conforms to stringent ISO 14644 and HTM 02-01 specifications.
+                Our multidisciplinary teams of biomedical engineers, cleanroom HVAC specialists, piping engineers, and certified project managers ensure every cubic meter of clinical space conforms to stringent ISO 14644 and HTM 02 to 01 specifications.
               </p>
 
               <div className="grid grid-cols-2 gap-4">
@@ -252,7 +252,7 @@ export default function PakMedicalAboutPage() {
                 Our Mission
               </h3>
               <p className="text-[15.5px] sm:text-[16px] font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                To engineer world-class, sterile, and energy-efficient healthcare environments that empower medical clinicians to save lives with utmost confidence, combining precision biomedical engineering, uncompromising regulatory compliance, and sustained operational reliability.
+                To engineer world class, sterile, and energy efficient healthcare environments that empower medical clinicians to save lives with utmost confidence, combining precision biomedical engineering, uncompromising regulatory compliance, and sustained operational reliability.
               </p>
             </div>
 
@@ -318,7 +318,7 @@ export default function PakMedicalAboutPage() {
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-[#D2E4F5] shadow-xs">
                   <FileCheck size={22} className="text-[#1A4FA0] flex-shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="text-[15.5px] font-extrabold text-[#0A2540]">ISO 14644-1 Cleanroom Qualification</h4>
+                    <h4 className="text-[15.5px] font-extrabold text-[#0A2540]">ISO 14644 to 1 Cleanroom Qualification</h4>
                     <p className="text-[14px] font-medium mt-0.5" style={{ color: theme.textMuted }}>
                       Airborne particle count verification from ISO Class 4 to Class 8.
                     </p>
@@ -327,9 +327,9 @@ export default function PakMedicalAboutPage() {
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-[#D2E4F5] shadow-xs">
                   <FileCheck size={22} className="text-[#0D7C85] flex-shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="text-[15.5px] font-extrabold text-[#0A2540]">HTM 02-01 &amp; NFPA 99 MGPS Standards</h4>
+                    <h4 className="text-[15.5px] font-extrabold text-[#0A2540]">HTM 02 to 01 &amp; NFPA 99 MGPS Standards</h4>
                     <p className="text-[14px] font-medium mt-0.5" style={{ color: theme.textMuted }}>
-                      Medical gas copper pipeline degreasing, nitrogen-purged brazing, and zero-leak pressure testing.
+                      Medical gas copper pipeline degreasing, nitrogen purged brazing, and zero leak pressure testing.
                     </p>
                   </div>
                 </div>
@@ -406,7 +406,7 @@ export default function PakMedicalAboutPage() {
       <PakMedicalLeadershipSection
         eyebrow="Executive Leadership"
         title="Biomedical & Cleanroom Leadership Council"
-        subtitle="Meet the ROYSONS Group directors, cleanroom engineers, and HTM 02-01 biomedical leads directing hospital infrastructure delivery across Pakistan."
+        subtitle="Meet the ROYSONS Group directors, cleanroom engineers, and HTM 02 to 01 biomedical leads directing hospital infrastructure delivery across Pakistan."
       />
 
       {/* 9. CONSULTATION CTA BANNER */}
@@ -429,7 +429,7 @@ export default function PakMedicalAboutPage() {
                 href="/group-companies/pak-janitorial/contact"
                 className="flex-1 lg:flex-none justify-center inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-extrabold text-[#0A2540] bg-white hover:bg-[#F4F8FD] transition-all cursor-pointer"
               >
-                <span>Consult Bio-Engineer</span>
+                <span>Consult Bio Engineer</span>
                 <ArrowRight size={17} />
               </Link>
               <Link

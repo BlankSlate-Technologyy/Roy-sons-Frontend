@@ -30,79 +30,79 @@ import {
 const EV_SERVICES = [
   {
     id: "dc-fast-charging",
-    title: "DC Ultra-Fast EV Charging (60kW – 360kW)",
-    subtitle: "Liquid-Cooled Dual CCS2 & GB/T High-Power Dispensing",
+    title: "DC Ultra Fast EV Charging (60kW to 360kW)",
+    subtitle: "Liquid Cooled Dual CCS2 & GB/T High Power Dispensing",
     desc: "Designing and installing modular DC fast chargers delivering up to 360kW with 96.5% peak conversion efficiency, tailored for NHA motorways, OMC fuel forecourts, and metropolitan hubs.",
     image: "/logos/Electric Mobility.jpg.jpeg",
     imagePos: "object-right",
-    tag: "Ultra-Fast EV Charging",
+    tag: "Ultra Fast EV Charging",
     icon: Zap,
     deliverables: [
-      "Modular power cabinets scalable from 60kW up to 360kW ultra-fast output",
-      "Liquid-cooled lightweight charging cables rated up to 500A continuous",
+      "Modular power cabinets scalable from 60kW up to 360kW ultra fast output",
+      "Liquid cooled lightweight charging cables rated up to 500A continuous",
       "Dual European CCS2 and Chinese GB/T dispensers serving all Pakistan EVs",
-      "15-inch sunlight-readable touchscreen with RFID, QR & contactless billing",
+      "15 inch sunlight readable touchscreen with RFID, QR & contactless billing",
     ],
   },
   {
     id: "fleet-electrification",
-    title: "E-Bus & Commercial Fleet Electrification",
-    subtitle: "Turnkey Mass-Transit Depots & Overnight Load Balancing",
-    desc: "Supporting Punjab and Sindh's electric bus expansions and private logistics operators with 240kW heavy-vehicle depots, staggered off-peak charging, and fleet battery health telemetry.",
+    title: "E Bus & Commercial Fleet Electrification",
+    subtitle: "Turnkey Mass Transit Depots & Overnight Load Balancing",
+    desc: "Supporting Punjab and Sindh's electric bus expansions and private logistics operators with 240kW heavy vehicle depots, staggered off peak charging, and fleet battery health telemetry.",
     image: "/GTX-card4.png",
     imagePos: "object-center",
-    tag: "Fleet & E-Bus Depots",
+    tag: "Fleet & E Bus Depots",
     icon: Truck,
     deliverables: [
-      "Turnkey depot layout engineering optimized for 80-passenger e-bus turnarounds",
-      "AI-driven overnight staggered scheduling reducing peak demand tariff penalties",
-      "Live fleet telematics tracking State-of-Charge (SoC), range & energy/km",
-      "Guaranteed 99.8% fleet depot uptime SLA with rapid on-site field technicians",
+      "Turnkey depot layout engineering optimized for 80 passenger e bus turnarounds",
+      "AI driven overnight staggered scheduling reducing peak demand tariff penalties",
+      "Live fleet telematics tracking State of Charge (SoC), range & energy/km",
+      "Guaranteed 99.8% fleet depot uptime SLA with rapid on site field technicians",
     ],
   },
   {
     id: "battery-storage",
     title: "Battery Energy Storage Systems (BESS)",
     subtitle: "Containerized Lithium Iron Phosphate (LFP) Grid Buffers",
-    desc: "Deploying utility-scale containerized BESS units (0.5 MWh to 10 MWh) for EV peak shaving, transformer relief, uninterrupted load-shedding backup, and renewable energy arbitrage.",
+    desc: "Deploying utility scale containerized BESS units (0.5 MWh to 10 MWh) for EV peak shaving, transformer relief, uninterrupted load shedding backup, and renewable energy arbitrage.",
     image: "/maxpower/svc_battery_storage.jpg",
     imagePos: "object-center",
     tag: "BESS & Grid Storage",
     icon: Battery,
     deliverables: [
-      "Tier-1 Lithium Iron Phosphate (LFP) cells engineered for 6,000+ deep cycles",
+      "Tier 1 Lithium Iron Phosphate (LFP) cells engineered for 6,000+ deep cycles",
       "Active liquid cooling engineered for Pakistan's 50°C+ summer temperatures",
-      "Multi-tier BMS protection with automated aerosol fire-suppression modules",
+      "Multi tier BMS protection with automated aerosol fire suppression modules",
       "Seamless microgrid islanding shielding EV chargers from DISCO outages",
     ],
   },
   {
     id: "solar-charging",
-    title: "Solar-Powered EV Canopy Integration",
-    subtitle: "Bifacial Solar Carports & Zero-Carbon Microgrids",
-    desc: "Constructing architectural steel solar PV carports that generate low-cost clean electricity directly above EV bays—lowering per-kWh costs while shading vehicles from intense heat.",
+    title: "Solar Powered EV Canopy Integration",
+    subtitle: "Bifacial Solar Carports & Zero Carbon Microgrids",
+    desc: "Constructing architectural steel solar PV carports that generate low cost clean electricity directly above EV bays, lowering per kWh costs while shading vehicles from intense heat.",
     image: "/maxpower/svc_renewable_energy.jpg",
     imagePos: "object-center",
     tag: "Solar EV Carports",
     icon: Sun,
     deliverables: [
-      "Hot-dip galvanized cantilever structures wind-rated up to 160 km/h",
-      "High-yield 600W+ bifacial monocrystalline PV panels maximizing output",
-      "Direct DC coupling with LFP battery buffers for highest round-trip efficiency",
-      "Net-metering export of surplus daytime solar power back to commercial buildings",
+      "Hot dip galvanized cantilever structures wind rated up to 160 km/h",
+      "High yield 600W+ bifacial monocrystalline PV panels maximizing output",
+      "Direct DC coupling with LFP battery buffers for highest round trip efficiency",
+      "Net metering export of surplus daytime solar power back to commercial buildings",
     ],
   },
   {
     id: "energy-management",
     title: "Smart Charging Software (EMS & CMS)",
     subtitle: "OCPP 2.0.1 Cloud Management & Local Payment Gateways",
-    desc: "Delivering an enterprise Charging Management System (CMS) with dynamic load balancing, automated NEPRA tariff configuration, white-label driver apps, and instant Pakistani digital wallets.",
+    desc: "Delivering an enterprise Charging Management System (CMS) with dynamic load balancing, automated NEPRA tariff configuration, white label driver apps, and instant Pakistani digital wallets.",
     image: "/services/electrical-2.jpg",
     imagePos: "object-center",
     tag: "Cloud Telemetry",
     icon: LineChart,
     deliverables: [
-      "Full OCPP 1.6J and OCPP 2.0.1 compliance ensuring vendor-agnostic scaling",
+      "Full OCPP 1.6J and OCPP 2.0.1 compliance ensuring vendor agnostic scaling",
       "Dynamic Load Management (DLM) preventing facility transformer overloads",
       "Branded iOS/Android driver apps with live charger availability & reservation",
       "Automated settlement via JazzCash, Easypaisa, Raast & Visa/Mastercard",
@@ -111,14 +111,14 @@ const EV_SERVICES = [
   {
     id: "ev-consultancy",
     title: "DISCO Grid Interconnection & Turnkey EPC",
-    subtitle: "NEPRA EVCS Tariff Approvals & High-Voltage Commissioning",
-    desc: "Handling end-to-end electrical EPC from load-flow modeling, 11kV transformer upgrades, and LESCO/IESCO/KE dedicated EVCS sanctions to civil trenching and IEC safety sign-off.",
+    subtitle: "NEPRA EVCS Tariff Approvals & High Voltage Commissioning",
+    desc: "Handling end to end electrical EPC from load flow modeling, 11kV transformer upgrades, and LESCO/IESCO/KE dedicated EVCS sanctions to civil trenching and IEC safety sign off.",
     image: "/maxpower/svc_operations_maintenance.jpg",
     imagePos: "object-center",
     tag: "Turnkey Grid EPC",
     icon: ClipboardList,
     deliverables: [
-      "Site electrical load-flow analysis, harmonic studies & transformer sizing",
+      "Site electrical load flow analysis, harmonic studies & transformer sizing",
       "Complete DISCO utility applications for NEPRA EVCS promotional tariffs",
       "Civil foundation pads, underground armored XLPE cabling & earthing grids",
       "Thermal imaging inspection, IEC 61851 certification & 24/7 O&M handover",
@@ -171,7 +171,7 @@ export default function GTXServicesPage() {
                 className="text-base sm:text-lg font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                From 360kW motorway DC fast-charging hubs and provincial electric bus depots to containerized LFP battery storage (BESS) and DISCO grid interconnections, GTX delivers complete turnkey EV infrastructure across Pakistan.
+                From 360kW motorway DC fast charging hubs and provincial electric bus depots to containerized LFP battery storage (BESS) and DISCO grid interconnections, GTX delivers complete turnkey EV infrastructure across Pakistan.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -277,7 +277,7 @@ export default function GTXServicesPage() {
               Specialized Electric Mobility Offerings
             </SectionHeading>
             <p className="text-base sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
-              Engineered with German precision, liquid-cooled power electronics, and OCPP 2.0.1 cloud telemetry.
+              Engineered with German precision, liquid cooled power electronics, and OCPP 2.0.1 cloud telemetry.
             </p>
 
             {/* Live Search */}
@@ -286,7 +286,7 @@ export default function GTXServicesPage() {
                 <Search size={19} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
                 <input
                   type="text"
-                  placeholder="Search capabilities (e.g. DC Fast, E-Bus, BESS, Solar)..."
+                  placeholder="Search capabilities (e.g. DC Fast, E Bus, BESS, Solar)..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="w-full pl-11 pr-4 py-3 rounded-xl border text-sm sm:text-[15px] font-medium focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all bg-white shadow-xs"

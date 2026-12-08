@@ -20,7 +20,7 @@ export const PAKCONSULT_TEAM = [
     image: "/images/pakconsult/team_01_kamran.jpg",
     specialty: "PPP Concessions, Transaction Advisory & Project Finance",
     icon: TrendingUp,
-    bio: "Advising federal and provincial public-private partnership units, structuring multi-billion rupee BOT concessions, and formulating bankable DCF models for national infrastructure sponsors.",
+    bio: "Advising federal and provincial public private partnership units, structuring multi billion rupee BOT concessions, and formulating bankable DCF models for national infrastructure sponsors.",
     achievements: ["Lead Advisor on PKR 180B+ Transactions", "FIDIC & PPRA Concession Specialist"],
   },
   {
@@ -30,10 +30,10 @@ export const PAKCONSULT_TEAM = [
     credentials: "M.Sc Public Policy, FIDIC Yellow & Silver Book Certified",
     experience: "19+ Years Experience",
     image: "/images/pakconsult/team_02_ayesha.jpg",
-    specialty: "Planning Commission PC-I / PC-II & Regulatory Governance",
+    specialty: "Planning Commission PC I / PC II & Regulatory Governance",
     icon: Scale,
     bio: "Formulating statutory policy roadmaps, master feasibility documentation for the Planning Commission, and ensuring unyielding compliance with federal and provincial PPRA frameworks.",
-    achievements: ["Formulated 95+ Approved PC-I Studies", "World Bank & ADB Alignment Lead"],
+    achievements: ["Formulated 95+ Approved PC I Studies", "World Bank & ADB Alignment Lead"],
   },
   {
     id: "engr-rashid-minhas",
@@ -44,7 +44,7 @@ export const PAKCONSULT_TEAM = [
     image: "/images/pakconsult/team_03_rashid.jpg",
     specialty: "Turnkey PMO Setup & Earned Value Engineering",
     icon: Compass,
-    bio: "Leading independent supervisory engineering teams, real-time earned value tracking (EVA), and milestone control across industrial zones, transport interchanges, and high-capacity pipelines.",
+    bio: "Leading independent supervisory engineering teams, real time earned value tracking (EVA), and milestone control across industrial zones, transport interchanges, and high capacity pipelines.",
     achievements: ["Governed 70+ Mega Program PMOs", "Zero Milestone Drift on 98% Sites"],
   },
   {

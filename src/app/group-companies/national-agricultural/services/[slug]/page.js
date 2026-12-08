@@ -375,7 +375,7 @@ export default function NationalAgriculturalServiceDetailPage({ params }) {
               How We Deploy &amp; Manage {service.title}
             </SectionHeading>
             <p className="text-[15px] sm:text-base font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-              From initial field survey and soil analysis to precision execution and post-harvest market linkages.
+              From initial field survey and soil analysis to precision execution and post harvest market linkages.
             </p>
           </div>
 

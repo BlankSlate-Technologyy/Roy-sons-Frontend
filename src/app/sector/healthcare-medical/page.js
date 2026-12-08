@@ -117,19 +117,19 @@ const CAPABILITIES = [
     icon: Stethoscope,
     title: "Medical Device Supplies",
     description:
-      "Comprehensive distribution of certified medical devices, instruments, and diagnostic equipment from world-leading manufacturers.",
+      "Comprehensive distribution of certified medical devices, instruments, and diagnostic equipment from world leading manufacturers.",
   },
   {
     icon: Scan,
     title: "Diagnostic Imaging Systems",
     description:
-      "Turnkey imaging solutions including high-definition X-Ray, Ultrasound, CT scanners, MRI, and C-Arm systems for precise clinical diagnosis.",
+      "Turnkey imaging solutions including high definition X Ray, Ultrasound, CT scanners, MRI, and C Arm systems for precise clinical diagnosis.",
   },
   {
     icon: HeartPulse,
     title: "ICU & Critical Care Equipment",
     description:
-      "Advanced life support systems, ventilators, multi-parameter patient monitors, defibrillators, and automated infusion pumps.",
+      "Advanced life support systems, ventilators, multi parameter patient monitors, defibrillators, and automated infusion pumps.",
   },
   {
     icon: Scissors,
@@ -147,7 +147,7 @@ const CAPABILITIES = [
     icon: Microscope,
     title: "Laboratory & Diagnostic Equipment",
     description:
-      "State-of-the-art biochemistry analyzers, centrifuges, hematology counters, and molecular testing systems for clinical laboratories.",
+      "State of the art biochemistry analyzers, centrifuges, hematology counters, and molecular testing systems for clinical laboratories.",
   },
   {
     icon: Sparkles,
@@ -159,7 +159,7 @@ const CAPABILITIES = [
     icon: Package,
     title: "Medical Consumables",
     description:
-      "High-grade disposable supplies, surgical drapes, catheters, sterile syringes, wound care products, and personal protective equipment.",
+      "High grade disposable supplies, surgical drapes, catheters, sterile syringes, wound care products, and personal protective equipment.",
   },
   {
     icon: Armchair,
@@ -177,13 +177,13 @@ const CAPABILITIES = [
     icon: Truck,
     title: "Hospital Equipment Procurement",
     description:
-      "End-to-end institutional procurement, international sourcing, tariff management, and secure supply chain logistics for healthcare facilities.",
+      "End to end institutional procurement, international sourcing, tariff management, and secure supply chain logistics for healthcare facilities.",
   },
   {
     icon: CheckCircle2,
     title: "Installation & Commissioning",
     description:
-      "Expert on-site installation, facility integration, rigorous safety testing, and staff operational training conducted by certified engineers.",
+      "Expert on site installation, facility integration, rigorous safety testing, and staff operational training conducted by certified engineers.",
   },
 ];
 
@@ -204,7 +204,7 @@ const INDUSTRIES_SERVED = [
     icon: Scan,
     title: "Diagnostic Centers",
     description:
-      "Independent radiology suites, pathology laboratories, and screening clinics demanding high-uptime and superior imaging resolution.",
+      "Independent radiology suites, pathology laboratories, and screening clinics demanding high uptime and superior imaging resolution.",
   },
   {
     icon: GraduationCap,
@@ -237,19 +237,19 @@ const WHY_CHOOSE_ROYSONS = [
     icon: Truck,
     title: "Global Procurement & Sourcing Network",
     description:
-      "Direct partnerships with top-tier international manufacturers guarantee genuine equipment and competitive pricing.",
+      "Direct partnerships with top tier international manufacturers guarantee genuine equipment and competitive pricing.",
   },
   {
     icon: Cpu,
     title: "Certified Biomedical Engineers",
     description:
-      "Our factory-trained biomedical engineering team delivers flawless installation, calibration, and commissioning.",
+      "Our factory trained biomedical engineering team delivers flawless installation, calibration, and commissioning.",
   },
   {
     icon: Headphones,
     title: "24/7 Technical Support & AMC",
     description:
-      "Round-the-clock emergency response, preventive maintenance contracts, and readily available original spare parts.",
+      "Round the clock emergency response, preventive maintenance contracts, and readily available original spare parts.",
   },
 ];
 
@@ -262,12 +262,12 @@ const HERO_SLIDES = [
   {
     image: "/roys_mri_scanner.png",
     tag: "Diagnostic Imaging Suites",
-    title: "High-Field MRI, CT Scanners & Advanced Radiology Technologies",
+    title: "High Field MRI, CT Scanners & Advanced Radiology Technologies",
   },
   {
     image: "/roys_hospital_interior.png",
     tag: "Surgical & OT Infrastructure",
-    title: "Modular Operating Theatres, ICU Life Support & Hospital Fit-Outs",
+    title: "Modular Operating Theatres, ICU Life Support & Hospital Fit Outs",
   },
   {
     image: "/roys_ct_scan.png",
@@ -553,7 +553,7 @@ export default function HealthcareMedicalServicePage() {
             </h2>
             <div className="mx-auto h-[3px] w-14 bg-neutral-950 mb-4" />
             <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal">
-              From global procurement and medical hardware supply to biomedical engineering, installation, and lifecycle maintenance, ROYSONS provides full-spectrum healthcare technologies.
+              From global procurement and medical hardware supply to biomedical engineering, installation, and lifecycle maintenance, ROYSONS provides full spectrum healthcare technologies.
             </p>
           </div>
 
@@ -732,7 +732,7 @@ export default function HealthcareMedicalServicePage() {
                       <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0">
                         <Clock size={15} className="text-cyan-300" />
                       </div>
-                      <span className="text-[13px] sm:text-[14px] font-bold tracking-wide">Mon - Sat: 9:00 AM - 6:00 PM</span>
+                      <span className="text-[13px] sm:text-[14px] font-bold tracking-wide">Mon to Sat: 9:00 AM to 6:00 PM</span>
                     </div>
                   </div>
                 </div>
@@ -878,7 +878,7 @@ export default function HealthcareMedicalServicePage() {
                             All Healthcare &amp; Medical Technologies
                           </option>
                           <option value="Diagnostic Imaging Inquiry">
-                            Diagnostic Imaging (X-Ray, Ultrasound, CT, MRI)
+                            Diagnostic Imaging (X Ray, Ultrasound, CT, MRI)
                           </option>
                           <option value="Critical Care Inquiry">
                             Critical Care (Ventilators, Monitors, Defibrillators, ICU Beds)

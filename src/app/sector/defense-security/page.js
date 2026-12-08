@@ -36,7 +36,7 @@ const HERO_SLIDES = [
     src: "/services/defense-2.jpg",
     alt: "Command & Control Operations Center",
     tag: "Command & Control",
-    title: "State-of-the-Art Operations Control, Access Security & Critical Site Protection",
+    title: "State of the Art Operations Control, Access Security & Critical Site Protection",
   },
 ];
 
@@ -121,18 +121,18 @@ function AnimatedStatValue({ value }) {
 
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
-  { icon: Shield,      title: "Security Systems",                 description: "Advanced enterprise-grade security infrastructure and threat detection." },
-  { icon: Eye,         title: "Surveillance Technologies",        description: "AI-powered CCTV, thermal imaging, and wide-area surveillance networks." },
-  { icon: Lock,        title: "Access Control",                   description: "Biometric and RFID-based secure entry systems for restricted areas." },
+  { icon: Shield,      title: "Security Systems",                 description: "Advanced enterprise grade security infrastructure and threat detection." },
+  { icon: Eye,         title: "Surveillance Technologies",        description: "AI powered CCTV, thermal imaging, and wide area surveillance networks." },
+  { icon: Lock,        title: "Access Control",                   description: "Biometric and RFID based secure entry systems for restricted areas." },
   { icon: Target,      title: "Perimeter Security",               description: "Intrusion detection, physical barriers, and border protection systems." },
   { icon: Monitor,     title: "Command & Control Systems",        description: "Centralized operation centers (C4ISR) for unified situational awareness." },
-  { icon: Activity,    title: "Monitoring Solutions",             description: "Real-time incident tracking, alarms, and response coordination platforms." },
+  { icon: Activity,    title: "Monitoring Solutions",             description: "Real time incident tracking, alarms, and response coordination platforms." },
   { icon: Radio,       title: "Communication Systems",            description: "Secure, encrypted tactical and operational communication networks." },
   { icon: Building2,   title: "Critical Infrastructure Protection",description: "Safeguarding power grids, water supplies, and governmental facilities." },
   { icon: Lightbulb,   title: "Security Consultancy",             description: "Risk assessments, vulnerability audits, and strategic security planning." },
-  { icon: Layers,      title: "Integrated Security Solutions",    description: "End-to-end integration of multiple security silos into one cohesive system." },
+  { icon: Layers,      title: "Integrated Security Solutions",    description: "End to end integration of multiple security silos into one cohesive system." },
   { icon: Cpu,         title: "Cyber & Electronic Defense",       description: "Hardened security architectures safeguarding defense networks and critical OT systems." },
-  { icon: Radar,       title: "Counter-UAS & Tactical Systems",   description: "Advanced radar detection, anti-drone countermeasures, and tactical defense equipment." },
+  { icon: Radar,       title: "Counter UAS & Tactical Systems",   description: "Advanced radar detection, anti drone countermeasures, and tactical defense equipment." },
 ];
 
 /* ─── Page ──────────────────────────────────────────────────────── */

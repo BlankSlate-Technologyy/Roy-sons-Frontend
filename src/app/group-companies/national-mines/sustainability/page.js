@@ -28,7 +28,7 @@ const ESG_STATS = [
   { value: "92%", label: "Process Water\nRecycled", icon: Droplets },
   { value: "100K+", label: "Trees Planted on\nReclaimed Benches", icon: Trees },
   { value: "99%", label: "Environmental\nCompliance Rating", icon: Leaf },
-  { value: "0", label: "Lost-Time Safety\nIncidents Record", icon: ShieldCheck },
+  { value: "0", label: "Lost Time Safety\nIncidents Record", icon: ShieldCheck },
   { value: "500+", label: "Local Families\nSupported", icon: Users },
 ];
 
@@ -37,7 +37,7 @@ const SUSTAINABILITY_PILLARS = [
     icon: ShieldCheck,
     title: "Responsible Mining",
     subtitle: "ISO 14001 Environmental Compliance & Governance",
-    desc: "Governed by strict international and provincial EPA protocols, our concessions operate with full Environmental Impact Assessments (EIA), low-vibration blast designs, and transparent reporting.",
+    desc: "Governed by strict international and provincial EPA protocols, our concessions operate with full Environmental Impact Assessments (EIA), low vibration blast designs, and transparent reporting.",
     features: [
       "Full Environmental Impact Assessments (EIA) approved prior to groundbreaking",
       "Controlled electronic precision blasting reducing seismic vibration and dust",
@@ -48,20 +48,20 @@ const SUSTAINABILITY_PILLARS = [
     icon: Trees,
     title: "Land Rehabilitation",
     subtitle: "Simultaneous Topsoil Restoration & Native Reforestation",
-    desc: "We do not wait for mine closure to restore nature. Every exhausted open-pit terrace is re-contoured, overlaid with preserved topsoil, and replanted with native drought-tolerant flora.",
+    desc: "We do not wait for mine closure to restore nature. Every exhausted open pit terrace is re contoured, overlaid with preserved topsoil, and replanted with native drought tolerant flora.",
     features: [
       "Simultaneous reclamation integrated into active excavation lifecycles",
-      "Erosion control through natural geo-textiles and hydro-seeding methods",
-      "Creation of sustainable post-mining pastures and biodiversity corridors",
+      "Erosion control through natural geo textiles and hydro seeding methods",
+      "Creation of sustainable post mining pastures and biodiversity corridors",
     ],
   },
   {
     icon: Droplets,
     title: "Water Management",
-    subtitle: "92% Closed-Loop Recycling & Zero Toxic Discharge",
-    desc: "Operating high-rate thickeners, pressure filtration presses, and settling basins to recycle over 92% of processing water, protecting scarce aquifers across Balochistan and Thar.",
+    subtitle: "92% Closed Loop Recycling & Zero Toxic Discharge",
+    desc: "Operating high rate thickeners, pressure filtration presses, and settling basins to recycle over 92% of processing water, protecting scarce aquifers across Balochistan and Thar.",
     features: [
-      "Zero-toxic liquid chemical discharge into regional river systems or aquifers",
+      "Zero toxic liquid chemical discharge into regional river systems or aquifers",
       "Automated piezometers monitoring regional groundwater table depth and quality",
       "Rainwater harvesting reservoirs powering quarry dust suppression systems",
     ],
@@ -70,9 +70,9 @@ const SUSTAINABILITY_PILLARS = [
     icon: Shield,
     title: "Environmental Protection",
     subtitle: "Air Quality Control, Noise Abatement & Biodiversity",
-    desc: "Protecting surrounding microclimates through high-pressure water mist cannons on haul roads, enclosed conveyor gantries, and protected wildlife buffer corridors.",
+    desc: "Protecting surrounding microclimates through high pressure water mist cannons on haul roads, enclosed conveyor gantries, and protected wildlife buffer corridors.",
     features: [
-      "Water mist atomizers and bio-chemical dust binders on heavy haul roads",
+      "Water mist atomizers and bio chemical dust binders on heavy haul roads",
       "Enclosed conveyor gantries preventing windblown fine mineral dispersion",
       "Strict perimeter buffer zones preserving natural fauna migration routes",
     ],
@@ -81,10 +81,10 @@ const SUSTAINABILITY_PILLARS = [
     icon: SunMedium,
     title: "Energy Efficiency",
     subtitle: "Solar Hybrid Microgrids & Electric Heavy Fleets",
-    desc: "Transitioning remote mining concessions from continuous diesel generation to high-efficiency bifacial solar hybrid microgrids and energy-recovering downhill conveyor systems.",
+    desc: "Transitioning remote mining concessions from continuous diesel generation to high efficiency bifacial solar hybrid microgrids and energy recovering downhill conveyor systems.",
     features: [
-      "Multi-megawatt solar photovoltaic arrays powering flotation plants",
-      "Regenerative downhill overland conveyors feeding clean power back on-site",
+      "Multi megawatt solar photovoltaic arrays powering flotation plants",
+      "Regenerative downhill overland conveyors feeding clean power back on site",
       "Progressive deployment of electric hydraulic shovels cutting diesel burn",
     ],
   },
@@ -92,7 +92,7 @@ const SUSTAINABILITY_PILLARS = [
     icon: Users,
     title: "Community Development",
     subtitle: "Local Technical Livelihoods & Clean Water Infrastructure",
-    desc: "Investing concession royalties directly into surrounding rural districts to establish reverse-osmosis clean drinking water plants, basic health clinics, and operator apprenticeships.",
+    desc: "Investing concession royalties directly into surrounding rural districts to establish reverse osmosis clean drinking water plants, basic health clinics, and operator apprenticeships.",
     features: [
       "Priority local hiring and certified heavy equipment operator training",
       "Free community RO clean drinking water plants in concession villages",
@@ -103,11 +103,11 @@ const SUSTAINABILITY_PILLARS = [
     icon: Scale,
     title: "Sustainable Resource Management",
     subtitle: "Maximum Ore Recovery & Zero Material Waste",
-    desc: "Applying 3D geostatistical deposit models to optimize cut-off grades, minimize waste rock, and beneficiate secondary ore zones responsibly.",
+    desc: "Applying 3D geostatistical deposit models to optimize cut off grades, minimize waste rock, and beneficiate secondary ore zones responsibly.",
     features: [
-      "Precision computerized grade control preventing high-grade ore dilution",
-      "Reprocessing historical tailings using modern closed-loop flotation",
-      "Converting crushed waste rock into certified highway aggregate sub-base",
+      "Precision computerized grade control preventing high grade ore dilution",
+      "Reprocessing historical tailings using modern closed loop flotation",
+      "Converting crushed waste rock into certified highway aggregate sub base",
     ],
   },
 ];
@@ -129,7 +129,7 @@ export default function NationalMinesSustainabilityPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-normal leading-relaxed mb-7 max-w-2xl" style={{ color: theme.textMuted }}>
-                At National Mines Corporation, sustainable resource development is an operational mandate. Through progressive land reclamation, 92% closed-loop water conservation, solar microgrids, and community investment, we build an enduring legacy of responsible industrial growth.
+                At National Mines Corporation, sustainable resource development is an operational mandate. Through progressive land reclamation, 92% closed loop water conservation, solar microgrids, and community investment, we build an enduring legacy of responsible industrial growth.
               </p>
 
               <div className="flex flex-wrap items-center gap-4">
@@ -278,7 +278,7 @@ export default function NationalMinesSustainabilityPage() {
                 Request Official ESG &amp; Sustainability Audit Reports
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-xl text-emerald-100 leading-relaxed">
-                Review our third-party water testing assays, dry-stack tailings stability certifications, and community development records.
+                Review our third party water testing assays, dry stack tailings stability certifications, and community development records.
               </p>
             </div>
 

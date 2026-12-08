@@ -42,7 +42,7 @@ const HERO_SLIDES = [
     tag: "Institutional & Corporate Catering",
     title: "National Food Services. Culinary Mastery. Uncompromised Hygiene.",
     subtitle:
-      "Delivering nutritious, high-capacity, and hygienic food programs for corporate headquarters, industrial sites, healthcare centers, and educational campuses nationwide.",
+      "Delivering nutritious, high capacity, and hygienic food programs for corporate headquarters, industrial sites, healthcare centers, and educational campuses nationwide.",
     badgeTitle: "1,000,000+ Meals Daily",
     badgeSubtitle: "HACCP Certified Central Kitchen Operations",
     img: "/nationalfood/hero_institutional_catering.jpg",
@@ -50,7 +50,7 @@ const HERO_SLIDES = [
   },
   {
     tag: "Hospital & Healthcare Nutrition",
-    title: "Clinical Care Nutrition. Dietitian-Approved Therapeutic Diets.",
+    title: "Clinical Care Nutrition. Dietitian Approved Therapeutic Diets.",
     subtitle:
       "Specialized bedside nutrition and customized clinical therapeutic meal planning for hospital inpatients, surgical wards, and healthcare professionals.",
     badgeTitle: "Clinical Dietetics",
@@ -62,17 +62,17 @@ const HERO_SLIDES = [
     tag: "Food Trading & Agricultural Commodities",
     title: "Food Trading & Institutional Commodity Procurement.",
     subtitle:
-      "Direct farm procurement and bulk wholesale distribution of export-grade basmati rice, wheat, pulses, cooking oils, and certified Halal meats.",
+      "Direct farm procurement and bulk wholesale distribution of export grade basmati rice, wheat, pulses, cooking oils, and certified Halal meats.",
     badgeTitle: "Commodity Trading",
-    badgeSubtitle: "Direct Farm-to-Enterprise Bulk Supply Chains",
+    badgeSubtitle: "Direct Farm to Enterprise Bulk Supply Chains",
     img: "/nationalfood/hero_agricultural_trading.jpg",
     alt: "Agricultural Food Trading and Grains Warehousing",
   },
   {
-    tag: "Cold-Chain Logistics & Distribution",
-    title: "Cold-Chain Fleet. Precision Temperature Assurance.",
+    tag: "Cold Chain Logistics & Distribution",
+    title: "Cold Chain Fleet. Precision Temperature Assurance.",
     subtitle:
-      "Operating an unbroken temperature-controlled distribution network with 48+ multi-temperature refrigerated vehicles maintaining continuous freshness.",
+      "Operating an unbroken temperature controlled distribution network with 48+ multi temperature refrigerated vehicles maintaining continuous freshness.",
     badgeTitle: "48+ Chilled Fleet",
     badgeSubtitle: "Continuous Thermal Sensor Logging (+2°C to +4°C)",
     img: "/nationalfood/hero_cold_chain.jpg",
@@ -92,7 +92,7 @@ const SERVICES = [
   {
     icon: Wheat,
     title: "Food Trading & Agricultural Commodities",
-    desc: "Direct farm procurement and wholesale distribution of export-grade basmati rice, wheat, pulses, edible oils, and certified Halal meat.",
+    desc: "Direct farm procurement and wholesale distribution of export grade basmati rice, wheat, pulses, edible oils, and certified Halal meat.",
     href: "/group-companies/national-food/services#food-trading",
     img: "/nationalfood/svc_food_trading_commodities.jpg",
     tag: "Commodities & Trading",
@@ -100,7 +100,7 @@ const SERVICES = [
   {
     icon: UtensilsCrossed,
     title: "Institutional & Corporate Catering",
-    desc: "Customized daily meal programs, cafeteria management, executive dining, and shift-based workforce nutrition for corporate enterprises.",
+    desc: "Customized daily meal programs, cafeteria management, executive dining, and shift based workforce nutrition for corporate enterprises.",
     href: "/group-companies/national-food/services#corporate-catering",
     img: "/nationalfood/svc_corporate_catering.jpg",
     tag: "Corporate Dining",
@@ -108,7 +108,7 @@ const SERVICES = [
   {
     icon: Hotel,
     title: "Hospital & Healthcare Nutrition",
-    desc: "Dietitian-approved therapeutic meal preparation for hospital in-patients, sterile surgical recovery diets, and medical staff dining.",
+    desc: "Dietitian approved therapeutic meal preparation for hospital in patients, sterile surgical recovery diets, and medical staff dining.",
     href: "/group-companies/national-food/services#healthcare-nutrition",
     img: "/nationalfood/svc_healthcare_nutrition.jpg",
     tag: "Clinical Nutrition",
@@ -116,7 +116,7 @@ const SERVICES = [
   {
     icon: Building2,
     title: "Educational Food Services",
-    desc: "Hygienic, balanced, and student-focused dining services for boarding schools, colleges, and university campus food courts.",
+    desc: "Hygienic, balanced, and student focused dining services for boarding schools, colleges, and university campus food courts.",
     href: "/group-companies/national-food/services#educational-dining",
     img: "/nationalfood/svc_educational_dining.jpg",
     tag: "Campus Dining",
@@ -124,7 +124,7 @@ const SERVICES = [
   {
     icon: Truck,
     title: "Refrigerated Cold Chain & Distribution",
-    desc: "Dedicated nationwide fleet of 48+ multi-temperature refrigerated vehicles (+2°C to +4°C) guaranteeing unbroken farm-to-table freshness.",
+    desc: "Dedicated nationwide fleet of 48+ multi temperature refrigerated vehicles (+2°C to +4°C) guaranteeing unbroken farm to table freshness.",
     href: "/group-companies/national-food/services#cold-chain-logistics",
     img: "/nationalfood/svc_cold_chain_distribution.jpg",
     tag: "Cold Chain Logistics",
@@ -132,7 +132,7 @@ const SERVICES = [
   {
     icon: Package,
     title: "Bulk Institutional Commodity Sourcing",
-    desc: "Strategic bulk volume procurement, climate-controlled warehousing, and reliable commodity inventory management for long-term supply stability.",
+    desc: "Strategic bulk volume procurement, climate controlled warehousing, and reliable commodity inventory management for long term supply stability.",
     href: "/group-companies/national-food/services#bulk-sourcing",
     img: "/nationalfood/svc_bulk_commodity_sourcing.jpg",
     tag: "Bulk Sourcing",
@@ -153,21 +153,21 @@ const SOLUTIONS_PREVIEW = [
     tag: "Corporate Cafeteria Operations",
     desc: "Rotating gourmet hot lunch buffets, live chef cooking stations, and smart mobile cashless cafeteria ordering for modern office campuses.",
     img: "/nationalfood/pkg_corporate_dining.jpg",
-    features: ["Rotating 4-Week Menus", "Live Cooking Theaters", "Cashless POS Terminals"],
+    features: ["Rotating 4 Week Menus", "Live Cooking Theaters", "Cashless POS Terminals"],
   },
   {
     name: "NFS Clinical Nutrition Suite",
     tag: "Healthcare & Patient Diets",
-    desc: "Specialized diabetic, renal, cardiac, and texture-modified diets delivered in sterile thermal trays to patient bedsides under clinical guidelines.",
+    desc: "Specialized diabetic, renal, cardiac, and texture modified diets delivered in sterile thermal trays to patient bedsides under clinical guidelines.",
     img: "/nationalfood/pkg_clinical_nutrition.jpg",
     features: ["Clinical Dietitian Formulations", "Sterile Thermal Tray Delivery", "HACCP Bedside Handover"],
   },
   {
     name: "NFS Campus Dining Plan",
     tag: "University & Boarding Food Courts",
-    desc: "Nutrient-dense, high-energy meal passes for up to 25,000 students daily across multiple campus food courts and residential dining halls.",
+    desc: "Nutrient dense, high energy meal passes for up to 25,000 students daily across multiple campus food courts and residential dining halls.",
     img: "/nationalfood/pkg_campus_dining.jpg",
-    features: ["High-Volume Speed Lines", "Balanced Student Nutrition", "Allergen-Controlled Prep"],
+    features: ["High Volume Speed Lines", "Balanced Student Nutrition", "Allergen Controlled Prep"],
   },
 ];
 
@@ -180,12 +180,12 @@ const PROCESS_STEPS = [
   {
     num: "02",
     title: "Menu Formulation & Executive Tasting",
-    desc: "Engineering balanced multi-week rotating menus and hosting interactive tasting sessions with client steering committees.",
+    desc: "Engineering balanced multi week rotating menus and hosting interactive tasting sessions with client steering committees.",
   },
   {
     num: "03",
     title: "Direct Farm Procurement & Traceability",
-    desc: "Sourcing premium 100% Halal meat, farm-fresh produce, and export-grade grains with complete batch traceability.",
+    desc: "Sourcing premium 100% Halal meat, farm fresh produce, and export grade grains with complete batch traceability.",
   },
   {
     num: "04",
@@ -194,8 +194,8 @@ const PROCESS_STEPS = [
   },
   {
     num: "05",
-    title: "Thermal Dispatch & On-Site Serving",
-    desc: "Delivering via insulated thermoboxes and temperature-controlled trucks, served hot by trained, uniformed hospitality teams.",
+    title: "Thermal Dispatch & On Site Serving",
+    desc: "Delivering via insulated thermoboxes and temperature controlled trucks, served hot by trained, uniformed hospitality teams.",
   },
   {
     num: "06",
@@ -211,19 +211,19 @@ const FAQS = [
   },
   {
     q: "Can National Food Services accommodate specialized clinical diets for hospital patients?",
-    a: "Yes. We have dedicated registered clinical dietitians on staff who formulate customized meal regimens for diabetic, renal, cardiac, post-operative, and pediatric patients with sterile isolation kitchen preparation and thermal bedside delivery.",
+    a: "Yes. We have dedicated registered clinical dietitians on staff who formulate customized meal regimens for diabetic, renal, cardiac, post operative, and pediatric patients with sterile isolation kitchen preparation and thermal bedside delivery.",
   },
   {
-    q: "How does NFS handle cold-chain and temperature control during transportation?",
-    a: "We operate a dedicated fleet of 48+ refrigerated trucks equipped with real-time GPS temperature logging maintaining optimal chilling (+2°C to +4°C), and food-grade insulated cambro hot-carriers maintaining serving temperatures above 65°C.",
+    q: "How does NFS handle cold chain and temperature control during transportation?",
+    a: "We operate a dedicated fleet of 48+ refrigerated trucks equipped with real time GPS temperature logging maintaining optimal chilling (+2°C to +4°C), and food grade insulated cambro hot carriers maintaining serving temperatures above 65°C.",
   },
   {
     q: "What is the daily meal capacity of National Food Services?",
-    a: "NFS currently prepares and distributes over 1,000,000 meals daily across Pakistan, ranging from corporate headquarters with 200 staff to mega-university campuses, hospital networks, and industrial manufacturing plants with over 25,000 workers.",
+    a: "NFS currently prepares and distributes over 1,000,000 meals daily across Pakistan, ranging from corporate headquarters with 200 staff to mega university campuses, hospital networks, and industrial manufacturing plants with over 25,000 workers.",
   },
   {
     q: "Does NFS handle bulk agricultural commodity supply and trading?",
-    a: "Yes. In addition to prepared institutional catering, our food trading division supplies high-volume agricultural commodities including basmati rice, wheat flour, pulses, cooking oils, and bulk Halal proteins directly to commercial institutions.",
+    a: "Yes. In addition to prepared institutional catering, our food trading division supplies high volume agricultural commodities including basmati rice, wheat flour, pulses, cooking oils, and bulk Halal proteins directly to commercial institutions.",
   },
 ];
 
@@ -462,7 +462,7 @@ export default function NFSHomePage() {
               <SectionHeading className="mb-6">Nourishing Pakistan&apos;s Workforce, Patients &amp; Students</SectionHeading>
 
               <p className="text-sm sm:text-base font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                National Food Services (NFS) delivers nourishing, hygienic, and scalable food management programs for corporate campuses, hospital networks, universities, and industrial sites. Our certified central kitchen network, registered dietitians, and refrigerated cold-chain distribution ensure delicious, consistent, and safe meals 365 days a year.
+                National Food Services (NFS) delivers nourishing, hygienic, and scalable food management programs for corporate campuses, hospital networks, universities, and industrial sites. Our certified central kitchen network, registered dietitians, and refrigerated cold chain distribution ensure delicious, consistent, and safe meals 365 days a year.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
@@ -663,9 +663,9 @@ export default function NFSHomePage() {
         <div className="w-full max-w-[1400px] mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Disciplined Methodology</SectionLabel>
-            <SectionHeading center className="mb-4">6-Stage Culinary &amp; Hygiene Lifecycle</SectionHeading>
+            <SectionHeading center className="mb-4">6 Stage Culinary &amp; Hygiene Lifecycle</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              From initial dietary audit and tasting sessions to unbroken cold-chain logistics, thermal bedside serving, and daily ATP swab verification.
+              From initial dietary audit and tasting sessions to unbroken cold chain logistics, thermal bedside serving, and daily ATP swab verification.
             </p>
           </div>
 

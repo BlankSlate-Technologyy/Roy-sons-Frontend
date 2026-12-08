@@ -26,8 +26,8 @@ import {
 const SUSTAINABILITY_STATS = [
   { value: "500K+", label: "Liters Fossil Fuel\nDisplaced Annually", icon: Zap },
   { value: "1,200+", label: "Metric Tons CO2\nMitigated Each Year", icon: Leaf },
-  { value: "100%", label: "Solar-Coupled Clean\nCharging Integration", icon: Sun },
-  { value: "6,000+", label: "Battery Lifecycles via\nLiquid-Cooled BESS", icon: Battery },
+  { value: "100%", label: "Solar Coupled Clean\nCharging Integration", icon: Sun },
+  { value: "6,000+", label: "Battery Lifecycles via\nLiquid Cooled BESS", icon: Battery },
 ];
 
 const SUSTAINABILITY_PILLARS = [
@@ -37,38 +37,38 @@ const SUSTAINABILITY_PILLARS = [
     desc: "Transport emissions account for a major share of severe winter smog across Lahore, Multan, Faisalabad, and Karachi. Electrifying buses, fleets, and commuters eliminates tailpipe PM2.5 and NOx at the source.",
     features: [
       "Zero tailpipe particulate matter (PM2.5) and greenhouse gas emissions",
-      "Direct support for Punjab & Sindh electric mass-transit decarbonization",
-      "Verified annual ESG carbon-offset reports for corporate station hosts",
+      "Direct support for Punjab & Sindh electric mass transit decarbonization",
+      "Verified annual ESG carbon offset reports for corporate station hosts",
     ],
   },
   {
     icon: Sun,
-    title: "100% Solar-Coupled Autonomous Microgrids",
-    desc: "Combining bifacial photovoltaic canopies with containerized LFP battery storage allows GTX stations to deliver pure solar electricity—slashing dependence on imported furnace oil and diesel backup generators.",
+    title: "100% Solar Coupled Autonomous Microgrids",
+    desc: "Combining bifacial photovoltaic canopies with containerized LFP battery storage allows GTX stations to deliver pure solar electricity, slashing dependence on imported furnace oil and diesel backup generators.",
     features: [
-      "Direct DC-coupled solar charging minimizing electrical conversion losses",
+      "Direct DC coupled solar charging minimizing electrical conversion losses",
       "Eliminates diesel generator noise and exhaust at motorway service hubs",
-      "Net-metering export of surplus daytime green power to host facilities",
+      "Net metering export of surplus daytime green power to host facilities",
     ],
   },
   {
     icon: Battery,
-    title: "Circular Battery Lifecycle & Second-Life BESS",
-    desc: "Aligned with Pakistan's NEV Policy 2025–2030 battery stewardship guidelines, we test and repurpose retired automotive lithium packs into stationary BESS units before closed-loop recycling.",
+    title: "Circular Battery Lifecycle & Second Life BESS",
+    desc: "Aligned with Pakistan's NEV Policy 2025 to 2030 battery stewardship guidelines, we test and repurpose retired automotive lithium packs into stationary BESS units before closed loop recycling.",
     features: [
-      "Extends lithium battery useful life by 8–10+ years in stationary storage",
-      "Closed-loop recovery partnerships for lithium, iron, and copper fractions",
+      "Extends lithium battery useful life by 8 to 10+ years in stationary storage",
+      "Closed loop recovery partnerships for lithium, iron, and copper fractions",
       "Zero hazardous battery disposal in municipal or industrial landfills",
     ],
   },
   {
     icon: LineChart,
-    title: "Smart Peak-Shaving & DISCO Grid Stability",
-    desc: "Our AI-driven Dynamic Load Management (DLM) and off-peak battery buffering protect regional feeders during peak summer demand while optimizing host economics under NEPRA EVCS tariffs.",
+    title: "Smart Peak Shaving & DISCO Grid Stability",
+    desc: "Our AI driven Dynamic Load Management (DLM) and off peak battery buffering protect regional feeders during peak summer demand while optimizing host economics under NEPRA EVCS tariffs.",
     features: [
       "Eliminates sudden feeder voltage sags during simultaneous fast charges",
-      "Automated reactive power control and power-factor correction",
-      "Nighttime off-peak charging buffering lowering overall grid stress",
+      "Automated reactive power control and power factor correction",
+      "Nighttime off peak charging buffering lowering overall grid stress",
     ],
   },
 ];
@@ -87,13 +87,13 @@ export default function GTXSustainabilityPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
-              <SectionLabel>Zero-Emission Clean Tech &amp; ESG</SectionLabel>
+              <SectionLabel>Zero Emission Clean Tech &amp; ESG</SectionLabel>
 
               <h1
                 className="text-3xl sm:text-4xl lg:text-[46px] font-black tracking-tight leading-[1.12] uppercase mb-5"
                 style={{ color: theme.charcoal }}
               >
-                Zero-Emission Mobility &amp;{" "}
+                Zero Emission Mobility &amp;{" "}
                 <span style={{ color: theme.primary }}>Clean Air For Pakistan</span>
               </h1>
 
@@ -101,7 +101,7 @@ export default function GTXSustainabilityPage() {
                 className="text-base sm:text-lg font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                At German Technology Xpert (GTX), climate resilience drives every engineering decision. Through solar-coupled fast charging corridors, circular LFP battery storage, and zero-emission e-bus depots, we help Pakistan cut imported oil bills and reclaim breathable skies.
+                At German Technology Xpert (GTX), climate resilience drives every engineering decision. Through solar coupled fast charging corridors, circular LFP battery storage, and zero emission e bus depots, we help Pakistan cut imported oil bills and reclaim breathable skies.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -147,7 +147,7 @@ export default function GTXSustainabilityPage() {
                       Clean Mobility Ecosystem
                     </p>
                     <p className="text-sm sm:text-[15px] font-bold" style={{ color: theme.charcoal }}>
-                      100% Solar-Coupled EV Fast Charging · LFP BESS
+                      100% Solar Coupled EV Fast Charging · LFP BESS
                     </p>
                   </div>
                 </div>
@@ -280,7 +280,7 @@ export default function GTXSustainabilityPage() {
                 From Imported Fuel Burden To Indigenous Clean Power
               </h3>
               <p className="text-base font-medium leading-relaxed mb-5" style={{ color: theme.textMuted }}>
-                Transitioning 30% of Pakistan&apos;s new vehicles to electric power by 2030 unlocks over $1 billion in annual petroleum import savings while slashing urban respiratory smog. GTX pairs high-efficiency solar arrays with LFP battery storage so every fast charge multiplies national energy independence.
+                Transitioning 30% of Pakistan&apos;s new vehicles to electric power by 2030 unlocks over $1 billion in annual petroleum import savings while slashing urban respiratory smog. GTX pairs high efficiency solar arrays with LFP battery storage so every fast charge multiplies national energy independence.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -296,7 +296,7 @@ export default function GTXSustainabilityPage() {
                 </div>
                 <div className="p-4 rounded-2xl border bg-slate-50" style={{ borderColor: theme.border }}>
                   <Leaf size={20} className="text-[#16A34A] mb-2" />
-                  <p className="text-lg font-black" style={{ color: theme.charcoal }}>Net-Zero</p>
+                  <p className="text-lg font-black" style={{ color: theme.charcoal }}>Net Zero</p>
                   <p className="text-xs font-bold uppercase text-slate-500">2060 Mobility Goal</p>
                 </div>
               </div>
@@ -320,7 +320,7 @@ export default function GTXSustainabilityPage() {
                 Deploy Green Solar EV Stations At Your Enterprise
               </h2>
               <p className="text-sm sm:text-base font-medium max-w-xl text-slate-300">
-                Receive lifecycle carbon-offset projections, clean energy certification, and solar-plus-BESS deployment proposals.
+                Receive lifecycle carbon offset projections, clean energy certification, and solar plus BESS deployment proposals.
               </p>
             </div>
 

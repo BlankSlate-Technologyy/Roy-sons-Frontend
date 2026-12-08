@@ -51,7 +51,7 @@ export const NAV_LINKS = [
 
 export const FOOTER_SERVICES = [
   { label: "Residential Communities & Villas", href: "/group-companies/swiss-homes/projects?category=Residential%20Villas" },
-  { label: "High-Rise Luxury Apartments", href: "/group-companies/swiss-homes/projects?category=Luxury%20Apartments" },
+  { label: "High Rise Luxury Apartments", href: "/group-companies/swiss-homes/projects?category=Luxury%20Apartments" },
   { label: "Commercial Towers & Business Arcades", href: "/group-companies/swiss-homes/projects?category=Commercial%20Plazas" },
   { label: "Master Planning & Civil Works", href: "/group-companies/swiss-homes/services#master-planning" },
   { label: "Property Investment & ROI Advisory", href: "/group-companies/swiss-homes/services#investment" },
@@ -310,7 +310,7 @@ export function SwissHomesFooter() {
             </Link>
 
             <p className="text-sm sm:text-[15px] font-medium leading-relaxed mb-5 text-slate-600">
-              A premier real estate developer and master community builder creating luxury residential villas, high-rise apartment towers, commercial business arcades, and sustainable gated communities across Pakistan.
+              A premier real estate developer and master community builder creating luxury residential villas, high rise apartment towers, commercial business arcades, and sustainable gated communities across Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-2">
@@ -422,7 +422,7 @@ const createInitialModalForm = (preselectedProperty) => ({
   propertyId: preselectedProperty?.id || "villa-swiss-enclave-1kanal",
   propertyTitle: preselectedProperty?.title || "Swiss Enclave 1 Kanal Executive Smart Villa",
   inquiryType: "Schedule Site Visit",
-  buyerType: "End-User Family Residence",
+  buyerType: "End User Family Residence",
   fullName: "",
   phone: "",
   email: "",
@@ -606,7 +606,7 @@ export function PropertyInquiryModal({ isOpen, onClose, preselectedProperty = nu
                 >
                   {PROPERTY_LISTINGS.map((p) => (
                     <option key={p.id} value={p.title}>
-                      [{p.category}] {p.title} — {p.price}
+                      [{p.category}] {p.title} · {p.price}
                     </option>
                   ))}
                 </select>
@@ -635,7 +635,7 @@ export function PropertyInquiryModal({ isOpen, onClose, preselectedProperty = nu
                     className="w-full px-3.5 py-2.5 rounded-xl border text-sm font-medium focus:ring-1 focus:ring-[#B01B2E]"
                     style={{ borderColor: theme.border }}
                   >
-                    <option value="End-User Family Residence">End-User Family Residence</option>
+                    <option value="End User Family Residence">End User Family Residence</option>
                     <option value="Overseas Pakistani Investor">Overseas Pakistani Investor</option>
                     <option value="Commercial Business Owner">Commercial Business Owner</option>
                     <option value="Corporate Enterprise">Corporate Enterprise Buyer</option>

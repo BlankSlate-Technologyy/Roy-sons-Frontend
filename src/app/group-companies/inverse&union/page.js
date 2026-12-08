@@ -61,14 +61,14 @@ import {
 const HERO_SLIDES = [
   {
     image: "/inverseunion/hero_maritime_freight.jpg",
-    tag: "Deep-Sea Maritime Container Lines",
-    title: "45,000+ Annual TEUs · Tier-1 Carrier Allocations · Global Hubs",
-    metric: "12 - 35 Days Reliable Sea Transit",
+    tag: "Deep Sea Maritime Container Lines",
+    title: "45,000+ Annual TEUs · Tier 1 Carrier Allocations · Global Hubs",
+    metric: "12 to 35 Days Reliable Sea Transit",
     href: "/group-companies/inverse&union/solutions",
   },
   {
     image: "/inverseunion/global_sourcing_warehouse.jpg",
-    tag: "High-Tech Industrial Sourcing",
+    tag: "High Tech Industrial Sourcing",
     title: "Direct OEM Procurement · 120+ Source Countries · Zero Middlemen",
     metric: "Verified EN 10204 3.2 Inspection",
     href: "/group-companies/inverse&union/solutions",
@@ -76,8 +76,8 @@ const HERO_SLIDES = [
   {
     image: "/inverseunion/air_cargo_logistics.jpg",
     tag: "Priority Air Cargo Express Charter",
-    title: "Boeing 747-8F & 777F Freighters · AOG Flight Critical Spares",
-    metric: "24 - 72 Hours Global Touchdown",
+    title: "Boeing 747 8F & 777F Freighters · AOG Flight Critical Spares",
+    metric: "24 to 72 Hours Global Touchdown",
     href: "/group-companies/inverse&union/solutions",
   },
   {
@@ -89,7 +89,7 @@ const HERO_SLIDES = [
   },
   {
     image: "/inverseunion/cold_chain_pharma.jpg",
-    tag: "Validated Pharmaceutical Cold-Chain",
+    tag: "Validated Pharmaceutical Cold Chain",
     title: "-80°C Cryogenic & +2°C to +8°C Active Reefer Containers",
     metric: "100% Continuous IoT Temperature Audit",
     href: "/group-companies/inverse&union/solutions",
@@ -196,7 +196,7 @@ export default function InverseUnionHomePage() {
                 className="text-base sm:text-lg font-medium leading-relaxed mb-8 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Welcome to Inverse and Union Trading. We deliver mission-critical global sourcing, multi-modal container logistics, raw material procurement, customs tariff optimization, and structured trade finance across 120+ verified partner nations. Connecting your enterprise directly to verified global manufacturers.
+                Welcome to Inverse and Union Trading. We deliver mission critical global sourcing, multi modal container logistics, raw material procurement, customs tariff optimization, and structured trade finance across 120+ verified partner nations. Connecting your enterprise directly to verified global manufacturers.
               </p>
 
               {/* Action Buttons */}
@@ -374,7 +374,7 @@ export default function InverseUnionHomePage() {
             <SectionLabel center>Core Capabilities</SectionLabel>
             <SectionHeading center>Global Procurement &amp; Trade Architecture</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-4" style={{ color: theme.textMuted }}>
-              From securing primary mill allocations to multi-modal ocean chartering, we engineer resilient supply chains backed by strict Pre-Shipment Inspection (PSI) and UCP 600 trade finance.
+              From securing primary mill allocations to multi modal ocean chartering, we engineer resilient supply chains backed by strict Pre Shipment Inspection (PSI) and UCP 600 trade finance.
             </p>
           </div>
 
@@ -561,7 +561,7 @@ export default function InverseUnionHomePage() {
                 >
                   <div>
                     <span className="text-sm font-black uppercase tracking-tight block">
-                      {term.code} — {term.name}
+                      {term.code} · {term.name}
                     </span>
                     <span className={`text-xs font-medium ${activeIncotermTab === term.code ? "text-sky-200" : "text-slate-500"}`}>
                       Named Place: {term.namedPlace}
@@ -584,7 +584,7 @@ export default function InverseUnionHomePage() {
               </div>
 
               <h3 className="text-xl sm:text-2xl font-black uppercase tracking-tight mb-4" style={{ color: theme.navyDark }}>
-                {selectedIncoterm.code} — {selectedIncoterm.name} ({selectedIncoterm.namedPlace})
+                {selectedIncoterm.code} · {selectedIncoterm.name} ({selectedIncoterm.namedPlace})
               </h3>
 
               <div className="space-y-4 mb-6">
@@ -638,9 +638,9 @@ export default function InverseUnionHomePage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Methodology</SectionLabel>
-            <SectionHeading center>6-Step Global Procurement Pipeline</SectionHeading>
+            <SectionHeading center>6 Step Global Procurement Pipeline</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
-              From supplier factory audit to door-to-door bonded delivery, every consignment is protected by international quality inspections and marine insurance.
+              From supplier factory audit to door to door bonded delivery, every consignment is protected by international quality inspections and marine insurance.
             </p>
           </div>
 
@@ -754,14 +754,14 @@ export default function InverseUnionHomePage() {
                 Request International Procurement &amp; Freight Feasibility
               </h2>
               <p className="text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                Whether you need to import complex industrial capital machinery, charter bulk ocean commodity vessels, or structure an international Letter of Credit (LC), our global trade specialists will prepare a comprehensive landed-cost proforma.
+                Whether you need to import complex industrial capital machinery, charter bulk ocean commodity vessels, or structure an international Letter of Credit (LC), our global trade specialists will prepare a comprehensive landed cost proforma.
               </p>
 
               <div className="space-y-3 mb-8">
                 {[
                   "Direct OEM factory pricing across 120+ verified countries",
-                  "Certified third-party pre-shipment inspection (SGS / TUV)",
-                  "Multi-modal ocean, air charter, and overland customs clearance",
+                  "Certified third party pre shipment inspection (SGS / TUV)",
+                  "Multi modal ocean, air charter, and overland customs clearance",
                   "UCP 600 compliant trade finance, LC structuring, and currency hedging",
                 ].map((point, idx) => (
                   <div key={idx} className="flex items-center gap-3 text-xs sm:text-sm font-bold" style={{ color: theme.navyDark }}>
@@ -773,7 +773,7 @@ export default function InverseUnionHomePage() {
 
               <div className="p-4 rounded-2xl border bg-sky-50/50 text-xs font-bold flex items-center justify-between" style={{ borderColor: theme.border }}>
                 <span style={{ color: theme.navyDark }}>Direct Trade Desk: +92 (51) 844-3150</span>
-                <span className="text-[#0080FF]">24-Hour International Proforma Dispatch</span>
+                <span className="text-[#0080FF]">24 Hour International Proforma Dispatch</span>
               </div>
             </div>
 
@@ -782,7 +782,7 @@ export default function InverseUnionHomePage() {
               <h3 className="text-lg font-black uppercase tracking-tight mb-1" style={{ color: theme.navyDark }}>
                 Trade Quote Request
               </h3>
-              <p className="text-xs text-slate-500 mb-6">Submit details regarding your commodity or cargo to receive an initial landed-cost quote within 24 hours.</p>
+              <p className="text-xs text-slate-500 mb-6">Submit details regarding your commodity or cargo to receive an initial landed cost quote within 24 hours.</p>
 
               {tradeSubmitted ? (
                 <div className="text-center py-8 px-4 space-y-4">
@@ -884,8 +884,8 @@ export default function InverseUnionHomePage() {
                     >
                       <option>Industrial Machinery &amp; Capital Equipment</option>
                       <option>Bulk Commodities &amp; Raw Materials (Grains/Urea/Polymers)</option>
-                      <option>Global Multi-Modal Ocean &amp; Air Freight Logistics</option>
-                      <option>Pharmaceutical &amp; Cold-Chain Sourcing (APIs)</option>
+                      <option>Global Multi Modal Ocean &amp; Air Freight Logistics</option>
+                      <option>Pharmaceutical &amp; Cold Chain Sourcing (APIs)</option>
                       <option>Strategic Government &amp; Defense Procurement</option>
                       <option>Trade Finance &amp; Letter of Credit (LC) Structuring</option>
                     </select>

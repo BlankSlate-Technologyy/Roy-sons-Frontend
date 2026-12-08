@@ -460,7 +460,7 @@ export default function NationalMinesIndustryDetailPage({ params }) {
                 HAVE A FACILITY IN THIS SECTOR?
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold leading-tight text-white">
-                Get An Industry-Tailored Mineral Supply Plan
+                Get An Industry Tailored Mineral Supply Plan
               </h2>
               <p className="text-sm sm:text-base font-normal leading-relaxed text-slate-200">
                 We provide custom crushing, chemical assays, and guaranteed volume logistics engineered specifically for your manufacturing lines.

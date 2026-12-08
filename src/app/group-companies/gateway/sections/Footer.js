@@ -74,7 +74,7 @@ export default function Footer() {
               className="text-sm font-medium"
               style={{ color: "rgba(255,255,255,0.7)" }}
             >
-              Let our experts handle the complexity — so you can focus on growth.
+              Let our experts handle the complexity, so you can focus on growth.
             </p>
           </div>
           <a

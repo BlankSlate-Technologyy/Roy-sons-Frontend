@@ -98,7 +98,7 @@ const ABOUT_STATS = [
 const WHY_CHOOSE_PILLARS = [
   {
     title: "Regulatory Expertise",
-    desc: "In-depth understanding of national and international drug regulatory authorities, including DRAP, FDA, and EMA guidelines.",
+    desc: "In depth understanding of national and international drug regulatory authorities, including DRAP, FDA, and EMA guidelines.",
     icon: ShieldCheck,
   },
   {
@@ -122,13 +122,13 @@ const WHY_CHOOSE_PILLARS = [
     icon: FileText,
   },
   {
-    title: "Client-Focused Consultancy",
+    title: "Client Focused Consultancy",
     desc: "Customized regulatory advisory aligned with your specific business goals, operational scale, and market expansion timelines.",
     icon: Users,
   },
   {
     title: "Professional & Confidential Service",
-    desc: "Strict adherence to non-disclosure protocols and professional ethics, ensuring your proprietary formulations and trade secrets are completely secure.",
+    desc: "Strict adherence to non disclosure protocols and professional ethics, ensuring your proprietary formulations and trade secrets are completely secure.",
     icon: Lock,
   },
 ];
@@ -167,22 +167,22 @@ export default function GatewayAboutPage() {
     >
       <style>{`
         @keyframes sectionFadeUp {
-          from {
-            opacity: 0;
-            transform: translateY(45px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-        .section-animate {
-          opacity: 0;
-          will-change: transform, opacity;
-        }
-        .animate-section-fade {
-          animation: sectionFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
+ from {
+ opacity: 0;
+ transform: translateY(45px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+ .section animate {
+ opacity: 0;
+ will change: transform, opacity;
+ }
+ .animate section fade {
+ animation: sectionFadeUp 0.85s cubic bezier(0.16, 1, 0.3, 1) forwards;
+ }
       `}</style>
 
       {/* Navbar */}
@@ -377,7 +377,7 @@ export default function GatewayAboutPage() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 pt-6 border-t" style={{ borderColor: COLORS.border }}>
                 {[
                   { title: "Regulatory Depth", subtitle: "National & Global Standards" },
-                  { title: "Industry Insight", subtitle: "Practical Real-World Focus" },
+                  { title: "Industry Insight", subtitle: "Practical Real World Focus" },
                   { title: "Client Success", subtitle: "Dependable Outcomes" },
                 ].map((item) => (
                   <div key={item.title} className="p-3 rounded-xl bg-slate-50 border" style={{ borderColor: COLORS.border }}>
@@ -557,8 +557,8 @@ export default function GatewayAboutPage() {
                   style={{ color: COLORS.textGray }}
                 >
                   To become a trusted regulatory consultancy partner for pharmaceutical
-                  organizations by delivering professional expertise, dependable guidance,
-                  and compliance-focused solutions.
+ organizations by delivering professional expertise, dependable guidance,
+ and compliance focused solutions.
                 </p>
               </div>
 
@@ -597,8 +597,8 @@ export default function GatewayAboutPage() {
               Why Choose Gateway?
             </h2>
             <p className="text-base font-medium" style={{ color: COLORS.textGray }}>
-              Dedicated capabilities and high-trust methodologies designed to protect and
-              accelerate your pharmaceutical endeavors.
+              Dedicated capabilities and high trust methodologies designed to protect and
+ accelerate your pharmaceutical endeavors.
             </p>
           </div>
 

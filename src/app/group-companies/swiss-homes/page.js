@@ -84,7 +84,7 @@ const CATEGORIES = [
 const FAQS = [
   {
     q: "What types of real estate projects does Swiss Homes develop?",
-    a: "Swiss Homes develops turnkey luxury residential villas (5 Marla to 2 Kanal), luxury high-rise apartment towers and penthouses, master-planned gated housing societies, country agro farmhouses, and prime commercial corporate plazas across Lahore, Islamabad, and Rawalpindi.",
+    a: "Swiss Homes develops turnkey luxury residential villas (5 Marla to 2 Kanal), luxury high rise apartment towers and penthouses, master planned gated housing societies, country agro farmhouses, and prime commercial corporate plazas across Lahore, Islamabad, and Rawalpindi.",
   },
   {
     q: "Are Swiss Homes housing societies and projects legally approved?",
@@ -92,15 +92,15 @@ const FAQS = [
   },
   {
     q: "Do you offer flexible installment plans for villas and plots?",
-    a: "Yes. We offer flexible 18 to 36-month interest-free installment plans with as low as 10% to 25% down payment. Bank home financing is also pre-approved through premier financial institutions for up to 20 years.",
+    a: "Yes. We offer flexible 18 to 36 month interest free installment plans with as low as 10% to 25% down payment. Bank home financing is also pre approved through premier financial institutions for up to 20 years.",
   },
   {
     q: "Can overseas Pakistanis purchase and manage properties remotely?",
-    a: "Absolutely. Swiss Homes has a dedicated Overseas Client Liaison Desk offering digital virtual video walkthroughs, secure international wire transfers, embassy-attested power of attorney facilitation, and guaranteed rental management programs.",
+    a: "Absolutely. Swiss Homes has a dedicated Overseas Client Liaison Desk offering digital virtual video walkthroughs, secure international wire transfers, embassy attested power of attorney facilitation, and guaranteed rental management programs.",
   },
   {
     q: "How can I schedule a private site visit to a villa or housing sector?",
-    a: "You can click the 'Inquire Property' button to select your preferred date, or contact our Senior Property Relationship Desk at 0092-42-38924737 / WhatsApp at 0092-304-7527498. Chauffeur-driven site visits can be arranged from our Lahore or Islamabad offices.",
+    a: "You can click the 'Inquire Property' button to select your preferred date, or contact our Senior Property Relationship Desk at 0092-42-38924737 / WhatsApp at 0092-304-7527498. Chauffeur driven site visits can be arranged from our Lahore or Islamabad offices.",
   },
 ];
 
@@ -298,7 +298,7 @@ export default function SwissHomesHomePage() {
                   Direct Real Estate Sales Desk
                 </p>
                 <p className="text-xs sm:text-sm text-slate-600 font-medium">
-                  Smart Villas · High-Rise Penthouses · Gated Societies · 100% Legal Title
+                  Smart Villas · High Rise Penthouses · Gated Societies · 100% Legal Title
                 </p>
               </div>
             </div>
@@ -550,7 +550,7 @@ export default function SwissHomesHomePage() {
               Real Estate Development &amp; <span style={{ color: theme.red }}>Civil Engineering</span>
             </SectionHeading>
             <p className="text-base font-medium leading-relaxed text-slate-600">
-              We design, develop, and construct sustainable master communities and high-value properties that appreciate over generations.
+              We design, develop, and construct sustainable master communities and high value properties that appreciate over generations.
             </p>
           </div>
 
@@ -606,7 +606,7 @@ export default function SwissHomesHomePage() {
                 Engineered For Generational Security &amp; Capital Growth
               </h2>
               <p className="text-base text-slate-200 font-medium leading-relaxed mb-6">
-                Every Swiss Homes community is built upon four non-negotiable fundamentals: underground walk-in utility tunnels, seismic-engineered structures, solar microgrids, and 100% legal regulatory titles.
+                Every Swiss Homes community is built upon four non negotiable fundamentals: underground walk in utility tunnels, seismic engineered structures, solar microgrids, and 100% legal regulatory titles.
               </p>
 
               <button
@@ -704,7 +704,7 @@ export default function SwissHomesHomePage() {
           </h2>
 
           <p className="text-slate-200 text-base sm:text-lg leading-relaxed mb-7 max-w-2xl mx-auto">
-            Whether you are looking to move into a custom 1 Kanal smart villa, invest in high-yield commercial property, or purchase a countryside farmhouse, our advisory team is at your service.
+            Whether you are looking to move into a custom 1 Kanal smart villa, invest in high yield commercial property, or purchase a countryside farmhouse, our advisory team is at your service.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">

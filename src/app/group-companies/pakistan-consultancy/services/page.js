@@ -40,27 +40,27 @@ const ALL_SERVICES = [
     id: "strategy",
     title: "Strategic Advisory & Public Policy Development",
     subtitle: "Corporate Roadmaps, Organizational Restructuring & Policy Reform",
-    desc: "Formulating actionable long-term corporate blueprints, restructuring institutional entities, eliminating operational bottlenecks, and advising sovereign ministries on economic governance.",
+    desc: "Formulating actionable long term corporate blueprints, restructuring institutional entities, eliminating operational bottlenecks, and advising sovereign ministries on economic governance.",
     image: "/images/pakconsult/service_strategy.jpg",
     tag: "Corporate Advisory",
     icon: Briefcase,
     deliverables: [
       "Corporate strategic growth roadmaps aligning commercial goals with macroeconomic market realities",
-      "Business Process Re-Engineering (BPR) to eliminate administrative overhead and accelerate delivery",
+      "Business Process Re Engineering (BPR) to eliminate administrative overhead and accelerate delivery",
       "Organizational design, grading structures, and balanced scorecard KPI frameworks",
       "Sovereign policy papers, statutory whitepapers, and regulatory impact analyses",
     ],
   },
   {
     id: "feasibility",
-    title: "Techno-Economic Feasibility Studies",
-    subtitle: "Bankable Financial Models, Geotechnical Sizing & PC-I Formulations",
-    desc: "Developing bankable techno-economic feasibility studies, demand forecast regressions, financial NPV/IRR evaluations, and PC-I / PC-II documents compliant with Planning Commission guidelines.",
+    title: "Techno Economic Feasibility Studies",
+    subtitle: "Bankable Financial Models, Geotechnical Sizing & PC I Formulations",
+    desc: "Developing bankable techno economic feasibility studies, demand forecast regressions, financial NPV/IRR evaluations, and PC I / PC II documents compliant with Planning Commission guidelines.",
     image: "/images/pakconsult/service_feasibility.jpg",
     tag: "Bankable Feasibility",
     icon: FileSearch,
     deliverables: [
-      "Rigorous 20-year dynamic financial models with sensitivity analysis and debt service coverage (DSCR)",
+      "Rigorous 20 year dynamic financial models with sensitivity analysis and debt service coverage (DSCR)",
       "Comprehensive market demand sizing, competitor benchmarking, and pricing elasticity studies",
       "Technical engineering viability reviews and site geotechnical/infrastructure suitability",
       "Environmental Impact Assessment (EIA) and Initial Environmental Examination (IEE) filings",
@@ -70,44 +70,44 @@ const ALL_SERVICES = [
     id: "pmo",
     title: "Project Management Office (PMO) Setup & Governance",
     subtitle: "Enterprise PMO Frameworks, Cost Telemetry & Quality Audits",
-    desc: "Setting up institutional Project Management Offices (PMO) equipped with standardized operating procedures, earned value management (EVM), and real-time digital monitoring dashboards.",
+    desc: "Setting up institutional Project Management Offices (PMO) equipped with standardized operating procedures, earned value management (EVM), and real time digital monitoring dashboards.",
     image: "/images/pakconsult/service_pmo.jpg",
     tag: "Enterprise PMO",
     icon: BarChart3,
     deliverables: [
       "Centralized PMO charters and standardized operating procedures (SOPs) for capital programs",
-      "Digital executive dashboards with real-time earned value and capital expenditure telemetry",
-      "On-site independent engineering oversight conducting contractor milestone verification",
-      "Contract close-out, punch-list audit resolution, and post-completion performance reviews",
+      "Digital executive dashboards with real time earned value and capital expenditure telemetry",
+      "On site independent engineering oversight conducting contractor milestone verification",
+      "Contract close out, punch list audit resolution, and post completion performance reviews",
     ],
   },
   {
     id: "investment",
     title: "Investment Structuring & PPP Concessions",
     subtitle: "BOT Models, Viability Gap Funding & Sovereign Guarantees",
-    desc: "Structuring bankable Public-Private Partnership (PPP) concessions, financial models, risk sharing mechanisms, and institutional capital syndication for sovereign and private clients.",
+    desc: "Structuring bankable Public Private Partnership (PPP) concessions, financial models, risk sharing mechanisms, and institutional capital syndication for sovereign and private clients.",
     image: "/images/pakconsult/service_investment.jpg",
     tag: "Transaction Advisory",
     icon: PiggyBank,
     deliverables: [
-      "Build-Operate-Transfer (BOT) and DBFOM concession agreements for transport & municipal assets",
+      "Build Operate Transfer (BOT) and DBFOM concession agreements for transport & municipal assets",
       "Viability Gap Funding (VGF) modeling and government sovereign guarantee structuring",
       "Bankable Information Memorandums (IM) for commercial banks and international DFIs",
-      "Financial close coordination, tariff optimization, and debt-equity structuring",
+      "Financial close coordination, tariff optimization, and debt equity structuring",
     ],
   },
   {
     id: "infrastructure",
     title: "Infrastructure & Engineering Advisory",
     subtitle: "FIDIC Administration, Civil Master Planning & Independent Engineer",
-    desc: "Providing end-to-end technical due diligence, infrastructure design validation, contractor pre-qualification, and independent engineer supervision for civil works across Pakistan.",
+    desc: "Providing end to end technical due diligence, infrastructure design validation, contractor pre qualification, and independent engineer supervision for civil works across Pakistan.",
     image: "/images/pakconsult/service_infrastructure.jpg",
     tag: "Civil & Infrastructure",
     icon: HardHat,
     deliverables: [
       "Civil infrastructure master planning, highway alignments, and structural design reviews",
       "FIDIC Red, Yellow, and Silver Book contract drafting and dispute adjudication support",
-      "Contractor pre-qualification scoring under federal and provincial PPRA statutes",
+      "Contractor pre qualification scoring under federal and provincial PPRA statutes",
       "Independent engineer supervision and quality control certification on active job sites",
     ],
   },
@@ -123,7 +123,7 @@ const ALL_SERVICES = [
       "Environmental & Social Impact Assessments (ESIA) compliant with World Bank / IFC standards",
       "Corporate ESG disclosure frameworks and carbon footprint quantification audits",
       "Climate vulnerability assessments and resilient engineering adaptation strategies",
-      "Green building and industrial eco-efficiency roadmaps",
+      "Green building and industrial eco efficiency roadmaps",
     ],
   },
   {
@@ -135,9 +135,9 @@ const ALL_SERVICES = [
     tag: "Hydrology & Water",
     icon: Droplets,
     deliverables: [
-      "Basin-wide hydrological modeling and flood inundation risk mapping",
-      "High-efficiency irrigation design and groundwater sustainability frameworks",
-      "Industrial effluent treatment plant (ETP) techno-economic sizing and regulatory permits",
+      "Basin wide hydrological modeling and flood inundation risk mapping",
+      "High efficiency irrigation design and groundwater sustainability frameworks",
+      "Industrial effluent treatment plant (ETP) techno economic sizing and regulatory permits",
       "Urban stormwater runoff management and rainwater harvesting master plans",
     ],
   },
@@ -150,7 +150,7 @@ const ALL_SERVICES = [
     tag: "SEZ Master Planning",
     icon: Building2,
     deliverables: [
-      "SEZ master land-use planning and industrial cluster value chain analysis",
+      "SEZ master land use planning and industrial cluster value chain analysis",
       "Power, gas, water, and logistics utility demand load calculations and supply strategies",
       "Regulatory filing with the Board of Investment (BOI) for SEZ status and duty exemptions",
       "Financial cash flow modeling and investor tenant leasing fee structures",
@@ -203,7 +203,7 @@ export default function PakConsultServicesPage() {
               Specialized Consulting Practices &amp; Governance
             </h1>
             <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-normal leading-relaxed mb-6 max-w-2xl">
-              From empirical techno-economic feasibility studies and PPP concession structuring to FIDIC contract administration, environmental impact modeling, and turnkey PMO deployment across Pakistan.
+              From empirical techno economic feasibility studies and PPP concession structuring to FIDIC contract administration, environmental impact modeling, and turnkey PMO deployment across Pakistan.
             </p>
             <div className="flex items-center gap-3 text-xs text-slate-300 font-medium">
               <span className="flex items-center gap-1.5">

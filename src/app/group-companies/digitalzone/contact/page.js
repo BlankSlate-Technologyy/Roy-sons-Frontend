@@ -25,7 +25,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Cloud NOC 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Cloud NOC 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -34,16 +34,16 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.tech@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "GovTech Hub",
   },
   {
     city: "Karachi Regional FinTech & Enterprise Solutions Hub",
-    address: "Financial Trade Center, Shahrah-e-Faisal / I.I. Chundrigar Road, Karachi",
+    address: "Financial Trade Center, Shahrah e Faisal / I.I. Chundrigar Road, Karachi",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.tech@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "FinTech Desk",
   },
 ];
@@ -55,7 +55,7 @@ const INITIAL_FORM_STATE = {
   organization: "",
   sector: "Banking, FinTech & Financial Services",
   solution: "Artificial Intelligence & Predictive Machine Learning",
-  scale: "Mid-Market Enterprise System ($25K–$100K+)",
+  scale: "Mid Market Enterprise System ($25K to $100K+)",
   city: "Lahore",
   message: "",
 };
@@ -269,7 +269,7 @@ export default function DigitalZoneContactPage() {
                 <Lock size={19} className="text-[#00A8E8] flex-shrink-0 mt-0.5" />
                 <p className="text-sm text-slate-600 leading-relaxed">
                   <strong className="text-slate-900 block mb-0.5">Intellectual Property &amp; NDA Guarantee:</strong>
-                  All proprietary algorithms, source code, data schemas, and architecture blueprints are protected under strict corporate non-disclosure agreements.
+                  All proprietary algorithms, source code, data schemas, and architecture blueprints are protected under strict corporate non disclosure agreements.
                 </p>
               </div>
             </div>
@@ -380,8 +380,8 @@ export default function DigitalZoneContactPage() {
                         <option value="Artificial Intelligence & Predictive Machine Learning">Artificial Intelligence &amp; ML</option>
                         <option value="Custom Enterprise Software & SaaS Platforms">Custom Enterprise Software &amp; SaaS</option>
                         <option value="Integrated Enterprise Resource Planning (ERP)">Enterprise ERP Systems</option>
-                        <option value="Cloud Migration, DevOps & Multi-Cloud Infrastructure">Cloud Computing &amp; DevOps</option>
-                        <option value="Zero-Trust Cybersecurity & Threat Defense">Zero-Trust Cybersecurity</option>
+                        <option value="Cloud Migration, DevOps & Multi Cloud Infrastructure">Cloud Computing &amp; DevOps</option>
+                        <option value="Zero Trust Cybersecurity & Threat Defense">Zero Trust Cybersecurity</option>
                         <option value="Native iOS, Android & Mobile Applications">Mobile Application Development</option>
                       </select>
                     </div>
@@ -415,10 +415,10 @@ export default function DigitalZoneContactPage() {
                         onChange={(e) => setFormData({ ...formData, scale: e.target.value })}
                         className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm sm:text-[15px] focus:outline-none focus:border-[#00A8E8] focus:ring-2 focus:ring-[#00A8E8]/20 bg-white transition-colors cursor-pointer"
                       >
-                        <option value="Startup / Proof of Concept ($10K–$25K)">Proof of Concept / Pilot ($10K–$25K)</option>
-                        <option value="Mid-Market Enterprise System ($25K–$100K+)">Mid-Market System ($25K–$100K+)</option>
-                        <option value="Enterprise Platform Transformation ($100K–$500K+)">Enterprise Transformation ($100K–$500K+)</option>
-                        <option value="Mega High-Concurrency Infrastructure ($500K+)">&gt; $500K Sovereign / Mega Platform</option>
+                        <option value="Startup / Proof of Concept ($10K to $25K)">Proof of Concept / Pilot ($10K to $25K)</option>
+                        <option value="Mid Market Enterprise System ($25K to $100K+)">Mid Market System ($25K to $100K+)</option>
+                        <option value="Enterprise Platform Transformation ($100K to $500K+)">Enterprise Transformation ($100K to $500K+)</option>
+                        <option value="Mega High Concurrency Infrastructure ($500K+)">&gt; $500K Sovereign / Mega Platform</option>
                       </select>
                     </div>
 

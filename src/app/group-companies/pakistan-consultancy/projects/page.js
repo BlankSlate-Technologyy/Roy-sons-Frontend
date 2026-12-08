@@ -41,12 +41,12 @@ const FLAGSHIP_PROJECTS = [
   {
     name: "National Expressway Network BOT Concession",
     category: "Transport & Infrastructure",
-    location: "Punjab – Sindh Inter-Provincial Corridor",
-    status: "Financial Close – 120km BOT Expressway",
-    desc: "Transaction advisory services structuring Build-Operate-Transfer (BOT) concession agreements, Viability Gap Funding (VGF) modeling, and international investor bidding.",
+    location: "Punjab · Sindh Inter Provincial Corridor",
+    status: "Financial Close · 120km BOT Expressway",
+    desc: "Transaction advisory services structuring Build Operate Transfer (BOT) concession agreements, Viability Gap Funding (VGF) modeling, and international investor bidding.",
     specs: [
-      "Scope: 120km 4-Lane Access-Controlled Expressway",
-      "Model: 25-Year BOT Concession with Revenue-Sharing",
+      "Scope: 120km 4 Lane Access Controlled Expressway",
+      "Model: 25 Year BOT Concession with Revenue Sharing",
       "Governance: FIDIC Silver Book EPC Administration",
       "Financing: Commercial Bank Debt & Sovereign Equity",
     ],
@@ -54,28 +54,28 @@ const FLAGSHIP_PROJECTS = [
     tag: "Transport PPP",
   },
   {
-    name: "Metropolitan Commercial Center & Mixed-Use Complex",
+    name: "Metropolitan Commercial Center & Mixed Use Complex",
     category: "Urban & Commercial",
     location: "Gulberg Commercial Zone, Lahore",
-    status: "Completed – $65M Landmark Development",
-    desc: "Delivered comprehensive techno-economic feasibility, structural engineering validation, zoning approvals, and 20-year financial cash flow modeling for luxury commercial tower.",
+    status: "Completed · $65M Landmark Development",
+    desc: "Delivered comprehensive techno economic feasibility, structural engineering validation, zoning approvals, and 20 year financial cash flow modeling for luxury commercial tower.",
     specs: [
       "Scale: 32-Story Mixed-Use Retail & Corporate Hub",
       "Economics: 22.4% Projected Internal Rate of Return (IRR)",
-      "Approvals: LDA High-Rise Building Regulation Clearances",
+      "Approvals: LDA High Rise Building Regulation Clearances",
       "PMO: Independent Engineer Quality & Safety Oversight",
     ],
     image: "/images/pakconsult/project_commercial.jpg",
     tag: "Commercial Real Estate",
   },
   {
-    name: "300MW Grid-Scale Renewable Solar PV Park",
+    name: "300MW Grid Scale Renewable Solar PV Park",
     category: "Clean Energy",
-    location: "Quaid-e-Azam Solar Park Corridor, Bahawalpur",
-    status: "Tariff Approved – NEPRA Bidding Package",
-    desc: "Financial modeling and tariff petition preparation for 300MW utility-scale solar PV development, including Power Purchase Agreement (PPA) drafting and investor roadshow.",
+    location: "Quaid e Azam Solar Park Corridor, Bahawalpur",
+    status: "Tariff Approved · NEPRA Bidding Package",
+    desc: "Financial modeling and tariff petition preparation for 300MW utility scale solar PV development, including Power Purchase Agreement (PPA) drafting and investor roadshow.",
     specs: [
-      "Capacity: 300MW Grid-Connected Monocrystalline Array",
+      "Capacity: 300MW Grid Connected Monocrystalline Array",
       "Regulatory: NEPRA Competitive Bidding Tariff Filing",
       "Transaction: International Competitive Bidding (ICB) RFP",
       "Impact: 420,000 Tons Annual CO2 Emission Reduction",
@@ -84,29 +84,29 @@ const FLAGSHIP_PROJECTS = [
     tag: "Renewable Energy",
   },
   {
-    name: "National Agro-Industrial Cold Chain & Logistics Hub",
+    name: "National Agro Industrial Cold Chain & Logistics Hub",
     category: "Industrial & SEZ",
-    location: "Multan Agro-Export Corridor",
-    status: "Commissioned – 50,000 Ton Modern Storage",
-    desc: "Techno-economic feasibility, cold chain supply logistics modeling, and PC-I formulation for a state-of-the-art agricultural preservation and export processing center.",
+    location: "Multan Agro Export Corridor",
+    status: "Commissioned · 50,000 Ton Modern Storage",
+    desc: "Techno economic feasibility, cold chain supply logistics modeling, and PC I formulation for a state of the art agricultural preservation and export processing center.",
     specs: [
       "Capacity: 50,000 Ton Controlled Atmosphere Cold Storage",
       "Logistics: Reefer Fleet Routing & Intermodal Connectivity",
       "Sponsor: Provincial Agricultural Marketing Department",
-      "Impact: 35% Reduction in Mango & Citrus Post-Harvest Loss",
+      "Impact: 35% Reduction in Mango & Citrus Post Harvest Loss",
     ],
     image: "/images/pakconsult/project_agro.jpg",
-    tag: "Agro-Logistics",
+    tag: "Agro Logistics",
   },
   {
     name: "Greater Basin Hydrological Risk & Flood Defense Scheme",
     category: "Water & Hydrology",
     location: "Indus River Basin, Southern Punjab",
-    status: "Adopted – World Bank Benchmarked Master Plan",
-    desc: "Hydrological watershed modeling, GIS satellite flood inundation mapping, and engineering design for climate-resilient flood protection dykes and drainage canals.",
+    status: "Adopted · World Bank Benchmarked Master Plan",
+    desc: "Hydrological watershed modeling, GIS satellite flood inundation mapping, and engineering design for climate resilient flood protection dykes and drainage canals.",
     specs: [
       "Coverage: 4,500 sq km River Basin Hydrology Study",
-      "Modeling: 100-Year Return Period Flood Inundation Models",
+      "Modeling: 100 Year Return Period Flood Inundation Models",
       "Standards: World Bank Environmental & Social Framework",
       "Asset: 145km Reinforced Embankment & Spillway Upgrades",
     ],
@@ -117,11 +117,11 @@ const FLAGSHIP_PROJECTS = [
     name: "150MW Coastal Wind Power IPP Transaction",
     category: "Clean Energy",
     location: "Jhimpir Wind Corridor, Sindh",
-    status: "Operational – DFI Co-Financed Asset",
-    desc: "Lenders' technical advisor and economic feasibility consultant for 150MW wind power project, performing wind resource assessments and debt service stress-testing.",
+    status: "Operational · DFI Co Financed Asset",
+    desc: "Lenders' technical advisor and economic feasibility consultant for 150MW wind power project, performing wind resource assessments and debt service stress testing.",
     specs: [
       "Capacity: 150MW Wind Turbine Generator Farm",
-      "Wind Modeling: 3-Year Meteorological Mast Empirical Data",
+      "Wind Modeling: 3 Year Meteorological Mast Empirical Data",
       "Financing: Multilateral DFI & Local Commercial Debt",
       "Grid: 132kV Interconnection Transmission Feasibility",
     ],
@@ -129,15 +129,15 @@ const FLAGSHIP_PROJECTS = [
     tag: "Wind Energy IPP",
   },
   {
-    name: "Metropolitan Transit-Oriented Development & Bus Rapid Transit",
+    name: "Metropolitan Transit Oriented Development & Bus Rapid Transit",
     category: "Transport & Infrastructure",
     location: "Faisalabad Urban Transport Authority",
-    status: "Feasibility Completed – PC-I Approved",
+    status: "Feasibility Completed · PC I Approved",
     desc: "Complete traffic demand forecasting, ridership modeling, environmental impact assessment, and financial viability analysis for 28km dedicated urban mass transit corridor.",
     specs: [
       "Corridor: 28km Dedicated Bus Rapid Transit (BRT) Line",
       "Demand: 180,000 Projected Daily Passenger Trips",
-      "Sovereign: Planning Commission PC-I Documentation",
+      "Sovereign: Planning Commission PC I Documentation",
       "PPP Model: Fleet Procurement & Fare Collection Concession",
     ],
     image: "/images/pakconsult/project_urban.jpg",
@@ -147,11 +147,11 @@ const FLAGSHIP_PROJECTS = [
     name: "Special Economic Zone (SEZ) Turnkey Master Plan",
     category: "Industrial & SEZ",
     location: "M-3 Industrial Corridor, Punjab",
-    status: "BOI Approved – 300-Acre Zone Under Execution",
-    desc: "Delivered complete techno-economic master planning, spatial zoning, captive utility networks, and 20-year financial cash flow modeling approved by Board of Investment (BOI).",
+    status: "BOI Approved · 300 Acre Zone Under Execution",
+    desc: "Delivered complete techno economic master planning, spatial zoning, captive utility networks, and 20 year financial cash flow modeling approved by Board of Investment (BOI).",
     specs: [
-      "Scope: 300-Acre Industrial Master Plan & Feasibility",
-      "Financials: 20-Year Financial IRR / NPV Sensitivity Models",
+      "Scope: 300 Acre Industrial Master Plan & Feasibility",
+      "Financials: 20 Year Financial IRR / NPV Sensitivity Models",
       "Regulatory: Board of Investment Special Economic Zone NOC",
       "Infrastructure: 132kV Substation, Water Treatment & Gas Line",
     ],
@@ -162,12 +162,12 @@ const FLAGSHIP_PROJECTS = [
     name: "Tertiary Healthcare & Medical City Feasibility",
     category: "Urban & Commercial",
     location: "Islamabad Capital Territory",
-    status: "Completed – 500-Bed Super Specialty Complex",
-    desc: "Healthcare economics, medical equipment procurement packaging, architectural functional planning, and public health impact assessment for 500-bed hospital complex.",
+    status: "Completed · 500 Bed Super Specialty Complex",
+    desc: "Healthcare economics, medical equipment procurement packaging, architectural functional planning, and public health impact assessment for 500 bed hospital complex.",
     specs: [
-      "Capacity: 500-Bed Tertiary Teaching Hospital",
-      "Procurement: PPRA-Compliant Medical Equipment Packages",
-      "Economics: 15-Year Financial Sustainability Modeling",
+      "Capacity: 500 Bed Tertiary Teaching Hospital",
+      "Procurement: PPRA Compliant Medical Equipment Packages",
+      "Economics: 15 Year Financial Sustainability Modeling",
       "Governance: Ministry of National Health Services Advisory",
     ],
     image: "/images/pakconsult/project_hospital.jpg",
@@ -211,7 +211,7 @@ export default function PakConsultProjectsPage() {
               Flagship Engagements &amp; Project Portfolio
             </h1>
             <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-normal leading-relaxed mb-6 max-w-2xl">
-              Explore our landmark consulting engagements across special economic zones, public-private partnership highways, renewable energy IPPs, and large-scale urban infrastructure.
+              Explore our landmark consulting engagements across special economic zones, public private partnership highways, renewable energy IPPs, and large scale urban infrastructure.
             </p>
             <div className="flex items-center gap-3 text-xs text-slate-300 font-medium">
               <span className="flex items-center gap-1.5">
@@ -362,7 +362,7 @@ export default function PakConsultProjectsPage() {
                 Structuring Your Next Capital Program?
               </h2>
               <p className="text-sm text-slate-300 leading-relaxed">
-                Connect with our senior partners to discuss project scoping, bankable financial modeling, and FIDIC-compliant execution oversight.
+                Connect with our senior partners to discuss project scoping, bankable financial modeling, and FIDIC compliant execution oversight.
               </p>
             </div>
 

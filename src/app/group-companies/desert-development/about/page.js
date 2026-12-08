@@ -38,24 +38,24 @@ const ABOUT_STATS = [
   { value: "200+", label: "Desert Rehabilitation\nProjects Completed", icon: Globe },
   { value: "5M+", label: "Native Trees\nPlanted Nationwide", icon: Trees },
   { value: "300+", label: "Environmental &\nAgronomy Specialists", icon: Users2 },
-  { value: "30+", label: "Arid & Semi-Arid\nRegions Restored", icon: Compass },
+  { value: "30+", label: "Arid & Semi Arid\nRegions Restored", icon: Compass },
 ];
 
 const CORE_VALUES = [
   {
     icon: Sprout,
     title: "Scientific Ecological Restoration",
-    desc: "Deploying biological soil crumbing, indigenous mycorrhizal inoculants, and native drought-resilient flora to establish self-sustaining ecosystems.",
+    desc: "Deploying biological soil crumbing, indigenous mycorrhizal inoculants, and native drought resilient flora to establish self sustaining ecosystems.",
   },
   {
     icon: Droplets,
     title: "Precision Water Conservation",
-    desc: "Pioneering subsurface drip irrigation, atmospheric moisture harvesting, and solar-powered brackish groundwater desalination.",
+    desc: "Pioneering subsurface drip irrigation, atmospheric moisture harvesting, and solar powered brackish groundwater desalination.",
   },
   {
     icon: Layers,
     title: "GIS & Drone Topography",
-    desc: "Utilizing multispectral satellite imagery, automated seeding drones, and IoT soil moisture sensors for hyper-targeted environmental interventions.",
+    desc: "Utilizing multispectral satellite imagery, automated seeding drones, and IoT soil moisture sensors for hyper targeted environmental interventions.",
   },
   {
     icon: ShieldCheck,
@@ -187,7 +187,7 @@ export default function DesertDevAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-4">Mission Statement</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To reverse desertification and restore degraded arid landscapes through innovative environmental engineering, sustainable water hydrology, large-scale native afforestation, and climate-resilient community infrastructure.
+                  To reverse desertification and restore degraded arid landscapes through innovative environmental engineering, sustainable water hydrology, large scale native afforestation, and climate resilient community infrastructure.
                 </p>
               </div>
 
@@ -195,7 +195,7 @@ export default function DesertDevAboutPage() {
                 <SectionLabel>Ecological Horizon</SectionLabel>
                 <SectionHeading className="mb-4">Our Vision</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be South Asia&apos;s foremost authority in arid land reclamation, recognized globally for pioneering carbon-sequestering green belts, solarized agricultural hubs, and zero-degradation desert masterplans.
+                  To be South Asia&apos;s foremost authority in arid land reclamation, recognized globally for pioneering carbon sequestering green belts, solarized agricultural hubs, and zero degradation desert masterplans.
                 </p>
               </div>
             </div>
@@ -255,7 +255,7 @@ export default function DesertDevAboutPage() {
             <SectionLabel center>Institute Leadership</SectionLabel>
             <SectionHeading center>Environmental Leadership &amp; Engineering Scientists</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
-              Meet our multidisciplinary council of doctorate hydrologists, geoscientists, soil chemists, and agrivoltaic engineers executing national-scale environmental mandates.
+              Meet our multidisciplinary council of doctorate hydrologists, geoscientists, soil chemists, and agrivoltaic engineers executing national scale environmental mandates.
             </p>
           </div>
 

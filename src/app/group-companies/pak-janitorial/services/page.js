@@ -201,7 +201,7 @@ export default function PakMedicalServicesPage() {
               href="/group-companies/pak-janitorial/contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-extrabold text-[#0A2540] bg-white hover:bg-[#F4F8FD] transition-all cursor-pointer shrink-0"
             >
-              <span>Consult Bio-Engineer</span>
+              <span>Consult Bio Engineer</span>
               <ArrowRight size={17} />
             </Link>
           </div>

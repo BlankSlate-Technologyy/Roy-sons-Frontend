@@ -48,17 +48,17 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Droplets,
     title: "Water Conservation",
-    desc: "Solar drip irrigation & laser land grading saving up to 50% groundwater across canal-tail and arid zones.",
+    desc: "Solar drip irrigation & laser land grading saving up to 50% groundwater across canal tail and arid zones.",
   },
   {
     icon: Leaf,
     title: "Soil Health",
-    desc: "Regenerative organic compost, bio-nutrition, and subsoil decompaction restoring depleted farmlands.",
+    desc: "Regenerative organic compost, bio nutrition, and subsoil decompaction restoring depleted farmlands.",
   },
   {
     icon: Sun,
     title: "Renewable Energy",
-    desc: "Zero-emission solar hybrid tube-wells and commercial cattle dairy biogas digesters cutting diesel costs.",
+    desc: "Zero emission solar hybrid tube wells and commercial cattle dairy biogas digesters cutting diesel costs.",
   },
   {
     icon: Shield,
@@ -82,7 +82,7 @@ const FAQS = [
   },
   {
     q: "How can corporate landholders and farmers partner with NAC?",
-    a: "You can submit an inquiry through our Commercial Desk or contact our Lahore headquarters to request on-site soil assays, customized farm layouts, and machinery deployments.",
+    a: "You can submit an inquiry through our Commercial Desk or contact our Lahore headquarters to request on site soil assays, customized farm layouts, and machinery deployments.",
   },
 ];
 
@@ -121,7 +121,7 @@ export default function NationalAgriculturalHomePage() {
             </h1>
 
             <p className="text-base sm:text-lg font-normal leading-relaxed text-slate-100 mb-7 max-w-2xl">
-              National Agricultural Corporation (Pvt) Ltd is an established enterprise modernizing commercial crop cultivation, precision solar irrigation, high-yield dairy genetics, and rural livelihoods across Pakistan.
+              National Agricultural Corporation (Pvt) Ltd is an established enterprise modernizing commercial crop cultivation, precision solar irrigation, high yield dairy genetics, and rural livelihoods across Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5">
@@ -246,14 +246,14 @@ export default function NationalAgriculturalHomePage() {
               </h2>
 
               <p className="text-[15px] sm:text-base font-normal leading-relaxed mb-4" style={{ color: theme.textMuted }}>
-                Modern crop yields depend on precision field preparation. Our fleets of GPS-guided laser land levelers, pneumatic seed drills, high-horsepower 4WD tractors, and automated combine harvesters accelerate turnaround times and cut per-acre field costs by up to 35%.
+                Modern crop yields depend on precision field preparation. Our fleets of GPS guided laser land levelers, pneumatic seed drills, high horsepower 4WD tractors, and automated combine harvesters accelerate turnaround times and cut per acre field costs by up to 35%.
               </p>
 
               <div className="space-y-2.5 mb-5">
                 {[
-                  "GPS satellite-guided laser land leveling eliminating irrigation pooling",
+                  "GPS satellite guided laser land leveling eliminating irrigation pooling",
                   "Pneumatic precision seed drills ensuring uniform germination depth",
-                  "High-capacity grain combine harvesters preventing post-monsoon crop losses",
+                  "High capacity grain combine harvesters preventing post monsoon crop losses",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start gap-2.5">
                     <CheckCircle2 size={18} className="flex-shrink-0 mt-0.5" style={{ color: theme.primaryMid }} />
@@ -313,14 +313,14 @@ export default function NationalAgriculturalHomePage() {
               </h2>
 
               <p className="text-[15px] sm:text-base font-normal leading-relaxed mb-4" style={{ color: theme.textMuted }}>
-                We engineer turnkey commercial dairy farms ranging from 50-cow family herds up to 5,000-cow corporate estates. Incorporating automated electronic milking parlors, rapid bulk milk chillers (below 4°C), and village collection centers, we guarantee export-quality milk hygiene.
+                We engineer turnkey commercial dairy farms ranging from 50 cow family herds up to 5,000 cow corporate estates. Incorporating automated electronic milking parlors, rapid bulk milk chillers (below 4°C), and village collection centers, we guarantee export quality milk hygiene.
               </p>
 
               <div className="space-y-2.5 mb-5">
                 {[
                   "Electronic herringbone & rotary milking parlors with yield meters",
-                  "Direct-expansion SS304 bulk milk chillers arresting bacterial growth",
-                  "TMR feed wagon mixers and high-density corn silage baling systems",
+                  "Direct expansion SS304 bulk milk chillers arresting bacterial growth",
+                  "TMR feed wagon mixers and high density corn silage baling systems",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start gap-2.5">
                     <CheckCircle2 size={18} className="flex-shrink-0 mt-0.5" style={{ color: theme.primaryMid }} />

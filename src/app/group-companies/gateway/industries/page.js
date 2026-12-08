@@ -113,7 +113,7 @@ export default function GatewayIndustriesOverviewPage() {
             <div className="lg:col-span-7 space-y-5" data-aos="fade-right">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider backdrop-blur-md bg-white/10 border border-white/20 text-[#34D399]">
                 <Sparkles size={13} className="text-[#34D399]" />
-                <span>CROSS-SECTOR REGULATORY EXCELLENCE</span>
+                <span>CROSS SECTOR REGULATORY EXCELLENCE</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.15]">
@@ -189,7 +189,7 @@ export default function GatewayIndustriesOverviewPage() {
                 EXPLORE BY SECTOR
               </span>
               <h2 className="text-2xl sm:text-3xl font-black text-[#173F8A]">
-                7 Specialized Healthcare &amp; Life-Science Portfolios
+                7 Specialized Healthcare &amp; Life Science Portfolios
               </h2>
             </div>
 

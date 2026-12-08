@@ -26,7 +26,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Grid Control Desk 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Grid Control Desk 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -35,16 +35,16 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.power@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Capital Power Hub",
   },
   {
     city: "Karachi, Sindh & Thar Energy Corridor Desk",
-    address: "Financial Trade Center, Shahrah-e-Faisal / Port Qasim Industrial, Karachi",
+    address: "Financial Trade Center, Shahrah e Faisal / Port Qasim Industrial, Karachi",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.power@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "South & Thar Desk",
   },
 ];
@@ -55,8 +55,8 @@ const INITIAL_FORM = {
   phone: "",
   organization: "",
   sector: "Heavy Manufacturing & Industrial Complex",
-  solution: "Utility-Scale Solar PV Farm EPC (10MW–100MW)",
-  capacity: "20 MW - 50 MW Required",
+  solution: "Utility Scale Solar PV Farm EPC (10MW to 100MW)",
+  capacity: "20 MW to 50 MW Required",
   city: "Lahore / Central Punjab",
   message: "",
 };
@@ -105,7 +105,7 @@ export default function MaxPowerContactPage() {
           subject: `Power Project: ${formData.solution} (${formData.sector})`,
           message:
             formData.message.trim() ||
-            `Requested ${formData.solution} — Capacity: ${formData.capacity} in ${formData.city} (${formData.sector})`,
+            `Requested ${formData.solution} · Capacity: ${formData.capacity} in ${formData.city} (${formData.sector})`,
           additionalFields: {
             organization: formData.organization.trim(),
             sector: formData.sector,
@@ -169,7 +169,7 @@ export default function MaxPowerContactPage() {
               className="text-base sm:text-lg font-medium leading-relaxed mb-6"
               style={{ color: theme.textMuted }}
             >
-              Whether you are planning a utility-scale solar park, 132kV–500kV NTDC substation, Thar or Chagai mine electrification microgrid, or containerized BESS installation, our PEC C-A engineering team provides turnkey EPC support.
+              Whether you are planning a utility scale solar park, 132kV 500kV NTDC substation, Thar or Chagai mine electrification microgrid, or containerized BESS installation, our PEC C A engineering team provides turnkey EPC support.
             </p>
 
             <div
@@ -288,7 +288,7 @@ export default function MaxPowerContactPage() {
                     Submit Power Project Specifications
                   </h3>
                   <p className="text-sm sm:text-[15px] font-medium text-slate-600 mt-1.5">
-                    Receive single-line diagrams, tariff payback calculations, mining feeder designs, and turnkey EPC pricing models.
+                    Receive single line diagrams, tariff payback calculations, mining feeder designs, and turnkey EPC pricing models.
                   </p>
                 </div>
 
@@ -410,7 +410,7 @@ export default function MaxPowerContactPage() {
                         <option value="Lahore / Central Punjab">Lahore / Central Punjab</option>
                         <option value="Tharparkar / Thar Coalfield, Sindh">Tharparkar / Thar Coalfield (Sindh)</option>
                         <option value="Chagai / Balochistan Mining Belt">Chagai / Balochistan Mining Belt</option>
-                        <option value="Karachi / Gharo-Jhimpir Corridor">Karachi / Gharo-Jhimpir Corridor</option>
+                        <option value="Karachi / Gharo Jhimpir Corridor">Karachi / Gharo Jhimpir Corridor</option>
                         <option value="Salt Range / Khewra & M-3 SEZ">Salt Range / Khewra &amp; M-3 Faisalabad</option>
                         <option value="Bahawalpur / South Punjab">Bahawalpur / South Punjab</option>
                         <option value="Islamabad / KP & Northern Grid">Islamabad / KP &amp; Northern Grid</option>
@@ -429,12 +429,12 @@ export default function MaxPowerContactPage() {
                         className="w-full px-3.5 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#0D7A82] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="Utility-Scale Solar PV Farm EPC (10MW–100MW)">Utility Solar Farm EPC</option>
-                        <option value="132kV / 220kV / 500kV Substation EPC">132kV–500kV Substation &amp; Mine Feeder EPC</option>
+                        <option value="Utility Scale Solar PV Farm EPC (10MW to 100MW)">Utility Solar Farm EPC</option>
+                        <option value="132kV / 220kV / 500kV Substation EPC">132kV 500kV Substation &amp; Mine Feeder EPC</option>
                         <option value="Mining Hybrid Solar + BESS Microgrid">Mining Hybrid Solar + BESS Microgrid</option>
-                        <option value="Industrial Combined-Cycle Gas / Coal Co-Gen">Thermal, Coal &amp; Captive Co-Gen Plant</option>
-                        <option value="Containerized BESS Battery Energy Storage">Grid-Scale BESS Storage (1–50 MWh)</option>
-                        <option value="Medium-Voltage Switchgear & SCADA">MV Switchgear &amp; IEC 61850 SCADA</option>
+                        <option value="Industrial Combined Cycle Gas / Coal Co Gen">Thermal, Coal &amp; Captive Co Gen Plant</option>
+                        <option value="Containerized BESS Battery Energy Storage">Grid Scale BESS Storage (1 to 50 MWh)</option>
+                        <option value="Medium Voltage Switchgear & SCADA">MV Switchgear &amp; IEC 61850 SCADA</option>
                         <option value="Full Plant Operations & Maintenance (O&M)">24/7 Plant O&amp;M Contract</option>
                       </select>
                     </div>
@@ -449,10 +449,10 @@ export default function MaxPowerContactPage() {
                         className="w-full px-3.5 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#0D7A82] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="1 MW - 5 MW Required">1 MW – 5 MW</option>
-                        <option value="5 MW - 20 MW Required">5 MW – 20 MW</option>
-                        <option value="20 MW - 50 MW Required">20 MW – 50 MW</option>
-                        <option value="50 MW - 200+ MW Utility Project">50 MW – 200+ MW Utility</option>
+                        <option value="1 MW to 5 MW Required">1 MW to 5 MW</option>
+                        <option value="5 MW to 20 MW Required">5 MW to 20 MW</option>
+                        <option value="20 MW to 50 MW Required">20 MW to 50 MW</option>
+                        <option value="50 MW to 200+ MW Utility Project">50 MW to 200+ MW Utility</option>
                       </select>
                     </div>
                   </div>

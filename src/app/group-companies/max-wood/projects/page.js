@@ -69,7 +69,7 @@ export default function MaxWoodProjectsPage() {
             Signature Projects &amp; Turnkey Fitouts
           </h1>
           <p className="text-sm sm:text-base font-medium leading-relaxed text-slate-600 mb-8">
-            Explore our delivered architectural woodwork, corporate executive headquarters, 5-star mountain resorts, and bespoke mega-villa millwork across Pakistan.
+            Explore our delivered architectural woodwork, corporate executive headquarters, 5 star mountain resorts, and bespoke mega villa millwork across Pakistan.
           </p>
 
           {/* Category Filter Pills */}

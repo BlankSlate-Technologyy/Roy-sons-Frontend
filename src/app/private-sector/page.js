@@ -155,7 +155,7 @@ export default function PrivateSectorHubPage() {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
-            {["Direct OEM Warranties", "ISO 9001 Certified", "ISO 13485 Medical", "PEC C-A Licensed", "24/7 Priority SLAs"].map((badge, idx) => (
+            {["Direct OEM Warranties", "ISO 9001 Certified", "ISO 13485 Medical", "PEC C A Licensed", "24/7 Priority SLAs"].map((badge, idx) => (
               <div
                 key={idx}
                 className="px-4 py-2 rounded-lg bg-[#f0fdfa] border border-[#0a7a8c]/30 text-xs font-black uppercase tracking-wider text-[#042E3A]"

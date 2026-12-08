@@ -60,7 +60,7 @@ export default function NeomCitySolutionsPage() {
               </h1>
 
               <p className="text-[15.5px] sm:text-lg font-medium leading-relaxed mb-6 text-slate-600">
-                Delivering turnkey master planning, commercial financial hubs, Special Economic Zones (SEZs), sustainable eco-communities, autonomous transit networks, and clean microgrid platforms.
+                Delivering turnkey master planning, commercial financial hubs, Special Economic Zones (SEZs), sustainable eco communities, autonomous transit networks, and clean microgrid platforms.
               </p>
 
               {/* Prominent Live Search */}

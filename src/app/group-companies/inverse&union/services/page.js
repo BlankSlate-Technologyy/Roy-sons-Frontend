@@ -35,23 +35,23 @@ const TRADE_SERVICES = [
   {
     id: "global-sourcing",
     title: "Global Sourcing & Direct Procurement",
-    subtitle: "Supplier Vetting, Factory Audits & Factory-Gate Pricing",
-    desc: "Identifying, vetting, and negotiating directly with certified international manufacturers and Tier-1 suppliers across 40+ countries to source quality goods at optimal cost.",
+    subtitle: "Supplier Vetting, Factory Audits & Factory Gate Pricing",
+    desc: "Identifying, vetting, and negotiating directly with certified international manufacturers and Tier 1 suppliers across 40+ countries to source quality goods at optimal cost.",
     image: "/inverseunion/global_sourcing_warehouse.jpg",
     tag: "Global Sourcing",
     icon: Globe,
     deliverables: [
-      "Rigorous on-site factory verification audits for technical and financial capacity",
+      "Rigorous on site factory verification audits for technical and financial capacity",
       "Direct OEM contract negotiations eliminating intermediaries and inflated markups",
-      "Pre-shipment quality inspection and third-party laboratory material certification",
-      "Consolidated multi-vendor procurement catalogs tailored for corporate buyers",
+      "Pre shipment quality inspection and third party laboratory material certification",
+      "Consolidated multi vendor procurement catalogs tailored for corporate buyers",
     ],
   },
   {
     id: "import-export",
     title: "Import & Export Trade Management",
     subtitle: "Letters of Credit (LC), Commercial Invoicing & Export Documentation",
-    desc: "Comprehensive cross-border trade administration managing documentary letters of credit, certificates of origin, phytosanitary permits, and commercial shipping contracts.",
+    desc: "Comprehensive cross border trade administration managing documentary letters of credit, certificates of origin, phytosanitary permits, and commercial shipping contracts.",
     image: "/inverseunion/customs_compliance.jpg",
     tag: "Import / Export",
     icon: FileText,
@@ -64,17 +64,17 @@ const TRADE_SERVICES = [
   },
   {
     id: "freight-logistics",
-    title: "Multi-Modal Freight Logistics",
+    title: "Multi Modal Freight Logistics",
     subtitle: "Ocean FCL/LCL, Air Cargo Charters & Bonded Road Fleets",
-    desc: "Seamless freight forwarding coordination across ocean container vessels, chartered air cargo flights, and temperature-controlled bonded road transport networks.",
+    desc: "Seamless freight forwarding coordination across ocean container vessels, chartered air cargo flights, and temperature controlled bonded road transport networks.",
     image: "/inverseunion/hero_maritime_freight.jpg",
     tag: "Freight Forwarding",
     icon: Ship,
     deliverables: [
       "Full Container Load (FCL) and Less than Container Load (LCL) ocean bookings",
-      "Time-critical international air freight forwarding and specialized charter flights",
+      "Time critical international air freight forwarding and specialized charter flights",
       "Continuous satellite GPS container tracking with temperature and shock telemetry",
-      "Demurrage-free port dispatch coordination at Karachi, Qasim, and Gwadar ports",
+      "Demurrage free port dispatch coordination at Karachi, Qasim, and Gwadar ports",
     ],
   },
   {
@@ -87,24 +87,24 @@ const TRADE_SERVICES = [
     icon: ShieldCheck,
     deliverables: [
       "Expert Harmonized System (HS) code classification minimizing duties and sales tax",
-      "Electronic WebOC filing with Pakistan Customs guaranteeing 24-hour green-channel clearing",
+      "Electronic WebOC filing with Pakistan Customs guaranteeing 24 hour green channel clearing",
       "Management of regulatory permits: SBP, PSW, EPA, and Plant Protection Department",
-      "Bonded customs warehouse storage and duty-suspension transit forwarding",
+      "Bonded customs warehouse storage and duty suspension transit forwarding",
     ],
   },
   {
     id: "commodity-sourcing",
     title: "Bulk Commodity Sourcing",
-    subtitle: "Industrial Raw Materials, Agri-Grains, Steel & Energy",
-    desc: "Large-volume procurement and trading of bulk commodities including construction rebar, industrial chemicals, mineral ores, wheat, rice, and energy equipment.",
+    subtitle: "Industrial Raw Materials, Agri Grains, Steel & Energy",
+    desc: "Large volume procurement and trading of bulk commodities including construction rebar, industrial chemicals, mineral ores, wheat, rice, and energy equipment.",
     image: "/inverseunion/bulk_commodity_port.jpg",
     tag: "Commodity Trading",
     icon: Search,
     deliverables: [
       "Bulk vessel chartering and discharge for grain, coal, and liquid chemical cargoes",
       "Strict moisture, grade, and chemical assay inspection by SGS and Bureau Veritas",
-      "Forward hedging and index-linked price contracts protecting against volatility",
-      "Direct farm-gate and mine-mouth procurement partnerships worldwide",
+      "Forward hedging and index linked price contracts protecting against volatility",
+      "Direct farm gate and mine mouth procurement partnerships worldwide",
     ],
   },
   {
@@ -116,9 +116,9 @@ const TRADE_SERVICES = [
     tag: "Trade Risk Mitigation",
     icon: PackageCheck,
     deliverables: [
-      "Comprehensive Institute Cargo Clauses (A) all-risk marine insurance coverage",
+      "Comprehensive Institute Cargo Clauses (A) all risk marine insurance coverage",
       "Foreign exchange (FX) risk hedging against currency devaluation volatility",
-      "Contingency multi-port routing and alternative supplier redundancy networks",
+      "Contingency multi port routing and alternative supplier redundancy networks",
       "Structured trade finance and deferred payment facilitation for prime buyers",
     ],
   },
@@ -158,7 +158,7 @@ export default function InverseUnionServicesPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                From verified international factory sourcing and multi-modal ocean freight to customs tariff optimization, bulk commodity trading, and supply chain risk mitigation, Inverse &amp; Union Trading delivers global trade excellence.
+                From verified international factory sourcing and multi modal ocean freight to customs tariff optimization, bulk commodity trading, and supply chain risk mitigation, Inverse &amp; Union Trading delivers global trade excellence.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -347,7 +347,7 @@ export default function InverseUnionServicesPage() {
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#0080FF]">
-                CROSS-BORDER PROCUREMENT &amp; COMMODITY TRADE
+                CROSS BORDER PROCUREMENT &amp; COMMODITY TRADE
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navyDark }}>
                 Initiate Your Global Trade Contract Today

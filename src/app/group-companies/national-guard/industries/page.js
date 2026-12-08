@@ -27,7 +27,7 @@ const INDUSTRY_STATS = [
   { value: "1000+", label: "Total Sites Protected", icon: Building },
   { value: "12+", label: "Key Sectors Served", icon: Landmark },
   { value: "500+", label: "Trained Guard Force", icon: Users },
-  { value: "99.8%", label: "Zero-Breach Record", icon: ShieldCheck },
+  { value: "99.8%", label: "Zero Breach Record", icon: ShieldCheck },
 ];
 
 export default function NationalGuardIndustriesPage() {
@@ -68,8 +68,8 @@ export default function NationalGuardIndustriesPage() {
               style={{ color: theme.textMuted }}
             >
               From corporate headquarters and residential communities to factories and critical
-              infrastructure, our security protocols are custom-configured for each industry&apos;s
-              exact operational risks.
+ infrastructure, our security protocols are custom configured for each industry&apos;s
+ exact operational risks.
             </p>
 
             {/* Live Search Input */}
@@ -262,11 +262,11 @@ export default function NationalGuardIndustriesPage() {
                 HAVE A SPECIFIC FACILITY TYPE?
               </span>
               <h2 className="text-2xl sm:text-3xl font-black mb-2 text-white">
-                Get An Industry-Tailored Security Plan
+                Get An Industry Tailored Security Plan
               </h2>
               <p className="text-[15px] sm:text-[16px] font-medium max-w-xl text-slate-200 leading-relaxed">
-                We conduct on-site vulnerability analysis customized specifically for your facility
-                type and provide exact guard deployment recommendations.
+                We conduct on site vulnerability analysis customized specifically for your facility
+ type and provide exact guard deployment recommendations.
               </p>
             </div>
 

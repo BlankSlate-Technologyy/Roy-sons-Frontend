@@ -24,23 +24,23 @@ import {
 const coreValues = [
   {
     icon: ShieldCheck,
-    title: "Mission-Critical Reliability",
-    desc: "Every system is engineered to perform without compromise in high-threat, harsh climatic, and zero-downtime defense environments.",
+    title: "Mission Critical Reliability",
+    desc: "Every system is engineered to perform without compromise in high threat, harsh climatic, and zero downtime defense environments.",
   },
   {
     icon: Cpu,
-    title: "AI-Driven Sensory Fusion",
-    desc: "Pioneering multi-spectral sensor fusion, neural target identification, and automated threat prioritization for ultra-fast reaction times.",
+    title: "AI Driven Sensory Fusion",
+    desc: "Pioneering multi spectral sensor fusion, neural target identification, and automated threat prioritization for ultra fast reaction times.",
   },
   {
     icon: Lock,
-    title: "Zero-Trust Sovereign Security",
-    desc: "Rigorous defense-grade encryption, air-gapped data sovereignty, and strict architectural isolation protecting classified operational streams.",
+    title: "Zero Trust Sovereign Security",
+    desc: "Rigorous defense grade encryption, air gapped data sovereignty, and strict architectural isolation protecting classified operational streams.",
   },
   {
     icon: Globe2,
     title: "Interoperable Systems Architecture",
-    desc: "Full adherence to international STANAG and C4ISR protocols, ensuring seamless cross-branch deployment and mission scalability.",
+    desc: "Full adherence to international STANAG and C4ISR protocols, ensuring seamless cross branch deployment and mission scalability.",
   },
 ];
 
@@ -48,22 +48,22 @@ const engineeringDivisions = [
   {
     icon: Radar,
     title: "Advanced Sensor & C4ISR Labs",
-    desc: "Integration facilities dedicated to continuous radar calibration, optronic telemetry mapping, and multi-domain sensor alignment.",
+    desc: "Integration facilities dedicated to continuous radar calibration, optronic telemetry mapping, and multi domain sensor alignment.",
   },
   {
     icon: Radio,
     title: "Tactical Communications & EW",
-    desc: "Engineering hardened point-to-multipoint frequency-hopping mesh radios and electronic countermeasure suppression shields.",
+    desc: "Engineering hardened point to multipoint frequency hopping mesh radios and electronic countermeasure suppression shields.",
   },
   {
     icon: Eye,
-    title: "Autonomous Counter-UAS Systems",
-    desc: "Multi-layered drone detection, RF protocol jamming, and precision kinetic/spoofing interception nodes for air corridor protection.",
+    title: "Autonomous Counter UAS Systems",
+    desc: "Multi layered drone detection, RF protocol jamming, and precision kinetic/spoofing interception nodes for air corridor protection.",
   },
   {
     icon: Server,
-    title: "Cyber-Physical Hardening Unit",
-    desc: "Developing air-gapped server nodes, secure cryptographic key storage, and SCADA protection for critical sovereign infrastructure.",
+    title: "Cyber Physical Hardening Unit",
+    desc: "Developing air gapped server nodes, secure cryptographic key storage, and SCADA protection for critical sovereign infrastructure.",
   },
 ];
 
@@ -72,7 +72,7 @@ const defenseLeadership = [
     name: "Ijaz Naseer",
     role: "Chairman & Chief Executive Officer",
     badge: "SOVEREIGN DEFENSE COMMAND",
-    desc: "Overseeing sovereign defense advisory, international defense procurement, and multi-domain strategic partnerships across 25+ years of defense industry leadership.",
+    desc: "Overseeing sovereign defense advisory, international defense procurement, and multi domain strategic partnerships across 25+ years of defense industry leadership.",
     image: "/logos/chairman.jpeg",
     tags: ["Strategic Procurement", "National Security Advisory", "Executive Command"],
   },
@@ -80,7 +80,7 @@ const defenseLeadership = [
     name: "Hesham Sultan Ijaz",
     role: "Executive Director & Strategic Programs",
     badge: "DEFENSE STRATEGY & ACQUISITIONS",
-    desc: "Directing next-generation C4ISR programs, international OEM defense partnerships, and turnkey high-consequence defense modernization initiatives.",
+    desc: "Directing next generation C4ISR programs, international OEM defense partnerships, and turnkey high consequence defense modernization initiatives.",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
     tags: ["C4ISR Modernization", "Global Defense Alliances", "Turnkey Deployment"],
   },
@@ -88,7 +88,7 @@ const defenseLeadership = [
     name: "Engr. Farhan Siddiqui",
     role: "Head of Defense Systems & Radar Engineering",
     badge: "RADAR & SENSOR ENGINEERING",
-    desc: "Chief architect for long-range ground surveillance radar arrays, multi-spectral electro-optics, and automated slew-to-cue sensor integration protocols.",
+    desc: "Chief architect for long range ground surveillance radar arrays, multi spectral electro optics, and automated slew to cue sensor integration protocols.",
     image: "/team/project_engineer.jpg",
     tags: ["Mil-STD-810G", "Radar Array Synthesis", "Sensor Fusion Architecture"],
   },
@@ -96,7 +96,7 @@ const defenseLeadership = [
     name: "Brig. (Retd.) Tariq Mahmood",
     role: "Senior Director, C4ISR & Tactical Operations",
     badge: "TACTICAL OPERATIONS THEATERS",
-    desc: "Leading operational theater integrations, multi-agency encrypted data bridges, and critical infrastructure hardening across high-security sovereign installations.",
+    desc: "Leading operational theater integrations, multi agency encrypted data bridges, and critical infrastructure hardening across high security sovereign installations.",
     image: "/team/technical_support.jpg",
     tags: ["Joint Command Protocols", "Operational Resiliency", "EMP Hardening"],
   },
@@ -138,7 +138,7 @@ export default function AlphaMatrixAboutPage() {
           </h1>
 
           <p className="max-w-3xl text-base sm:text-lg font-medium leading-relaxed" style={{ color: "#E2E8F0" }}>
-            Alpha Matrix Defence Systems is an international defense technology integrator and security engineering specialist. We deliver mission-critical C4ISR platforms, perimeter surveillance arrays, counter-drone networks, and hardened tactical infrastructures to protect sovereignty and critical assets.
+            Alpha Matrix Defence Systems is an international defense technology integrator and security engineering specialist. We deliver mission critical C4ISR platforms, perimeter surveillance arrays, counter drone networks, and hardened tactical infrastructures to protect sovereignty and critical assets.
           </p>
         </div>
       </section>
@@ -166,7 +166,7 @@ export default function AlphaMatrixAboutPage() {
                       Deployment Unit
                     </span>
                     <p className="text-base sm:text-lg font-bold text-white">
-                      Tactical Aerospace Defense, Frontier Radar &amp; Multi-Spectral Surveillance
+                      Tactical Aerospace Defense, Frontier Radar &amp; Multi Spectral Surveillance
                     </p>
                   </div>
                 </div>
@@ -182,10 +182,10 @@ export default function AlphaMatrixAboutPage() {
                   Safeguarding Critical Assets Through Integrated Technology
                 </h2>
                 <p className="text-base sm:text-[17px] text-slate-800 font-medium leading-relaxed mb-4">
-                  Modern operational theaters and critical facilities demand real-time awareness, predictive intelligence, and resilient coordination. Founded to bridge high-performance defense engineering with tactical requirements, Alpha Matrix delivers turnkey mission systems from threat analysis to 24/7 lifecycle sustainment.
+                  Modern operational theaters and critical facilities demand real time awareness, predictive intelligence, and resilient coordination. Founded to bridge high performance defense engineering with tactical requirements, Alpha Matrix delivers turnkey mission systems from threat analysis to 24/7 lifecycle sustainment.
                 </p>
                 <p className="text-base sm:text-[17px] text-slate-700 font-medium leading-relaxed">
-                  We integrate multi-spectral sensors, secure mesh telemetry, and automated countermeasure arrays into unified operational software, empowering commanders and security directors with total situational clarity.
+                  We integrate multi spectral sensors, secure mesh telemetry, and automated countermeasure arrays into unified operational software, empowering commanders and security directors with total situational clarity.
                 </p>
               </div>
 
@@ -268,10 +268,10 @@ export default function AlphaMatrixAboutPage() {
                   Operational Units
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-black text-white tracking-tight uppercase leading-tight mb-4">
-                  Multi-Domain Engineering Disciplines
+                  Multi Domain Engineering Disciplines
                 </h2>
                 <p className="text-base sm:text-lg font-medium leading-relaxed" style={{ color: "#E2E8F0" }}>
-                  Our specialized technical divisions work in synchronized concert to provide defense clients with turn-key tactical superiority and resilient operational infrastructure.
+                  Our specialized technical divisions work in synchronized concert to provide defense clients with turn key tactical superiority and resilient operational infrastructure.
                 </p>
               </div>
 
@@ -296,7 +296,7 @@ export default function AlphaMatrixAboutPage() {
               <div className="relative h-[420px] md:h-[500px] rounded-2xl overflow-hidden border border-white/15 shadow-2xl alpha-img-wrapper group">
                 <Image
                   src="/logos/Defense & Security.jpg.jpeg"
-                  alt="Alpha Matrix High-Tech Security Access Facility"
+                  alt="Alpha Matrix High Tech Security Access Facility"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -307,7 +307,7 @@ export default function AlphaMatrixAboutPage() {
                       Facility Security
                     </span>
                     <p className="text-base sm:text-lg font-bold text-white">
-                      Biometric Defense Gateway &amp; Zero-Trust Access Control Architecture
+                      Biometric Defense Gateway &amp; Zero Trust Access Control Architecture
                     </p>
                   </div>
                 </div>
@@ -416,7 +416,7 @@ export default function AlphaMatrixAboutPage() {
                   <CheckCircle2 size={18} className="text-[#0284C7] shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm font-bold text-[#08182B]">ISO 9001:2015 &amp; ISO 27001</p>
-                    <p className="text-xs text-slate-600 font-medium mt-1">Certified quality and defense-grade information security management.</p>
+                    <p className="text-xs text-slate-600 font-medium mt-1">Certified quality and defense grade information security management.</p>
                   </div>
                 </div>
 
@@ -424,14 +424,14 @@ export default function AlphaMatrixAboutPage() {
                   <CheckCircle2 size={18} className="text-[#0284C7] shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm font-bold text-[#08182B]">STANAG Interoperability</p>
-                    <p className="text-xs text-slate-600 font-medium mt-1">Standardized data links and protocols for multi-coalition operations.</p>
+                    <p className="text-xs text-slate-600 font-medium mt-1">Standardized data links and protocols for multi coalition operations.</p>
                   </div>
                 </div>
 
                 <div className="p-4 rounded-xl border border-slate-200 bg-slate-50 flex items-start gap-3">
                   <CheckCircle2 size={18} className="text-[#0284C7] shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-sm font-bold text-[#08182B]">Air-Gapped Data Sovereign</p>
+                    <p className="text-sm font-bold text-[#08182B]">Air Gapped Data Sovereign</p>
                     <p className="text-xs text-slate-600 font-medium mt-1">Zero external telemetry leakage with isolated local computation nodes.</p>
                   </div>
                 </div>
@@ -480,7 +480,7 @@ export default function AlphaMatrixAboutPage() {
             Ready to Bolster Your Critical Defense Architecture?
           </h2>
           <p className="text-base sm:text-lg font-medium max-w-2xl mx-auto leading-relaxed" style={{ color: "#E2E8F0" }}>
-            Consult with our defense systems engineers to plan, integrate, and deploy mission-grade perimeter, sensor, and cyber-physical protection.
+            Consult with our defense systems engineers to plan, integrate, and deploy mission grade perimeter, sensor, and cyber physical protection.
           </p>
           <div className="pt-4 flex flex-wrap justify-center gap-4">
             <Link

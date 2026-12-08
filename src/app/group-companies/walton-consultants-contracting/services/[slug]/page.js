@@ -338,7 +338,7 @@ export default function WaltonServiceDetailPage({ params }) {
                   Technical Deliverables Included
                 </SectionHeading>
                 <p className="text-xs sm:text-sm font-medium" style={{ color: theme.textMuted }}>
-                  Every project deployment includes certified on-site quality testing, Primavera P6 telemetry, and safety oversight.
+                  Every project deployment includes certified on site quality testing, Primavera P6 telemetry, and safety oversight.
                 </p>
               </div>
 

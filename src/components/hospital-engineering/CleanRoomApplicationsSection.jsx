@@ -18,14 +18,14 @@ export default function CleanRoomApplicationsSection({ onSelectApplication }) {
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[13px] font-bold uppercase tracking-wider bg-[#01b576]/10 text-[#01b576] border border-[#01b576]/20 mb-3">
             <ShieldCheck className="w-4 h-4" />
-            <span>SECTOR-SPECIFIC CONTROLLED ATMOSPHERES</span>
+            <span>SECTOR SPECIFIC CONTROLLED ATMOSPHERES</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight text-[#042E3A] mb-4">
             Clean Room Applications
           </h2>
           <div className="mx-auto h-[3px] w-16 bg-[#0a7a8c] mb-5" />
           <p className="text-[17px] sm:text-[18px] text-slate-700 leading-relaxed font-normal">
-            Custom-engineered controlled atmospheres ensuring precise particulate containment, microclimate stability, microbial defense, and zero cross-contamination across critical industries.
+            Custom engineered controlled atmospheres ensuring precise particulate containment, microclimate stability, microbial defense, and zero cross contamination across critical industries.
           </p>
         </div>
 

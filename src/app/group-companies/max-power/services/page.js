@@ -29,31 +29,31 @@ import {
 const POWER_SERVICES = [
   {
     id: "renewable-energy",
-    title: "Utility-Scale Solar & Wind Power Generation",
-    subtitle: "10MW – 200MW Turnkey Renewable Energy EPC",
-    desc: "Executing complete turnkey EPC of utility-scale solar photovoltaic farms, Gharo-Jhimpir wind power parks, and hybrid renewable plants with AI single-axis trackers.",
+    title: "Utility Scale Solar & Wind Power Generation",
+    subtitle: "10MW to 200MW Turnkey Renewable Energy EPC",
+    desc: "Executing complete turnkey EPC of utility scale solar photovoltaic farms, Gharo Jhimpir wind power parks, and hybrid renewable plants with AI single axis trackers.",
     image: "/logos/Renewable Energy.jpg.jpeg",
     imgPos: "object-right",
     tag: "Renewable Power EPC",
     icon: Sun,
     deliverables: [
       "Geotechnical topographic surveying, solar irradiance modeling, and P50/P90 yield studies",
-      "Procurement of Tier-1 bifacial solar PV modules and single-axis smart tracking systems",
-      "Utility-scale central inverter stations and step-up medium-voltage power transformers",
+      "Procurement of Tier 1 bifacial solar PV modules and single axis smart tracking systems",
+      "Utility scale central inverter stations and step up medium voltage power transformers",
       "Complete NTDC/DISCO synchronization, commercial COD commissioning, and NEPRA compliance",
     ],
   },
   {
     id: "power-generation",
     title: "Thar Coal, Thermal & Captive Gas Plants",
-    subtitle: "Mine-Mouth Thermal, Combined-Cycle & Captive Co-Gen",
-    desc: "Engineering high-efficiency indigenous coal power integration, combined-cycle gas turbine (CCGT) blocks, and industrial captive co-generation steam systems.",
+    subtitle: "Mine Mouth Thermal, Combined Cycle & Captive Co Gen",
+    desc: "Engineering high efficiency indigenous coal power integration, combined cycle gas turbine (CCGT) blocks, and industrial captive co generation steam systems.",
     image: "/maxpak/epc_plant.jpg",
     imgPos: "object-center",
     tag: "Power Generation",
     icon: Zap,
     deliverables: [
-      "Indigenous Thar lignite coal-handling integration and high-merit thermal plant balance-of-plant",
+      "Indigenous Thar lignite coal handling integration and high merit thermal plant balance of plant",
       "Heavy reciprocating gas engine blocks & Heat Recovery Steam Generators (≥85% efficiency)",
       "Reinforced turbine civil foundations, cooling towers, and water demineralization units",
       "Synchronous alternator grid synchronization, load rejection testing, and emissions scrubbers",
@@ -61,57 +61,57 @@ const POWER_SERVICES = [
   },
   {
     id: "transmission-distribution",
-    title: "High-Voltage Substations & Mine Feeders (132kV–500kV)",
+    title: "High Voltage Substations & Mine Feeders (132kV 500kV)",
     subtitle: "AIS & GIS Grid Stations, Pylon Corridors & Mine Electrification",
-    desc: "Turnkey EPC construction of 132kV, 220kV, and 500kV AIS/GIS substations and high-tension overhead lines serving NTDC grids and Thar/Salt Range mines.",
+    desc: "Turnkey EPC construction of 132kV, 220kV, and 500kV AIS/GIS substations and high tension overhead lines serving NTDC grids and Thar/Salt Range mines.",
     image: "/services/electrical-1.jpg",
     imgPos: "object-center",
-    tag: "High-Voltage Grid EPC",
+    tag: "High Voltage Grid EPC",
     icon: Radio,
     deliverables: [
       "Dedicated 132kV mine electrification corridors replacing diesel at Thar & Salt Range pits",
-      "Auto-transformer installation up to 250 MVA with on-load tap changers (OLTC)",
-      "SF6 Gas-Insulated Switchgear (GIS) and lattice steel pylon erection & ACSR stringing",
+      "Auto transformer installation up to 250 MVA with on load tap changers (OLTC)",
+      "SF6 Gas Insulated Switchgear (GIS) and lattice steel pylon erection & ACSR stringing",
       "IEC 61850 numerical differential relay protection, surge arresters, and earth grid validation",
     ],
   },
   {
     id: "energy-storage",
     title: "Utility & Mining Battery Energy Storage (BESS)",
-    subtitle: "1MWh – 50MWh Liquid-Cooled LFP Storage & Microgrids",
-    desc: "Deploying containerized BESS microgrids delivering sub-20ms frequency response, solar duck-curve smoothing, and 24/7 power security for remote Chagai mines.",
+    subtitle: "1MWh · 50MWh Liquid Cooled LFP Storage & Microgrids",
+    desc: "Deploying containerized BESS microgrids delivering sub 20ms frequency response, solar duck curve smoothing, and 24/7 power security for remote Chagai mines.",
     image: "/services/renewable-2.jpg",
     imgPos: "object-center",
     tag: "BESS & Microgrids",
     icon: Battery,
     deliverables: [
-      "Tier-1 Lithium Iron Phosphate (LFP) liquid-cooled containerized battery racks (6,000+ cycles)",
-      "Four-quadrant bi-directional Power Conversion Systems (PCS) with black-start capability",
-      "NEPRA 10%+ renewable firm-capacity integration and automated fire/gas suppression",
-      "Off-grid solar + BESS microgrid controllers for Chagai (Reko Diq & Saindak) mining sites",
+      "Tier 1 Lithium Iron Phosphate (LFP) liquid cooled containerized battery racks (6,000+ cycles)",
+      "Four quadrant bi directional Power Conversion Systems (PCS) with black start capability",
+      "NEPRA 10%+ renewable firm capacity integration and automated fire/gas suppression",
+      "Off grid solar + BESS microgrid controllers for Chagai (Reko Diq & Saindak) mining sites",
     ],
   },
   {
     id: "electrical-engineering",
     title: "Electrical Switchgear & SCADA Automation",
     subtitle: "11kV/33kV Panels, Relay Coordination & Grid Dispatch",
-    desc: "Manufacturing and commissioning type-tested 11kV/33kV vacuum circuit breaker switchgear, intelligent MCCs, and optical-fiber SCADA telemetry systems.",
+    desc: "Manufacturing and commissioning type tested 11kV/33kV vacuum circuit breaker switchgear, intelligent MCCs, and optical fiber SCADA telemetry systems.",
     image: "/services/electrical-2.jpg",
     imgPos: "object-center",
     tag: "Switchgear & SCADA",
     icon: Cpu,
     deliverables: [
-      "IEC 62271-200 type-tested medium-voltage switchgear panels rated up to 33kV / 31.5kA",
+      "IEC 62271 to 200 type tested medium voltage switchgear panels rated up to 33kV / 31.5kA",
       "Intelligent Motor Control Centers (IMCC) with heavy VFD drives for crushers and pumps",
-      "Redundant optical-fiber SCADA architecture with IEC 61850 telemetry and RTU cabinets",
-      "Comprehensive ETAP short-circuit, harmonic filtering, and arc-flash coordination studies",
+      "Redundant optical fiber SCADA architecture with IEC 61850 telemetry and RTU cabinets",
+      "Comprehensive ETAP short circuit, harmonic filtering, and arc flash coordination studies",
     ],
   },
   {
     id: "operations-maintenance",
     title: "24/7 Plant Operations & Maintenance (O&M)",
     subtitle: "Generation Management, Thermography & Oil Filtration",
-    desc: "Providing long-term plant operations, predictive thermal imaging, transformer oil purification, and contractual availability SLAs for IPPs and industrial utilities.",
+    desc: "Providing long term plant operations, predictive thermal imaging, transformer oil purification, and contractual availability SLAs for IPPs and industrial utilities.",
     image: "/maxpak/industrial_valves_piping.jpg",
     imgPos: "object-center",
     tag: "Plant O&M Services",
@@ -119,8 +119,8 @@ const POWER_SERVICES = [
     deliverables: [
       "24/7 dedicated certified electrical engineers and substation control room operators",
       "Predictive vibration analysis, partial discharge monitoring, and drone thermographic scans",
-      "On-site transformer vacuum oil purification, dielectric BDV testing, and DGA diagnostics",
-      "Contractual guaranteed grid availability (99.8%) and heat-rate efficiency SLAs",
+      "On site transformer vacuum oil purification, dielectric BDV testing, and DGA diagnostics",
+      "Contractual guaranteed grid availability (99.8%) and heat rate efficiency SLAs",
     ],
   },
 ];
@@ -155,7 +155,7 @@ export default function MaxPowerServicesPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
-              <SectionLabel>Full-Scope Turnkey Power Engineering</SectionLabel>
+              <SectionLabel>Full Scope Turnkey Power Engineering</SectionLabel>
 
               <h1
                 className="text-3xl sm:text-4xl lg:text-[46px] font-black tracking-tight leading-[1.14] uppercase mb-4"
@@ -169,7 +169,7 @@ export default function MaxPowerServicesPage() {
                 className="text-base sm:text-lg font-normal leading-relaxed mb-6 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                From utility solar parks and Thar coal thermal integration to 500kV grid substations, Chagai mining BESS microgrids, and 24/7 plant operations, Max Power Corporation delivers complete PEC C-A electrical EPC excellence.
+                From utility solar parks and Thar coal thermal integration to 500kV grid substations, Chagai mining BESS microgrids, and 24/7 plant operations, Max Power Corporation delivers complete PEC C A electrical EPC excellence.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -269,7 +269,7 @@ export default function MaxPowerServicesPage() {
             <SectionLabel center>Our Core Divisions</SectionLabel>
             <SectionHeading center className="mb-3">Specialized Power Infrastructure Capabilities</SectionHeading>
             <p className="text-base sm:text-[17px] font-normal" style={{ color: theme.textMuted }}>
-              Engineered in strict compliance with IEEE, IEC 61850, NTDC Grid Code, and NEPRA high-voltage safety standards.
+              Engineered in strict compliance with IEEE, IEC 61850, NTDC Grid Code, and NEPRA high voltage safety standards.
             </p>
 
             {/* Live Search */}
@@ -392,7 +392,7 @@ export default function MaxPowerServicesPage() {
                 Looking To Electrify Your Industrial Plant Or Mining Corridor?
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-2xl" style={{ color: theme.textMuted }}>
-                Speak with our chief electrical engineer to conduct site load flow analysis, 132kV substation sizing, hybrid solar+BESS modeling, and single-line diagram (SLD) development.
+                Speak with our chief electrical engineer to conduct site load flow analysis, 132kV substation sizing, hybrid solar+BESS modeling, and single line diagram (SLD) development.
               </p>
             </div>
 

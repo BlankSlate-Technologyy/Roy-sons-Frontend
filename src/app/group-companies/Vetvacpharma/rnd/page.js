@@ -69,14 +69,14 @@ const QUALITY_PRINCIPLES = [
   "Controlled processes",
   "Product integrity",
   "Proper storage and handling",
-  "Safety-focused practices",
+  "Safety focused practices",
   "Continuous quality improvement",
 ];
 
 const STATS = [
   { icon: Microscope, value: "35+", label: "R&D Scientists & Pathologists" },
   { icon: Award, value: "100%", label: "ISO & GMP Compliance" },
-  { icon: Activity, value: "24/7", label: "Automated Cold-Chain Logging" },
+  { icon: Activity, value: "24/7", label: "Automated Cold Chain Logging" },
   { icon: ShieldCheck, value: "99.8%", label: "Batch Viability & Purity" },
 ];
 
@@ -108,7 +108,7 @@ export default function RndQualityPage() {
               style={{ color: COLORS.green, borderColor: COLORS.border }}
             >
               <Microscope size={13} />
-              <span>04 — R&amp;D &amp; Quality</span>
+              <span>04 · R&amp;D &amp; Quality</span>
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-3 leading-tight" style={{ color: COLORS.green }}>
               Research &amp; Development
@@ -120,7 +120,7 @@ export default function RndQualityPage() {
               Research and development is essential to advancing modern veterinary healthcare.
             </p>
             <p className="text-[15.5px] leading-relaxed mb-6" style={{ color: COLORS.green }}>
-              At VET VAC PHARMA, our R&amp;D approach focuses on understanding emerging animal-health challenges and identifying opportunities for improved veterinary solutions.
+              At VET VAC PHARMA, our R&amp;D approach focuses on understanding emerging animal health challenges and identifying opportunities for improved veterinary solutions.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -276,7 +276,7 @@ export default function RndQualityPage() {
                       className="text-[13.5px] sm:text-[14px] font-black transition-colors duration-300 group-hover:text-[#1E855C]"
                       style={{ color: "#0F442E" }}
                     >
-                      State-of-the-Art Laboratory Facilities
+                      State of the Art Laboratory Facilities
                     </span>
                   </div>
                   <span
@@ -308,7 +308,7 @@ export default function RndQualityPage() {
                     Quality Assurance
                   </h3>
                   <p className="text-[14.5px] leading-relaxed mb-3" style={{ color: COLORS.green }}>
-                    Quality is fundamental to veterinary healthcare. Our quality-focused approach emphasizes consistency, product integrity, controlled processes, and responsible handling.
+                    Quality is fundamental to veterinary healthcare. Our quality focused approach emphasizes consistency, product integrity, controlled processes, and responsible handling.
                   </p>
                   <p className="text-[14.5px] leading-relaxed" style={{ color: COLORS.green }}>
                     We aim to maintain high standards across product development, manufacturing partnerships, storage, distribution, and delivery.
@@ -360,7 +360,7 @@ export default function RndQualityPage() {
                 >
                   <Image
                     src="/vetvac_rd_quality_ai.jpg"
-                    alt="Automated Cold-Chain and Quality Testing"
+                    alt="Automated Cold Chain and Quality Testing"
                     fill
                     className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-108"
                   />
@@ -382,7 +382,7 @@ export default function RndQualityPage() {
                         className="text-[13.5px] sm:text-[14px] font-black transition-colors duration-300 group-hover:text-[#1E855C]"
                         style={{ color: "#0F442E" }}
                       >
-                        Automated Cold-Chain &amp; Quality Inspection
+                        Automated Cold Chain &amp; Quality Inspection
                       </span>
                     </div>
                     <span
@@ -416,7 +416,7 @@ export default function RndQualityPage() {
                 Veterinary vaccine development and biological products require controlled quality systems and evaluation of safety, potency, and efficacy.
               </p>
               <p className="text-[14.5px] leading-relaxed" style={{ color: COLORS.green }}>
-                Our commitment is to combine scientific thinking with practical veterinary requirements to provide dependable solutions for animal-health professionals.
+                Our commitment is to combine scientific thinking with practical veterinary requirements to provide dependable solutions for animal health professionals.
               </p>
             </div>
           </div>

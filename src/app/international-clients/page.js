@@ -53,7 +53,7 @@ export default function InternationalClientsHubPage() {
           <div className="h-[3px] w-16 bg-gradient-to-r from-[#042E3A] via-[#0a7a8c] to-[#0d9488] mx-auto mb-6 rounded-full" />
 
           <p className="text-neutral-700 text-base sm:text-lg lg:text-xl leading-relaxed max-w-3xl mx-auto mb-8">
-            ROYSONS Group facilitates cross-border commerce, global export-import operations, international OEM partnerships, and multilateral humanitarian relief initiatives.
+            ROYSONS Group facilitates cross border commerce, global export import operations, international OEM partnerships, and multilateral humanitarian relief initiatives.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
@@ -148,11 +148,11 @@ export default function InternationalClientsHubPage() {
             GLOBAL ACCREDITATIONS &amp; TRADE COMPLIANCE
           </p>
           <h2 className="text-2xl sm:text-3xl font-black uppercase text-[#042E3A] mb-4">
-            Reliable Cross-Border Trade &amp; Multilateral Cooperation
+            Reliable Cross Border Trade &amp; Multilateral Cooperation
           </h2>
           <div className="mx-auto h-[3px] w-14 bg-gradient-to-r from-[#042E3A] via-[#0a7a8c] to-[#0d9488] mb-6 rounded-full" />
           <p className="text-neutral-700 text-sm sm:text-base max-w-2xl mx-auto mb-10 leading-relaxed">
-            Backed by international trade finance capabilities, pre-shipment inspections (SGS/BV), WHO-GMP certification, and direct OEM representations.
+            Backed by international trade finance capabilities, pre shipment inspections (SGS/BV), WHO-GMP certification, and direct OEM representations.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">

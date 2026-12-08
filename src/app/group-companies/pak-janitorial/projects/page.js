@@ -27,12 +27,12 @@ const SIGNATURE_PROJECTS = [
     name: "Tertiary Oncology Teaching Hospital Modular OTs",
     category: "Modular Operation Theatres",
     location: "Johar Town, Lahore, Punjab",
-    status: "Operational – 6 Modular Surgical Suites",
-    desc: "Complete turnkey design and installation of 6 world-class modular operation theatres featuring antimicrobial HPL wall systems, laminar airflow ceiling plenums, and digital surgeon control consoles.",
+    status: "Operational · 6 Modular Surgical Suites",
+    desc: "Complete turnkey design and installation of 6 world class modular operation theatres featuring antimicrobial HPL wall systems, laminar airflow ceiling plenums, and digital surgeon control consoles.",
     specs: [
       "Scope: 6 Modular Operation Theatres",
       "Air Quality: ISO Class 5 Cleanliness",
-      "Features: Articulated Dual-Arm Surgical Pendants",
+      "Features: Articulated Dual Arm Surgical Pendants",
     ],
     image: "/images/pakmedical/service_infrastructure.jpg",
   },
@@ -41,12 +41,12 @@ const SIGNATURE_PROJECTS = [
     name: "National Institute of Health Vaccine GMP Clean Rooms",
     category: "ISO Clean Rooms",
     location: "Chak Shahzad, Islamabad Capital Territory",
-    status: "Validated – ISO Class 5 / GMP Grade A-B",
+    status: "Validated · ISO Class 5 / GMP Grade A B",
     desc: "Construction and qualification of specialized vaccine production cleanroom suites with sterile filling rooms, dynamic pass boxes, and automated cascading pressure differential airlocks.",
     specs: [
       "Area: 12,000 Sq Ft GMP Cleanroom Space",
       "Standard: WHO GMP & PIC/S Validated",
-      "Airlocks: Interlocking High-Velocity Decon Showers",
+      "Airlocks: Interlocking High Velocity Decon Showers",
     ],
     image: "/biomax_quality_lab.jpg",
   },
@@ -55,12 +55,12 @@ const SIGNATURE_PROJECTS = [
     name: "Provincial Institute of Cardiology Central MGPS",
     category: "Medical Gas Pipeline (MGPS)",
     location: "Jail Road, Lahore, Punjab",
-    status: "Active 24/7 – 450 Bed Medical Gas Network",
-    desc: "Turnkey replacement and expansion of the hospital-wide medical gas pipeline network serving emergency, coronary care units, and 8 cardiac surgical theatres with zero clinical downtime.",
+    status: "Active 24/7 to 450 Bed Medical Gas Network",
+    desc: "Turnkey replacement and expansion of the hospital wide medical gas pipeline network serving emergency, coronary care units, and 8 cardiac surgical theatres with zero clinical downtime.",
     specs: [
       "Network: 450 Medical Bed Gas Outlets",
       "Plant: Duplex 5,000L Cryogenic Oxygen VIE",
-      "Code: Full HTM 02-01 Certification",
+      "Code: Full HTM 02 to 01 Certification",
     ],
     image: "/images/roys/hospital_diagnostic_suite.jpg",
   },
@@ -69,10 +69,10 @@ const SIGNATURE_PROJECTS = [
     name: "Combined Military Hospital Trauma & Critical Care ICU",
     category: "Critical Care ICUs",
     location: "Rawalpindi & Lahore Cantonment",
-    status: "Commissioned – 60 Bed Multi-Disciplinary ICU",
-    desc: "Engineering high-dependency critical care environments complete with heavy-duty ceiling-suspended medical supply pendants, medical architectural trunking, and positive isolation cubicles.",
+    status: "Commissioned · 60 Bed Multi Disciplinary ICU",
+    desc: "Engineering high dependency critical care environments complete with heavy duty ceiling suspended medical supply pendants, medical architectural trunking, and positive isolation cubicles.",
     specs: [
-      "Capacity: 60 High-Dependency ICU Beds",
+      "Capacity: 60 High Dependency ICU Beds",
       "Electrical: Isolated Power Systems (IPS) with LIM",
       "Integration: Touchless Hermetic Clean Doors",
     ],
@@ -83,22 +83,22 @@ const SIGNATURE_PROJECTS = [
     name: "Metropolitan Healthcare Complex HVAC & Airborne Isolation Wards",
     category: "Hospital HVAC & Isolation",
     location: "Korangi & Karachi Coastal Healthcare District",
-    status: "Operational – 28 Negative Pressure Suites",
+    status: "Operational · 28 Negative Pressure Suites",
     desc: "Precision engineering of negative pressure biocontainment infection isolation wards with dedicated 100% exhaust HEPA filtration and automated airflow balancing.",
     specs: [
       "Suites: 28 Negative Pressure Airborne Rooms",
-      "Filtration: Safe-Change Bag-In/Bag-Out H14 HEPA",
+      "Filtration: Safe Change Bag In/Bag Out H14 HEPA",
       "Air Changes: 14+ Air Changes per Hour (ACH)",
     ],
     image: "/images/pakmedical/project_indus_hvac.jpg",
   },
   {
     id: "teaching-hospital-epc",
-    name: "500-Bed Tertiary Teaching Hospital Turnkey Medical MEP",
+    name: "500 Bed Tertiary Teaching Hospital Turnkey Medical MEP",
     category: "Modular Operation Theatres",
     location: "Multan, South Punjab",
-    status: "Completed – Turnkey EPC Medical Facility",
-    desc: "End-to-end medical MEP engineering covering central medical gas generation plants, 12 modular surgical theaters, central CSSD, and clean water loop distribution.",
+    status: "Completed · Turnkey EPC Medical Facility",
+    desc: "End to end medical MEP engineering covering central medical gas generation plants, 12 modular surgical theaters, central CSSD, and clean water loop distribution.",
     specs: [
       "Capacity: 500 Inpatient Hospital Beds",
       "Surgical: 12 Modular Operation Theatres",
@@ -309,7 +309,7 @@ export default function PakMedicalProjectsPage() {
               href="/group-companies/pak-janitorial/contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-extrabold text-[#0A2540] bg-white hover:bg-[#F4F8FD] transition-all cursor-pointer shrink-0"
             >
-              <span>Consult Bio-Engineer</span>
+              <span>Consult Bio Engineer</span>
               <ArrowRight size={17} />
             </Link>
           </div>

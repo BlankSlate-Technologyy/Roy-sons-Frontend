@@ -264,7 +264,7 @@ export default function OfferingDetailPage({ params }) {
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={20} className="text-[#009088]" />
                 <span className="text-sm font-bold uppercase tracking-wide text-[#1e293b]">
-                  End-to-End Turnkey Execution
+                  End to End Turnkey Execution
                 </span>
               </div>
             </div>
@@ -381,7 +381,7 @@ export default function OfferingDetailPage({ params }) {
         <div className="mx-auto max-w-screen-xl">
           <SectionHeading
             eyebrow="EXECUTION METHODOLOGY"
-            title="Structured 4-Step Project Delivery"
+            title="Structured 4 Step Project Delivery"
             subtitle="From initial assessment and procurement planning to verified quality delivery and ongoing support."
           />
 

@@ -121,7 +121,7 @@ export default function HeroSection({ onGetConsultancyClick }) {
               </p>
 
               <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed font-normal mb-0 max-w-2xl hidden sm:block">
-                Our consultancy services support clients throughout the complete project and operational lifecycle—from concept development, feasibility studies, facility planning, regulatory strategy, GMP implementation, quality-management systems, documentation, validation and qualification, licensing, inspection readiness, technology transfer, process improvement, and operational development.
+                Our consultancy services support clients throughout the complete project and operational lifecycle, from concept development, feasibility studies, facility planning, regulatory strategy, GMP implementation, quality management systems, documentation, validation and qualification, licensing, inspection readiness, technology transfer, process improvement, and operational development.
               </p>
             </div>
 

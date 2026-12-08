@@ -34,11 +34,11 @@ const CAREER_BENEFITS = [
   {
     icon: Award,
     title: "Competitive Compensation",
-    description: "Industry-leading salary packages, performance bonuses, and health benefits."
+    description: "Industry leading salary packages, performance bonuses, and health benefits."
   },
   {
     icon: Building2,
-    title: "Multi-Domain Exposure",
+    title: "Multi Domain Exposure",
     description: "Work across Healthcare, Technology, Energy, Defense, Infrastructure, and Trade."
   },
   {
@@ -54,16 +54,16 @@ const OPEN_POSITIONS = [
     title: "Senior Project Engineer (EPC & Infrastructure)",
     department: "Construction & Engineering",
     location: "Islamabad, Pakistan",
-    type: "Full-Time",
+    type: "Full Time",
     experience: "5+ Years",
     description: "Lead civil and structural turnkey projects, oversee site operations and quality compliance."
   },
   {
     id: "tech-02",
-    title: "Full-Stack AI Solutions Developer",
+    title: "Full Stack AI Solutions Developer",
     department: "Information Technology & AI",
     location: "Lahore / Hybrid",
-    type: "Full-Time",
+    type: "Full Time",
     experience: "3+ Years",
     description: "Develop enterprise cloud applications, AI integrations, and intelligent automation systems."
   },
@@ -72,7 +72,7 @@ const OPEN_POSITIONS = [
     title: "Healthcare Technology Specialist",
     department: "Medical Technologies",
     location: "Lahore, Pakistan",
-    type: "Full-Time",
+    type: "Full Time",
     experience: "4+ Years",
     description: "Manage medical equipment deployment, hospital engineering clean room installations, and QA."
   },
@@ -81,16 +81,16 @@ const OPEN_POSITIONS = [
     title: "International Supply Chain Manager",
     department: "Trade & Global Logistics",
     location: "Karachi, Pakistan",
-    type: "Full-Time",
+    type: "Full Time",
     experience: "6+ Years",
-    description: "Oversee worldwide procurement, customs clearance, and global import-export distribution."
+    description: "Oversee worldwide procurement, customs clearance, and global import export distribution."
   },
   {
     id: "fin-05",
     title: "Corporate Financial Analyst",
     department: "Finance & Strategy",
     location: "Lahore, Pakistan",
-    type: "Full-Time",
+    type: "Full Time",
     experience: "3+ Years",
     description: "Conduct financial modeling, investment appraisal, and feasibility studies for new acquisitions."
   },
@@ -99,7 +99,7 @@ const OPEN_POSITIONS = [
     title: "Regulatory & Compliance Consultant",
     department: "Pharmaceutical & Legal",
     location: "Islamabad, Pakistan",
-    type: "Full-Time",
+    type: "Full Time",
     experience: "4+ Years",
     description: "Handle regulatory approvals, licensing, and corporate statutory compliance across group companies."
   }
@@ -205,7 +205,7 @@ export default function CareersPage() {
               Build Your Future With Us
             </h1>
             <p className="text-[13px] sm:text-[14px] text-white/90 leading-relaxed font-light mb-8 drop-shadow-[0_1px_6px_rgba(0,0,0,0.4)]">
-              Be a part of a forward-thinking conglomerate driving innovation across 26+ group companies. We empower visionary professionals to solve critical challenges and shape national industries.
+              Be a part of a forward thinking conglomerate driving innovation across 26+ group companies. We empower visionary professionals to solve critical challenges and shape national industries.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
@@ -238,7 +238,7 @@ export default function CareersPage() {
             </h2>
             <div className="mx-auto mt-4 h-[3px] w-12 bg-[#0a7a8c]" />
             <p className="text-[13px] text-neutral-500 mt-4 max-w-xl mx-auto leading-relaxed">
-              We foster an environment of continuous learning, entrepreneurial spirit, and merit-based recognition.
+              We foster an environment of continuous learning, entrepreneurial spirit, and merit based recognition.
             </p>
           </div>
 

@@ -39,7 +39,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Emergency Advisory 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Emergency Advisory 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -48,16 +48,16 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.consult@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Govt & PPP Desk",
   },
   {
     city: "Karachi Financial & Transaction Advisory Desk",
-    address: "Financial Trade Center, Shahrah-e-Faisal / Clifton Block 4, Karachi",
+    address: "Financial Trade Center, Shahrah e Faisal / Clifton Block 4, Karachi",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.consult@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Financial Desk",
   },
 ];
@@ -69,8 +69,8 @@ export default function PakConsultContactPage() {
     phone: "",
     organization: "",
     sector: "Infrastructure & Transport",
-    solution: "Techno-Economic Feasibility Studies",
-    scale: "PKR 100M – 1 Billion Scale",
+    solution: "Techno Economic Feasibility Studies",
+    scale: "PKR 100M to 1 Billion Scale",
     city: "Lahore",
     message: "",
   });
@@ -117,8 +117,8 @@ export default function PakConsultContactPage() {
           phone: "",
           organization: "",
           sector: "Infrastructure & Transport",
-          solution: "Techno-Economic Feasibility Studies",
-          scale: "PKR 100M – 1 Billion Scale",
+          solution: "Techno Economic Feasibility Studies",
+          scale: "PKR 100M to 1 Billion Scale",
           city: "Lahore",
           message: "",
         });
@@ -160,7 +160,7 @@ export default function PakConsultContactPage() {
               Commission Strategic Advisory &amp; Consult Our Partners
             </h1>
             <p className="text-base sm:text-lg text-slate-200 font-normal leading-relaxed mb-6 max-w-2xl">
-              Whether structuring a multi-billion PKR public-private concession, drafting bankable feasibility studies, or establishing an institutional PMO, our senior partners across Pakistan are ready to assist.
+              Whether structuring a multi billion PKR public private concession, drafting bankable feasibility studies, or establishing an institutional PMO, our senior partners across Pakistan are ready to assist.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-semibold text-slate-300">
               <div className="flex items-center gap-1.5 bg-white/10 px-3 py-1.5 rounded-lg border border-white/20">
@@ -199,7 +199,7 @@ export default function PakConsultContactPage() {
                     <span className="text-xs font-bold uppercase tracking-widest text-[#C5A059] block mb-0.5">
                       Direct Senior Access
                     </span>
-                    <h4 className="text-base font-bold">Confidential Partner-Led Consultations</h4>
+                    <h4 className="text-base font-bold">Confidential Partner Led Consultations</h4>
                   </div>
                 </div>
               </div>
@@ -256,7 +256,7 @@ export default function PakConsultContactPage() {
               <div className="p-4 sm:p-5 rounded-xl border border-slate-200 bg-slate-50 flex items-start gap-3">
                 <Lock size={20} className="text-[#0D7C85] flex-shrink-0 mt-0.5" />
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  <strong className="text-slate-800 block font-bold mb-0.5">Strict Non-Disclosure Guarantee:</strong>
+                  <strong className="text-slate-800 block font-bold mb-0.5">Strict Non Disclosure Guarantee:</strong>
                   All proprietary feasibility data, technical scopes, and business models are safeguarded under strict corporate confidentiality protocols.
                 </p>
               </div>
@@ -364,7 +364,7 @@ export default function PakConsultContactPage() {
                         onChange={(e) => setFormData({ ...formData, solution: e.target.value })}
                         className="w-full px-4 py-3 rounded-lg border border-slate-200 text-sm sm:text-base focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors cursor-pointer"
                       >
-                        <option value="Techno-Economic Feasibility Studies">Techno-Economic Feasibility Studies</option>
+                        <option value="Techno Economic Feasibility Studies">Techno Economic Feasibility Studies</option>
                         <option value="Investment Structuring & PPP Concessions">Investment Structuring &amp; PPP Concessions</option>
                         <option value="PMO Setup & Governance">PMO Setup &amp; Governance</option>
                         <option value="Strategic Advisory & Policy Development">Strategic Advisory &amp; Policy Development</option>
@@ -406,8 +406,8 @@ export default function PakConsultContactPage() {
                         className="w-full px-4 py-3 rounded-lg border border-slate-200 text-sm sm:text-base focus:outline-none focus:border-[#0D7C85] focus:ring-1 focus:ring-[#0D7C85] bg-white transition-colors cursor-pointer"
                       >
                         <option value="Under PKR 100M Scale">Under PKR 100 Million</option>
-                        <option value="PKR 100M – 1 Billion Scale">PKR 100M – 1 Billion</option>
-                        <option value="PKR 1 Billion – 10 Billion Scale">PKR 1 Billion – 10 Billion</option>
+                        <option value="PKR 100M to 1 Billion Scale">PKR 100M to 1 Billion</option>
+                        <option value="PKR 1 Billion to 10 Billion Scale">PKR 1 Billion to 10 Billion</option>
                         <option value="Exceeding PKR 10 Billion Mega Program">Exceeding PKR 10 Billion (Mega Program)</option>
                       </select>
                     </div>

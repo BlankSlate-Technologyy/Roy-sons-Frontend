@@ -163,7 +163,7 @@ export default function IndustryDetailPage({ params }) {
 
                 <div className="absolute top-4 left-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-[#061426]/90 backdrop-blur-md border border-white/20 text-xs font-bold text-white shadow-lg">
                   <Award size={14} className="text-[#d4af37]" />
-                  <span>Grade-A Sector Spec</span>
+                  <span>Grade A Sector Spec</span>
                 </div>
 
                 <div className="absolute bottom-4 inset-x-4 p-4 rounded-xl sm:rounded-2xl bg-[#061426]/90 backdrop-blur-md border border-white/20 shadow-2xl">
@@ -391,7 +391,7 @@ export default function IndustryDetailPage({ params }) {
           <SectionHeading
             eyebrow="HOW WE DELIVER"
             title="Structured Project Implementation"
-            subtitle="From initial requirement consultation and site preparation to procurement, installation, and post-warranty support."
+            subtitle="From initial requirement consultation and site preparation to procurement, installation, and post warranty support."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">

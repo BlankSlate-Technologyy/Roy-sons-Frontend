@@ -38,17 +38,17 @@ const CORE_VALUES = [
   {
     icon: Sparkles,
     title: "Architectural Precision",
-    desc: "Swiss-inspired minimalism combined with contemporary structural engineering, delivering aesthetic elegance and functional luxury in every living space.",
+    desc: "Swiss inspired minimalism combined with contemporary structural engineering, delivering aesthetic elegance and functional luxury in every living space.",
   },
   {
     icon: ShieldCheck,
     title: "Uncompromising Quality",
-    desc: "Utilizing European-grade building materials, earthquake-resistant reinforced foundations, and strict quality control inspections at every construction milestone.",
+    desc: "Utilizing European grade building materials, earthquake resistant reinforced foundations, and strict quality control inspections at every construction milestone.",
   },
   {
     icon: Leaf,
     title: "Sustainable Urban Living",
-    desc: "Integrating renewable solar energy, central green parklands, energy-efficient insulation, and advanced rainwater recycling in all master-planned communities.",
+    desc: "Integrating renewable solar energy, central green parklands, energy efficient insulation, and advanced rainwater recycling in all master planned communities.",
   },
   {
     icon: TrendingUp,
@@ -75,7 +75,7 @@ export default function SwissHomesAboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                Swiss Homes is a premier real estate development enterprise specializing in master-planned smart housing schemes, luxury villas, commercial towers, and high-return property investments across Pakistan. We fuse world-class architectural design with sustainable infrastructure to create vibrant living environments.
+                Swiss Homes is a premier real estate development enterprise specializing in master planned smart housing schemes, luxury villas, commercial towers, and high return property investments across Pakistan. We fuse world class architectural design with sustainable infrastructure to create vibrant living environments.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -180,7 +180,7 @@ export default function SwissHomesAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-3">Mission Statement</SectionHeading>
                 <p className="text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To design and construct sustainable residential, commercial, and mixed-use communities that blend architectural elegance, smart technology, and superior engineering, elevating the standard of living while securing long-term wealth for property owners.
+                  To design and construct sustainable residential, commercial, and mixed use communities that blend architectural elegance, smart technology, and superior engineering, elevating the standard of living while securing long term wealth for property owners.
                 </p>
               </div>
 
@@ -188,7 +188,7 @@ export default function SwissHomesAboutPage() {
                 <SectionLabel>Strategic Horizon</SectionLabel>
                 <SectionHeading className="mb-3">Our Vision</SectionHeading>
                 <p className="text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be Pakistan&apos;s most reputable real estate developer, recognized for pioneering smart community master planning, timely project delivery, and customer-first property management.
+                  To be Pakistan&apos;s most reputable real estate developer, recognized for pioneering smart community master planning, timely project delivery, and customer first property management.
                 </p>
               </div>
             </div>

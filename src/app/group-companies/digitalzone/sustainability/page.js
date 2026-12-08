@@ -26,7 +26,7 @@ import {
 
 const SUSTAINABILITY_STATS = [
   { value: "500+", label: "Sustainable Digital Systems\nDeployed Worldwide", icon: Cloud },
-  { value: "40%", label: "Compute Power Cut via\nIntelligent Auto-Scaling", icon: Zap },
+  { value: "40%", label: "Compute Power Cut via\nIntelligent Auto Scaling", icon: Zap },
   { value: "100%", label: "Compliance with ISO 14001 &\nCloud ESG Standards", icon: ShieldCheck },
   { value: "15+", label: "Years of Green Software\nEngineering Stewardship", icon: Award },
 ];
@@ -37,11 +37,11 @@ const SUSTAINABILITY_PILLARS = [
     title: "Green Data Centers & Renewable Cloud Infrastructure",
     tag: "Green Cloud",
     image: "/images/digitalzone/sustainability_datacenter.jpg",
-    desc: "We engineer cloud infrastructure utilizing containerized Kubernetes microservices and serverless architectures that dynamically scale computing nodes down to zero during idle periods, prioritizing 100% renewable-powered cloud regions.",
+    desc: "We engineer cloud infrastructure utilizing containerized Kubernetes microservices and serverless architectures that dynamically scale computing nodes down to zero during idle periods, prioritizing 100% renewable powered cloud regions.",
     features: [
-      "Eliminating zombie cloud compute instances and over-provisioned virtual servers",
-      "Prioritizing AWS, Azure, and GCP carbon-neutral renewable energy datacenter regions",
-      "Intelligent liquid-cooled and thermodynamic server telemetry monitoring",
+      "Eliminating zombie cloud compute instances and over provisioned virtual servers",
+      "Prioritizing AWS, Azure, and GCP carbon neutral renewable energy datacenter regions",
+      "Intelligent liquid cooled and thermodynamic server telemetry monitoring",
       "Substantial cloud infrastructure cost savings alongside measurable carbon reductions",
     ],
   },
@@ -53,9 +53,9 @@ const SUSTAINABILITY_PILLARS = [
     desc: "Developing intelligent IoT telemetry, smart transportation networks, connected energy grids, and green building management systems that optimize metropolitan resource allocation and minimize urban emissions.",
     features: [
       "Dynamic urban traffic signal optimization via edge computer vision algorithms",
-      "Smart utility smart-metering and automated water/power loss detection",
+      "Smart utility smart metering and automated water/power loss detection",
       "Decentralized cloud connectivity reducing physical transportation requirements",
-      "High-efficiency building automation integrating solar microgrid inverters",
+      "High efficiency building automation integrating solar microgrid inverters",
     ],
   },
   {
@@ -63,24 +63,24 @@ const SUSTAINABILITY_PILLARS = [
     title: "Responsible & Ethical Artificial Intelligence",
     tag: "Responsible AI",
     image: "/images/digitalzone/sustainability_responsible_ai.jpg",
-    desc: "Our machine learning research prioritizes algorithmic fairness, transparent explainability, data privacy governance, and energy-efficient neural model training using 8-bit quantization and model distillation.",
+    desc: "Our machine learning research prioritizes algorithmic fairness, transparent explainability, data privacy governance, and energy efficient neural model training using 8 bit quantization and model distillation.",
     features: [
-      "Post-training model quantization (INT8/FP4) reducing inference electricity by up to 60%",
+      "Post training model quantization (INT8/FP4) reducing inference electricity by up to 60%",
       "Strict data lineage tracking and automated algorithmic bias auditing",
-      "Transparent model explainability (XAI) and human-in-the-loop validation",
+      "Transparent model explainability (XAI) and human in the loop validation",
       "Scheduling intensive GPU training runs during regional renewable grid surplus hours",
     ],
   },
   {
     icon: Cpu,
-    title: "Code Efficiency & High-Concurrency Software Design",
+    title: "Code Efficiency & High Concurrency Software Design",
     tag: "Efficient Code",
     image: "/images/digitalzone/sustainability_code_efficiency.jpg",
     desc: "Writing mathematically optimized, compiled backend services in Go, Rust, and optimized C++ runtimes that handle millions of transactions with a fraction of the CPU cycles and memory footprints required by legacy monolithic code.",
     features: [
-      "Replacing bloated interpreted scripts with high-performance compiled microservices",
-      "Event-driven non-blocking I/O architectures using Redis and Kafka streaming",
-      "Zero-copy memory allocations minimizing CPU thermal generation",
+      "Replacing bloated interpreted scripts with high performance compiled microservices",
+      "Event driven non blocking I/O architectures using Redis and Kafka streaming",
+      "Zero copy memory allocations minimizing CPU thermal generation",
       "Continuous performance profiling and memory leak elimination in automated CI/CD",
     ],
   },

@@ -63,7 +63,7 @@ const STATS_DATA = [
   { value: "150+", label: "Client Partnerships", icon: Building },
   { value: "500+", label: "Licenses Processed", icon: Award },
   { value: "10+", label: "Years Industry Leadership", icon: ShieldCheck },
-  { value: "98%", label: "First-Time Clearance", icon: Percent },
+  { value: "98%", label: "First Time Clearance", icon: Percent },
 ];
 
 export default function Statistics() {

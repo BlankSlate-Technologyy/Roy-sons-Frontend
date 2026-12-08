@@ -579,7 +579,7 @@ export default function BlogPostPage({ params }) {
                     className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-white mb-3 leading-snug"
                     style={{ color: "#ffffff", WebkitTextFillColor: "#ffffff" }}
                   >
-                    Partner with ROYSONS for Next-Generation Execution
+                    Partner with ROYSONS for Next Generation Execution
                   </h3>
                   <p 
                     className="text-sm sm:text-base text-white/90 leading-relaxed mb-7 max-w-2xl"

@@ -498,11 +498,11 @@ export default function NationalGuardIndustryDetailPage({ params }) {
                 HAVE A FACILITY IN THIS SECTOR?
               </span>
               <h2 className="text-2xl sm:text-3xl font-black uppercase leading-tight text-white">
-                Get An Industry-Tailored Security Plan
+                Get An Industry Tailored Security Plan
               </h2>
               <p className="text-[15px] sm:text-[16px] font-medium leading-relaxed text-slate-200">
-                We conduct on-site vulnerability analysis customized specifically for your facility
-                type and provide exact guard deployment recommendations.
+                We conduct on site vulnerability analysis customized specifically for your facility
+ type and provide exact guard deployment recommendations.
               </p>
             </div>
 

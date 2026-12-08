@@ -57,7 +57,7 @@ export default function NationalAgriculturalProgramsPage() {
             </h1>
 
             <p className="text-[15px] sm:text-lg font-normal leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Our nationwide rural initiatives connect growers with mechanized equipment, high-efficiency solar drip irrigation, dairy genetics, and mobile soil testing to build sustainable farming prosperity.
+              Our nationwide rural initiatives connect growers with mechanized equipment, high efficiency solar drip irrigation, dairy genetics, and mobile soil testing to build sustainable farming prosperity.
             </p>
 
             {/* Live Search */}

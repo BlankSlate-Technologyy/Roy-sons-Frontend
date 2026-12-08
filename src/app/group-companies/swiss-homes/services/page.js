@@ -30,13 +30,13 @@ const REAL_ESTATE_SERVICES = [
   {
     id: "residential",
     title: "Residential Communities & Luxury Villas",
-    subtitle: "Master-Planned Gated Societies & High-End Living",
-    desc: "Designing and developing premier residential communities featuring contemporary luxury villas, designer townhouses, and family-oriented neighborhoods with landscaped parks and modern amenities.",
+    subtitle: "Master Planned Gated Societies & High End Living",
+    desc: "Designing and developing premier residential communities featuring contemporary luxury villas, designer townhouses, and family oriented neighborhoods with landscaped parks and modern amenities.",
     image: "/bright-corporate-panoramic.jpg",
     tag: "Residential Living",
     icon: HomeIcon,
     deliverables: [
-      "Custom architectural luxury villas with floor-to-ceiling glass panoramic facades",
+      "Custom architectural luxury villas with floor to ceiling glass panoramic facades",
       "Gated community perimeters with 24/7 smart biometric access control",
       "Underground utilities, stormwater drainage, and uninterrupted power grids",
       "Integrated community recreation centers, swimming pools, and mosques",
@@ -45,15 +45,15 @@ const REAL_ESTATE_SERVICES = [
   {
     id: "commercial",
     title: "Commercial Towers & Business Parks",
-    subtitle: "High-Yield Corporate Hubs & Retail Malls",
-    desc: "Developing state-of-the-art corporate office buildings, shopping malls, and mixed-use commercial destinations located in prime urban commercial avenues.",
+    subtitle: "High Yield Corporate Hubs & Retail Malls",
+    desc: "Developing state of the art corporate office buildings, shopping malls, and mixed use commercial destinations located in prime urban commercial avenues.",
     image: "/neomcity/hero_financial_district.jpg",
     tag: "Commercial Developments",
     icon: Building2,
     deliverables: [
-      "Grade-A corporate office floorplates with flexible co-working suites",
-      "High-street retail centers, flagship store layouts, and food courts",
-      "High-speed intelligent elevator banks and multi-tier basement parking",
+      "Grade A corporate office floorplates with flexible co working suites",
+      "High street retail centers, flagship store layouts, and food courts",
+      "High speed intelligent elevator banks and multi tier basement parking",
       "Advanced building management systems (BMS) with energy metering",
     ],
   },
@@ -61,28 +61,28 @@ const REAL_ESTATE_SERVICES = [
     id: "master-planning",
     title: "Smart Housing & Master Planning",
     subtitle: "BIM 3D Modeling & Sustainable Urban Infrastructure",
-    desc: "End-to-end urban master planning and civil design utilizing Building Information Modeling (BIM) to optimize land utilization, traffic flow, and environmental sustainability.",
+    desc: "End to end urban master planning and civil design utilizing Building Information Modeling (BIM) to optimize land utilization, traffic flow, and environmental sustainability.",
     image: "/images/walton/service_05_architecture.jpg",
     tag: "Urban Design",
     icon: Compass,
     deliverables: [
       "3D computerized Building Information Modeling (BIM) and topographical zoning",
       "Boulevard road networks engineered for heavy commuter transit",
-      "Automated solar streetlighting and centralized municipal fiber-optic ducting",
-      "Eco-friendly rainwater harvesting lakes and green microclimate zones",
+      "Automated solar streetlighting and centralized municipal fiber optic ducting",
+      "Eco friendly rainwater harvesting lakes and green microclimate zones",
     ],
   },
   {
     id: "investment",
     title: "Property Investment & Asset Management",
     subtitle: "Secure Real Estate Portfolios With High ROI",
-    desc: "Providing institutional and private investors with strategic real estate investment advisory, transparent installment payment structures, and high-capital-appreciation land assets.",
+    desc: "Providing institutional and private investors with strategic real estate investment advisory, transparent installment payment structures, and high capital appreciation land assets.",
     image: "/maxwood/executive_boardroom.jpg",
     tag: "Investment Solutions",
     icon: TrendingUp,
     deliverables: [
-      "Strategic plot and commercial asset acquisition in high-growth corridors",
-      "Flexible 2 to 4-year interest-free installment payment schedules",
+      "Strategic plot and commercial asset acquisition in high growth corridors",
+      "Flexible 2 to 4 year interest free installment payment schedules",
       "Rental yield optimization and commercial tenant leasing management",
       "Quarterly market valuation reports and exit strategy advisory",
     ],
@@ -91,29 +91,29 @@ const REAL_ESTATE_SERVICES = [
     id: "construction",
     title: "Turnkey Construction Management",
     subtitle: "Precision Civil Engineering & MEP Execution",
-    desc: "Managing full-cycle construction execution from foundation excavation to structural gray framing, MEP services installation, and ultra-premium architectural finishing.",
+    desc: "Managing full cycle construction execution from foundation excavation to structural gray framing, MEP services installation, and ultra premium architectural finishing.",
     image: "/images/walton/service_03_construction_mgmt.jpg",
     tag: "Engineering & Build",
     icon: Hammer,
     deliverables: [
-      "Earthquake-resistant reinforced concrete framing compliant with building codes",
+      "Earthquake resistant reinforced concrete framing compliant with building codes",
       "Precision MEP (Mechanical, Electrical, Plumbing) and HVAC engineering",
-      "European-imported porcelain flooring, double-glazed soundproof glass, and cabinetry",
-      "Rigorous third-party quality control inspections at every construction milestone",
+      "European imported porcelain flooring, double glazed soundproof glass, and cabinetry",
+      "Rigorous third party quality control inspections at every construction milestone",
     ],
   },
   {
     id: "facility",
     title: "Estate & Facility Management",
     subtitle: "24/7 Security, Maintenance & Community Services",
-    desc: "Ensuring communities maintain pristine aesthetic value, operational efficiency, and security over decades through dedicated on-site facility management teams.",
+    desc: "Ensuring communities maintain pristine aesthetic value, operational efficiency, and security over decades through dedicated on site facility management teams.",
     image: "/images/walton/service_06_feasibility.jpg",
     tag: "Facility Services",
     icon: ClipboardCheck,
     deliverables: [
-      "Round-the-clock armed security surveillance, patrol units, and CCTV monitoring",
+      "Round the clock armed security surveillance, patrol units, and CCTV monitoring",
       "Daily waste management, street sweeping, and horticultural landscape care",
-      "On-demand plumbing, electrical, and HVAC home maintenance dispatch",
+      "On demand plumbing, electrical, and HVAC home maintenance dispatch",
       "Community clubhouse, sports courts, and gym management operations",
     ],
   },
@@ -185,7 +185,7 @@ export default function SwissHomesServicesPage() {
               <div className="relative w-full max-w-[500px] h-[340px] sm:h-[390px] rounded-3xl overflow-hidden shadow-xl border group bg-slate-50" style={{ borderColor: theme.border }}>
                 <Image
                   src="/images/walton/solution_02_construction.jpg"
-                  alt="Swiss Homes Turnkey High-Rise Development and Engineering"
+                  alt="Swiss Homes Turnkey High Rise Development and Engineering"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   priority
@@ -241,7 +241,7 @@ export default function SwissHomesServicesPage() {
             <SectionLabel center>Our Core Capabilities</SectionLabel>
             <SectionHeading center className="mb-3">Specialized Real Estate Offerings</SectionHeading>
             <p className="text-base font-medium" style={{ color: theme.textMuted }}>
-              Engineered with Swiss precision, modern architecture, and customer-first execution.
+              Engineered with Swiss precision, modern architecture, and customer first execution.
             </p>
 
             {/* Live Search */}
@@ -364,7 +364,7 @@ export default function SwissHomesServicesPage() {
                 COMMERCIAL &amp; RESIDENTIAL PLOTS AVAILABLE
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.charcoal }}>
-                Looking To Invest In High-Yield Properties?
+                Looking To Invest In High Yield Properties?
               </h2>
               <p className="text-sm sm:text-base font-medium max-w-xl" style={{ color: theme.textMuted }}>
                 Speak with our senior property consultants to receive site master plans, price lists, and flexible payment schedules.

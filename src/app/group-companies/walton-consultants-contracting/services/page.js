@@ -113,7 +113,7 @@ export default function WaltonServicesPage() {
                       8 Specialized Divisions
                     </span>
                     <h4 className="text-base sm:text-lg font-bold">
-                      Full-Lifecycle Engineering &amp; Infrastructure Governance
+                      Full Lifecycle Engineering &amp; Infrastructure Governance
                     </h4>
                   </div>
                 </div>

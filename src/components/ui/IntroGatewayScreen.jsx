@@ -37,129 +37,129 @@ export default function IntroGatewayScreen({ onEnterHome }) {
     >
       {/* Enforce Times New Roman & Bulletproof Button Hover Visibility */}
       <style jsx global>{`
-        .intro-gateway-root,
-        .intro-gateway-root * {
-          font-family: "Times New Roman", Times, serif !important;
-        }
+        .intro gateway root,
+ .intro gateway root * {
+ font family: "Times New Roman", Times, serif !important;
+ }
 
-        /* Bottom Proceed Button: 100% Visible Text on Normal and Hover */
-        .intro-proceed-btn {
-          background-color: #ffffff !important;
-          color: #042E3A !important;
-          border: 2px solid #042E3A !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-proceed-btn * {
-          color: #042E3A !important;
-          stroke: #042E3A !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-proceed-btn:hover {
-          background-color: #042E3A !important;
-          border-color: #042E3A !important;
-          color: #ffffff !important;
-          box-shadow: 0 10px 30px rgba(4, 46, 58, 0.35) !important;
-        }
-        .intro-proceed-btn:hover *,
-        .intro-proceed-btn:hover span,
-        .intro-proceed-btn:hover svg {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-        }
+ /* Bottom Proceed Button: 100% Visible Text on Normal and Hover */
+ .intro proceed btn {
+ background color: #ffffff !important;
+ color: #042E3A !important;
+ border: 2px solid #042E3A !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro proceed btn * {
+ color: #042E3A !important;
+ stroke: #042E3A !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro proceed btn:hover {
+ background color: #042E3A !important;
+ border color: #042E3A !important;
+ color: #ffffff !important;
+ box shadow: 0 10px 30px rgba(4, 46, 58, 0.35) !important;
+ }
+ .intro proceed btn:hover *,
+ .intro proceed btn:hover span,
+ .intro proceed btn:hover svg {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ }
 
-        /* Top Bar Enter Button */
-        .intro-top-btn {
-          background-color: #042E3A !important;
-          color: #ffffff !important;
-          border: 1px solid #042E3A !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-top-btn * {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-top-btn:hover {
-          background-color: #0a7a8c !important;
-          border-color: #0a7a8c !important;
-          color: #ffffff !important;
-          box-shadow: 0 4px 15px rgba(10, 122, 140, 0.3) !important;
-        }
-        .intro-top-btn:hover *,
-        .intro-top-btn:hover span,
-        .intro-top-btn:hover svg {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-        }
+ /* Top Bar Enter Button */
+ .intro top btn {
+ background color: #042E3A !important;
+ color: #ffffff !important;
+ border: 1px solid #042E3A !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro top btn * {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro top btn:hover {
+ background color: #0a7a8c !important;
+ border color: #0a7a8c !important;
+ color: #ffffff !important;
+ box shadow: 0 4px 15px rgba(10, 122, 140, 0.3) !important;
+ }
+ .intro top btn:hover *,
+ .intro top btn:hover span,
+ .intro top btn:hover svg {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ }
 
-        /* Card 1 CTA Button */
-        .intro-card-btn-1 {
-          background: linear-gradient(to right, #042E3A, #075d6d, #0a7a8c) !important;
-          color: #ffffff !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-card-btn-1 * {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-card-btn-1:hover {
-          background: linear-gradient(to right, #0a7a8c, #075d6d, #042E3A) !important;
-          color: #ffffff !important;
-          box-shadow: 0 6px 20px rgba(4, 46, 58, 0.3) !important;
-        }
-        .intro-card-btn-1:hover *,
-        .intro-card-btn-1:hover span,
-        .intro-card-btn-1:hover svg {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-        }
+ /* Card 1 CTA Button */
+ .intro card btn 1 {
+ background: linear gradient(to right, #042E3A, #075d6d, #0a7a8c) !important;
+ color: #ffffff !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro card btn 1 * {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro card btn 1:hover {
+ background: linear gradient(to right, #0a7a8c, #075d6d, #042E3A) !important;
+ color: #ffffff !important;
+ box shadow: 0 6px 20px rgba(4, 46, 58, 0.3) !important;
+ }
+ .intro card btn 1:hover *,
+ .intro card btn 1:hover span,
+ .intro card btn 1:hover svg {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ }
 
-        /* Card 2 CTA Button */
-        .intro-card-btn-2 {
-          background: linear-gradient(to right, #0a7a8c, #0d9488, #10b981) !important;
-          color: #ffffff !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-card-btn-2 * {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-card-btn-2:hover {
-          background: linear-gradient(to right, #042E3A, #075d6d, #0a7a8c) !important;
-          color: #ffffff !important;
-          box-shadow: 0 6px 20px rgba(10, 122, 140, 0.35) !important;
-        }
-        .intro-card-btn-2:hover *,
-        .intro-card-btn-2:hover span,
-        .intro-card-btn-2:hover svg {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-        }
+ /* Card 2 CTA Button */
+ .intro card btn 2 {
+ background: linear gradient(to right, #0a7a8c, #0d9488, #10b981) !important;
+ color: #ffffff !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro card btn 2 * {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro card btn 2:hover {
+ background: linear gradient(to right, #042E3A, #075d6d, #0a7a8c) !important;
+ color: #ffffff !important;
+ box shadow: 0 6px 20px rgba(10, 122, 140, 0.35) !important;
+ }
+ .intro card btn 2:hover *,
+ .intro card btn 2:hover span,
+ .intro card btn 2:hover svg {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ }
 
-        /* Card 3 CTA Button */
-        .intro-card-btn-3 {
-          background: linear-gradient(to right, #042E3A, #075d6d, #0a7a8c) !important;
-          color: #ffffff !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-card-btn-3 * {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-          transition: all 0.3s ease !important;
-        }
-        .intro-card-btn-3:hover {
-          background: linear-gradient(to right, #0a7a8c, #075d6d, #042E3A) !important;
-          color: #ffffff !important;
-          box-shadow: 0 6px 20px rgba(4, 46, 58, 0.3) !important;
-        }
-        .intro-card-btn-3:hover *,
-        .intro-card-btn-3:hover span,
-        .intro-card-btn-3:hover svg {
-          color: #ffffff !important;
-          stroke: #ffffff !important;
-        }
+ /* Card 3 CTA Button */
+ .intro card btn 3 {
+ background: linear gradient(to right, #042E3A, #075d6d, #0a7a8c) !important;
+ color: #ffffff !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro card btn 3 * {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ transition: all 0.3s ease !important;
+ }
+ .intro card btn 3:hover {
+ background: linear gradient(to right, #0a7a8c, #075d6d, #042E3A) !important;
+ color: #ffffff !important;
+ box shadow: 0 6px 20px rgba(4, 46, 58, 0.3) !important;
+ }
+ .intro card btn 3:hover *,
+ .intro card btn 3:hover span,
+ .intro card btn 3:hover svg {
+ color: #ffffff !important;
+ stroke: #ffffff !important;
+ }
       `}</style>
 
       {/* Subtle Ambient Lighting */}
@@ -180,9 +180,9 @@ export default function IntroGatewayScreen({ onEnterHome }) {
             />
           </div>
           <p className="text-[17px] sm:text-[19px] lg:text-[21px] text-[#042E3A]/85 font-normal leading-relaxed">
-           ROYSONS is a diversified institutional ecosystem comprising ROYSONS Trust, ROYSONS Holdings, and 26+ specialized companies operating across traditional and emerging industries. The Trust provides long-term purpose and stewardship, ROYSONS Holdings drives strategic investment and portfolio development, while its operating companies deliver specialized products, services, technologies, and solutions across multiple sectors.
+           ROYSONS is a diversified institutional ecosystem comprising ROYSONS Trust, ROYSONS Holdings, and 26+ specialized companies operating across traditional and emerging industries. The Trust provides long term purpose and stewardship, ROYSONS Holdings drives strategic investment and portfolio development, while its operating companies deliver specialized products, services, technologies, and solutions across multiple sectors.
 
-Together, they form one integrated platform built around purpose, enterprise, innovation, sustainable growth, and long-term value creation.
+Together, they form one integrated platform built around purpose, enterprise, innovation, sustainable growth, and long term value creation.
           </p>
         </div>
 
@@ -214,7 +214,7 @@ Together, they form one integrated platform built around purpose, enterprise, in
                   ROYSONS TRUST
                 </h2>
                 <p className="text-[15px] sm:text-[17px] text-[#042E3A]/85 leading-relaxed font-normal mb-5">
-                  ROYSONS Trust is envisioned as the purpose-driven institution supporting the long-term development, stewardship, and social impact of the ROYSONS enterprise. The Trust is designed around a simple philosophy: business growth should create lasting value for people, communities, and future generations. Through its relationship with ROYSONS Pvt. Ltd., the Trust aims to support responsible enterprise development, strengthen long-term institutional ownership, and channel resources toward initiatives in education, healthcare, community development, skills, research, sustainability, and other areas of public benefit.</p>
+                  ROYSONS Trust is envisioned as the purpose driven institution supporting the long term development, stewardship, and social impact of the ROYSONS enterprise. The Trust is designed around a simple philosophy: business growth should create lasting value for people, communities, and future generations. Through its relationship with ROYSONS Pvt. Ltd., the Trust aims to support responsible enterprise development, strengthen long term institutional ownership, and channel resources toward initiatives in education, healthcare, community development, skills, research, sustainability, and other areas of public benefit.</p>
                 {/* CTA Button */}
                 <div>
                   <a
@@ -255,7 +255,7 @@ Together, they form one integrated platform built around purpose, enterprise, in
                 
 
                 <p className="text-[15px] sm:text-[17px] text-[#042E3A]/85 leading-relaxed font-normal mb-5">
-                  ROYSONS Holdings is a diversified multi-sector enterprise built with a vision to establish a dynamic organization capable of delivering world-class solutions across multiple industries. With a growing portfolio of specialized companies and business divisions, ROYSONS operates across healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, international trade, manufacturing, real estate, food, and consultancy.
+                  ROYSONS Holdings is a diversified multi sector enterprise built with a vision to establish a dynamic organization capable of delivering world class solutions across multiple industries. With a growing portfolio of specialized companies and business divisions, ROYSONS operates across healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, international trade, manufacturing, real estate, food, and consultancy.
                 </p>
 
 

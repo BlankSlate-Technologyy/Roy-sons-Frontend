@@ -44,13 +44,13 @@ const ABOUT_STATS = [
 const WHY_CHOOSE_US = [
   {
     icon: Award,
-    title: "PEC Category C-A (No Limit)",
-    desc: "Licensed by Pakistan Engineering Council with no financial cap, qualified for the nation's largest civil, highway, and mega-structural infrastructure tenders.",
+    title: "PEC Category C A (No Limit)",
+    desc: "Licensed by Pakistan Engineering Council with no financial cap, qualified for the nation's largest civil, highway, and mega structural infrastructure tenders.",
   },
   {
     icon: ShieldCheck,
     title: "Seismic & Structural Integrity",
-    desc: "Full adherence to Building Code of Pakistan (BCP), ACI 318, and ASTM standards with non-destructive concrete and ultrasonic weld testing.",
+    desc: "Full adherence to Building Code of Pakistan (BCP), ACI 318, and ASTM standards with non destructive concrete and ultrasonic weld testing.",
   },
   {
     icon: Layers,
@@ -59,7 +59,7 @@ const WHY_CHOOSE_US = [
   },
   {
     icon: Hammer,
-    title: "Single-Point Turnkey EPC",
+    title: "Single Point Turnkey EPC",
     desc: "Seamless integration across architectural master planning, structural design, mechanical rigging, MEP substations, and commissioning.",
   },
   {
@@ -70,7 +70,7 @@ const WHY_CHOOSE_US = [
   {
     icon: Sparkles,
     title: "Sustainable & LEED Practices",
-    desc: "Committed to eco-resilient construction, low-carbon concrete formulations, rainwater harvesting, and renewable energy integration.",
+    desc: "Committed to eco resilient construction, low carbon concrete formulations, rainwater harvesting, and renewable energy integration.",
   },
 ];
 
@@ -94,13 +94,13 @@ export default function WaltonAboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed mb-6">
-                Walton Consultants &amp; Contracting is an international engineering consultancy and civil contracting enterprise. We deliver complex infrastructure developments, highway interchanges, high-rise commercial superstructures, and turnkey industrial manufacturing facilities that stand as enduring national foundations.
+                Walton Consultants &amp; Contracting is an international engineering consultancy and civil contracting enterprise. We deliver complex infrastructure developments, highway interchanges, high rise commercial superstructures, and turnkey industrial manufacturing facilities that stand as enduring national foundations.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
                 <div className="flex items-center gap-2.5 p-3.5 rounded-xl border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#C5A059] shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-slate-800">PEC Category C-A (No Limit)</span>
+                  <span className="text-xs sm:text-sm font-bold text-slate-800">PEC Category C A (No Limit)</span>
                 </div>
                 <div className="flex items-center gap-2.5 p-3.5 rounded-xl border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#C5A059] shrink-0" />
@@ -203,7 +203,7 @@ export default function WaltonAboutPage() {
                 Who We Are
               </h3>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                Walton Consultants &amp; Contracting is a multidisciplinary engineering and construction management firm. With over 25 years of field experience, we have transformed complex technical challenges into enduring civil monuments across highways, bridges, high-rises, and industrial complexes.
+                Walton Consultants &amp; Contracting is a multidisciplinary engineering and construction management firm. With over 25 years of field experience, we have transformed complex technical challenges into enduring civil monuments across highways, bridges, high rises, and industrial complexes.
               </p>
             </div>
 
@@ -216,7 +216,7 @@ export default function WaltonAboutPage() {
                 Our Mission
               </h3>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                To deliver intelligent engineering, robust infrastructure, and high-performance development solutions that elevate living standards, accelerate economic vitality, and ensure uncompromising structural safety and environmental resilience.
+                To deliver intelligent engineering, robust infrastructure, and high performance development solutions that elevate living standards, accelerate economic vitality, and ensure uncompromising structural safety and environmental resilience.
               </p>
             </div>
 
@@ -229,7 +229,7 @@ export default function WaltonAboutPage() {
                 Our Vision
               </h3>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                To be recognized as Pakistan&apos;s benchmark international engineering consultancy and construction partner — known for precision engineering, technological innovation, sustainable practices, and absolute integrity.
+                To be recognized as Pakistan&apos;s benchmark international engineering consultancy and construction partner, known for precision engineering, technological innovation, sustainable practices, and absolute integrity.
               </p>
             </div>
           </div>
@@ -268,7 +268,7 @@ export default function WaltonAboutPage() {
                 Disciplined Engineering &amp; Strategic Oversight
               </SectionHeading>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 font-normal">
-                Every infrastructure project undertaken by Walton follows a rigorous data-driven engineering protocol. By synchronizing 3D BIM clash detection with geotechnical borehole profiling, on-site materials testing, and Primavera P6 earned value analytics, we mitigate risks before field mobilization.
+                Every infrastructure project undertaken by Walton follows a rigorous data driven engineering protocol. By synchronizing 3D BIM clash detection with geotechnical borehole profiling, on site materials testing, and Primavera P6 earned value analytics, we mitigate risks before field mobilization.
               </p>
 
               <div className="space-y-3.5">
@@ -277,8 +277,8 @@ export default function WaltonAboutPage() {
                     <CheckCircle2 size={16} className="text-[#0E2A47]" />
                   </div>
                   <div>
-                    <h5 className="text-sm sm:text-base font-bold text-[#0A1E34]">Data-Driven Geotechnical Foundation</h5>
-                    <p className="text-xs sm:text-sm text-slate-600 mt-1">Soil borehole drilling, plate load bearing tests, and seismic hazard micro-zonation.</p>
+                    <h5 className="text-sm sm:text-base font-bold text-[#0A1E34]">Data Driven Geotechnical Foundation</h5>
+                    <p className="text-xs sm:text-sm text-slate-600 mt-1">Soil borehole drilling, plate load bearing tests, and seismic hazard micro zonation.</p>
                   </div>
                 </div>
 
@@ -297,8 +297,8 @@ export default function WaltonAboutPage() {
                     <CheckCircle2 size={16} className="text-[#0E2A47]" />
                   </div>
                   <div>
-                    <h5 className="text-sm sm:text-base font-bold text-[#0A1E34]">Zero-Tolerance Quality &amp; Safety Assurance</h5>
-                    <p className="text-xs sm:text-sm text-slate-600 mt-1">Continuous on-site batch plant auditing, non-destructive testing, and ISO 45001 safety controls.</p>
+                    <h5 className="text-sm sm:text-base font-bold text-[#0A1E34]">Zero Tolerance Quality &amp; Safety Assurance</h5>
+                    <p className="text-xs sm:text-sm text-slate-600 mt-1">Continuous on site batch plant auditing, non destructive testing, and ISO 45001 safety controls.</p>
                   </div>
                 </div>
               </div>
@@ -332,7 +332,7 @@ export default function WaltonAboutPage() {
               <div className="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-600 flex items-center justify-center mx-auto mb-4">
                 <Award size={24} />
               </div>
-              <h4 className="text-base sm:text-lg font-bold text-[#0A1E34] mb-1">PEC Category C-A</h4>
+              <h4 className="text-base sm:text-lg font-bold text-[#0A1E34] mb-1">PEC Category C A</h4>
               <p className="text-xs sm:text-sm font-semibold text-[#C5A059] uppercase tracking-wider mb-2">No Financial Limit</p>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Authorized by Pakistan Engineering Council for mega civil and infrastructure execution of unlimited scale.
@@ -357,7 +357,7 @@ export default function WaltonAboutPage() {
               <h4 className="text-base sm:text-lg font-bold text-[#0A1E34] mb-1">ISO 45001:2018</h4>
               <p className="text-xs sm:text-sm font-semibold text-[#C5A059] uppercase tracking-wider mb-2">Health &amp; Safety</p>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Over 12 Million LTI-free hours across complex infrastructure sites through rigorous safety governance.
+                Over 12 Million LTI free hours across complex infrastructure sites through rigorous safety governance.
               </p>
             </div>
 
@@ -454,7 +454,7 @@ export default function WaltonAboutPage() {
                 className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider border border-white/30 text-white flex items-center gap-2 transition-all hover:bg-white/10"
               >
                 <Phone size={15} />
-                <span>+92 42 3892-4737</span>
+                <span>+92 42 3892 to 4737</span>
               </a>
             </div>
           </div>

@@ -38,20 +38,20 @@ const ETHICAL_STATS = [
 const ETHICAL_PILLARS = [
   {
     icon: ShieldCheck,
-    title: "Employer-Pays Ethical Recruitment Principle",
-    desc: "Strict adherence to the International Labour Organization (ILO) General Principles and Operational Guidelines for Fair Recruitment, prohibiting worker-paid recruitment fees.",
+    title: "Employer Pays Ethical Recruitment Principle",
+    desc: "Strict adherence to the International Labour Organization (ILO) General Principles and Operational Guidelines for Fair Recruitment, prohibiting worker paid recruitment fees.",
     features: [
       "Zero recruitment, visa processing, or placement fees charged to job applicants",
       "Eliminating the risk of debt bondage and ensuring fair compensation from day one",
-      "Full employer sponsorship of airfares, visas, and pre-departure medical checkups",
+      "Full employer sponsorship of airfares, visas, and pre departure medical checkups",
     ],
   },
   {
     icon: HeartHandshake,
     title: "Worker Welfare & Overseas Living Standards",
-    desc: "Every international employer partner undergoes thorough pre-contract audits ensuring that overseas accommodations, catering, healthcare, and safety protocols exceed statutory standards.",
+    desc: "Every international employer partner undergoes thorough pre contract audits ensuring that overseas accommodations, catering, healthcare, and safety protocols exceed statutory standards.",
     features: [
-      "Pre-deployment physical inspection of worker housing camps and catering facilities",
+      "Pre deployment physical inspection of worker housing camps and catering facilities",
       "Comprehensive medical insurance coverage and 24/7 worker helpline support",
       "Zero tolerance for workplace discrimination, harassment, or unsafe conditions",
     ],
@@ -61,7 +61,7 @@ const ETHICAL_PILLARS = [
     title: "Transparent Multilingual Employment Contracts",
     desc: "Guaranteeing that all candidates receive clear, legally attested employment contracts in their native language prior to departure, detailing exact wages, working hours, and benefits.",
     features: [
-      "Dual-language employment contracts (English, Urdu & Arabic) with no hidden clauses",
+      "Dual language employment contracts (English, Urdu & Arabic) with no hidden clauses",
       "Strict prohibition of contract substitution or salary downgrading upon arrival",
       "Registration and attestation with the Bureau of Emigration and Overseas Employment",
     ],
@@ -96,7 +96,7 @@ export default function NeomRecruitmentSustainabilityPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                At Neom City Recruitment Consultants, human dignity and ethical integrity guide every placement. Through ILO-aligned employer-pays principles, comprehensive worker welfare audits, transparent multilingual contracts, and primary source credential verification, we champion fair global employment.
+                At Neom City Recruitment Consultants, human dignity and ethical integrity guide every placement. Through ILO aligned employer pays principles, comprehensive worker welfare audits, transparent multilingual contracts, and primary source credential verification, we champion fair global employment.
               </p>
 
               <div className="flex flex-wrap gap-4">

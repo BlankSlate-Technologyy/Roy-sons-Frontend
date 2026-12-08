@@ -18,7 +18,7 @@ export default function IndustriesPage() {
             data-aos-duration="600"
             className="inline-block px-4 py-1.5 rounded-full border border-[#B49438] bg-[#B49438]/15 text-[#d4af37] text-xs sm:text-[13px] font-bold uppercase tracking-wider mb-3.5"
           >
-            CROSS-SECTOR SPECIALIZATION
+            CROSS SECTOR SPECIALIZATION
           </div>
           <h1
             data-aos="fade-up"

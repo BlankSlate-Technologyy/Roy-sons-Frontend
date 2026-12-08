@@ -30,26 +30,26 @@ const CATEGORIES = [
 
 const SIGNATURE_PROGRAMS = [
   {
-    name: "Thal Desert Agro-Forestry & Sand Dune Stabilization",
+    name: "Thal Desert Agro Forestry & Sand Dune Stabilization",
     category: "Desert Greening & Afforestation",
     serviceParam: "Climate Adaptation & Desert Greening",
     location: "Bhakkar, Layyah & Khushab Arid Corridors",
-    status: "Active Field Program – 50,000+ Acres Greenery",
-    desc: "Large-scale ecological restoration planting drought-hardy acacia, moringa, and olive shelterbelts to arrest desert encroachment and build living windbreaks around agricultural farmlands.",
+    status: "Active Field Program · 50,000+ Acres Greenery",
+    desc: "Large scale ecological restoration planting drought hardy acacia, moringa, and olive shelterbelts to arrest desert encroachment and build living windbreaks around agricultural farmlands.",
     specs: [
       "Species: Acacia, Moringa, Ziziphus, Olive",
       "Area: 50,000+ Restored Arid Acres",
       "Impact: 60% Reduction in Sand Migration",
     ],
     image: "/images/tdrc/prog_page_agroforestry.jpg",
-    tag: "Agro-Forestry & Afforestation",
+    tag: "Agro Forestry & Afforestation",
   },
   {
     name: "Indus Basin Deep Aquifer Hydrological Monitoring Grid",
     category: "Water Resource Hydrology",
     serviceParam: "Hydrological Aquifer Telemetry & MAR",
-    location: "Thal Doab & Indus-Jhelum Interfluvial Basin",
-    status: "Real-Time Telemetric Hydrological Mapping",
+    location: "Thal Doab & Indus Jhelum Interfluvial Basin",
+    status: "Real Time Telemetric Hydrological Mapping",
     desc: "Deployment of 120+ telemetric groundwater monitoring piezometers mapping aquifer drawdown, salinity stratification, and managed artificial aquifer recharge feasibility.",
     specs: [
       "Sensors: 120+ Telemetric Piezometers",
@@ -65,29 +65,29 @@ const SIGNATURE_PROGRAMS = [
     serviceParam: "GIS Mapping & Drone Surveys",
     location: "Punjab, Sindh & Balochistan Arid Zones",
     status: "AI Climate Modeling & SMS Alerts",
-    desc: "Integrating multi-spectral satellite remote sensing with predictive AI climate models to provide seasonal drought risk warnings and crop irrigation advisories to smallholder farmers.",
+    desc: "Integrating multi spectral satellite remote sensing with predictive AI climate models to provide seasonal drought risk warnings and crop irrigation advisories to smallholder farmers.",
     specs: [
       "Coverage: 100,000+ Registered Farmers",
-      "Frequency: Bi-Weekly Agro-Advisories",
+      "Frequency: Bi Weekly Agro Advisories",
       "Accuracy: 94% Precipitation Forecasting",
     ],
     image: "/images/tdrc/prog_page_drought.jpg",
     tag: "Climate Modeling",
   },
   {
-    name: "Arid Zone High-Efficiency Solar Micro-Drip Irrigation",
+    name: "Arid Zone High Efficiency Solar Micro Drip Irrigation",
     category: "Water Resource Hydrology",
     serviceParam: "Hydrological Aquifer Telemetry & MAR",
-    location: "Chak 45/TDA, Bhakkar Research Sub-Station",
+    location: "Chak 45/TDA, Bhakkar Research Sub Station",
     status: "65% Water Efficiency Demonstration Farm",
-    desc: "Pilot demonstration facility demonstrating solar-powered pressurized drip and bubbler irrigation for high-value arid orchards including citrus, dates, and pomegranates in desert soils.",
+    desc: "Pilot demonstration facility demonstrating solar powered pressurized drip and bubbler irrigation for high value arid orchards including citrus, dates, and pomegranates in desert soils.",
     specs: [
       "Water Savings: 65% vs. Flood Irrigation",
-      "Energy: 100% Off-Grid Solar Pumping",
+      "Energy: 100% Off Grid Solar Pumping",
       "Yield: 35% Higher Crop Output",
     ],
     image: "/images/tdrc/prog_page_solar_drip.jpg",
-    tag: "High-Efficiency Irrigation",
+    tag: "High Efficiency Irrigation",
   },
   {
     name: "Thal Ecological Wildlife & Biodiversity Corridor",
@@ -105,12 +105,12 @@ const SIGNATURE_PROGRAMS = [
     tag: "Wildlife Conservation",
   },
   {
-    name: "Rural Women Moringa & Date Agro-Enterprise Incubator",
+    name: "Rural Women Moringa & Date Agro Enterprise Incubator",
     category: "Rural Livelihoods",
-    serviceParam: "Evidence-Based Policy Research",
+    serviceParam: "Evidence Based Policy Research",
     location: "Layyah & Muzaffargarh Rural Clusters",
     status: "Empowered 3,500+ Rural Women",
-    desc: "Community-driven economic program providing solar dehydrators, quality packaging equipment, and direct market linkage training for organic moringa leaf powder and premium dried date products.",
+    desc: "Community driven economic program providing solar dehydrators, quality packaging equipment, and direct market linkage training for organic moringa leaf powder and premium dried date products.",
     specs: [
       "Beneficiaries: 3,500+ Rural Households",
       "Income: +45% Average Household Revenue",
@@ -393,7 +393,7 @@ export default function TDRCProgramsPage() {
       <TDRCCTABanner
         eyebrow="DEVELOPMENT PARTNERSHIP & DONOR COLLABORATION"
         title="Scale Impactful Field Programs Across Pakistan"
-        description="Partner with TDRC to implement USAID, World Bank, UNDP, and government-funded ecological and community development initiatives."
+        description="Partner with TDRC to implement USAID, World Bank, UNDP, and government funded ecological and community development initiatives."
         primaryLabel="Partner With TDRC"
         bgClass="bg-[#F5F9F6]"
       />

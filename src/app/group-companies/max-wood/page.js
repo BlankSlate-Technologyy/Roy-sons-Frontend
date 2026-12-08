@@ -65,7 +65,7 @@ const HERO_SLIDES = [
   {
     image: "/maxwood/hero_slide_boardroom.jpg",
     tag: "Corporate Executive Boardroom",
-    title: "20-Seater Burl Walnut Table · Inductive Wireless Charging",
+    title: "20 Seater Burl Walnut Table · Inductive Wireless Charging",
     metric: "450+ Corporate Fitouts",
     href: "/group-companies/max-wood/solutions",
   },
@@ -79,15 +79,15 @@ const HERO_SLIDES = [
   {
     image: "/maxwood/hero_slide_dining.jpg",
     tag: "Bespoke Dining Architecture",
-    title: "12-Seater Solid Oak Suite · Hand-Carved Artisan Joinery",
-    metric: "10-Year Structural Warranty",
+    title: "12 Seater Solid Oak Suite · Hand Carved Artisan Joinery",
+    metric: "10 Year Structural Warranty",
     href: "/group-companies/max-wood/solutions",
   },
   {
     image: "/maxwood/hero_slide_hospitality.jpg",
     tag: "Luxury Hospitality Suite",
     title: "Curved Banquettes · Perimeter LED Acoustic Cladding",
-    metric: "5-Star Hotel Fitouts",
+    metric: "5 Star Hotel Fitouts",
     href: "/group-companies/max-wood/solutions",
   },
 ];
@@ -190,7 +190,7 @@ export default function MaxWoodHomePage() {
                 className="text-base sm:text-lg font-medium leading-relaxed mb-8 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Welcome to MAX Wood Corporation. We design, manufacture, and install bespoke luxury furniture, corporate executive interiors, 5-star hospitality fitouts, and precision wood-based architectural solutions. Handcrafted from kiln-dried solid hardwoods with German 5-axis CNC precision.
+                Welcome to MAX Wood Corporation. We design, manufacture, and install bespoke luxury furniture, corporate executive interiors, 5 star hospitality fitouts, and precision wood based architectural solutions. Handcrafted from kiln dried solid hardwoods with German 5 axis CNC precision.
               </p>
 
               {/* Action Buttons */}
@@ -220,12 +220,12 @@ export default function MaxWoodHomePage() {
                     8% MC
                   </span>
                   <span className="text-xs sm:text-sm font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
-                    Kiln-Dried Hardwood
+                    Kiln Dried Hardwood
                   </span>
                 </div>
                 <div>
                   <span className="text-xl sm:text-2xl font-black block" style={{ color: theme.darkWood }}>
-                    5-Axis CNC
+                    5 Axis CNC
                   </span>
                   <span className="text-xs sm:text-sm font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
                     German Precision
@@ -233,7 +233,7 @@ export default function MaxWoodHomePage() {
                 </div>
                 <div>
                   <span className="text-xl sm:text-2xl font-black block" style={{ color: theme.darkWood }}>
-                    10-Year
+                    10 Year
                   </span>
                   <span className="text-xs sm:text-sm font-bold uppercase tracking-wider" style={{ color: theme.goldHover }}>
                     Structural Warranty
@@ -398,7 +398,7 @@ export default function MaxWoodHomePage() {
             <SectionLabel center>Our Core Craft Disciplines</SectionLabel>
             <SectionHeading center>Furniture Manufacturing &amp; Interior Solutions</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
-              From initial architectural sketches and 3D photorealistic renderings to in-house timber fabrication and white-glove on-site assembly.
+              From initial architectural sketches and 3D photorealistic renderings to in house timber fabrication and white glove on site assembly.
             </p>
           </div>
 
@@ -609,7 +609,7 @@ export default function MaxWoodHomePage() {
             <SectionLabel center>The Science of Fine Woodcraft</SectionLabel>
             <SectionHeading center>Premium Sustainable Hardwoods &amp; Finishes</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
-              Every tree species exhibits distinct acoustic, structural, and grain characteristics. We carefully select, kiln-dry, and formulate finishes for lifelong performance.
+              Every tree species exhibits distinct acoustic, structural, and grain characteristics. We carefully select, kiln dry, and formulate finishes for lifelong performance.
             </p>
           </div>
 
@@ -711,9 +711,9 @@ export default function MaxWoodHomePage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-14" data-aos="fade-up">
             <SectionLabel center>Seamless Turnkey Execution</SectionLabel>
-            <SectionHeading center>From Conceptual Sketch to White-Glove Handover</SectionHeading>
+            <SectionHeading center>From Conceptual Sketch to White Glove Handover</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
-              Our transparent 6-stage engineering and fabrication pipeline guarantees millimeter accuracy and zero punch-list handovers.
+              Our transparent 6 stage engineering and fabrication pipeline guarantees millimeter accuracy and zero punch list handovers.
             </p>
           </div>
 
@@ -765,7 +765,7 @@ export default function MaxWoodHomePage() {
               <SectionLabel>Portfolio of Distinction</SectionLabel>
               <SectionHeading>Signature Completed Projects</SectionHeading>
               <p className="text-xs sm:text-sm font-medium text-slate-600 mt-2">
-                Explore residential mega-villas, luxury mountain resorts, and executive commercial headquarters.
+                Explore residential mega villas, luxury mountain resorts, and executive commercial headquarters.
               </p>
             </div>
             <Link
@@ -865,7 +865,7 @@ export default function MaxWoodHomePage() {
                   "Complimentary spatial site survey & 3D visualization",
                   "Direct access to master carpenters and interior architects",
                   "Material sample kit delivered directly to your office or home",
-                  "10-Year structural frame guarantee on all solid wood collections",
+                  "10 Year structural frame guarantee on all solid wood collections",
                 ].map((pt) => (
                   <div key={pt} className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-slate-800">
                     <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
@@ -1046,7 +1046,7 @@ export default function MaxWoodHomePage() {
             <SectionLabel center>Clarity &amp; Confidence</SectionLabel>
             <SectionHeading center>Frequently Asked Questions</SectionHeading>
             <p className="text-sm sm:text-base font-medium mt-3" style={{ color: theme.textMuted }}>
-              Insights into our timber kiln-drying technology, bespoke customization, warranties, and turnkey site installation.
+              Insights into our timber kiln drying technology, bespoke customization, warranties, and turnkey site installation.
             </p>
           </div>
 

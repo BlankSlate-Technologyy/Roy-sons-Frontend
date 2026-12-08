@@ -45,8 +45,8 @@ const SECTIONS = [
   { id: "trade", title: "7. International Trade" },
   { id: "healthcare", title: "8. Healthcare & Medical Products" },
   { id: "ip", title: "9. Intellectual Property" },
-  { id: "brands", title: "10. ROYSONS & Third-Party Brands" },
-  { id: "links", title: "11. Third-Party Links" },
+  { id: "brands", title: "10. ROYSONS & Third Party Brands" },
+  { id: "links", title: "11. Third Party Links" },
   { id: "submissions", title: "12. User Submissions & Forms" },
   { id: "confidential", title: "13. Confidential Information" },
   { id: "privacy", title: "14. Privacy" },
@@ -149,7 +149,7 @@ export default function TermsAndConditionsPage() {
                 <span className="text-[#dfb753]">1.</span> About ROYSONS
               </h2>
               <p className="mb-4 text-neutral-300">
-                ROYSONS Pvt. Ltd. is a diversified multi-sector enterprise operating through various businesses, subsidiaries, partners, and associated organizations across sectors including:
+                ROYSONS Pvt. Ltd. is a diversified multi sector enterprise operating through various businesses, subsidiaries, partners, and associated organizations across sectors including:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 my-6">
                 {SECTORS.map((sector, idx) => (
@@ -215,7 +215,7 @@ export default function TermsAndConditionsPage() {
                 <span className="text-[#dfb753]">4.</span> Website Information
               </h2>
               <p className="mb-3">
-                We make reasonable efforts to ensure that information published on our website is accurate and up to date. However, information may occasionally contain errors or omissions, typographical mistakes, outdated information, product or service changes, or third-party information.
+                We make reasonable efforts to ensure that information published on our website is accurate and up to date. However, information may occasionally contain errors or omissions, typographical mistakes, outdated information, product or service changes, or third party information.
               </p>
               <p className="mb-3">
                 ROYSONS does not guarantee that all website content will always be complete, accurate, current, or free from errors.
@@ -247,7 +247,7 @@ export default function TermsAndConditionsPage() {
                 <span className="text-[#dfb753]">6.</span> Government Contracting & Procurement
               </h2>
               <p className="mb-3">
-                Information regarding government contracting, procurement, public-sector projects, or institutional services is provided for general informational purposes.
+                Information regarding government contracting, procurement, public sector projects, or institutional services is provided for general informational purposes.
               </p>
               <p className="mb-3">
                 Specific government or institutional projects may be subject to tender requirements, procurement regulations, technical specifications, qualification criteria, contractual requirements, regulatory approvals, and applicable laws and policies.
@@ -266,7 +266,7 @@ export default function TermsAndConditionsPage() {
                 ROYSONS may facilitate international sourcing, imports, exports, procurement, and supply chain activities.
               </p>
               <p className="mb-3">
-                International transactions may be subject to applicable import and export laws, customs regulations, trade restrictions, licensing requirements, sanctions and compliance requirements, product-specific regulations, and destination-country requirements.
+                International transactions may be subject to applicable import and export laws, customs regulations, trade restrictions, licensing requirements, sanctions and compliance requirements, product specific regulations, and destination country requirements.
               </p>
               <p>
                 Specific commercial transactions will be governed by their respective contracts, purchase orders, quotations, invoices, and applicable trade terms.
@@ -285,7 +285,7 @@ export default function TermsAndConditionsPage() {
                 Product availability and use may be subject to applicable regulatory approvals, licensing requirements, manufacturer instructions, and local laws.
               </p>
               <div className="p-4 bg-amber-50/70 border border-amber-200 rounded-sm text-[14px] text-amber-900 my-4">
-                <strong>Medical Disclaimer:</strong> Nothing on this website should be interpreted as medical advice, diagnosis, or treatment advice. Healthcare professionals and authorized organizations should rely on official product documentation, applicable regulations, and qualified professional advice before using any healthcare-related product or service.
+                <strong>Medical Disclaimer:</strong> Nothing on this website should be interpreted as medical advice, diagnosis, or treatment advice. Healthcare professionals and authorized organizations should rely on official product documentation, applicable regulations, and qualified professional advice before using any healthcare related product or service.
               </div>
             </section>
 
@@ -305,10 +305,10 @@ export default function TermsAndConditionsPage() {
             {/* 10. ROYSONS Brand & Third-Party Brands */}
             <section id="brands" className="mb-12 scroll-mt-28">
               <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight mb-4 flex items-center gap-2.5">
-                <span className="text-[#dfb753]">10.</span> ROYSONS Brand & Third-Party Brands
+                <span className="text-[#dfb753]">10.</span> ROYSONS Brand & Third Party Brands
               </h2>
               <p className="mb-3">
-                ROYSONS may display the names, logos, trademarks, products, or brands of third-party manufacturers, suppliers, partners, or organizations.
+                ROYSONS may display the names, logos, trademarks, products, or brands of third party manufacturers, suppliers, partners, or organizations.
               </p>
               <p>
                 Such trademarks remain the property of their respective owners. Their appearance on this website does not necessarily imply ownership, endorsement, partnership, or affiliation unless expressly stated.
@@ -318,13 +318,13 @@ export default function TermsAndConditionsPage() {
             {/* 11. Third-Party Links */}
             <section id="links" className="mb-12 scroll-mt-28">
               <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight mb-4 flex items-center gap-2.5">
-                <span className="text-[#dfb753]">11.</span> Third-Party Links
+                <span className="text-[#dfb753]">11.</span> Third Party Links
               </h2>
               <p className="mb-3">
-                Our website may contain links to third-party websites, platforms, social media profiles, or external resources. These links are provided for convenience and informational purposes.
+                Our website may contain links to third party websites, platforms, social media profiles, or external resources. These links are provided for convenience and informational purposes.
               </p>
               <p>
-                ROYSONS does not control and is not responsible for third-party website content, privacy practices, security, availability, accuracy, or products and services provided by third parties. Users should review the terms and privacy policies of third-party websites before using them.
+                ROYSONS does not control and is not responsible for third party website content, privacy practices, security, availability, accuracy, or products and services provided by third parties. Users should review the terms and privacy policies of third party websites before using them.
               </p>
             </section>
 
@@ -370,7 +370,7 @@ export default function TermsAndConditionsPage() {
                 <span className="text-[#dfb753]">15.</span> Website Security
               </h2>
               <p className="mb-3">
-                We take reasonable measures to maintain the security and availability of our website. However, no internet-based service can be guaranteed to be completely secure or uninterrupted.
+                We take reasonable measures to maintain the security and availability of our website. However, no internet based service can be guaranteed to be completely secure or uninterrupted.
               </p>
               <p>
                 ROYSONS shall not be responsible for losses resulting from unauthorized access, cyberattacks, malware, technical failures, or circumstances beyond our reasonable control, except where liability cannot legally be excluded.
@@ -387,7 +387,7 @@ export default function TermsAndConditionsPage() {
               </p>
               <ul className="space-y-1.5 pl-4 mb-4 list-disc">
                 <li>The website will always be available.</li>
-                <li>The website will be error-free.</li>
+                <li>The website will be error free.</li>
                 <li>All information will always be current.</li>
                 <li>The website will be free from viruses or harmful components.</li>
                 <li>Website content will meet every user's specific requirements.</li>
@@ -416,7 +416,7 @@ export default function TermsAndConditionsPage() {
                 <span className="text-[#dfb753]">18.</span> Indemnification
               </h2>
               <p>
-                You agree to indemnify and hold harmless ROYSONS Pvt. Ltd., its directors, officers, employees, affiliates, representatives, and partners from claims, damages, liabilities, costs, or expenses arising from your unlawful use of the website, violation of these Terms, infringement of third-party rights, or unlawful submission of information.
+                You agree to indemnify and hold harmless ROYSONS Pvt. Ltd., its directors, officers, employees, affiliates, representatives, and partners from claims, damages, liabilities, costs, or expenses arising from your unlawful use of the website, violation of these Terms, infringement of third party rights, or unlawful submission of information.
               </p>
             </section>
 
@@ -484,7 +484,7 @@ export default function TermsAndConditionsPage() {
                   <MapPin size={16} className="text-[#dfb753] mt-1 flex-shrink-0" />
                   <div>
                     <strong className="text-white">ROYSONS Pvt. Ltd.</strong>
-                    <p className="text-neutral-400">Office # 41-A, 4th Floor, DHA Plaza, DHA Phase VI Commercial, Lahore Cantonment, Pakistan</p>
+                    <p className="text-neutral-400">Office # 41 A, 4th Floor, DHA Plaza, DHA Phase VI Commercial, Lahore Cantonment, Pakistan</p>
                   </div>
                 </div>
 

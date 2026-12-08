@@ -66,21 +66,21 @@ export default function MaxWoodServicesPage() {
             Specialized Woodcraft &amp; Interior Architecture
           </h1>
           <p className="text-sm sm:text-base font-medium leading-relaxed text-slate-600 mb-8">
-            MAX Wood Corporation delivers end-to-end bespoke furniture manufacturing, customized luxury residential interiors, high-traffic corporate fitouts, and precision architectural millwork.
+            MAX Wood Corporation delivers end to end bespoke furniture manufacturing, customized luxury residential interiors, high traffic corporate fitouts, and precision architectural millwork.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 text-xs font-bold text-slate-700">
             <span className="flex items-center gap-1.5 bg-white px-3.5 py-1.5 rounded-full border shadow-2xs" style={{ borderColor: theme.border }}>
               <CheckCircle2 size={14} className="text-emerald-600" />
-              100% In-House Factory Fabrication
+              100% In House Factory Fabrication
             </span>
             <span className="flex items-center gap-1.5 bg-white px-3.5 py-1.5 rounded-full border shadow-2xs" style={{ borderColor: theme.border }}>
               <CheckCircle2 size={14} className="text-emerald-600" />
-              5-Axis German CNC Routing
+              5 Axis German CNC Routing
             </span>
             <span className="flex items-center gap-1.5 bg-white px-3.5 py-1.5 rounded-full border shadow-2xs" style={{ borderColor: theme.border }}>
               <CheckCircle2 size={14} className="text-emerald-600" />
-              Turnkey White-Glove Installation
+              Turnkey White Glove Installation
             </span>
           </div>
         </div>
@@ -199,7 +199,7 @@ export default function MaxWoodServicesPage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <SectionLabel center>Our Rigorous Quality Framework</SectionLabel>
-            <SectionHeading center>6-Stage Joinery &amp; Engineering Pipeline</SectionHeading>
+            <SectionHeading center>6 Stage Joinery &amp; Engineering Pipeline</SectionHeading>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">

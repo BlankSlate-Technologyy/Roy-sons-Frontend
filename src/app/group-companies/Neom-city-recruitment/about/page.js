@@ -44,12 +44,12 @@ const CORE_VALUES = [
   {
     icon: UserSearch,
     title: "Precision Executive Search",
-    desc: "Deploying proprietary candidate matching algorithms and executive headhunting networks to recruit transformational C-suite leadership.",
+    desc: "Deploying proprietary candidate matching algorithms and executive headhunting networks to recruit transformational C suite leadership.",
   },
   {
     icon: Globe2,
     title: "Global Mobility & Overseas Reach",
-    desc: "Managing full-cycle international visa processing, credential attestation, and compliant overseas mobilization across Saudi Arabia, the GCC, UK, and Europe.",
+    desc: "Managing full cycle international visa processing, credential attestation, and compliant overseas mobilization across Saudi Arabia, the GCC, UK, and Europe.",
   },
   {
     icon: ShieldCheck,
@@ -58,8 +58,8 @@ const CORE_VALUES = [
   },
   {
     icon: Users,
-    title: "End-to-End Workforce Partnership",
-    desc: "From initial workforce planning and psychometric assessments to onboarding, payroll outsourcing, and post-placement retention support.",
+    title: "End to End Workforce Partnership",
+    desc: "From initial workforce planning and psychometric assessments to onboarding, payroll outsourcing, and post placement retention support.",
   },
 ];
 
@@ -81,7 +81,7 @@ export default function NeomRecruitmentAboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                Neom City Recruitment Consultants is a premier human resources and talent acquisition consultancy. Specializing in executive search, overseas workforce deployment for mega-developments in Saudi Arabia and the GCC, talent mapping, and complete HR operations outsourcing, we empower organizations with high-performing global human capital.
+                Neom City Recruitment Consultants is a premier human resources and talent acquisition consultancy. Specializing in executive search, overseas workforce deployment for mega developments in Saudi Arabia and the GCC, talent mapping, and complete HR operations outsourcing, we empower organizations with high performing global human capital.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -186,7 +186,7 @@ export default function NeomRecruitmentAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-4">Mission Statement</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To bridge world-class talent with transformative enterprise opportunities globally, delivering compliant, rapid, and ethical workforce solutions that power economic innovation and elevate professional careers.
+                  To bridge world class talent with transformative enterprise opportunities globally, delivering compliant, rapid, and ethical workforce solutions that power economic innovation and elevate professional careers.
                 </p>
               </div>
 
@@ -194,7 +194,7 @@ export default function NeomRecruitmentAboutPage() {
                 <SectionLabel>Global Talent Horizon</SectionLabel>
                 <SectionHeading className="mb-4">Our Vision</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be South Asia&apos;s most respected and technologically advanced international recruitment consultancy, celebrated worldwide for mobilizing high-caliber human capital for giga-projects, smart cities, and Fortune 500 corporations.
+                  To be South Asia&apos;s most respected and technologically advanced international recruitment consultancy, celebrated worldwide for mobilizing high caliber human capital for giga projects, smart cities, and Fortune 500 corporations.
                 </p>
               </div>
             </div>
@@ -209,7 +209,7 @@ export default function NeomRecruitmentAboutPage() {
             <SectionLabel center>Guiding Principles</SectionLabel>
             <SectionHeading center className="mb-3">Our Core Values</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              The vetting precision, ethical compliance, and human-centric integrity that govern every talent placement we execute.
+              The vetting precision, ethical compliance, and human centric integrity that govern every talent placement we execute.
             </p>
           </div>
 
@@ -256,7 +256,7 @@ export default function NeomRecruitmentAboutPage() {
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#0072CE]">
-                HIRING FOR MEGA-PROJECTS, HOSPITALS, TECH OR CORPORATE EXPANSION?
+                HIRING FOR MEGA PROJECTS, HOSPITALS, TECH OR CORPORATE EXPANSION?
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navyDark }}>
                 Schedule An Enterprise Workforce Consultation

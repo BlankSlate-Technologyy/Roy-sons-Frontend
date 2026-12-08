@@ -387,7 +387,7 @@ export default function SwissFarmServiceDetailPage({ params }) {
               How We Execute &amp; Verify {service.title}
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[16.5px] font-medium" style={{ color: theme.textMuted }}>
-              From initial herd health checks to automated processing and certified cold-chain delivery.
+              From initial herd health checks to automated processing and certified cold chain delivery.
             </p>
           </div>
 

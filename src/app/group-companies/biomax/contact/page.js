@@ -223,7 +223,7 @@ export default function BiomaxContactPage() {
                   {
                     icon: Clock,
                     title: "Operational Hours",
-                    value: "Monday – Saturday: 9:00 AM – 6:00 PM (PKT)",
+                    value: "Monday to Saturday: 9:00 AM to 6:00 PM (PKT)",
                   },
                 ].map(({ icon: Icon, title, value }) => (
                   <div

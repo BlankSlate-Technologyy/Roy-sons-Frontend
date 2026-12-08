@@ -40,44 +40,44 @@ const CORE_VALUES = [
   {
     icon: ShieldCheck,
     title: "Operational Safety First",
-    desc: "Uncompromising adherence to ISO 45001 zero-harm mining protocols, worker PPE standards, and automated geotechnical slope radar monitoring.",
+    desc: "Uncompromising adherence to ISO 45001 zero harm mining protocols, worker PPE standards, and automated geotechnical slope radar monitoring.",
   },
   {
     icon: Leaf,
     title: "Environmental Stewardship",
-    desc: "Progressive bench reclamation, dry-stack tailings filtration, and 92% closed-loop process water recycling across arid concessions.",
+    desc: "Progressive bench reclamation, dry stack tailings filtration, and 92% closed loop process water recycling across arid concessions.",
   },
   {
     icon: FlaskConical,
-    title: "High-Purity Beneficiation",
-    desc: "Advanced metallurgical testing, diamond core fire assays, and automated froth flotation delivering SGS-certified export mineral grades.",
+    title: "High Purity Beneficiation",
+    desc: "Advanced metallurgical testing, diamond core fire assays, and automated froth flotation delivering SGS certified export mineral grades.",
   },
   {
     icon: Target,
     title: "Transparent Sourcing",
-    desc: "100% licensed provincial mining concessions with ethical chain-of-custody documentation from pithead to Gwadar & Karachi ports.",
+    desc: "100% licensed provincial mining concessions with ethical chain of custody documentation from pithead to Gwadar & Karachi ports.",
   },
 ];
 
 const OPERATIONAL_EXPERTISE = [
   {
-    title: "Heavy Open-Pit & Underground Fleet",
-    desc: "Operating 100-ton rigid haul trucks, electric hydraulic excavators, rotary blast drills, and subterranean room-and-pillar mining headers.",
+    title: "Heavy Open Pit & Underground Fleet",
+    desc: "Operating 100 ton rigid haul trucks, electric hydraulic excavators, rotary blast drills, and subterranean room and pillar mining headers.",
     icon: Truck,
   },
   {
-    title: "Geotechnical & GSP-Aligned Mapping",
-    desc: "Real-time radar slope stability monitoring, 3D JORC block deposit modeling, and hyperspectral geological surveys across Pakistan.",
+    title: "Geotechnical & GSP Aligned Mapping",
+    desc: "Real time radar slope stability monitoring, 3D JORC block deposit modeling, and hyperspectral geological surveys across Pakistan.",
     icon: Mountain,
   },
   {
     title: "Modern Beneficiation & Flotation Plants",
-    desc: "Multi-stage crushing, SAG ball milling circuits, froth flotation cells, and induction smelting furnaces yielding export concentrates.",
+    desc: "Multi stage crushing, SAG ball milling circuits, froth flotation cells, and induction smelting furnaces yielding export concentrates.",
     icon: FlaskConical,
   },
   {
     title: "Certified Geochemical Laboratories",
-    desc: "On-site and central accredited assay facilities equipped with XRF spectrometers, ICP-MS analyzers, and precious metal fire assay furnaces.",
+    desc: "On site and central accredited assay facilities equipped with XRF spectrometers, ICP MS analyzers, and precious metal fire assay furnaces.",
     icon: Layers,
   },
 ];
@@ -85,7 +85,7 @@ const OPERATIONAL_EXPERTISE = [
 const PAKISTAN_FOOTPRINT = [
   {
     province: "Balochistan",
-    belts: "Chagai Copper-Gold Arc (Reko Diq & Saindak corridor), Muslim Bagh Chromite, Khuzdar Lead-Zinc, Chagai & Ziarat Onyx",
+    belts: "Chagai Copper Gold Arc (Reko Diq & Saindak corridor), Muslim Bagh Chromite, Khuzdar Lead Zinc, Chagai & Ziarat Onyx",
   },
   {
     province: "Punjab",
@@ -119,7 +119,7 @@ export default function NationalMinesAboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-normal leading-relaxed mb-7 max-w-2xl" style={{ color: theme.textMuted }}>
-                National Mines Corporation (Pvt) Ltd (NMC) is a premier natural resource exploration, extraction, and metallurgical processing enterprise under Roy &amp; Sons Group. Backed by GSP-aligned geological science, heavy mining fleets, and strict ESG governance, we connect Pakistan&apos;s vast mineral corridors to domestic industry and global export markets.
+                National Mines Corporation (Pvt) Ltd (NMC) is a premier natural resource exploration, extraction, and metallurgical processing enterprise under Roy &amp; Sons Group. Backed by GSP aligned geological science, heavy mining fleets, and strict ESG governance, we connect Pakistan&apos;s vast mineral corridors to domestic industry and global export markets.
               </p>
 
               <div className="flex flex-wrap items-center gap-4">
@@ -227,11 +227,11 @@ export default function NationalMinesAboutPage() {
               </SectionHeading>
 
               <p className="text-base sm:text-[17px] font-normal leading-relaxed mb-4" style={{ color: theme.textMuted }}>
-                National Mines Corporation (Pvt) Ltd serves as the strategic minerals and natural resources wing under Roy &amp; Sons. Operating across Pakistan&apos;s 600,000+ sq km prospective mineral landscape, we align with the Special Investment Facilitation Council (SIFC) vision to transition Pakistan from raw-ore extraction to localized refining and high-value mineral exports.
+                National Mines Corporation (Pvt) Ltd serves as the strategic minerals and natural resources wing under Roy &amp; Sons. Operating across Pakistan&apos;s 600,000+ sq km prospective mineral landscape, we align with the Special Investment Facilitation Council (SIFC) vision to transition Pakistan from raw ore extraction to localized refining and high value mineral exports.
               </p>
 
               <p className="text-sm sm:text-base font-normal leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                Our end-to-end capabilities span satellite GIS exploration, wireline diamond core drilling up to 1,500m, high-tonnage open-pit excavation, automated froth flotation concentration, and accredited SGS/XRF purity verification.
+                Our end to end capabilities span satellite GIS exploration, wireline diamond core drilling up to 1,500m, high tonnage open pit excavation, automated froth flotation concentration, and accredited SGS/XRF purity verification.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
@@ -325,7 +325,7 @@ export default function NationalMinesAboutPage() {
                   Our Mission
                 </h3>
                 <p className="text-sm sm:text-base font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-                  To discover, extract, and beneficiate Pakistan&apos;s natural mineral wealth with industrial efficiency, modern geological science, and strict ESG compliance—supplying the certified raw materials that power national infrastructure, steel, cement, and export resilience.
+                  To discover, extract, and beneficiate Pakistan&apos;s natural mineral wealth with industrial efficiency, modern geological science, and strict ESG compliance, supplying the certified raw materials that power national infrastructure, steel, cement, and export resilience.
                 </p>
               </div>
             </div>
@@ -339,7 +339,7 @@ export default function NationalMinesAboutPage() {
                   Our Vision
                 </h3>
                 <p className="text-sm sm:text-base font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-                  To stand as South Asia&apos;s leading benchmark in sustainable mining and metallurgy, recognized globally for ethical mineral sourcing, SIFC-aligned refining technology, zero-harm workplace safety, and enduring rural community uplift.
+                  To stand as South Asia&apos;s leading benchmark in sustainable mining and metallurgy, recognized globally for ethical mineral sourcing, SIFC aligned refining technology, zero harm workplace safety, and enduring rural community uplift.
                 </p>
               </div>
             </div>

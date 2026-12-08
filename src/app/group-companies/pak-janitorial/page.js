@@ -33,31 +33,31 @@ const HERO_SLIDES = [
     image: "/images/roys/hospital_engineering_hero.jpg",
     eyebrow: "Turnkey Hospital Engineering & Critical Infrastructure",
     title: "ENGINEERING THE FUTURE OF HEALTHCARE",
-    desc: "Advanced hospital engineering, clean-room environments, and critical healthcare infrastructure designed for safety, efficiency, and uncompromising clinical performance.",
+    desc: "Advanced hospital engineering, clean room environments, and critical healthcare infrastructure designed for safety, efficiency, and uncompromising clinical performance.",
   },
   {
     image: "/images/pharma/cleanroom-facility.jpg",
     eyebrow: "ISO 14644 & cGMP Cleanroom Environments",
     title: "SMARTER HOSPITALS. ENGINEERED FOR EXCELLENCE.",
-    desc: "Precision laminar airflow ceilings, negative and positive pressure airlocks, and ultra-sterile biocontainment suites for surgical centers and pharmaceutical production.",
+    desc: "Precision laminar airflow ceilings, negative and positive pressure airlocks, and ultra sterile biocontainment suites for surgical centers and pharmaceutical production.",
   },
   {
     image: "/images/roys/hospital_mgps_infrastructure.jpg",
-    eyebrow: "HTM 02-01 & NFPA 99 Certified MGPS Networks",
-    title: "FAIL-SAFE MEDICAL GAS INFRASTRUCTURE",
-    desc: "Life-supporting medical gas distribution systems, duplex cryogenic oxygen manifolds, digital alarm telemetry, and zero-leak copper pipeline networks.",
+    eyebrow: "HTM 02 to 01 & NFPA 99 Certified MGPS Networks",
+    title: "FAIL SAFE MEDICAL GAS INFRASTRUCTURE",
+    desc: "Life supporting medical gas distribution systems, duplex cryogenic oxygen manifolds, digital alarm telemetry, and zero leak copper pipeline networks.",
   },
   {
     image: "/pakmedical-card1.png",
     eyebrow: "Turnkey Modular Operating Theatres",
     title: "MODULAR SURGICAL SUITES OF TOMORROW",
-    desc: "Pre-engineered hermetic surgical suites equipped with articulated surgical pendants, touchless glass door systems, and integrated surgeon control panels.",
+    desc: "Pre engineered hermetic surgical suites equipped with articulated surgical pendants, touchless glass door systems, and integrated surgeon control panels.",
   },
   {
     image: "/images/roys/hospital_tertiary_hero.jpg",
     eyebrow: "National Healthcare Facility Development",
     title: "COMPREHENSIVE HEALTHCARE FACILITY EPC",
-    desc: "Architectural planning, biomedical mechanical engineering, and turnkey execution for multi-specialty hospitals and tertiary medical centers across Pakistan.",
+    desc: "Architectural planning, biomedical mechanical engineering, and turnkey execution for multi specialty hospitals and tertiary medical centers across Pakistan.",
   },
 ];
 
@@ -67,7 +67,7 @@ const STATS = [
   { icon: HeartPulse, value: "300+", label: "Completed Healthcare\n& Cleanroom Projects" },
   { icon: Building2, value: "150+", label: "Hospital Facilities\nDelivered Nationwide" },
   { icon: Users2, value: "500+", label: "Biomedical & HVAC\nEngineers on Staff" },
-  { icon: ShieldCheck, value: "99.9%", label: "ISO 14644 & HTM 02-01\nCompliance Rate" },
+  { icon: ShieldCheck, value: "99.9%", label: "ISO 14644 & HTM 02 to 01\nCompliance Rate" },
 ];
 
 // ─── 6-Stage Engineering Lifecycle ──────────────────────────────────
@@ -75,7 +75,7 @@ const LIFECYCLE_STAGES = [
   {
     step: "01",
     title: "Clinical Feasibility & Layout",
-    desc: "Architectural zoning, cleanroom air cascade planning, and workflow isolation audits to prevent hospital cross-contamination.",
+    desc: "Architectural zoning, cleanroom air cascade planning, and workflow isolation audits to prevent hospital cross contamination.",
   },
   {
     step: "02",
@@ -90,12 +90,12 @@ const LIFECYCLE_STAGES = [
   {
     step: "04",
     title: "MEP & Pipeline Installation",
-    desc: "On-site installation of degreased copper gas lines, AHU ducting networks, surgical pendants, and electrical panels.",
+    desc: "On site installation of degreased copper gas lines, AHU ducting networks, surgical pendants, and electrical panels.",
   },
   {
     step: "05",
     title: "Testing, DOP & Validation",
-    desc: "Rigorous ISO 14644 airborne particle counting, DOP HEPA challenge tests, and HTM 02-01 gas pressure retention certification.",
+    desc: "Rigorous ISO 14644 airborne particle counting, DOP HEPA challenge tests, and HTM 02 to 01 gas pressure retention certification.",
   },
   {
     step: "06",
@@ -108,19 +108,19 @@ const LIFECYCLE_STAGES = [
 const FAQS = [
   {
     q: "What standards do Pakistan Medical Supplies clean rooms comply with?",
-    a: "Our clean rooms strictly adhere to ISO 14644-1 (Classes 4 through 8), EU cGMP (Grades A, B, C, D), PIC/S guidelines, and WHO Good Manufacturing Practice standards. Every installation undergoes rigorous particle counting, air velocity testing, and DOP/PAO HEPA integrity audits.",
+    a: "Our clean rooms strictly adhere to ISO 14644 to 1 (Classes 4 through 8), EU cGMP (Grades A, B, C, D), PIC/S guidelines, and WHO Good Manufacturing Practice standards. Every installation undergoes rigorous particle counting, air velocity testing, and DOP/PAO HEPA integrity audits.",
   },
   {
     q: "Does Pakistan Medical Supplies deliver full Turnkey Modular Operation Theatres (MOT)?",
-    a: "Yes. We deliver complete turnkey Modular Operation Theatres, encompassing pre-fabricated antimicrobial wall paneling (HPL or Stainless Steel 304), laminar airflow ceiling plenums, hermetically sealed automatic doors, surgical control panels, surgical pendants, medical gas terminal outlets, and conductive antistatic vinyl flooring.",
+    a: "Yes. We deliver complete turnkey Modular Operation Theatres, encompassing pre fabricated antimicrobial wall paneling (HPL or Stainless Steel 304), laminar airflow ceiling plenums, hermetically sealed automatic doors, surgical control panels, surgical pendants, medical gas terminal outlets, and conductive antistatic vinyl flooring.",
   },
   {
-    q: "How do you ensure medical gas pipeline safety and leak-prevention?",
-    a: "All medical gas installations follow HTM 02-01 and NFPA 99 engineering codes. We utilize medical-grade degreased copper piping, silver-brazed joints with nitrogen purge, and multi-stage pressure retention leak testing before commissioning. Master digital alarm panels continuously monitor pressure in clinical zones.",
+    q: "How do you ensure medical gas pipeline safety and leak prevention?",
+    a: "All medical gas installations follow HTM 02 to 01 and NFPA 99 engineering codes. We utilize medical grade degreased copper piping, silver brazed joints with nitrogen purge, and multi stage pressure retention leak testing before commissioning. Master digital alarm panels continuously monitor pressure in clinical zones.",
   },
   {
-    q: "Do you provide scheduled maintenance and re-validation contracts?",
-    a: "Yes. We provide scheduled preventive maintenance (PPM), HEPA filter replacement, periodic air velocity balancing, DOP challenge audits, and 24/7 on-call emergency engineering support for critical care hospitals across Pakistan.",
+    q: "Do you provide scheduled maintenance and re validation contracts?",
+    a: "Yes. We provide scheduled preventive maintenance (PPM), HEPA filter replacement, periodic air velocity balancing, DOP challenge audits, and 24/7 on call emergency engineering support for critical care hospitals across Pakistan.",
   },
 ];
 
@@ -194,7 +194,7 @@ export default function PakMedicalHomePage() {
                     href="/group-companies/pak-janitorial/contact"
                     className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-extrabold text-[#0A2540] bg-white hover:bg-[#F4F8FD] transition-all duration-200 shadow-lg cursor-pointer"
                   >
-                    <span>Consult Bio-Engineer</span>
+                    <span>Consult Bio Engineer</span>
                   </Link>
                 </div>
               </div>

@@ -22,36 +22,36 @@ const CATEGORIES = [
   "All",
   "Utility Solar Farms",
   "Mining Electrification",
-  "High-Voltage Substations",
+  "High Voltage Substations",
   "Wind & Grid BESS",
   "Industrial Microgrids",
 ];
 
 const SIGNATURE_PROJECTS = [
   {
-    name: "100MW Quaid-e-Azam Solar Photovoltaic Park Expansion",
+    name: "100MW Quaid e Azam Solar Photovoltaic Park Expansion",
     category: "Utility Solar Farms",
     location: "Lal Sohanra, Bahawalpur Desert, Punjab",
-    status: "Operational – Synchronized to National Grid",
-    desc: "Turnkey EPC execution of a 100MW utility solar PV plant utilizing Tier-1 bifacial panels, automated single-axis trackers, central inverter skids, and dedicated 132kV step-up substation.",
+    status: "Operational · Synchronized to National Grid",
+    desc: "Turnkey EPC execution of a 100MW utility solar PV plant utilizing Tier 1 bifacial panels, automated single axis trackers, central inverter skids, and dedicated 132kV step up substation.",
     specs: [
       "Capacity: 100 MWp Bifacial Utility Solar",
       "Annual Output: 185 Million kWh Clean Energy",
-      "Substation: 132kV Step-Up NTDC Grid Yard",
+      "Substation: 132kV Step Up NTDC Grid Yard",
     ],
     image: "/images/pakconsult/sustainability_energy.jpg",
     imgPos: "object-center",
     tag: "100MW Utility Solar",
   },
   {
-    name: "220kV Gharo-Jhimpir Wind Corridor GIS Substation",
-    category: "High-Voltage Substations",
-    location: "Gharo-Jhimpir Wind Corridor, Thatta, Sindh",
-    status: "Commissioned – 220kV/132kV GIS Grid",
-    desc: "Construction of a heavy 220kV Gas-Insulated Switchgear (GIS) substation evacuating 300MW of renewable wind power from Sindh IPPs directly into the NTDC national transmission backbone.",
+    name: "220kV Gharo Jhimpir Wind Corridor GIS Substation",
+    category: "High Voltage Substations",
+    location: "Gharo Jhimpir Wind Corridor, Thatta, Sindh",
+    status: "Commissioned · 220kV/132kV GIS Grid",
+    desc: "Construction of a heavy 220kV Gas Insulated Switchgear (GIS) substation evacuating 300MW of renewable wind power from Sindh IPPs directly into the NTDC national transmission backbone.",
     specs: [
       "Voltage: 220kV / 132kV Dual GIS Busbar",
-      "Power Transformers: 2x 250 MVA Auto-Transformers",
+      "Power Transformers: 2x 250 MVA Auto Transformers",
       "Protection: Full IEC 61850 Substation Automation",
     ],
     image: "/images/pakconsult/project_wind.jpg",
@@ -62,11 +62,11 @@ const SIGNATURE_PROJECTS = [
     name: "60MW Thar Coalfield Block I & II 132kV Mine Electrification",
     category: "Mining Electrification",
     location: "Islamkot & Thar Coalfield, Tharparkar, Sindh",
-    status: "Active – Replacing Heavy Diesel Generators",
-    desc: "High-voltage 132kV grid feeder and step-down mine substation engineered to shift Thar open-pit lignite operations off ~33¢/kWh diesel generators onto ~13¢/kWh steady grid electricity.",
+    status: "Active · Replacing Heavy Diesel Generators",
+    desc: "High voltage 132kV grid feeder and step down mine substation engineered to shift Thar open pit lignite operations off ~33¢/kWh diesel generators onto ~13¢/kWh steady grid electricity.",
     specs: [
       "Supply: 60 MW Dedicated 132kV Mine Grid Link",
-      "Forex Impact: $25M–$30M Annual Diesel Savings",
+      "Forex Impact: $25M to $30M Annual Diesel Savings",
       "Coal Cost Cut: ~$0.70/Ton Lower Extraction Energy Cost",
     ],
     image: "/logos/mining and mineral.jpg.jpeg",
@@ -77,11 +77,11 @@ const SIGNATURE_PROJECTS = [
     name: "35MW Chagai Mining Corridor Hybrid Solar + BESS Plant",
     category: "Mining Electrification",
     location: "Reko Diq & Saindak Belt, Chagai, Balochistan",
-    status: "Engineered – Off-Grid Mineral Belt Microgrid",
-    desc: "Rugged desert hybrid power architecture pairing bifacial utility solar arrays with liquid-cooled LFP BESS and thermal backup to energize remote Balochistan copper-gold operations 24/7.",
+    status: "Engineered · Off Grid Mineral Belt Microgrid",
+    desc: "Rugged desert hybrid power architecture pairing bifacial utility solar arrays with liquid cooled LFP BESS and thermal backup to energize remote Balochistan copper gold operations 24/7.",
     specs: [
       "Architecture: 35 MW Hybrid Solar + 15 MWh LFP BESS",
-      "Desert Rating: 55°C Ambient Dust-Sealed Enclosures",
+      "Desert Rating: 55°C Ambient Dust Sealed Enclosures",
       "Reliability: 99.7% Islanded Continuous Crusher Load",
     ],
     image: "/neomrecruitment/mega_project_engineers.jpg",
@@ -92,8 +92,8 @@ const SIGNATURE_PROJECTS = [
     name: "30MW Port Qasim & Korangi Rooftop Solar Microgrid",
     category: "Industrial Microgrids",
     location: "Port Qasim & Korangi Industrial Zones, Karachi",
-    status: "Operational – Net-Metered Clean Industrial Solar",
-    desc: "Multi-facility distributed solar photovoltaic rooftop microgrid across 12 coastal logistics and heavy manufacturing complexes with zero-export reverse power protection and smart SCADA.",
+    status: "Operational · Net Metered Clean Industrial Solar",
+    desc: "Multi facility distributed solar photovoltaic rooftop microgrid across 12 coastal logistics and heavy manufacturing complexes with zero export reverse power protection and smart SCADA.",
     specs: [
       "Capacity: 30 MWp Across 12 Industrial Facilities",
       "Inverters: Smart String Inverters + Cloud Telemetry",
@@ -107,11 +107,11 @@ const SIGNATURE_PROJECTS = [
     name: "Coastal Wind Evacuation & 20MWh Grid BESS Pilot",
     category: "Wind & Grid BESS",
     location: "Sheikhupura 500kV Hub & Coastal Wind Corridor",
-    status: "Operational – Sub-20ms Frequency Stabilization",
-    desc: "Pakistan's landmark containerized 20MWh Battery Energy Storage System delivering synthetic inertia, primary frequency regulation, and renewable wind/solar duck-curve balancing.",
+    status: "Operational · Sub 20ms Frequency Stabilization",
+    desc: "Pakistan's landmark containerized 20MWh Battery Energy Storage System delivering synthetic inertia, primary frequency regulation, and renewable wind/solar duck curve balancing.",
     specs: [
-      "Storage: 20 MWh / 10 MW Four-Quadrant PCS",
-      "Chemistry: Tier-1 Liquid-Cooled LFP Racks",
+      "Storage: 20 MWh / 10 MW Four Quadrant PCS",
+      "Chemistry: Tier 1 Liquid Cooled LFP Racks",
       "Response: < 20ms Grid Frequency & Voltage Support",
     ],
     image: "/images/pakconsult/project_solar.jpg",
@@ -158,7 +158,7 @@ export default function MaxPowerProjectsPage() {
               className="text-base sm:text-lg font-normal leading-relaxed mb-6"
               style={{ color: theme.textMuted }}
             >
-              Explore our flagship deployments spanning Quaid-e-Azam Solar Park, Gharo-Jhimpir 220kV wind substations, Thar Coalfield 132kV mine electrification, Chagai hybrid mining microgrids, and 500kV grid BESS.
+              Explore our flagship deployments spanning Quaid e Azam Solar Park, Gharo Jhimpir 220kV wind substations, Thar Coalfield 132kV mine electrification, Chagai hybrid mining microgrids, and 500kV grid BESS.
             </p>
 
             {/* Live Search */}
@@ -299,13 +299,13 @@ export default function MaxPowerProjectsPage() {
                 className="text-xs sm:text-[13px] font-black uppercase tracking-widest block mb-2"
                 style={{ color: theme.teal }}
               >
-                DEVELOPING A HIGH-VOLTAGE OR MINE POWER INFRASTRUCTURE PROJECT?
+                DEVELOPING A HIGH VOLTAGE OR MINE POWER INFRASTRUCTURE PROJECT?
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navy }}>
                 Partner With Pakistan&apos;s Leading Power EPC Enterprise
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-2xl" style={{ color: theme.textMuted }}>
-                From NTDC grid interconnection studies and 132kV mine feeders to high-voltage equipment procurement and commercial COD commissioning.
+                From NTDC grid interconnection studies and 132kV mine feeders to high voltage equipment procurement and commercial COD commissioning.
               </p>
             </div>
 

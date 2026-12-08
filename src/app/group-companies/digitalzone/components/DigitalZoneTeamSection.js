@@ -13,7 +13,7 @@ export const DIGITALZONE_LEADERSHIP = [
     badge: "Founder · ROYSONS Group",
     location: "Lahore Headquarters",
     image: "/images/digitalzone/team_ijaz_naseer.jpg",
-    bio: "Founder of ROYSONS Pvt. Ltd., directing sovereign enterprise strategy, national digital transformation alliances, and multi-sector technology governance across Pakistan and MENA.",
+    bio: "Founder of ROYSONS Pvt. Ltd., directing sovereign enterprise strategy, national digital transformation alliances, and multi sector technology governance across Pakistan and MENA.",
     specialties: ["Enterprise Vision", "GovTech Alliances", "Board Governance"],
   },
   {
@@ -22,7 +22,7 @@ export const DIGITALZONE_LEADERSHIP = [
     badge: "Digital Inclusion & ESG",
     location: "Lahore & Nationwide",
     image: "/images/digitalzone/team_zeba_ijaz.jpg",
-    bio: "Championing ethical artificial intelligence governance, digital skills empowerment, youth tech mentorship, and sustainable green-computing commitments across communities.",
+    bio: "Championing ethical artificial intelligence governance, digital skills empowerment, youth tech mentorship, and sustainable green computing commitments across communities.",
     specialties: ["Ethical AI", "Tech Empowerment", "Green IT ESG"],
   },
   {
@@ -60,7 +60,7 @@ export function DigitalZoneTeamSection({ variant = "home", bgClass = "bg-[#F8FAF
               Meet Our Technology Leadership Team
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              Guided by ROYSONS Group executives and digital strategy leaders steering AI engineering, enterprise ERP innovation, and zero-trust cybersecurity across Pakistan and global markets.
+              Guided by ROYSONS Group executives and digital strategy leaders steering AI engineering, enterprise ERP innovation, and zero trust cybersecurity across Pakistan and global markets.
             </p>
           </div>
 

@@ -34,7 +34,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 8:30 AM – 6:00 PM (Global Operations 24/7)",
+    timing: "Mon to Sat: 8:30 AM to 6:00 PM (Global Operations 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -43,16 +43,16 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "karachi.customs@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Port Bureau",
   },
   {
-    city: "Gwadar Deep-Sea Logistics & Free Zone Office",
+    city: "Gwadar Deep Sea Logistics & Free Zone Office",
     address: "Gwadar Port Free Zone Phase-1 Commercial Complex, Gwadar, Balochistan",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "gwadar.trade@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Free Zone Office",
   },
 ];
@@ -151,7 +151,7 @@ export default function InverseUnionContactPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Whether you require heavy machinery import from Europe, high-volume construction rebar shipments, tariff optimization, or bonded warehousing, our senior trade consultants are ready to assist.
+              Whether you require heavy machinery import from Europe, high volume construction rebar shipments, tariff optimization, or bonded warehousing, our senior trade consultants are ready to assist.
             </p>
 
             <div className="inline-flex flex-wrap items-center justify-center gap-4 p-4 rounded-2xl border bg-slate-50 shadow-xs" style={{ borderColor: theme.border }}>
@@ -185,7 +185,7 @@ export default function InverseUnionContactPage() {
                 <SectionLabel>Global Trade Ports &amp; Desks</SectionLabel>
                 <SectionHeading className="mb-4">Regional Supply Centers</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  Our international trade hubs coordinate bonded freight clearance, multi-modal container tracking, and direct bank LC execution.
+                  Our international trade hubs coordinate bonded freight clearance, multi modal container tracking, and direct bank LC execution.
                 </p>
               </div>
 
@@ -243,7 +243,7 @@ export default function InverseUnionContactPage() {
                     Submit Trade Parameters
                   </h3>
                   <p className="text-xs sm:text-sm font-medium text-slate-500 mt-1">
-                    Receive verified manufacturer mill test certificates, HS code tariff breakdowns, and multi-modal transit schedules.
+                    Receive verified manufacturer mill test certificates, HS code tariff breakdowns, and multi modal transit schedules.
                   </p>
                 </div>
 
@@ -357,7 +357,7 @@ export default function InverseUnionContactPage() {
                       >
                         <option value="Global Sourcing & Direct Procurement">Global Sourcing</option>
                         <option value="Import & Export Trade Management">Import / Export</option>
-                        <option value="Multi-Modal Freight Logistics">Freight Logistics</option>
+                        <option value="Multi Modal Freight Logistics">Freight Logistics</option>
                         <option value="Trade Compliance & Customs Clearance">Customs Clearance</option>
                         <option value="Bulk Commodity Sourcing">Bulk Commodity</option>
                         <option value="Supply Chain Risk Management & Finance">Risk &amp; Finance</option>
@@ -377,7 +377,7 @@ export default function InverseUnionContactPage() {
                         <option value="CIF (Cost, Insurance & Freight)">CIF (Port of Karachi)</option>
                         <option value="FOB (Free On Board)">FOB (Origin Port)</option>
                         <option value="DDP (Delivered Duty Paid)">DDP (Doorstep Delivery)</option>
-                        <option value="Ex-Works (Origin Factory)">Ex-Works</option>
+                        <option value="Ex Works (Origin Factory)">Ex Works</option>
                       </select>
                     </div>
                   </div>

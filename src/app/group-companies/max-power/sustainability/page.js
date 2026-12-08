@@ -23,9 +23,9 @@ import {
 } from "../components/MaxPowerShared";
 
 const SUSTAINABILITY_STATS = [
-  { value: "2000+", suffix: " MW", label: "Installed Clean Renewable\n& Co-Gen Capacity", icon: Sun },
+  { value: "2000+", suffix: " MW", label: "Installed Clean Renewable\n& Co Gen Capacity", icon: Sun },
   { value: "3.5M+", label: "Metric Tons CO2\nEmissions Mitigated", icon: Leaf },
-  { value: "85%", label: "Thermal Efficiency in\nCaptive Co-Gen Systems", icon: Factory },
+  { value: "85%", label: "Thermal Efficiency in\nCaptive Co Gen Systems", icon: Factory },
   { value: "99.8%", label: "Grid Network Uptime\n& System Availability", icon: ShieldCheck },
 ];
 
@@ -33,7 +33,7 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Sun,
     title: "Accelerating Pakistan's Renewable Energy Transition",
-    desc: "By building utility solar parks, Gharo-Jhimpir wind substations, and clean hybrid microgrids, Max Power replaces expensive imported furnace oil and spot RLNG with indigenous renewable energy.",
+    desc: "By building utility solar parks, Gharo Jhimpir wind substations, and clean hybrid microgrids, Max Power replaces expensive imported furnace oil and spot RLNG with indigenous renewable energy.",
     features: [
       "Zero greenhouse gas emissions during solar and wind electricity generation",
       "Supporting Pakistan's 10,101+ MW national renewable capacity expansion",
@@ -42,32 +42,32 @@ const SUSTAINABILITY_PILLARS = [
   },
   {
     icon: Factory,
-    title: "Mine Diesel Displacement & Waste-Heat Recovery",
-    desc: "Shifting open-pit mines in Thar and the Salt Range off diesel generators onto 132kV grid feeders—and deploying HRSG waste-heat recovery—dramatically cuts carbon intensity per ton of mineral extracted.",
+    title: "Mine Diesel Displacement & Waste Heat Recovery",
+    desc: "Shifting open pit mines in Thar and the Salt Range off diesel generators onto 132kV grid feeders, and deploying HRSG waste heat recovery, dramatically cuts carbon intensity per ton of mineral extracted.",
     features: [
       "Cutting mine power costs from ~33¢/kWh diesel to ~13¢/kWh clean grid electricity",
       "Achieving ≥85% combined thermal efficiency via Heat Recovery Steam Generators",
-      "Delivering verified ESG carbon reduction audit trails for export-facing industries",
+      "Delivering verified ESG carbon reduction audit trails for export facing industries",
     ],
   },
   {
     icon: Battery,
-    title: "Grid-Scale BESS & Solar Duck-Curve Smoothing",
-    desc: "With over 7,319 MW of net-metered solar reshaping Pakistan's daytime demand curve, our containerized LFP BESS solutions absorb midday solar surplus and dispatch clean firm capacity during evening peaks.",
+    title: "Grid Scale BESS & Solar Duck Curve Smoothing",
+    desc: "With over 7,319 MW of net metered solar reshaping Pakistan's daytime demand curve, our containerized LFP BESS solutions absorb midday solar surplus and dispatch clean firm capacity during evening peaks.",
     features: [
-      "Sub-20ms frequency stabilization meeting NEPRA's 10%+ BESS firm-capacity guidelines",
+      "Sub 20ms frequency stabilization meeting NEPRA's 10%+ BESS firm capacity guidelines",
       "Enabling safe integration of intermittent wind and solar into NTDC transmission hubs",
       "Eliminating dirty fossil spinning reserves and cascading grid voltage dips",
     ],
   },
   {
     icon: ShieldCheck,
-    title: "Strict Environmental & High-Voltage Safety Governance",
-    desc: "Our substations implement biodegradable non-PCB transformer oils, real-time SF6 leak telemetry, and sealed oil-containment basins preventing soil and aquifer contamination.",
+    title: "Strict Environmental & High Voltage Safety Governance",
+    desc: "Our substations implement biodegradable non PCB transformer oils, real time SF6 leak telemetry, and sealed oil containment basins preventing soil and aquifer contamination.",
     features: [
       "100% compliant with EPA Pakistan, NEPRA Grid Code, and World Bank EHS standards",
-      "Zero-compromise electrical grounding, arc-flash PPE, and ISO 45001 worker safety",
-      "Circular recycling of end-of-life copper conductors, steel pylons, and PV silicon",
+      "Zero compromise electrical grounding, arc flash PPE, and ISO 45001 worker safety",
+      "Circular recycling of end of life copper conductors, steel pylons, and PV silicon",
     ],
   },
 ];
@@ -100,7 +100,7 @@ export default function MaxPowerSustainabilityPage() {
                 className="text-base sm:text-lg font-normal leading-relaxed mb-6 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                At Max Power Corporation, sustainability drives every megawatt we engineer. Through utility solar parks, Gharo-Jhimpir wind substations, Thar mine diesel-to-grid electrification, and containerized BESS storage, we build Pakistan&apos;s resilient low-carbon energy backbone.
+                At Max Power Corporation, sustainability drives every megawatt we engineer. Through utility solar parks, Gharo Jhimpir wind substations, Thar mine diesel to grid electrification, and containerized BESS storage, we build Pakistan&apos;s resilient low carbon energy backbone.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -200,7 +200,7 @@ export default function MaxPowerSustainabilityPage() {
             <SectionLabel center>Strategic Framework</SectionLabel>
             <SectionHeading center className="mb-3">Our 4 Pillars of Energy Sustainability</SectionHeading>
             <p className="text-base sm:text-[17px] font-normal" style={{ color: theme.textMuted }}>
-              Proven electrical engineering, mine diesel displacement, and grid-scale storage protocols built for permanent carbon reduction.
+              Proven electrical engineering, mine diesel displacement, and grid scale storage protocols built for permanent carbon reduction.
             </p>
           </div>
 
@@ -259,10 +259,10 @@ export default function MaxPowerSustainabilityPage() {
                 ACHIEVE YOUR CORPORATE ESG CARBON TARGETS
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navy }}>
-                Deploy Clean Solar, BESS &amp; Co-Gen At Your Facility
+                Deploy Clean Solar, BESS &amp; Co Gen At Your Facility
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-2xl" style={{ color: theme.textMuted }}>
-                Receive full lifecycle carbon offset calculations, clean energy certification, diesel-to-grid feasibility modeling, and Power Purchase Agreements (PPA).
+                Receive full lifecycle carbon offset calculations, clean energy certification, diesel to grid feasibility modeling, and Power Purchase Agreements (PPA).
               </p>
             </div>
 

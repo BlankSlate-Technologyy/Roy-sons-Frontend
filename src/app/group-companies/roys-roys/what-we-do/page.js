@@ -74,7 +74,7 @@ export default function WhatWeDoPage() {
             data-aos="fade-up"
             className="text-2xl sm:text-3xl font-black uppercase tracking-wider text-[#0f2b48] mb-7"
           >
-            OUR 4-STAGE DELIVERY FRAMEWORK
+            OUR 4 STAGE DELIVERY FRAMEWORK
           </h2>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 text-left">

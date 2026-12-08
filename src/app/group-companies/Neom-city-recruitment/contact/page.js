@@ -35,7 +35,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 8:30 AM – 6:00 PM (Global Talent Hotline 24/7)",
+    timing: "Mon to Sat: 8:30 AM to 6:00 PM (Global Talent Hotline 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -44,7 +44,7 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.recruitment@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Embassy Liaison",
   },
   {
@@ -53,7 +53,7 @@ const OFFICES = [
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.talent@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Corporate Bureau",
   },
 ];
@@ -66,7 +66,7 @@ export default function NeomRecruitmentContactPage() {
     organization: "",
     userType: "Employer Seeking Talent",
     sector: "Construction & Engineering",
-    serviceDivision: "Executive Search & C-Suite Headhunting",
+    serviceDivision: "Executive Search & C Suite Headhunting",
     headcount: "10 to 50 Technical Specialists",
     destination: "Saudi Arabia (NEOM / Riyadh)",
     message: "",
@@ -116,7 +116,7 @@ export default function NeomRecruitmentContactPage() {
           organization: "",
           userType: "Employer Seeking Talent",
           sector: "Construction & Engineering",
-          serviceDivision: "Executive Search & C-Suite Headhunting",
+          serviceDivision: "Executive Search & C Suite Headhunting",
           headcount: "10 to 50 Technical Specialists",
           destination: "Saudi Arabia (NEOM / Riyadh)",
           message: "",
@@ -152,7 +152,7 @@ export default function NeomRecruitmentContactPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Whether you are an enterprise employer seeking C-suite leaders, a giga-project contractor mobilizing thousands of technical specialists to Saudi Arabia/GCC, or a professional submitting credentials, our recruitment desk is ready to assist.
+              Whether you are an enterprise employer seeking C suite leaders, a giga project contractor mobilizing thousands of technical specialists to Saudi Arabia/GCC, or a professional submitting credentials, our recruitment desk is ready to assist.
             </p>
 
             <div className="inline-flex flex-wrap items-center justify-center gap-4 p-4 rounded-2xl border bg-sky-50/50 shadow-xs" style={{ borderColor: theme.border }}>
@@ -373,7 +373,7 @@ export default function NeomRecruitmentContactPage() {
                         className="w-full px-3 py-3 rounded-xl border text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#0072CE] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="Executive Search & C-Suite Headhunting">Executive Search</option>
+                        <option value="Executive Search & C Suite Headhunting">Executive Search</option>
                         <option value="Overseas Workforce Deployment">Overseas Deployment</option>
                         <option value="Enterprise Talent Acquisition">Talent Acquisition</option>
                         <option value="Strategic HR Advisory">HR Consultancy</option>
@@ -394,10 +394,10 @@ export default function NeomRecruitmentContactPage() {
                         className="w-full px-3 py-3 rounded-xl border text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#0072CE] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="1 to 5 Executive Roles">1 – 5 Executive Roles</option>
-                        <option value="10 to 50 Technical Specialists">10 – 50 Specialists</option>
-                        <option value="50 to 500+ Mass Mobilization">50 – 500+ Mass Hiring</option>
-                        <option value="500+ Mega-Project Contingent">500+ Mega-Contingent</option>
+                        <option value="1 to 5 Executive Roles">1 · 5 Executive Roles</option>
+                        <option value="10 to 50 Technical Specialists">10 · 50 Specialists</option>
+                        <option value="50 to 500+ Mass Mobilization">50 · 500+ Mass Hiring</option>
+                        <option value="500+ Mega Project Contingent">500+ Mega Contingent</option>
                       </select>
                     </div>
 

@@ -34,26 +34,26 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 8:30 AM – 6:00 PM (Plant Operations 24/7)",
+    timing: "Mon to Sat: 8:30 AM to 6:00 PM (Plant Operations 24/7)",
     tag: "Principal HQ",
   },
   {
-    city: "M-3 Industrial City IQF & Canning Mega-Complex",
-    address: "Plot 42-48, Sector B, M-3 Industrial City, Sahianwala, Faisalabad, Punjab",
+    city: "M-3 Industrial City IQF & Canning Mega Complex",
+    address: "Plot 42 to 48, Sector B, M-3 Industrial City, Sahianwala, Faisalabad, Punjab",
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "plant.m3@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 8:00 AM to 6:00 PM",
     tag: "Manufacturing Complex",
   },
   {
-    city: "Multan Agro-Sourcing & Puree Processing Hub",
-    address: "Agro-Industrial Estate, Industrial Estate Phase-2, Multan, Punjab",
+    city: "Multan Agro Sourcing & Puree Processing Hub",
+    address: "Agro Industrial Estate, Industrial Estate Phase-2, Multan, Punjab",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "multan.agro@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 6:00 PM",
-    tag: "Agro-Sourcing Center",
+    timing: "Mon to Sat: 8:00 AM to 6:00 PM",
+    tag: "Agro Sourcing Center",
   },
 ];
 
@@ -148,7 +148,7 @@ export default function WaltonFoodContactPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Whether you require high-capacity IQF flash freezing, shelf-stable retort meal manufacturing, aseptic bottling, or turnkey private label co-packing for global export, our food engineering team is at your service.
+              Whether you require high capacity IQF flash freezing, shelf stable retort meal manufacturing, aseptic bottling, or turnkey private label co packing for global export, our food engineering team is at your service.
             </p>
 
             <div className="inline-flex flex-wrap items-center justify-center gap-4 p-4 rounded-2xl border bg-emerald-50/50 shadow-xs" style={{ borderColor: theme.border }}>
@@ -182,7 +182,7 @@ export default function WaltonFoodContactPage() {
                 <SectionLabel>Processing Plants &amp; Cold Storage</SectionLabel>
                 <SectionHeading className="mb-4">Regional Processing Facilities</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  Our food processing facilities feature automated aseptic packaging lines, IQF blast freezers, microbiology laboratories, and temperature-controlled logistics terminals.
+                  Our food processing facilities feature automated aseptic packaging lines, IQF blast freezers, microbiology laboratories, and temperature controlled logistics terminals.
                 </p>
               </div>
 
@@ -370,9 +370,9 @@ export default function WaltonFoodContactPage() {
                         style={{ borderColor: theme.border }}
                       >
                         <option value="Under 50 Tons Trial Run">Under 50 Tons Trial</option>
-                        <option value="50 to 500 Tons Commercial Batch">50 – 500 Tons Batch</option>
-                        <option value="500 to 5,000+ Tons Mega-Run">500 – 5,000+ Tons Mega</option>
-                        <option value="Continuous Multi-Container Export Supply">Multi-Container Export</option>
+                        <option value="50 to 500 Tons Commercial Batch">50 · 500 Tons Batch</option>
+                        <option value="500 to 5,000+ Tons Mega Run">500 to 5,000+ Tons Mega</option>
+                        <option value="Continuous Multi Container Export Supply">Multi Container Export</option>
                       </select>
                     </div>
                   </div>
@@ -385,7 +385,7 @@ export default function WaltonFoodContactPage() {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Please specify product category (frozen, retort, snacks, dairy), desired packaging format, target shelf-life, and export destination countries..."
+                      placeholder="Please specify product category (frozen, retort, snacks, dairy), desired packaging format, target shelf life, and export destination countries..."
                       className="w-full px-4 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1E6B43] bg-white"
                       style={{ borderColor: theme.border }}
                     />

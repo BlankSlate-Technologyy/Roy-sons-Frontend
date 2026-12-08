@@ -307,7 +307,7 @@ export function NFSFooter() {
             </Link>
 
             <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Delivering nutritious, hygienic, and scalable institutional catering, hospital clinical nutrition, university dining, agricultural commodities, and temperature-controlled food distribution across Pakistan.
+              Delivering nutritious, hygienic, and scalable institutional catering, hospital clinical nutrition, university dining, agricultural commodities, and temperature controlled food distribution across Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-2.5">

@@ -28,16 +28,16 @@ const CATEGORIES = [
 
 const EV_PRODUCTS = [
   {
-    name: "GTX HyperCharge 360kW DC Ultra-Fast Station",
+    name: "GTX HyperCharge 360kW DC Ultra Fast Station",
     category: "DC Fast Chargers",
     specs: [
       "Output Power: 360 kW Split Power Matrix",
-      "Max Current: 500A Liquid-Cooled CCS2",
-      "Voltage Range: 150V – 1000V DC (800V EVs)",
+      "Max Current: 500A Liquid Cooled CCS2",
+      "Voltage Range: 150V · 1000V DC (800V EVs)",
     ],
-    desc: "Flagship ultra-fast modular power cabinet engineered for NHA motorway service areas and high-traffic commercial hubs, delivering up to 300 km of driving range in 10–12 minutes.",
+    desc: "Flagship ultra fast modular power cabinet engineered for NHA motorway service areas and high traffic commercial hubs, delivering up to 300 km of driving range in 10 to 12 minutes.",
     image: "/maxpak/electrical_switchgear.jpg",
-    tag: "360kW Ultra-Fast",
+    tag: "360kW Ultra Fast",
   },
   {
     name: "GTX DualSpeed 180kW / 240kW CCS2 & GB/T Charger",
@@ -45,9 +45,9 @@ const EV_PRODUCTS = [
     specs: [
       "Output: 180kW / 240kW Dual Dynamic Load",
       "Connectors: Dual CCS2 + GB/T Standard",
-      "Applications: Passenger EVs & Provincial E-Buses",
+      "Applications: Passenger EVs & Provincial E Buses",
     ],
-    desc: "Purpose-built for Pakistan's dual-standard fleet—simultaneously serving European/Korean CCS2 cars (Audi, MG, Kia) and Chinese GB/T EVs & electric transit buses (BYD, Yutong, Deepal).",
+    desc: "Purpose built for Pakistan's dual standard fleet, simultaneously serving European/Korean CCS2 cars (Audi, MG, Kia) and Chinese GB/T EVs & electric transit buses (BYD, Yutong, Deepal).",
     image: "/images/walton/hero_transportation.jpg",
     tag: "Dual CCS2 + GB/T",
   },
@@ -55,8 +55,8 @@ const EV_PRODUCTS = [
     name: "GTX ProWallbox 22kW Commercial AC Charger",
     category: "AC Destination Chargers",
     specs: [
-      "Power: 22 kW Three-Phase AC (IP65 Rated)",
-      "Socket: Universal Type-2 Locking Shutter",
+      "Power: 22 kW Three Phase AC (IP65 Rated)",
+      "Socket: Universal Type 2 Locking Shutter",
       "Access: RFID / NFC / QR Mobile Wallet App",
     ],
     desc: "Weatherproof smart destination charger designed for DHA, Bahria & Capital Smart City societies, hotels, and corporate parking bays with automatic load protection.",
@@ -67,11 +67,11 @@ const EV_PRODUCTS = [
     name: "GTX PowerVault 2MWh Industrial LFP BESS",
     category: "Battery Storage (BESS)",
     specs: [
-      "Capacity: 2 MWh – 5 MWh Containerized",
-      "Chemistry: Tier-1 LFP (6,000+ Deep Cycles)",
+      "Capacity: 2 MWh · 5 MWh Containerized",
+      "Chemistry: Tier 1 LFP (6,000+ Deep Cycles)",
       "Cooling: Active Liquid Loop (Rated 50°C+)",
     ],
-    desc: "Utility-grade containerized battery storage engineered for EV charging buffer power, peak-tariff shaving, transformer capacity relief, and grid-blackout immunity.",
+    desc: "Utility grade containerized battery storage engineered for EV charging buffer power, peak tariff shaving, transformer capacity relief, and grid blackout immunity.",
     image: "/images/pakconsult/sector_energy.jpg",
     tag: "Industrial LFP BESS",
   },
@@ -79,11 +79,11 @@ const EV_PRODUCTS = [
     name: "GTX SolarFleet Bifacial Photovoltaic EV Canopy",
     category: "Solar EV Carports",
     specs: [
-      "Structure: Hot-Dip Galvanized Steel Cantilever",
-      "Modules: 600W+ High-Yield Bifacial PV",
+      "Structure: Hot Dip Galvanized Steel Cantilever",
+      "Modules: 600W+ High Yield Bifacial PV",
       "Wind Load: Certified up to 160 km/h",
     ],
-    desc: "Heavy-duty solar carport canopy generating zero-carbon electricity directly for EV charging stations while shielding parked vehicles from Pakistan's summer sun.",
+    desc: "Heavy duty solar carport canopy generating zero carbon electricity directly for EV charging stations while shielding parked vehicles from Pakistan's summer sun.",
     image: "/desertdev/renewable_solar_park.jpg",
     tag: "Solar EV Carport",
   },
@@ -95,7 +95,7 @@ const EV_PRODUCTS = [
       "Payments: JazzCash, Easypaisa, Raast & Cards",
       "Analytics: NEPRA Tariff & Revenue Reporting",
     ],
-    desc: "Full-stack network operations software allowing charging hosts to track live telemetry, configure time-of-use pricing, run remote resets, and reconcile operator payouts.",
+    desc: "Full stack network operations software allowing charging hosts to track live telemetry, configure time of use pricing, run remote resets, and reconcile operator payouts.",
     image: "/services/it-ai-2.jpg",
     tag: "Cloud Telemetry CMS",
   },
@@ -132,7 +132,7 @@ export default function GTXProductsPage() {
               className="text-3xl sm:text-4xl lg:text-[46px] font-black tracking-tight leading-[1.12] uppercase mb-5"
               style={{ color: theme.charcoal }}
             >
-              German-Engineered{" "}
+              German Engineered{" "}
               <span style={{ color: theme.primary }}>EV Chargers &amp; Battery Storage</span>
             </h1>
 
@@ -140,7 +140,7 @@ export default function GTXProductsPage() {
               className="text-base sm:text-lg font-medium leading-relaxed mb-7"
               style={{ color: theme.textMuted }}
             >
-              Supplying high-efficiency CCS2 &amp; GB/T DC fast chargers, 22kW smart AC wallboxes, containerized LFP BESS storage, bifacial solar canopies, and OCPP 2.0.1 cloud software across Pakistan.
+              Supplying high efficiency CCS2 &amp; GB/T DC fast chargers, 22kW smart AC wallboxes, containerized LFP BESS storage, bifacial solar canopies, and OCPP 2.0.1 cloud software across Pakistan.
             </p>
 
             {/* Live Search */}

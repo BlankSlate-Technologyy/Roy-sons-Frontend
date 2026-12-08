@@ -106,7 +106,7 @@ const ENGINEERING_HERO_SLIDES = [
   {
     image: "/roys_hospital_interior.png",
     tag: "Modular Operation Theatres",
-    title: "Laminar Airflow Ceilings, Hermetic Doors & Ultra-Clean OT Suites",
+    title: "Laminar Airflow Ceilings, Hermetic Doors & Ultra Clean OT Suites",
   },
   {
     image: "/pakmedical-card1.png",
@@ -116,7 +116,7 @@ const ENGINEERING_HERO_SLIDES = [
   {
     image: "/pakmedical-card3.png",
     tag: "Medical Gas & Environmental Control",
-    title: "HTM 02-01 MGPS Networks, Differential Pressure & BMS Telemetry",
+    title: "HTM 02 to 01 MGPS Networks, Differential Pressure & BMS Telemetry",
   },
 ];
 
@@ -159,7 +159,7 @@ export default function HospitalEngineeringServicePage() {
     setFormData((prev) => ({
       ...prev,
       subject: `Project Inquiry: ${applicationTitle}`,
-      message: `We are planning an engineering / clean-room facility for: ${applicationTitle}.\n\nPlease arrange a technical consultation to discuss spatial layout, HVAC requirements, and validation protocols.`,
+      message: `We are planning an engineering / clean room facility for: ${applicationTitle}.\n\nPlease arrange a technical consultation to discuss spatial layout, HVAC requirements, and validation protocols.`,
     }));
     const el = document.getElementById("engineering-consultation");
     if (el) {
@@ -280,7 +280,7 @@ export default function HospitalEngineeringServicePage() {
               <div className="h-[3px] w-16 bg-gradient-to-r from-cyan-400 to-[#0a7a8c] mb-5" />
 
               <p className="text-sm sm:text-base text-neutral-100 leading-relaxed font-normal max-w-2xl">
-                ROYSONS provides specialized hospital engineering, clean room, HVAC, medical infrastructure, and controlled-environment solutions for healthcare, pharmaceutical, biotechnology, laboratory, research, and medical manufacturing facilities.
+                ROYSONS provides specialized hospital engineering, clean room, HVAC, medical infrastructure, and controlled environment solutions for healthcare, pharmaceutical, biotechnology, laboratory, research, and medical manufacturing facilities.
               </p>
             </div>
 
@@ -449,7 +449,7 @@ export default function HospitalEngineeringServicePage() {
                   style={{ color: "#cbd5e1" }}
                   className="text-[15px] sm:text-[16px] !text-slate-300 leading-relaxed font-normal mb-8"
                 >
-                  Discuss your hospital layout planning, modular clean-room specifications, HVAC ductwork design, medical gas installations, or validation protocols directly with ROYSONS biomedical and mechanical engineers.
+                  Discuss your hospital layout planning, modular clean room specifications, HVAC ductwork design, medical gas installations, or validation protocols directly with ROYSONS biomedical and mechanical engineers.
                 </p>
 
                 <div className="space-y-4 pt-6 border-t border-white/15">
@@ -463,7 +463,7 @@ export default function HospitalEngineeringServicePage() {
                   </div>
                   <div className="flex items-center gap-3">
                     <Clock className="w-5 h-5 text-[#01b576] shrink-0" />
-                    <span className="text-[15px] font-semibold text-white">Mon – Sat: 9:00 AM – 6:00 PM</span>
+                    <span className="text-[15px] font-semibold text-white">Mon to Sat: 9:00 AM to 6:00 PM</span>
                   </div>
                 </div>
               </div>

@@ -35,8 +35,8 @@ import {
 
 const SUSTAINABILITY_STATS = [
   { value: "30+", label: "Arid Regions Restored\nWith Zero Degradation", icon: Globe },
-  { value: "5M+", label: "Indigenous Drought-Resilient\nTrees Sequestering Carbon", icon: Trees },
-  { value: "100%", label: "Solar-Powered Irrigation\nZero Fossil Diesel Pumping", icon: Sun },
+  { value: "5M+", label: "Indigenous Drought Resilient\nTrees Sequestering Carbon", icon: Trees },
+  { value: "100%", label: "Solar Powered Irrigation\nZero Fossil Diesel Pumping", icon: Sun },
   { value: "25+", label: "Years of Ecological\nRestoration Leadership", icon: Award },
 ];
 
@@ -47,28 +47,28 @@ const SUSTAINABILITY_PILLARS = [
     desc: "Our projects directly advance the United Nations Convention to Combat Desertification (UNCCD) target of achieving Land Degradation Neutrality (LDN) by restoring degraded soils.",
     features: [
       "Halting mobile sand dune encroachment across vulnerable agricultural boundaries",
-      "Increasing soil organic matter and microbiological biodiversity in hyper-arid soils",
+      "Increasing soil organic matter and microbiological biodiversity in hyper arid soils",
       "Supporting Pakistan's national afforestation and Ten Billion Tree Tsunami targets",
     ],
   },
   {
     icon: Sprout,
     title: "Preserving Endemic Desert Flora & Fauna",
-    desc: "Exclusively cultivating indigenous drought-resilient plant species that require minimal water while providing natural habitats for native desert gazelles, bustards, and pollinators.",
+    desc: "Exclusively cultivating indigenous drought resilient plant species that require minimal water while providing natural habitats for native desert gazelles, bustards, and pollinators.",
     features: [
-      "Propagating native hyper-arid species: Acacia Nilotica, Prosopis Cineraria, and Ber",
+      "Propagating native hyper arid species: Acacia Nilotica, Prosopis Cineraria, and Ber",
       "Zero introduction of invasive exotic botanical species that deplete groundwater",
       "Restoring microclimates and regional pollinator corridors across desert expanses",
     ],
   },
   {
     icon: Sun,
-    title: "100% Solar-Powered Zero-Emission Hydrology",
+    title: "100% Solar Powered Zero Emission Hydrology",
     desc: "Eliminating diesel generators from remote arid operations by powering all deep aquifer submersible pumps and reverse osmosis desalination plants with dedicated solar PV arrays.",
     features: [
-      "Solar-powered variable frequency drive (VFD) pumps operating seamlessly off-grid",
+      "Solar powered variable frequency drive (VFD) pumps operating seamlessly off grid",
       "Zero carbon emissions and zero hazardous fuel transport to remote desert sites",
-      "Subsurface pressure-compensated drip emitters preventing 95% water evaporation",
+      "Subsurface pressure compensated drip emitters preventing 95% water evaporation",
     ],
   },
   {
@@ -101,7 +101,7 @@ export default function DesertDevSustainabilityPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                At Desert Development &amp; Rehabilitation, reversing environmental degradation is our foundational purpose. Through UNCCD-aligned land restoration, 5M+ native tree afforestation, 100% solarized water hydrology, and digital carbon credit auditing, we build self-sustaining green ecosystems in harsh arid climates.
+                At Desert Development &amp; Rehabilitation, reversing environmental degradation is our foundational purpose. Through UNCCD aligned land restoration, 5M+ native tree afforestation, 100% solarized water hydrology, and digital carbon credit auditing, we build self sustaining green ecosystems in harsh arid climates.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -185,7 +185,7 @@ export default function DesertDevSustainabilityPage() {
             <SectionLabel center>Ecological Stewardship Framework</SectionLabel>
             <SectionHeading center className="mb-4">Our 4 Pillars of Arid Sustainability</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              Combating desertification, preserving native biodiversity, zero-emission water pumping, and verified carbon sink creation.
+              Combating desertification, preserving native biodiversity, zero emission water pumping, and verified carbon sink creation.
             </p>
           </div>
 

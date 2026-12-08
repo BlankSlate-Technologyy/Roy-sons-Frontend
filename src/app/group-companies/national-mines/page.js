@@ -45,19 +45,19 @@ const HERO_SLIDES = [
     image: "/ROYSONS Slider Image 3.jpeg",
     tag: "Tethyan Metallogenic Belt · Chagai & Nationwide Concessions",
     title: "Unlocking Pakistan's $6T+ Mineral Wealth With Modern Mining",
-    desc: "Extracting, refining, and delivering certified copper-gold, Himalayan rock salt, chromite, iron ore, and industrial minerals fueling Pakistan's infrastructure, energy, and global export corridors.",
+    desc: "Extracting, refining, and delivering certified copper gold, Himalayan rock salt, chromite, iron ore, and industrial minerals fueling Pakistan's infrastructure, energy, and global export corridors.",
   },
   {
     image: "/mine header.png",
-    tag: "Heavy Open-Pit Extraction & Automated Haulage Fleets",
-    title: "Large-Scale Open-Pit Engineering & Bulk Extraction Fleets",
-    desc: "High-capacity 100-ton haul trucks, electric hydraulic excavators, and rotary blast-hole drill rigs operating under strict ISO 45001 zero-harm safety protocols.",
+    tag: "Heavy Open Pit Extraction & Automated Haulage Fleets",
+    title: "Large Scale Open Pit Engineering & Bulk Extraction Fleets",
+    desc: "High capacity 100 ton haul trucks, electric hydraulic excavators, and rotary blast hole drill rigs operating under strict ISO 45001 zero harm safety protocols.",
   },
   {
     image: "/services/mining-2.jpg",
-    tag: "High-Purity Metallurgy & SIFC-Aligned Value Addition",
+    tag: "High Purity Metallurgy & SIFC Aligned Value Addition",
     title: "Modern Mineral Processing & Automated Flotation Plants",
-    desc: "Closed-loop crushing, SAG ball milling, froth flotation cells, and certified XRF/fire assay laboratories delivering export-grade concentrates and bullion.",
+    desc: "Closed loop crushing, SAG ball milling, froth flotation cells, and certified XRF/fire assay laboratories delivering export grade concentrates and bullion.",
   },
 ];
 
@@ -71,16 +71,16 @@ const STATS = [
 
 const PAKISTAN_MACRO_HIGHLIGHTS = [
   { value: "600K+ km²", label: "Mapped Prospective Mineral Terrain across Pakistan (GSP)" },
-  { value: "$6T – $10T", label: "Estimated Untapped National Natural Resource Potential" },
-  { value: "92 Minerals", label: "Identified Nationwide — 52 Actively Mined Commercially" },
-  { value: "SIFC Aligned", label: "Fast-Tracked Value-Addition & Export Mineral Corridors" },
+  { value: "$6T · $10T", label: "Estimated Untapped National Natural Resource Potential" },
+  { value: "92 Minerals", label: "Identified Nationwide, 52 Actively Mined Commercially" },
+  { value: "SIFC Aligned", label: "Fast Tracked Value Addition & Export Mineral Corridors" },
 ];
 
 const CORE_SERVICES = [
   {
     icon: Drill,
     title: "Mining Operations",
-    desc: "High-capacity open-pit and underground extraction utilizing 100-ton haul trucks, rotary blast rigs, and 24/7 GPS fleet dispatch.",
+    desc: "High capacity open pit and underground extraction utilizing 100 ton haul trucks, rotary blast rigs, and 24/7 GPS fleet dispatch.",
     href: "/group-companies/national-mines/services#operations",
     image: "/services/mining-1.jpg",
     tag: "Extraction",
@@ -104,7 +104,7 @@ const CORE_SERVICES = [
   {
     icon: FlaskConical,
     title: "Mineral Processing",
-    desc: "Multi-stage crushing, SAG milling, closed-loop froth flotation, and induction smelting for peak metallurgical recovery.",
+    desc: "Multi stage crushing, SAG milling, closed loop froth flotation, and induction smelting for peak metallurgical recovery.",
     href: "/group-companies/national-mines/services#processing",
     image: "/maxpak/epc_plant.jpg",
     tag: "Beneficiation",
@@ -120,7 +120,7 @@ const CORE_SERVICES = [
   {
     icon: Building2,
     title: "Mining Infrastructure",
-    desc: "Bulk rail freight loadout sidings, dry-stack tailings filtration, heavy fleet maintenance bays, and solar hybrid microgrids.",
+    desc: "Bulk rail freight loadout sidings, dry stack tailings filtration, heavy fleet maintenance bays, and solar hybrid microgrids.",
     href: "/group-companies/national-mines/services#infrastructure",
     image: "/project-industrial-plant.jpg",
     tag: "Infrastructure",
@@ -130,9 +130,9 @@ const CORE_SERVICES = [
 const FEATURED_MINERALS = [
   {
     name: "Copper (Cu)",
-    grade: "28–32% Concentrate",
+    grade: "28 to 32% Concentrate",
     origin: "Chagai (Reko Diq & Saindak Belt)",
-    desc: "High-grade porphyry copper concentrate and cathodes from Balochistan's Tethyan arc for global smelters and electrification.",
+    desc: "High grade porphyry copper concentrate and cathodes from Balochistan's Tethyan arc for global smelters and electrification.",
     slug: "copper-cu",
     image: "/mine copper.png",
     tag: "Base Metals",
@@ -141,7 +141,7 @@ const FEATURED_MINERALS = [
     name: "Gold (Au)",
     grade: "99.4% Purity",
     origin: "Chagai & Northern Concessions",
-    desc: "Certified gold doré bullion bars and placer concentrates from epithermal quartz veins with full chain-of-custody assays.",
+    desc: "Certified gold doré bullion bars and placer concentrates from epithermal quartz veins with full chain of custody assays.",
     slug: "gold-au",
     image: "/mine gold.png",
     tag: "Precious Metals",
@@ -150,14 +150,14 @@ const FEATURED_MINERALS = [
     name: "Himalayan Pink Salt",
     grade: "98%+ NaCl Purity",
     origin: "Khewra & Salt Range, Punjab",
-    desc: "Authentic Khewra-belt crystalline pink rock salt from the world's 2nd largest salt reserves for culinary, wellness, and industrial export.",
+    desc: "Authentic Khewra belt crystalline pink rock salt from the world's 2nd largest salt reserves for culinary, wellness, and industrial export.",
     slug: "himalayan-pink-salt-nacl",
     image: "/national-mines/mineral-pink-salt.png",
     tag: "Evaporite Minerals",
   },
   {
     name: "Iron Ore (Fe)",
-    grade: "62–65% Fe Content",
+    grade: "62 to 65% Fe Content",
     origin: "Chiniot & Kalabagh Reserves",
     desc: "Magnetically beneficiated magnetite and hematite lumps powering Pakistan's integrated steel mills and DRI plants.",
     slug: "iron-ore-fe",
@@ -168,16 +168,16 @@ const FEATURED_MINERALS = [
     name: "Coal (Lignite & Thermal)",
     grade: "6,200+ kcal/kg",
     origin: "Thar Coalfield & Salt Range",
-    desc: "High-calorific industrial steam coal and Thar-belt energy supplies supporting power generation, cement kilns, and chemical plants.",
+    desc: "High calorific industrial steam coal and Thar belt energy supplies supporting power generation, cement kilns, and chemical plants.",
     slug: "coal-anthracite-bituminous",
     image: "/national-mines/mineral-coal.png",
     tag: "Energy Resources",
   },
   {
     name: "Chromite (Cr2O3)",
-    grade: "46–48% Cr2O3 (3:1)",
+    grade: "46 to 48% Cr2O3 (3:1)",
     origin: "Muslim Bagh, Balochistan",
-    desc: "World-renowned ophiolite metallurgical lumpy chromite with superior 3:1 Cr:Fe ratio for ferrochrome and stainless steel alloys.",
+    desc: "World renowned ophiolite metallurgical lumpy chromite with superior 3:1 Cr:Fe ratio for ferrochrome and stainless steel alloys.",
     slug: "chromite-cr2o3",
     image: "/national-mines/mineral-chromite.png",
     tag: "Strategic Minerals",
@@ -185,19 +185,19 @@ const FEATURED_MINERALS = [
 ];
 
 const INDUSTRIES = [
-  { icon: Building, label: "Construction & Aggregates", desc: "ASTM C33 limestone aggregates, granite sub-base, and NHA highway chips.", href: "/group-companies/national-mines/industries/construction-aggregates" },
+  { icon: Building, label: "Construction & Aggregates", desc: "ASTM C33 limestone aggregates, granite sub base, and NHA highway chips.", href: "/group-companies/national-mines/industries/construction-aggregates" },
   { icon: Landmark, label: "Infrastructure Development", desc: "Breakwater armor rock, AREMA railway ballast, and CPEC motorway materials.", href: "/group-companies/national-mines/industries/infrastructure-development" },
   { icon: Factory, label: "Steel & Alloys Manufacturing", desc: "Chiniot/Kalabagh iron ore lumps, Muslim Bagh chromite, and limestone flux.", href: "/group-companies/national-mines/industries/steel-alloys-manufacturing" },
-  { icon: Building2, label: "Cement & Building Materials", desc: "94.5%+ high-calcium Margalla limestone, Daudkhel gypsum, and silica shale.", href: "/group-companies/national-mines/industries/cement-building-materials" },
+  { icon: Building2, label: "Cement & Building Materials", desc: "94.5%+ high calcium Margalla limestone, Daudkhel gypsum, and silica shale.", href: "/group-companies/national-mines/industries/cement-building-materials" },
   { icon: Zap, label: "Energy & Captive Power", desc: "Indigenous Thar & Salt Range thermal coal supplies for industrial boilers.", href: "/group-companies/national-mines/industries/energy-power-generation" },
-  { icon: Globe, label: "Global Bulk Exports", desc: "SGS-certified FOB Gwadar & Karachi mineral shipments to Asia, MENA & Europe.", href: "/group-companies/national-mines/industries/international-bulk-exports" },
+  { icon: Globe, label: "Global Bulk Exports", desc: "SGS certified FOB Gwadar & Karachi mineral shipments to Asia, MENA & Europe.", href: "/group-companies/national-mines/industries/international-bulk-exports" },
 ];
 
 const PAKISTAN_MINING_CORRIDORS = [
   {
-    title: "Chagai Copper-Gold Corridor (Reko Diq & Saindak Belt)",
+    title: "Chagai Copper Gold Corridor (Reko Diq & Saindak Belt)",
     region: "Chagai District, Balochistan",
-    desc: "Positioned along the Tethyan Metallogenic Belt—home to Reko Diq's 5.9-billion-tonne porphyry copper-gold reserve and Saindak's 412M+ tonne producing complex—delivering high-grade sulfide concentrates and precious metal credits.",
+    desc: "Positioned along the Tethyan Metallogenic Belt, home to Reko Diq's 5.9 billion tonne porphyry copper gold reserve and Saindak's 412M+ tonne producing complex, delivering high grade sulfide concentrates and precious metal credits.",
     image: "/desertdev/sand_dune_fixation.jpg",
     metric: "5.9B+ Tonne Belt Scale",
     status: "Copper · Gold · Silver",
@@ -205,7 +205,7 @@ const PAKISTAN_MINING_CORRIDORS = [
   {
     title: "Khewra & Salt Range Mineral Belt",
     region: "Jhelum & Mianwali, Punjab",
-    desc: "Anchored by the world's second-largest rock salt reserve (1B+ tonnes of 98% pure Himalayan Pink Salt) alongside massive high-calcium limestone, crystalline gypsum, and 99.2% low-iron Mianwali silica sand formations.",
+    desc: "Anchored by the world's second largest rock salt reserve (1B+ tonnes of 98% pure Himalayan Pink Salt) alongside massive high calcium limestone, crystalline gypsum, and 99.2% low iron Mianwali silica sand formations.",
     image: "/national-mines/project-khewra-salt.png",
     metric: "1B+ Tonnes Salt Reserves",
     status: "Pink Salt · Limestone · Silica",
@@ -213,7 +213,7 @@ const PAKISTAN_MINING_CORRIDORS = [
   {
     title: "Thar Lignite Energy & Industrial Basin",
     region: "Tharparkar, Sindh",
-    desc: "Spanning over 175 billion tonnes of indigenous lignite reserves, transforming Pakistan's domestic power generation, industrial boiler fuel supply, and emerging coal-to-urea and gasification feedstocks.",
+    desc: "Spanning over 175 billion tonnes of indigenous lignite reserves, transforming Pakistan's domestic power generation, industrial boiler fuel supply, and emerging coal to urea and gasification feedstocks.",
     image: "/maxpower/hero_power_generation.jpg",
     metric: "175B+ Tonnes Coal Basin",
     status: "Thermal Power · Coal",
@@ -221,29 +221,29 @@ const PAKISTAN_MINING_CORRIDORS = [
   {
     title: "Muslim Bagh Chromite, Duddar & Chiniot Ferrous Belt",
     region: "Balochistan & Central Punjab",
-    desc: "Encompassing Muslim Bagh's high-ratio ophiolite chromite (46–48% Cr2O3), Khuzdar's Duddar lead-zinc-barite deposits, and Punjab's strategic Chiniot iron ore reserves supporting national steel self-reliance.",
+    desc: "Encompassing Muslim Bagh's high ratio ophiolite chromite (46 to 48% Cr2O3), Khuzdar's Duddar lead zinc barite deposits, and Punjab's strategic Chiniot iron ore reserves supporting national steel self reliance.",
     image: "/national-mines/project-muslim-bagh.png",
     metric: "48% Cr2O3 & 65% Fe",
-    status: "Chromite · Iron · Lead-Zinc",
+    status: "Chromite · Iron · Lead Zinc",
   },
 ];
 
 const FAQS = [
   {
     q: "Which major Pakistani mineral belts does National Mines Corporation operate across?",
-    a: "We source, explore, and develop concessions across Pakistan's premier mineral corridors including the Chagai Copper-Gold Belt (Balochistan), the Khewra & Salt Range belt (Punjab), Muslim Bagh Chromite ophiolites, Chiniot/Kalabagh iron formations, Thar & Lakhra coal basins (Sindh), and Mianwali silica reserves.",
+    a: "We source, explore, and develop concessions across Pakistan's premier mineral corridors including the Chagai Copper Gold Belt (Balochistan), the Khewra & Salt Range belt (Punjab), Muslim Bagh Chromite ophiolites, Chiniot/Kalabagh iron formations, Thar & Lakhra coal basins (Sindh), and Mianwali silica reserves.",
   },
   {
     q: "How do you guarantee mineral grade accuracy and international export compliance?",
-    a: "Every domestic and export shipment undergoes certified XRF spectrometry and fire assay testing in accredited laboratories, backed by independent third-party SGS, Bureau Veritas, or Intertek inspection certificates at Karachi, Port Qasim, or Gwadar ports.",
+    a: "Every domestic and export shipment undergoes certified XRF spectrometry and fire assay testing in accredited laboratories, backed by independent third party SGS, Bureau Veritas, or Intertek inspection certificates at Karachi, Port Qasim, or Gwadar ports.",
   },
   {
     q: "Are your operations aligned with SIFC, GSP, and Provincial Mining Concession Rules?",
-    a: "Yes. All exploration licenses, mining leases, and processing plants operate in full compliance with Provincial Mines & Minerals Acts, Geological Survey of Pakistan (GSP) mapping frameworks, JORC reporting codes, and SIFC value-addition guidelines.",
+    a: "Yes. All exploration licenses, mining leases, and processing plants operate in full compliance with Provincial Mines & Minerals Acts, Geological Survey of Pakistan (GSP) mapping frameworks, JORC reporting codes, and SIFC value addition guidelines.",
   },
   {
     q: "What environmental and mine safety standards do you enforce?",
-    a: "We uphold ISO 45001 zero-harm workplace safety (99% compliance), recycle over 92% of process water in closed-loop circuits, use engineered dry-stack tailings to eliminate dam risk, and conduct progressive bench reforestation.",
+    a: "We uphold ISO 45001 zero harm workplace safety (99% compliance), recycle over 92% of process water in closed loop circuits, use engineered dry stack tailings to eliminate dam risk, and conduct progressive bench reforestation.",
   },
 ];
 
@@ -388,7 +388,7 @@ export default function NationalMinesHomePage() {
               <div className="relative w-full h-[340px] sm:h-[410px] rounded-2xl overflow-hidden border shadow-sm mine-card bg-white" style={{ borderColor: theme.border }}>
                 <Image
                   src="/logos/mining and mineral.jpg.jpeg"
-                  alt="National Mines Corporation Open-Pit Mining and Processing Operations"
+                  alt="National Mines Corporation Open Pit Mining and Processing Operations"
                   fill
                   className="object-cover object-right"
                 />
@@ -417,13 +417,13 @@ export default function NationalMinesHomePage() {
               </p>
 
               <p className="text-sm sm:text-base font-normal leading-relaxed mb-5" style={{ color: theme.textMuted }}>
-                Aligned with the Special Investment Facilitation Council (SIFC) and Geological Survey of Pakistan (GSP) mineral development frameworks, NMC emphasizes local beneficiation, SGS-verified purity, and export-ready bulk logistics through Gwadar and Karachi ports.
+                Aligned with the Special Investment Facilitation Council (SIFC) and Geological Survey of Pakistan (GSP) mineral development frameworks, NMC emphasizes local beneficiation, SGS verified purity, and export ready bulk logistics through Gwadar and Karachi ports.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
                 <div className="flex items-center gap-2.5 p-3.5 rounded-xl border bg-white shadow-xs" style={{ borderColor: theme.border }}>
                   <CheckCircle2 size={18} style={{ color: theme.gold }} className="flex-shrink-0" />
-                  <span className="text-sm font-semibold text-slate-800">ISO 45001 Zero-Harm Mandate</span>
+                  <span className="text-sm font-semibold text-slate-800">ISO 45001 Zero Harm Mandate</span>
                 </div>
                 <div className="flex items-center gap-2.5 p-3.5 rounded-xl border bg-white shadow-xs" style={{ borderColor: theme.border }}>
                   <CheckCircle2 size={18} style={{ color: theme.gold }} className="flex-shrink-0" />
@@ -452,7 +452,7 @@ export default function NationalMinesHomePage() {
               Flagship Pakistani Mineral Corridors &amp; Concessions
             </SectionHeading>
             <p className="text-base sm:text-[17px] font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-              Pakistan spans over 600,000 sq km of mineral-rich geology—from the world-class Tethyan copper-gold arc in Chagai to the iconic Khewra Salt Range and 175B-tonne Thar lignite basin.
+              Pakistan spans over 600,000 sq km of mineral rich geology, from the world class Tethyan copper gold arc in Chagai to the iconic Khewra Salt Range and 175B tonne Thar lignite basin.
             </p>
           </div>
 
@@ -696,20 +696,20 @@ export default function NationalMinesHomePage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
             <SectionLabel center>Disciplined Protocol</SectionLabel>
-            <SectionHeading center className="mb-3">6-Stage Mining &amp; Mineral Development</SectionHeading>
+            <SectionHeading center className="mb-3">6 Stage Mining &amp; Mineral Development</SectionHeading>
             <p className="text-base sm:text-[17px] font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-              From GSP-aligned satellite reconnaissance to heavy excavation, closed-loop refining, and progressive land rehabilitation.
+              From GSP aligned satellite reconnaissance to heavy excavation, closed loop refining, and progressive land rehabilitation.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { num: "01", title: "Geological Survey & Mapping", desc: "Hyperspectral satellite imaging, geochemical stream sampling, and high-resolution magnetic surveys across prospective belts.", icon: Mountain },
+              { num: "01", title: "Geological Survey & Mapping", desc: "Hyperspectral satellite imaging, geochemical stream sampling, and high resolution magnetic surveys across prospective belts.", icon: Mountain },
               { num: "02", title: "Exploration Core Drilling", desc: "Wireline diamond core rigs recovering continuous core samples up to 1,500m to verify depth, strike, and ore grade.", icon: Drill },
               { num: "03", title: "Mine Planning & JORC Modeling", desc: "3D block modeling, geotechnical slope stability engineering, and bankable economic feasibility studies.", icon: HardHat },
-              { num: "04", title: "Precision Heavy Extraction", desc: "Controlled electronic blasting, hydraulic excavators, and 100-ton rigid haul truck GPS dispatch telemetry.", icon: Truck },
-              { num: "05", title: "Beneficiation & Flotation", desc: "Multi-stage crushing, SAG ball milling, froth flotation cells, and induction smelting for export-grade purity.", icon: FlaskConical },
-              { num: "06", title: "Progressive Rehabilitation", desc: "Simultaneous bench grading, topsoil restoration, native reforestation, and 92% closed-loop water recycling.", icon: Leaf },
+              { num: "04", title: "Precision Heavy Extraction", desc: "Controlled electronic blasting, hydraulic excavators, and 100 ton rigid haul truck GPS dispatch telemetry.", icon: Truck },
+              { num: "05", title: "Beneficiation & Flotation", desc: "Multi stage crushing, SAG ball milling, froth flotation cells, and induction smelting for export grade purity.", icon: FlaskConical },
+              { num: "06", title: "Progressive Rehabilitation", desc: "Simultaneous bench grading, topsoil restoration, native reforestation, and 92% closed loop water recycling.", icon: Leaf },
             ].map((step) => {
               const Icon = step.icon;
               return (
@@ -796,14 +796,14 @@ export default function NationalMinesHomePage() {
               </SectionHeading>
 
               <p className="text-base sm:text-[17px] font-normal leading-relaxed mb-5" style={{ color: theme.textMuted }}>
-                Sustainable resource extraction is central to our operational mandate. From closed-loop process water recycling that conserves over 92% of water in arid Balochistan and Sindh regions, to progressive bench reforestation and zero-toxic liquid discharge, we protect local ecosystems.
+                Sustainable resource extraction is central to our operational mandate. From closed loop process water recycling that conserves over 92% of water in arid Balochistan and Sindh regions, to progressive bench reforestation and zero toxic liquid discharge, we protect local ecosystems.
               </p>
 
               <div className="space-y-3 mb-6">
                 {[
                   "92% Process water recycled through thickeners and pressure filtration",
                   "Simultaneous bench grading, topsoil restoration, and native reforestation",
-                  "Zero-toxic chemical effluent discharged into regional aquifers",
+                  "Zero toxic chemical effluent discharged into regional aquifers",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start gap-2.5">
                     <CheckCircle2 size={18} className="flex-shrink-0 mt-0.5" style={{ color: theme.forestGreen }} />
@@ -885,7 +885,7 @@ export default function NationalMinesHomePage() {
                 Request Mineral Allocations &amp; Technical Assays
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-2xl text-slate-200 leading-relaxed">
-                Connect directly with our commercial trading desk in Lahore or our Quetta and Port Qasim hubs for SGS assay sheets, volume off-take contracts, and FOB export terms.
+                Connect directly with our commercial trading desk in Lahore or our Quetta and Port Qasim hubs for SGS assay sheets, volume off take contracts, and FOB export terms.
               </p>
             </div>
 

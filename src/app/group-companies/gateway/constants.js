@@ -45,7 +45,7 @@ export const SERVICES = [
   {
     iconName: "FileCheck",
     title: "Drug Licensing & Registration",
-    description: "Full-band support for new product licensing and registration processes."
+    description: "Full band support for new product licensing and registration processes."
   },
   {
     iconName: "ClipboardList",
@@ -65,7 +65,7 @@ export const SERVICES = [
   {
     iconName: "Globe",
     title: "Import & Export Licensing",
-    description: "Assistance with cross-border mandates to facilitate trade approvals."
+    description: "Assistance with cross border mandates to facilitate trade approvals."
   },
   {
     iconName: "Package",
@@ -85,11 +85,11 @@ export const SERVICES = [
 ];
 
 export const WHY_CHOOSE = [
-  { title: "In-Depth Regulatory Expertise", desc: "Deep knowledge of local and international pharmaceutical regulations." },
+  { title: "In Depth Regulatory Expertise", desc: "Deep knowledge of local and international pharmaceutical regulations." },
   { title: "Experienced Consultants", desc: "Team of regulatory officers, specialists, pharmacists, and legal advisers." },
   { title: "Timely & Accurate Filings", desc: "Streamlined processes that minimize delays and avoid rejections." },
   { title: "Confidential & Ethical Practices", desc: "Your business information is handled with complete discretion." },
-  { title: "End-to-End Support", desc: "From documentation to final approval, we manage the entire process." },
+  { title: "End to End Support", desc: "From documentation to final approval, we manage the entire process." },
   { title: "Proven Track Record", desc: "A history of successful licensing and compliance outcomes." }
 ];
 
@@ -108,16 +108,16 @@ export const PROCESS_STEPS = [
   { step: "02", title: "Documentation Review", desc: "Assessing and preparing required documents." },
   { step: "03", title: "Regulatory Strategy", desc: "Developing a tailored compliance roadmap." },
   { step: "04", title: "Submission & Filing", desc: "Preparing and submitting applications to authorities." },
-  { step: "05", title: "Follow-Up & Coordination", desc: "Liaising with regulatory bodies until approval." },
+  { step: "05", title: "Follow Up & Coordination", desc: "Liaising with regulatory bodies until approval." },
   { step: "06", title: "Ongoing Compliance Support", desc: "Continuous guidance for renewals and updates." }
 ];
 
 export const FAQ_ITEMS = [
   { q: "What services do you offer?", a: "We offer drug licensing, regulatory affairs, compliance advisory, dossier preparation, GMP support, pharmacovigilance, import/export licensing, and renewal services." },
   { q: "Which industries do you serve?", a: "We serve pharmaceutical manufacturers, importers, exporters, biotech companies, medical device companies, nutraceutical firms, and diagnostic labs." },
-  { q: "Do you assist with international registrations?", a: "Yes — we assist with international pharmaceutical registrations including DRAP, WHO, and country-specific requirements for multiple markets." },
-  { q: "How long does the licensing process take?", a: "Timelines vary by product type and regulatory authority, but we ensure the fastest possible turnaround with proper documentation and follow-up." },
-  { q: "Do you offer ongoing compliance support?", a: "Yes — we provide continuous post-registration support, license renewals, variation management, and regulatory intelligence updates." }
+  { q: "Do you assist with international registrations?", a: "Yes, we assist with international pharmaceutical registrations including DRAP, WHO, and country specific requirements for multiple markets." },
+  { q: "How long does the licensing process take?", a: "Timelines vary by product type and regulatory authority, but we ensure the fastest possible turnaround with proper documentation and follow up." },
+  { q: "Do you offer ongoing compliance support?", a: "Yes, we provide continuous post registration support, license renewals, variation management, and regulatory intelligence updates." }
 ];
 
 export const TESTIMONIALS = [
@@ -136,7 +136,7 @@ export const TESTIMONIALS = [
     initial: "C"
   },
   {
-    quote: "Professional, knowledgeable, and results-driven. The team made our international registration seamless.",
+    quote: "Professional, knowledgeable, and results driven. The team made our international registration seamless.",
     author: "Managing Director",
     company: "Import/Export Company",
     stars: 5,

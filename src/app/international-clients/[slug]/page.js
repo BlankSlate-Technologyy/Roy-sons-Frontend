@@ -229,7 +229,7 @@ export default function InternationalClientDetailPage({ params }) {
                 International Trade Integrity
               </h3>
               <p className="text-neutral-700 text-sm sm:text-base leading-relaxed mb-6">
-                ROYSONS Group guarantees total compliance with international trade protocols, bilateral agreements, SGS pre-shipment inspections, and multilateral banking instruments.
+                ROYSONS Group guarantees total compliance with international trade protocols, bilateral agreements, SGS pre shipment inspections, and multilateral banking instruments.
               </p>
               <div className="space-y-3 pt-4 border-t border-[#0a7a8c]/20">
                 <div className="flex items-center gap-3 text-xs sm:text-sm font-bold text-[#042E3A]">
@@ -488,7 +488,7 @@ export default function InternationalClientDetailPage({ params }) {
             <div className="absolute inset-0 bg-gradient-to-b from-white/15 to-transparent pointer-events-none" />
             <div className="relative z-10 max-w-3xl mx-auto">
               <p className="text-white/90 text-xs font-black uppercase tracking-[0.3em] mb-3">
-                CROSS-BORDER ENGAGEMENT
+                CROSS BORDER ENGAGEMENT
               </p>
               <h2 className="text-2xl sm:text-4xl font-black uppercase mb-4 text-white">
                 Discuss Your {client.title} Partnership

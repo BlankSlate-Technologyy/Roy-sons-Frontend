@@ -17,21 +17,21 @@ import { Container } from "./Shared";
 const PILLARS = [
   {
     step: "01",
-    title: "In-Depth Regulatory Expertise",
-    desc: "Comprehensive command of local DRAP laws, US-FDA guidelines, EMA regulations, and WHO-GMP frameworks to insulate client filings from delays and rejections.",
+    title: "In Depth Regulatory Expertise",
+    desc: "Comprehensive command of local DRAP laws, US FDA guidelines, EMA regulations, and WHO-GMP frameworks to insulate client filings from delays and rejections.",
     icon: ShieldCheck,
     tag: "DRAP & Global Laws",
   },
   {
     step: "02",
     title: "Senior Pharmacists & Legal Council",
-    desc: "A multidisciplinary team composed of certified regulatory pharmacists, legal advisors, formulation specialists, and ex-regulatory compliance officers.",
+    desc: "A multidisciplinary team composed of certified regulatory pharmacists, legal advisors, formulation specialists, and ex regulatory compliance officers.",
     icon: Award,
     tag: "Certified Specialists",
   },
   {
     step: "03",
-    title: "Zero-Defect Dossier Assembly",
+    title: "Zero Defect Dossier Assembly",
     desc: "ICH CTD Modules 1 to 5 engineered with exhaustive technical peer verification, minimizing authority review cycles and accelerating approvals.",
     icon: FileCheck2,
     tag: "CTD / eCTD Standard",
@@ -39,21 +39,21 @@ const PILLARS = [
   {
     step: "04",
     title: "Confidential Data Governance",
-    desc: "Strict non-disclosure agreements, secure document control, and ethical data management protecting your proprietary formulation secrets.",
+    desc: "Strict non disclosure agreements, secure document control, and ethical data management protecting your proprietary formulation secrets.",
     icon: Lock,
     tag: "100% Confidentiality",
   },
   {
     step: "05",
     title: "Direct Authority Liaison",
-    desc: "Proactive representation before statutory boards, fast-tracking document flow, resolving queries, and securing commercial authorization.",
+    desc: "Proactive representation before statutory boards, fast tracking document flow, resolving queries, and securing commercial authorization.",
     icon: Building2,
     tag: "Authority Representation",
   },
   {
     step: "06",
     title: "Proven 98% Clearance Record",
-    desc: "A multi-year portfolio spanning 200+ product registrations, 500+ licenses, and long-standing corporate partnerships across 7 healthcare sectors.",
+    desc: "A multi year portfolio spanning 200+ product registrations, 500+ licenses, and long standing corporate partnerships across 7 healthcare sectors.",
     icon: TrendingUp,
     tag: "98% Success Rate",
   },
@@ -130,14 +130,14 @@ export default function WhyChooseUs() {
               Have an Upcoming DRAP Inspection or Dossier Filing?
             </h4>
             <p className="text-xs sm:text-sm text-slate-200 font-medium">
-              Schedule a confidential pre-submission review with our senior regulatory officers.
+              Schedule a confidential pre submission review with our senior regulatory officers.
             </p>
           </div>
           <Link
             href="#contact"
             className="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider text-slate-900 bg-[#34D399] hover:bg-[#2ee6ad] transition-all shadow-md active:scale-95 cursor-pointer"
           >
-            <span>Book Pre-Audit Review</span>
+            <span>Book Pre Audit Review</span>
             <ArrowRight size={16} />
           </Link>
         </div>

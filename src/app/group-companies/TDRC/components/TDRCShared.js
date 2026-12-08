@@ -492,7 +492,7 @@ export function TDRCFooter() {
                 />
                 <span>
                   First Floor, Rehman Centre-2, Service Lane Ring Road, Near
-                  ASK-11 Gate #3, Lahore.
+ ASK-11 Gate #3, Lahore.
                 </span>
               </div>
               <div className="flex items-center gap-2.5">

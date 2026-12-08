@@ -31,27 +31,27 @@ const OFFICES = [
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
     timing:
-      "Mon – Sat: 9:00 AM – 6:00 PM (Field Research Stations Active 24/7)",
+      "Mon to Sat: 9:00 AM to 6:00 PM (Field Research Stations Active 24/7)",
     tag: "Principal Secretariat",
   },
   {
-    city: "Bhakkar Arid Zone Research Sub-Station & Demonstration Farm",
+    city: "Bhakkar Arid Zone Research Sub Station & Demonstration Farm",
     address: "Chak 45/TDA, Main Darya Khan Road, District Bhakkar, Punjab",
     phone: "0092-321-8431665",
     phoneHref: "tel:00923218431665",
     whatsapp: "0092-304-7527498",
     email: "bhakkar.station@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 5:00 PM",
+    timing: "Mon to Sat: 8:00 AM to 5:00 PM",
     tag: "Field Demonstration Farm",
   },
   {
-    city: "Layyah Community Livelihoods & Agro-Processing Hub",
+    city: "Layyah Community Livelihoods & Agro Processing Hub",
     address: "Civil Lines, Near Agriculture Complex, Layyah, South Punjab",
     phone: "0092-42-38924737",
     phoneHref: "tel:00924238924737",
     whatsapp: "0092-304-7527498",
     email: "layyah.hub@roysons.org",
-    timing: "Mon – Sat: 8:30 AM – 5:00 PM",
+    timing: "Mon to Sat: 8:30 AM to 5:00 PM",
     tag: "Community Field Hub",
   },
 ];
@@ -61,7 +61,7 @@ const SERVICE_OPTIONS = [
   "Applied Ecological & Botanical Research",
   "Climate Adaptation & Desert Greening",
   "Hydrological Aquifer Telemetry & MAR",
-  "Evidence-Based Policy Research",
+  "Evidence Based Policy Research",
   "GIS Mapping & Drone Surveys",
 ];
 
@@ -77,7 +77,7 @@ function TDRCContactFormSection() {
     sector: "Government Ministry / Public Authority",
     service: "Environmental Impact Assessment (EIA & IEE)",
     region: "Punjab (Thal / Central / South)",
-    timeline: "Immediate (1 - 3 Months)",
+    timeline: "Immediate (1 to 3 Months)",
     message: "",
   });
 
@@ -136,7 +136,7 @@ function TDRCContactFormSection() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           companySlug: "TDRC",
-          companyName: "TDRC – Thal Development & Research Centre",
+          companyName: "TDRC | Thal Development & Research Centre",
           fullName: cleanName,
           email: cleanEmail,
           phone: cleanPhone,
@@ -170,7 +170,7 @@ function TDRCContactFormSection() {
           sector: "Government Ministry / Public Authority",
           service: "Environmental Impact Assessment (EIA & IEE)",
           region: "Punjab (Thal / Central / South)",
-          timeline: "Immediate (1 - 3 Months)",
+          timeline: "Immediate (1 to 3 Months)",
           message: "",
         });
       } else {
@@ -389,7 +389,7 @@ function TDRCContactFormSection() {
               <option value="Private Infrastructure Developer">
                 Private Developer
               </option>
-              <option value="Non-Governmental Organization (NGO)">
+              <option value="Non Governmental Organization (NGO)">
                 NGO / Development Trust
               </option>
             </select>
@@ -424,7 +424,7 @@ function TDRCContactFormSection() {
               <option value="Hydrological Aquifer Telemetry & MAR">
                 Hydrology &amp; Aquifers
               </option>
-              <option value="Evidence-Based Policy Research">
+              <option value="Evidence Based Policy Research">
                 Policy &amp; Governance
               </option>
               <option value="GIS Mapping & Drone Surveys">
@@ -462,8 +462,8 @@ function TDRCContactFormSection() {
               <option value="Khyber Pakhtunkhwa & Northern Watersheds">
                 KP &amp; Northern Watersheds
               </option>
-              <option value="Nationwide / Multi-Province Study">
-                Nationwide / Multi-Province
+              <option value="Nationwide / Multi Province Study">
+                Nationwide / Multi Province
               </option>
             </select>
           </div>
@@ -485,14 +485,14 @@ function TDRCContactFormSection() {
               className="w-full px-3.5 py-3 rounded-xl border text-[15px] font-medium focus:outline-none focus:ring-2 focus:ring-[#2E9E54] bg-white cursor-pointer"
               style={{ borderColor: theme.border }}
             >
-              <option value="Immediate (1 - 3 Months)">
-                Immediate (1 – 3 Months)
+              <option value="Immediate (1 to 3 Months)">
+                Immediate (1 to 3 Months)
               </option>
-              <option value="Medium-Term (3 - 6 Months)">
-                Medium-Term (3 – 6 Months)
+              <option value="Medium Term (3 to 6 Months)">
+                Medium Term (3 to 6 Months)
               </option>
-              <option value="Long-Term Program (1+ Year)">
-                Multi-Year Program
+              <option value="Long Term Program (1+ Year)">
+                Multi Year Program
               </option>
             </select>
           </div>
@@ -567,10 +567,10 @@ export default function TDRCContactPage() {
               className="text-[16.5px] sm:text-[18px] font-medium leading-relaxed mb-6"
               style={{ color: theme.textMuted }}
             >
-              Whether you are preparing a multi-basin environmental impact
-              assessment, planning arid irrigation infrastructure, or
-              commissioning socio-economic baseline surveys, our senior
-              scientists are ready to assist.
+              Whether you are preparing a multi basin environmental impact
+ assessment, planning arid irrigation infrastructure, or
+ commissioning socio economic baseline surveys, our senior
+ scientists are ready to assist.
             </p>
 
             <div
@@ -660,8 +660,8 @@ export default function TDRCContactPage() {
                   style={{ color: theme.textMuted }}
                 >
                   Our research scientists maintain certified analytical testing
-                  laboratories, GIS satellite telemetry suites, and field
-                  stations across Pakistan&apos;s key agro-ecological zones.
+ laboratories, GIS satellite telemetry suites, and field
+ stations across Pakistan&apos;s key agro ecological zones.
                 </p>
 
                 {/* Research Centers Showcase Card */}

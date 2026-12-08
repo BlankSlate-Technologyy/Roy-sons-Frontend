@@ -3,7 +3,7 @@ export const BLOG_POSTS = {
     slug: "future-of-healthcare",
     title: "The Future of Healthcare: How Technology Is Transforming Medical Infrastructure",
     category: "Healthcare & Medical Technologies",
-    readTime: "6–8 min read",
+    readTime: "6 to 8 min read",
     date: "August 18, 2026",
     image: "/images/blog/future_of_healthcare_header.jpg",
     headerImage: "/images/blog/future_of_healthcare_header.jpg",
@@ -32,7 +32,7 @@ export const BLOG_POSTS = {
     },
     sidebarSpecs: [
       { label: "Sector Focus", value: "Healthcare & Life Sciences" },
-      { label: "Compliance Benchmark", value: "HTM 02-01 / ISO 13485" },
+      { label: "Compliance Benchmark", value: "HTM 02 to 01 / ISO 13485" },
       { label: "Target Audience", value: "Hospital Directors & Health Ministries" },
       { label: "Published By", value: "ROYSONS Group Research" },
     ],
@@ -52,7 +52,7 @@ export const BLOG_POSTS = {
           The Growing Importance of Medical Technology
         </h2>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          Modern hospitals depend on sophisticated technologies to improve diagnosis, treatment, monitoring, and patient management. Advanced imaging systems, laboratory equipment, critical-care technologies, surgical systems, and digital platforms are helping healthcare professionals make faster and more informed decisions.
+          Modern hospitals depend on sophisticated technologies to improve diagnosis, treatment, monitoring, and patient management. Advanced imaging systems, laboratory equipment, critical care technologies, surgical systems, and digital platforms are helping healthcare professionals make faster and more informed decisions.
         </p>
         <p className="mb-3 text-[16.5px] sm:text-[17.5px] font-bold text-[#042E3A]">
           Medical technology can contribute to:
@@ -81,7 +81,7 @@ export const BLOG_POSTS = {
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] text-center">Clean rooms</div>
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] text-center">Operation theatres</div>
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] text-center">Medical gas systems</div>
-          <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] text-center">Critical-care infrastructure</div>
+          <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] text-center">Critical care infrastructure</div>
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] text-center">Biomedical engineering</div>
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] text-center">Laboratory environments</div>
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 p-3.5 rounded-lg shadow-xs font-bold !text-[#042E3A] text-[13px] sm:text-[14px] col-span-2 text-center">Medical furniture</div>
@@ -114,7 +114,7 @@ export const BLOG_POSTS = {
           Looking Ahead
         </h2>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          The future of healthcare will increasingly depend on the integration of medical technology, engineering, digital systems, artificial intelligence, and data-driven decision-making.
+          The future of healthcare will increasingly depend on the integration of medical technology, engineering, digital systems, artificial intelligence, and data driven decision making.
         </p>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
           Organizations that invest in modern infrastructure today will be better positioned to meet tomorrow's healthcare challenges.
@@ -138,16 +138,16 @@ export const BLOG_POSTS = {
     slug: "global-trade-supply-chains",
     title: "Global Trade & Government Contracting: Building Reliable Supply Chains",
     category: "International Trade & Government Contracting",
-    readTime: "6–8 min read",
+    readTime: "6 to 8 min read",
     date: "August 18, 2026",
     image: "/images/blog/global_trade_supply_chains_header.jpg",
     headerImage: "/images/blog/global_trade_supply_chains_header.jpg",
-    excerpt: "An in-depth strategic analysis on establishing resilient international supply chains, sovereign government contracting, and international trade compliance.",
+    excerpt: "An in depth strategic analysis on establishing resilient international supply chains, sovereign government contracting, and international trade compliance.",
     keyTakeaways: [
-      "Resilient institutional supply chains require rigorous multi-tier supplier verification and audit trails.",
+      "Resilient institutional supply chains require rigorous multi tier supplier verification and audit trails.",
       "Government contracting demands deep compliance with PPRA frameworks, bilateral accords, and performance bonds.",
-      "Integrated import-export management eliminates logistics bottlenecks and currency fluctuation risks.",
-      "Long-term bilateral partnerships consistently outperform transactional purchasing in mission-critical sectors."
+      "Integrated import export management eliminates logistics bottlenecks and currency fluctuation risks.",
+      "Long term bilateral partnerships consistently outperform transactional purchasing in mission critical sectors."
     ],
     tableOfContents: [
       { id: "introduction", title: "Introduction" },
@@ -155,7 +155,7 @@ export const BLOG_POSTS = {
       { id: "government-contracting", title: "Government Contracting & Tenders" },
       { id: "international-sourcing", title: "International Sourcing Advantages" },
       { id: "import-export", title: "Import & Export Trade Coordination" },
-      { id: "long-term-partnerships", title: "Building Long-Term Bilateral Ties" },
+      { id: "long-term-partnerships", title: "Building Long Term Bilateral Ties" },
       { id: "future-of-trade", title: "The Future of Global Trade" },
       { id: "roysons-perspective", title: "ROYSONS Perspective" },
     ],
@@ -268,20 +268,20 @@ export const BLOG_POSTS = {
         </p>
 
         <h2 id="long-term-partnerships" className="text-xl sm:text-2xl lg:text-[26px] font-black text-[#042E3A] mt-7 sm:mt-8 mb-3 tracking-tight border-b border-[#0a7a8c]/15 pb-2 scroll-mt-28">
-          Building Long-Term Partnerships
+          Building Long Term Partnerships
         </h2>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
           Modern international trade is increasingly based on partnerships rather than individual transactions.
         </p>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          Long-term relationships with manufacturers, suppliers, distributors, government organizations, and institutional clients create opportunities for sustainable growth and continuous improvement.
+          Long term relationships with manufacturers, suppliers, distributors, government organizations, and institutional clients create opportunities for sustainable growth and continuous improvement.
         </p>
 
         <h2 id="future-of-trade" className="text-xl sm:text-2xl lg:text-[26px] font-black text-[#042E3A] mt-7 sm:mt-8 mb-3 tracking-tight border-b border-[#0a7a8c]/15 pb-2 scroll-mt-28">
           The Future of Global Trade
         </h2>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          Technology is transforming international commerce through digital procurement platforms, automated logistics, supply chain analytics, real-time tracking, and intelligent forecasting.
+          Technology is transforming international commerce through digital procurement platforms, automated logistics, supply chain analytics, real time tracking, and intelligent forecasting.
         </p>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
           Organizations that combine strong relationships with modern technology will be better equipped to operate in increasingly competitive global markets.
@@ -303,30 +303,30 @@ export const BLOG_POSTS = {
   },
   "building-diversified-future": {
     slug: "building-diversified-future",
-    title: "Diversified Future: Why Multi-Sector Businesses Drive Sustainable Growth",
+    title: "Diversified Future: Why Multi Sector Businesses Drive Sustainable Growth",
     category: "Business & Corporate Strategy",
-    readTime: "6–8 min read",
+    readTime: "6 to 8 min read",
     date: "August 18, 2026",
     image: "/images/blog/building_diversified_future_header.jpg",
     headerImage: "/images/blog/building_diversified_future_header.jpg",
-    excerpt: "Why multi-sector conglomerates and strategic diversification provide the resilience, cross-industry synergy, and risk mitigation required for sustainable long-term economic growth.",
+    excerpt: "Why multi sector conglomerates and strategic diversification provide the resilience, cross industry synergy, and risk mitigation required for sustainable long term economic growth.",
     keyTakeaways: [
-      "Diversification mitigates single-sector economic shocks while unlocking cross-industry synergies.",
+      "Diversification mitigates single sector economic shocks while unlocking cross industry synergies.",
       "Technological integration (AI, automation, smart logistics) forms the connective backbone across diverse industries.",
-      "Strategic consortiums and public-private partnerships accelerate capital deployment and project scalability.",
+      "Strategic consortiums and public private partnerships accelerate capital deployment and project scalability.",
       "Sustainable corporate growth balances financial profitability with job creation and community impact."
     ],
     tableOfContents: [
       { id: "introduction", title: "Introduction" },
       { id: "business-diversification", title: "What Is Business Diversification?" },
-      { id: "multi-sector-enterprise", title: "ROYSONS: A Multi-Sector Enterprise" },
+      { id: "multi-sector-enterprise", title: "ROYSONS: A Multi Sector Enterprise" },
       { id: "technology-foundation", title: "Technology as a Common Foundation" },
       { id: "strategic-partnerships", title: "Strategic Partnerships" },
       { id: "sustainable-growth", title: "Sustainable Growth Principles" },
       { id: "future-outlook", title: "Looking Toward the Future" },
-      { id: "corporate-vision", title: "Our Long-Term Vision" },
+      { id: "corporate-vision", title: "Our Long Term Vision" },
     ],
-    tags: ["Corporate Strategy", "Multi-Sector Growth", "Industrial Diversification", "Enterprise Resilience", "ESG"],
+    tags: ["Corporate Strategy", "Multi Sector Growth", "Industrial Diversification", "Enterprise Resilience", "ESG"],
     author: {
       name: "Executive Strategy Board",
       role: "Corporate Planning & Investments",
@@ -336,7 +336,7 @@ export const BLOG_POSTS = {
     sidebarSpecs: [
       { label: "Sector Focus", value: "Enterprise Strategy & Holdings" },
       { label: "Portfolio Scope", value: "12 Operating Subsidiaries" },
-      { label: "Economic Impact", value: "Nation-Building & ESG Alignment" },
+      { label: "Economic Impact", value: "Nation Building & ESG Alignment" },
       { label: "Published By", value: "ROYSONS Group Strategy" },
     ],
     content: (
@@ -351,7 +351,7 @@ export const BLOG_POSTS = {
           In this environment, diversified organizations have an opportunity to create value by combining expertise across multiple sectors.
         </p>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          <strong className="text-[#042E3A] font-black">ROYSONS Pvt. Ltd.</strong> was established with a vision to build a diversified enterprise capable of operating across strategic industries and delivering world-class products and services.
+          <strong className="text-[#042E3A] font-black">ROYSONS Pvt. Ltd.</strong> was established with a vision to build a diversified enterprise capable of operating across strategic industries and delivering world class products and services.
         </p>
 
         <h2 id="business-diversification" className="text-xl sm:text-2xl lg:text-[26px] font-black text-[#042E3A] mt-7 sm:mt-8 mb-3 tracking-tight border-b border-[#0a7a8c]/15 pb-2 scroll-mt-28">
@@ -373,7 +373,7 @@ export const BLOG_POSTS = {
         </ul>
 
         <h2 id="multi-sector-enterprise" className="text-xl sm:text-2xl lg:text-[26px] font-black text-[#042E3A] mt-7 sm:mt-8 mb-3 tracking-tight border-b border-[#0a7a8c]/15 pb-2 scroll-mt-28">
-          ROYSONS: A Multi-Sector Enterprise
+          ROYSONS: A Multi Sector Enterprise
         </h2>
         <p className="mb-3 text-[16.5px] sm:text-[17.5px] font-bold text-[#042E3A]">
           ROYSONS operates through specialized businesses and strategic initiatives across a broad range of sectors, including:
@@ -426,7 +426,7 @@ export const BLOG_POSTS = {
           Sustainable Growth
         </h2>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          Long-term growth requires more than financial performance.
+          Long term growth requires more than financial performance.
         </p>
         <p className="mb-3 text-[16.5px] sm:text-[17.5px] font-bold text-[#042E3A]">
           Modern organizations must also consider:
@@ -438,7 +438,7 @@ export const BLOG_POSTS = {
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 border-l-4 border-l-[#0a7a8c] p-3 rounded-r-lg shadow-xs !text-[#042E3A]">Community development</div>
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 border-l-4 border-l-[#0a7a8c] p-3 rounded-r-lg shadow-xs !text-[#042E3A]">Ethical business practices</div>
           <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 border-l-4 border-l-[#0a7a8c] p-3 rounded-r-lg shadow-xs !text-[#042E3A]">Operational efficiency</div>
-          <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 border-l-4 border-l-[#0a7a8c] p-3 rounded-r-lg shadow-xs col-span-2 text-center !text-[#042E3A]">Long-term stakeholder value</div>
+          <div className="bg-[#f0fdfa] border border-[#0a7a8c]/20 border-l-4 border-l-[#0a7a8c] p-3 rounded-r-lg shadow-xs col-span-2 text-center !text-[#042E3A]">Long term stakeholder value</div>
         </div>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
           ROYSONS aims to pursue growth while maintaining a commitment to responsible and sustainable business development.
@@ -451,17 +451,17 @@ export const BLOG_POSTS = {
           The next generation of successful enterprises will increasingly be defined by their ability to adapt, innovate, collaborate, and operate across interconnected markets.
         </p>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          ROYSONS Pvt. Ltd. is building its portfolio with this future in mind—developing businesses and partnerships that can contribute to healthcare, technology, infrastructure, energy, agriculture, trade, and broader economic development.
+          ROYSONS Pvt. Ltd. is building its portfolio with this future in mind, developing businesses and partnerships that can contribute to healthcare, technology, infrastructure, energy, agriculture, trade, and broader economic development.
         </p>
 
         <h2 id="corporate-vision" className="text-xl sm:text-2xl lg:text-[26px] font-black text-[#042E3A] mt-7 sm:mt-8 mb-3 tracking-tight border-b border-[#0a7a8c]/15 pb-2 scroll-mt-28">
           Our Vision
         </h2>
         <p className="mb-4 text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-relaxed">
-          Our ambition is to build a diversified, globally connected, and future-ready enterprise capable of creating meaningful value across industries and markets.
+          Our ambition is to build a diversified, globally connected, and future ready enterprise capable of creating meaningful value across industries and markets.
         </p>
         <blockquote className="text-lg sm:text-xl font-semibold italic border-l-4 border-[#0a7a8c] pl-6 py-3 my-7 text-[#042E3A] bg-[#f0fdfa]/70 rounded-r-lg shadow-xs">
-          &ldquo;ROYSONS Pvt. Ltd. &mdash; One Vision. Multiple Industries. Global Ambition.&rdquo;
+          &ldquo;ROYSONS Pvt. Ltd., One Vision. Multiple Industries. Global Ambition.&rdquo;
         </blockquote>
       </>
     ),

@@ -41,13 +41,13 @@ const VALUES = [
   },
   {
     icon: Lightbulb,
-    title: "Innovation-Driven",
-    desc: "Deploying high-tech medical engineering, modular suites, and cleanroom air handling technologies.",
+    title: "Innovation Driven",
+    desc: "Deploying high tech medical engineering, modular suites, and cleanroom air handling technologies.",
   },
   {
     icon: Award,
     title: "Excellence & Precision",
-    desc: "Delivering turnkey hospital projects to the highest international quality, HTM 02-01, and ISO standards.",
+    desc: "Delivering turnkey hospital projects to the highest international quality, HTM 02 to 01, and ISO standards.",
   },
   {
     icon: Users,
@@ -64,13 +64,13 @@ const LEADERSHIP = {
 };
 
 const TEAM_ROLES = [
-  { role: "Healthcare Specialists",    icon: HeartPulse,  image: "/team/healthcare_specialist.jpg",   desc: "Subject-matter experts in clinical and hospital healthcare solutions." },
+  { role: "Healthcare Specialists",    icon: HeartPulse,  image: "/team/healthcare_specialist.jpg",   desc: "Subject matter experts in clinical and hospital healthcare solutions." },
   { role: "Medical Equipment Experts", icon: Stethoscope, image: "/team/medical_equipment.jpg",       desc: "Professionals specializing in medical device supply and integration." },
   { role: "Laboratory Professionals",  icon: Microscope,  image: "/team/laboratory_professional.jpg", desc: "Experts in laboratory systems, research equipment and analytical instruments." },
   { role: "Project Engineers",         icon: Settings,    image: "/team/project_engineer.jpg",        desc: "Engineers managing hospital infrastructure and turnkey project delivery." },
   { role: "Procurement Specialists",   icon: ShoppingBag, image: "/team/procurement_specialist.jpg",  desc: "Procurement professionals ensuring quality supply at competitive pricing." },
   { role: "Technical Support Team",    icon: Cpu,         image: "/team/technical_support.jpg",       desc: "Field technicians providing installation, calibration and AMC support." },
-  { role: "Project Management",        icon: BarChart3,   image: "/team/project_management.jpg",      desc: "Project managers overseeing concept-to-commissioning delivery." },
+  { role: "Project Management",        icon: BarChart3,   image: "/team/project_management.jpg",      desc: "Project managers overseeing concept to commissioning delivery." },
   { role: "Client Services",           icon: UserCheck,   image: "/team/client_services.jpg",         desc: "Dedicated client service professionals ensuring satisfaction at every stage." },
 ];
 
@@ -105,7 +105,7 @@ export default function AboutPage() {
                 data-aos-duration="700"
                 className="text-3xl sm:text-4xl lg:text-[46px] font-black leading-[1.16] tracking-tight text-white mb-4"
               >
-                Building World-Class
+                Building World Class
                 <span className="block text-[#38bdf8] font-black text-2xl sm:text-3xl lg:text-[40px] my-1">
                   Healthcare &amp; Institutional
                 </span>
@@ -243,7 +243,7 @@ export default function AboutPage() {
                 </h3>
 
                 <p className="text-[15.5px] sm:text-[17px] text-[#042E3A]/85 leading-[1.8] font-normal mb-4 text-left">
-                  Ijaz Naseer founded ROYSONS Pvt. Ltd. with a vision to establish a diversified organization capable of delivering world-class solutions across multiple industries. Today, ROYSONS stands as a multi-sector enterprise operating in healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, and international trade. With a strong commitment to innovation, quality, and sustainable growth, the company continues to expand its capabilities and build strategic partnerships both locally and internationally.
+                  Ijaz Naseer founded ROYSONS Pvt. Ltd. with a vision to establish a diversified organization capable of delivering world class solutions across multiple industries. Today, ROYSONS stands as a multi sector enterprise operating in healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, and international trade. With a strong commitment to innovation, quality, and sustainable growth, the company continues to expand its capabilities and build strategic partnerships both locally and internationally.
                 </p>
 
                 <p className="text-[15.5px] sm:text-[17px] text-[#042E3A]/85 leading-[1.8] font-normal mb-6 text-left">

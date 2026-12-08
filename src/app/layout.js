@@ -21,11 +21,11 @@ const cormorantGaramond = Cormorant_Garamond({
 export const metadata = {
   metadataBase: new URL("https://roysons.org"),
   title: {
-    default: "Roy Sons Pvt. Ltd. – Building A Better Tomorrow",
+    default: "Roy Sons Pvt. Ltd. | Building A Better Tomorrow",
     template: "%s | Roy Sons Pvt. Ltd.",
   },
   description:
-    "Roy Sons is a premier diversified conglomerate delivering excellence across civil infrastructure, healthcare engineering, agro-allied industries, hospitality, energy, and corporate consultancy.",
+    "Roy Sons is a premier diversified conglomerate delivering excellence across civil infrastructure, healthcare engineering, agro allied industries, hospitality, energy, and corporate consultancy.",
   keywords: [
     "Roy Sons",
     "Roy Sons Pvt Ltd",
@@ -43,9 +43,9 @@ export const metadata = {
     type: "website",
     locale: "en_US",
     url: "https://roysons.org",
-    title: "Roy Sons Pvt. Ltd. – Building A Better Tomorrow",
+    title: "Roy Sons Pvt. Ltd. | Building A Better Tomorrow",
     description:
-      "A diversified multi-sector powerhouse delivering excellence across civil contracting, healthcare engineering, agro-allied ventures, and specialized manufacturing.",
+      "A diversified multi sector powerhouse delivering excellence across civil contracting, healthcare engineering, agro allied ventures, and specialized manufacturing.",
     siteName: "Roy Sons Group",
     images: [
       {
@@ -58,7 +58,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Roy Sons Pvt. Ltd. – Building A Better Tomorrow",
+    title: "Roy Sons Pvt. Ltd. | Building A Better Tomorrow",
     description:
       "Diversified conglomerate delivering excellence across civil infrastructure, healthcare, energy, and engineering.",
   },

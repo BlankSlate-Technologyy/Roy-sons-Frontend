@@ -61,7 +61,7 @@ export const FOOTER_SERVICES = [
   { label: "Scientific Desert Rehabilitation & Land Reclamation", href: "/group-companies/desert-development/services#desert-rehabilitation" },
   { label: "Arid Zone Sustainable Infrastructure & Earthworks", href: "/group-companies/desert-development/services#sustainable-infrastructure" },
   { label: "Deep Aquifer & Solar Drip Water Management", href: "/group-companies/desert-development/services#water-management" },
-  { label: "Large-Scale Afforestation & Shelterbelt Green Belts", href: "/group-companies/desert-development/services#afforestation" },
+  { label: "Large Scale Afforestation & Shelterbelt Green Belts", href: "/group-companies/desert-development/services#afforestation" },
   { label: "Desert Renewable Solar & Wind Energy Development", href: "/group-companies/desert-development/services#renewable-energy" },
   { label: "Environmental Impact Assessments & GIS Topography", href: "/group-companies/desert-development/services#environmental-consultancy" },
 ];

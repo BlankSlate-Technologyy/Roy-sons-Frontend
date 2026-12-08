@@ -37,23 +37,23 @@ const ABOUT_STATS = [
 const CORE_VALUES = [
   {
     icon: Compass,
-    title: "Data-Driven Urban Intelligence",
-    desc: "Every master plan is engineered using high-resolution GIS spatial telemetry, BIM digital twins, and AI traffic simulation models for optimal density and livability.",
+    title: "Data Driven Urban Intelligence",
+    desc: "Every master plan is engineered using high resolution GIS spatial telemetry, BIM digital twins, and AI traffic simulation models for optimal density and livability.",
   },
   {
     icon: Leaf,
     title: "LEED Platinum Sustainability",
-    desc: "Pioneering sponge city flood resilience, net-zero carbon district cooling, solar glass architecture, and 100% renewable clean energy microgrids.",
+    desc: "Pioneering sponge city flood resilience, net zero carbon district cooling, solar glass architecture, and 100% renewable clean energy microgrids.",
   },
   {
     icon: Zap,
     title: "Autonomous Smart Mobility",
-    desc: "Designing grade-separated transit corridors, automated EV rapid transit feeders, synchronized smart signals, and pedestrian-first micro-mobility pathways.",
+    desc: "Designing grade separated transit corridors, automated EV rapid transit feeders, synchronized smart signals, and pedestrian first micro mobility pathways.",
   },
   {
     icon: ShieldCheck,
     title: "Rigorous Lifecycle Governance",
-    desc: "Providing end-to-end stewardship from regulatory zoning and FIDIC contract execution to automated municipal IoT utility operations and asset maintenance.",
+    desc: "Providing end to end stewardship from regulatory zoning and FIDIC contract execution to automated municipal IoT utility operations and asset maintenance.",
   },
 ];
 
@@ -83,7 +83,7 @@ export default function NeomCityAboutPage() {
               </h1>
 
               <p className="text-[15.5px] sm:text-lg font-medium leading-relaxed mb-6 text-slate-600">
-                Neom City Corporation is a premier smart city development and urban infrastructure enterprise under ROYSONS Group. We master-plan, finance, construct, and govern transformative metropolitan districts, commercial financial centers, industrial Special Economic Zones (SEZs), and digital city ecosystems.
+                Neom City Corporation is a premier smart city development and urban infrastructure enterprise under ROYSONS Group. We master plan, finance, construct, and govern transformative metropolitan districts, commercial financial centers, industrial Special Economic Zones (SEZs), and digital city ecosystems.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -198,7 +198,7 @@ export default function NeomCityAboutPage() {
                     Smart Urban Leadership
                   </span>
                   <h3 className="text-lg font-extrabold">
-                    25+ Years of Future-Ready City Engineering
+                    25+ Years of Future Ready City Engineering
                   </h3>
                 </div>
               </div>
@@ -209,7 +209,7 @@ export default function NeomCityAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-3">Mission Statement</SectionHeading>
                 <p className="text-[15.5px] font-medium leading-relaxed text-slate-600">
-                  To design, construct, and govern high-performance, carbon-neutral smart cities and urban infrastructure assets that elevate human potential, unlock commercial prosperity, and provide resilient living for generations.
+                  To design, construct, and govern high performance, carbon neutral smart cities and urban infrastructure assets that elevate human potential, unlock commercial prosperity, and provide resilient living for generations.
                 </p>
               </div>
 
@@ -217,7 +217,7 @@ export default function NeomCityAboutPage() {
                 <SectionLabel>Global Horizon</SectionLabel>
                 <SectionHeading className="mb-3">Our Vision</SectionHeading>
                 <p className="text-[15.5px] font-medium leading-relaxed text-slate-600">
-                  To stand as the regional benchmark in intelligent urban development, transforming metropolises across South Asia and the Middle East through AI-driven GIS digital twins, clean energy microgrids, and humane urban architecture.
+                  To stand as the regional benchmark in intelligent urban development, transforming metropolises across South Asia and the Middle East through AI driven GIS digital twins, clean energy microgrids, and humane urban architecture.
                 </p>
               </div>
             </div>

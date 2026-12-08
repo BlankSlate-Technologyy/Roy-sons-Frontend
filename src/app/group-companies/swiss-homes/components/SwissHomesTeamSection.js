@@ -14,7 +14,7 @@ export const SWISS_HOMES_LEADERSHIP = [
     badge: "Founder · ROYSONS Group",
     location: "Lahore Headquarters",
     image: "/logos/chairman.jpeg",
-    bio: "Founder of ROYSONS Pvt. Ltd. and Swiss Homes, guiding master-planned smart communities, landmark commercial towers, and transparent LDA/CDA-approved urban developments across Pakistan.",
+    bio: "Founder of ROYSONS Pvt. Ltd. and Swiss Homes, guiding master planned smart communities, landmark commercial towers, and transparent LDA/CDA approved urban developments across Pakistan.",
     specialties: ["Urban Master Planning", "Land Governance", "Strategic Growth"],
   },
   {
@@ -24,7 +24,7 @@ export const SWISS_HOMES_LEADERSHIP = [
     badge: "Sustainable Living & ESG",
     location: "Lahore & Nationwide",
     image: "/logos/ijaz.jpeg",
-    bio: "Championing eco-smart residential enclaves, community mosques, botanical green belts, and family-first civic infrastructure across Swiss Homes master housing developments.",
+    bio: "Championing eco smart residential enclaves, community mosques, botanical green belts, and family first civic infrastructure across Swiss Homes master housing developments.",
     specialties: ["Green Communities", "Civic Amenities", "Community Welfare"],
   },
   {
@@ -67,7 +67,7 @@ export default function SwissHomesTeamSection({
               Meet Our Real Estate <span style={{ color: theme.red }}>Leadership Team</span>
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed font-medium">
-              Backed by ROYSONS Group leadership overseeing architectural precision, 100% regulatory title approvals, and sustainable master-planned communities across Pakistan.
+              Backed by ROYSONS Group leadership overseeing architectural precision, 100% regulatory title approvals, and sustainable master planned communities across Pakistan.
             </p>
           </div>
 

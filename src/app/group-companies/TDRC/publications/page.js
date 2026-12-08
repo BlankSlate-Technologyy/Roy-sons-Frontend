@@ -14,23 +14,23 @@ import {
 
 const CATEGORIES = [
   "All",
-  "Peer-Reviewed Papers",
+  "Peer Reviewed Papers",
   "Environmental Impact Reports",
   "Policy Briefs",
   "Hydrological Monographs",
-  "Arid Agro-Forestry Manuals",
+  "Arid Agro Forestry Manuals",
 ];
 
 const PUBLICATIONS = [
   {
     title:
       "Arid Zone Sand Dune Stabilization Through Indigenous Botanical Shelterbelts",
-    category: "Peer-Reviewed Papers",
+    category: "Peer Reviewed Papers",
     author: "Dr. Tariq Mahmood & TDRC Botanical Research Wing",
     year: "2025",
     journal: "Journal of Arid Land Ecology & Desertification Studies",
-    desc: "A 4-year empirical field study evaluating root tensile strength, sand migration mitigation, and micro-climate moderation of acacia, moringa, and ziziphus shelterbelts in the Thal Desert.",
-    tag: "Peer-Reviewed Paper",
+    desc: "A 4 year empirical field study evaluating root tensile strength, sand migration mitigation, and micro climate moderation of acacia, moringa, and ziziphus shelterbelts in the Thal Desert.",
+    tag: "Peer Reviewed Paper",
     image: "/images/tdrc/pub_paper.jpg",
   },
   {
@@ -40,7 +40,7 @@ const PUBLICATIONS = [
     author: "Engr. Syed Asad Rizvi & Hydrogeology Division",
     year: "2024",
     journal: "TDRC Technical Hydrology Monograph No. 42",
-    desc: "Comprehensive 120-piezometer telemetric assessment of groundwater drawdown, salinity stratification, and artificial check-dam recharge feasibility across the Indus-Jhelum Doab.",
+    desc: "Comprehensive 120 piezometer telemetric assessment of groundwater drawdown, salinity stratification, and artificial check dam recharge feasibility across the Indus Jhelum Doab.",
     tag: "Hydrology Monograph",
     image: "/images/tdrc/pub_hydrology.jpg",
   },
@@ -52,13 +52,13 @@ const PUBLICATIONS = [
     year: "2025",
     journal:
       "Submitted to Federal Ministry of Climate Change & Environmental Coordination",
-    desc: "Evidence-based strategic policy recommendations covering drought early warnings, livestock insurance, community water rights, and subsidized solar irrigation schemes.",
+    desc: "Evidence based strategic policy recommendations covering drought early warnings, livestock insurance, community water rights, and subsidized solar irrigation schemes.",
     tag: "Executive Policy Brief",
     image: "/images/tdrc/pub_climate_policy.jpg",
   },
   {
     title:
-      "Standardized Environmental Impact Assessment (EIA) Guidelines for Solar Mega-Parks",
+      "Standardized Environmental Impact Assessment (EIA) Guidelines for Solar Mega Parks",
     category: "Environmental Impact Reports",
     author: "Environmental Compliance & Ecology Directorate",
     year: "2024",
@@ -69,13 +69,13 @@ const PUBLICATIONS = [
   },
   {
     title:
-      "Community-Managed High-Efficiency Drip Irrigation in Arid Soils: A 5-Year Field Trial",
-    category: "Arid Agro-Forestry Manuals",
+      "Community Managed High Efficiency Drip Irrigation in Arid Soils: A 5 Year Field Trial",
+    category: "Arid Agro Forestry Manuals",
     author: "Agricultural Sciences & Water Research Unit",
     year: "2025",
-    journal: "International Agro-Sciences & Water Management Journal",
-    desc: "Detailed comparative trial documenting 65% water savings, root zone moisture dynamics, and 35% crop yield gains across high-density date-palm and olive orchards.",
-    tag: "Agro-Sciences Study",
+    journal: "International Agro Sciences & Water Management Journal",
+    desc: "Detailed comparative trial documenting 65% water savings, root zone moisture dynamics, and 35% crop yield gains across high density date palm and olive orchards.",
+    tag: "Agro Sciences Study",
     image: "/images/tdrc/pub_drip_manual.jpg",
   },
   {
@@ -85,7 +85,7 @@ const PUBLICATIONS = [
     author: "Social Development & Community Welfare Wing",
     year: "2024",
     journal: "TDRC Rural Development Working Paper Series",
-    desc: "In-depth survey of 3,500 rural households examining women participation in organic moringa processing, micro-finance access, and village-level climate resilience.",
+    desc: "In depth survey of 3,500 rural households examining women participation in organic moringa processing, micro finance access, and village level climate resilience.",
     tag: "Social Research Paper",
     image: "/images/tdrc/pub_gender_study.jpg",
   },
@@ -135,9 +135,9 @@ export default function TDRCPublicationsPage() {
               className="text-[16.5px] sm:text-[18px] font-medium leading-relaxed mb-6"
               style={{ color: theme.textMuted }}
             >
-              Access our library of peer-reviewed journal papers, Environmental
-              Impact Assessment manuals, hydrological groundwater monographs,
-              and evidence-based policy briefs.
+              Access our library of peer reviewed journal papers, Environmental
+ Impact Assessment manuals, hydrological groundwater monographs,
+ and evidence based policy briefs.
             </p>
 
             {/* Live Search */}
@@ -174,7 +174,7 @@ export default function TDRCPublicationsPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#0E1F17]/85 via-[#0E1F17]/30 to-transparent flex items-end p-6 sm:p-8">
                 <div className="text-white text-left">
                   <span className="text-[13px] font-extrabold uppercase tracking-widest text-[#7BE0A0] block mb-1">
-                    Open-Access Academic Repository
+                    Open Access Academic Repository
                   </span>
                   <h3 className="text-[18px] sm:text-[22px] font-bold leading-snug">
                     Empirical Arid Research, Hydrological Aquifer Monographs
@@ -329,7 +329,7 @@ export default function TDRCPublicationsPage() {
                       style={{ borderColor: theme.border, color: theme.ink }}
                     >
                       <Download size={16} />
-                      <span>Request Full-Text PDF</span>
+                      <span>Request Full Text PDF</span>
                     </Link>
                   </div>
                 </div>

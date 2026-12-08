@@ -247,7 +247,7 @@ export default function NationalGuardServiceDetailPage({ params }) {
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
               Engineered standard operating procedures designed to guarantee total perimeter
-              integrity and zero-defect vigilance.
+ integrity and zero defect vigilance.
             </p>
           </div>
 
@@ -578,8 +578,8 @@ export default function NationalGuardServiceDetailPage({ params }) {
                 Request Quotation for {service.title}
               </h2>
               <p className="text-[15px] sm:text-[16px] font-medium leading-relaxed text-slate-200">
-                Connect directly with our senior operations managers to arrange an on-site survey
-                and get an itemized guard force proposal.
+                Connect directly with our senior operations managers to arrange an on site survey
+ and get an itemized guard force proposal.
               </p>
             </div>
 

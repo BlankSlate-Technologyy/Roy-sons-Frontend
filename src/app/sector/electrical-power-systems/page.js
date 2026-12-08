@@ -32,15 +32,15 @@ import ServiceHeroSlider from "@/components/ui/ServiceHeroSlider";
 const HERO_SLIDES = [
   {
     src: "/services/electrical-1.jpg",
-    alt: "High-Voltage Power Transmission Substation",
+    alt: "High Voltage Power Transmission Substation",
     tag: "Grid & Transmission",
-    title: "High-Voltage Substations & Smart Grid Distribution Engineering",
+    title: "High Voltage Substations & Smart Grid Distribution Engineering",
   },
   {
     src: "/services/electrical-2.jpg",
     alt: "Industrial SCADA & Power Control Facility",
     tag: "SCADA & Industrial Power",
-    title: "Real-Time Switchgear Monitoring, Automation & Protection Systems",
+    title: "Real Time Switchgear Monitoring, Automation & Protection Systems",
   },
 ];
 
@@ -128,7 +128,7 @@ const CAPABILITIES = [
   {
     icon: Cable,
     title: "Transmission Systems",
-    description: "High-voltage transmission line design, corridor planning, tower engineering, and SCADA integration.",
+    description: "High voltage transmission line design, corridor planning, tower engineering, and SCADA integration.",
   },
   {
     icon: Building2,
@@ -158,7 +158,7 @@ const CAPABILITIES = [
   {
     icon: Factory,
     title: "Industrial Electrical Systems",
-    description: "Motor control centres, VFDs, PLC panels, hazardous area classification, and Ex-rated equipment.",
+    description: "Motor control centres, VFDs, PLC panels, hazardous area classification, and Ex rated equipment.",
   },
   {
     icon: Settings,
@@ -168,17 +168,17 @@ const CAPABILITIES = [
   {
     icon: PenTool,
     title: "Electrical Design",
-    description: "Single-line diagrams, cable schedules, earthing design, lighting layouts, and as-built documentation.",
+    description: "Single line diagrams, cable schedules, earthing design, lighting layouts, and as built documentation.",
   },
   {
     icon: TestTube,
     title: "Testing & Commissioning",
-    description: "FAT/SAT, pre-commissioning checks, protection relay testing, and energisation supervision.",
+    description: "FAT/SAT, pre commissioning checks, protection relay testing, and energisation supervision.",
   },
   {
     icon: LifeBuoy,
     title: "Maintenance Services",
-    description: "Planned preventive maintenance, condition-based monitoring, thermographic surveys, and emergency support.",
+    description: "Planned preventive maintenance, condition based monitoring, thermographic surveys, and emergency support.",
   },
 ];
 
@@ -280,14 +280,14 @@ export default function ElectricalPowerSystemsPage() {
         <div className="max-w-screen-xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0a7a8c] mb-2 block">
-              FULL-SPECTRUM ELECTRICAL ENGINEERING
+              FULL SPECTRUM ELECTRICAL ENGINEERING
             </span>
             <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-neutral-950 mb-3">
               Our Capabilities
             </h2>
             <div className="mx-auto h-[3px] w-14 bg-neutral-950 mb-4" />
             <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal">
-              From transmission and substations to industrial automation and maintenance — comprehensive electrical solutions across every voltage level.
+              From transmission and substations to industrial automation and maintenance, comprehensive electrical solutions across every voltage level.
             </p>
           </div>
 
@@ -332,7 +332,7 @@ export default function ElectricalPowerSystemsPage() {
               </h2>
               <div className="h-[3px] w-14 bg-neutral-950 mb-4" />
               <p className="text-sm sm:text-base text-neutral-600 leading-relaxed mb-6 font-normal">
-                Our engineering teams support projects from feasibility and design through procurement, installation, testing, and commissioning — delivering complete power solutions under a single point of accountability.
+                Our engineering teams support projects from feasibility and design through procurement, installation, testing, and commissioning, delivering complete power solutions under a single point of accountability.
               </p>
               <div className="space-y-3">
                 {[

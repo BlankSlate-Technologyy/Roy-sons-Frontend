@@ -91,7 +91,7 @@ export default function DesertDevSolutionsPage() {
               24+ Turnkey Land Development &amp; Ecological Solutions
             </h1>
             <p className="text-base sm:text-lg font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-              Explore our complete inventory of engineered desert rehabilitation systems, deep aquifer solar water stations, mechanical sand dune checkerboards, mega-afforestation corridors, and utility agrivoltaics.
+              Explore our complete inventory of engineered desert rehabilitation systems, deep aquifer solar water stations, mechanical sand dune checkerboards, mega afforestation corridors, and utility agrivoltaics.
             </p>
           </div>
         </div>
@@ -111,7 +111,7 @@ export default function DesertDevSolutionsPage() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search solutions by keyword, SKU (e.g. DDC-DUNE), soil type, or technology..."
+                placeholder="Search solutions by keyword, SKU (e.g. DDC DUNE), soil type, or technology..."
                 className="w-full pl-11 pr-4 py-3 rounded-2xl border bg-white text-xs sm:text-sm font-medium focus:outline-[#1B4D3E] shadow-xs"
                 style={{ borderColor: theme.border }}
               />
@@ -395,7 +395,7 @@ export default function DesertDevSolutionsPage() {
             Need A Custom Arid Rehabilitation Solution?
           </h2>
           <p className="text-sm font-medium text-slate-600 max-w-xl mx-auto mb-8">
-            Our multi-disciplinary team of hydrologists, GIS remote sensing specialists, and civil earthwork contractors design bespoke land development packages.
+            Our multi disciplinary team of hydrologists, GIS remote sensing specialists, and civil earthwork contractors design bespoke land development packages.
           </p>
           <Link
             href="/group-companies/desert-development/contact"

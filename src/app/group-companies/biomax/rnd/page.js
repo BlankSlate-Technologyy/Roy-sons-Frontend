@@ -103,7 +103,7 @@ const RD_WORKFLOW = [
   {
     step: "02",
     title: "Technology Evaluation",
-    desc: "Assessing cutting-edge diagnostic platforms, molecular instruments, and automated systems from leading global developers.",
+    desc: "Assessing cutting edge diagnostic platforms, molecular instruments, and automated systems from leading global developers.",
   },
   {
     step: "03",
@@ -113,7 +113,7 @@ const RD_WORKFLOW = [
   {
     step: "04",
     title: "Integration & Application Training",
-    desc: "Comprehensive on-site deployment, calibration, and customized technical training for laboratory scientists and staff.",
+    desc: "Comprehensive on site deployment, calibration, and customized technical training for laboratory scientists and staff.",
   },
 ];
 
@@ -405,7 +405,7 @@ export default function BiomaxRndPage() {
               How We Drive Laboratory Innovation
             </h2>
             <p className="mt-2 text-[14.5px]" style={{ color: COLORS.muted }}>
-              A structured, science-driven methodology from initial technology discovery to full laboratory integration.
+              A structured, science driven methodology from initial technology discovery to full laboratory integration.
             </p>
           </div>
 
@@ -457,7 +457,7 @@ export default function BiomaxRndPage() {
                     Collaborate with BioMax R&amp;D
                   </h3>
                   <p className="text-[13.5px] text-white/85 leading-relaxed mb-6">
-                    We actively collaborate with university researchers, clinical trial laboratories, and diagnostic centers to develop and validate next-generation laboratory solutions.
+                    We actively collaborate with university researchers, clinical trial laboratories, and diagnostic centers to develop and validate next generation laboratory solutions.
                   </p>
 
                   <div className="space-y-4">

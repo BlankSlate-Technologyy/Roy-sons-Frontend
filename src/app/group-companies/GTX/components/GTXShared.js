@@ -46,10 +46,10 @@ export const NAV_LINKS = [
 ];
 
 export const FOOTER_SERVICES = [
-  { label: "DC Ultra-Fast EV Charging (60kW–360kW)", href: "/group-companies/GTX/services#dc-fast-charging" },
-  { label: "E-Bus & Commercial Fleet Depots", href: "/group-companies/GTX/services#fleet-electrification" },
+  { label: "DC Ultra Fast EV Charging (60kW to 360kW)", href: "/group-companies/GTX/services#dc-fast-charging" },
+  { label: "E Bus & Commercial Fleet Depots", href: "/group-companies/GTX/services#fleet-electrification" },
   { label: "Battery Energy Storage Systems (BESS)", href: "/group-companies/GTX/services#battery-storage" },
-  { label: "Solar-Powered EV Canopy Hubs", href: "/group-companies/GTX/services#solar-charging" },
+  { label: "Solar Powered EV Canopy Hubs", href: "/group-companies/GTX/services#solar-charging" },
   { label: "OCPP 2.0.1 Smart Charging CMS", href: "/group-companies/GTX/services#energy-management" },
   { label: "DISCO Grid Interconnection & EPC", href: "/group-companies/GTX/services#ev-consultancy" },
 ];
@@ -61,15 +61,15 @@ export const GTX_LEADERSHIP_TEAM = [
     department: "Executive Governance",
     image: "/logos/chairman.jpeg",
     credentials: "Roy & Sons Group Founder",
-    bio: "Directing national clean-mobility investments and strategic industrial alliances supporting Pakistan's NEV Policy 2025–2030 charging infrastructure roadmap.",
+    bio: "Directing national clean mobility investments and strategic industrial alliances supporting Pakistan's NEV Policy 2025 to 2030 charging infrastructure roadmap.",
   },
   {
     name: "Hesham Sultan Ijaz",
     role: "Executive Director, EV Mobility & Strategy",
     department: "Strategic Partnerships",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    credentials: "Public-Private EV Corridors",
-    bio: "Leading commercial deployment partnerships across NHA motorway service areas, provincial e-bus transit depots, fuel OMCs, and smart urban districts.",
+    credentials: "Public Private EV Corridors",
+    bio: "Leading commercial deployment partnerships across NHA motorway service areas, provincial e bus transit depots, fuel OMCs, and smart urban districts.",
   },
   {
     name: "Dr. Ahsan Sardar",
@@ -77,30 +77,30 @@ export const GTX_LEADERSHIP_TEAM = [
     department: "NEPRA / NEECA Compliance",
     image: "/logos/ashan sardar.jpeg",
     credentials: "Energy Tariff & ESG Governance",
-    bio: "Overseeing NEPRA EVCS tariff alignment, NEECA equipment safety compliance, carbon-offset verification, and institutional green financing structures.",
+    bio: "Overseeing NEPRA EVCS tariff alignment, NEECA equipment safety compliance, carbon offset verification, and institutional green financing structures.",
   },
   {
     name: "Engr. Bilal Tariq",
     role: "Director, Power Electronics & Grid EPC",
-    department: "High-Voltage Engineering",
+    department: "High Voltage Engineering",
     image: "/team/project_engineer.jpg",
     credentials: "PEC Registered · IEC/DIN Lead",
-    bio: "Chief electrical systems engineer leading 360kW liquid-cooled DC stations, dual CCS2 & GB/T bus depot design, 11kV transformer sanctions, and LFP BESS integration.",
+    bio: "Chief electrical systems engineer leading 360kW liquid cooled DC stations, dual CCS2 & GB/T bus depot design, 11kV transformer sanctions, and LFP BESS integration.",
   },
 ];
 
 const ENGINEERING_DISCIPLINES = [
   {
     icon: Zap,
-    title: "High-Voltage Power Electronics",
+    title: "High Voltage Power Electronics",
     count: "35+ Engineers",
-    desc: "Liquid-cooled 500A DC cabinets, 11kV/0.4kV substation sizing, harmonic filtration, and DISCO protection relays.",
+    desc: "Liquid cooled 500A DC cabinets, 11kV/0.4kV substation sizing, harmonic filtration, and DISCO protection relays.",
   },
   {
     icon: Truck,
-    title: "E-Bus & Fleet Depot Systems",
+    title: "E Bus & Fleet Depot Systems",
     count: "25+ Specialists",
-    desc: "Dual CCS2 & GB/T heavy-vehicle depot engineering supporting Punjab and Sindh electric mass-transit expansions.",
+    desc: "Dual CCS2 & GB/T heavy vehicle depot engineering supporting Punjab and Sindh electric mass transit expansions.",
   },
   {
     icon: Cpu,
@@ -112,7 +112,7 @@ const ENGINEERING_DISCIPLINES = [
     icon: Sun,
     title: "Solar Microgrid & LFP BESS",
     count: "20+ EPC Leads",
-    desc: "Bifacial photovoltaic carports coupled with containerized LFP battery storage for peak-shaving and zero blackouts.",
+    desc: "Bifacial photovoltaic carports coupled with containerized LFP battery storage for peak shaving and zero blackouts.",
   },
 ];
 
@@ -211,7 +211,7 @@ export function GTXTeamSection({ showDisciplines = false }) {
             The Experts Powering Pakistan&apos;s EV Grid
           </SectionHeading>
           <p className="text-base sm:text-[17px] font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-            Guided by seasoned industrial directors and PEC-certified electrical engineers delivering DIN/IEC-compliant fast-charging corridors, e-bus depots, and megawatt battery storage across Pakistan.
+            Guided by seasoned industrial directors and PEC certified electrical engineers delivering DIN/IEC-compliant fast charging corridors, e bus depots, and megawatt battery storage across Pakistan.
           </p>
         </div>
 
@@ -225,7 +225,7 @@ export function GTXTeamSection({ showDisciplines = false }) {
               <div className="gtx-img-wrapper relative w-full h-64 sm:h-72 bg-slate-100">
                 <Image
                   src={member.image}
-                  alt={`${member.name} — ${member.role}`}
+                  alt={`${member.name} · ${member.role}`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover object-top"
@@ -488,7 +488,7 @@ export function GTXFooter() {
             </Link>
 
             <p className="text-sm sm:text-[15px] font-medium leading-relaxed mb-5" style={{ color: theme.textMuted }}>
-              Engineering Pakistan&apos;s electric mobility backbone with 60kW–360kW CCS2 &amp; GB/T fast chargers, e-bus depots, LFP battery storage (BESS), and solar microgrids aligned with NEV Policy 2025–2030.
+              Engineering Pakistan&apos;s electric mobility backbone with 60kW to 360kW CCS2 &amp; GB/T fast chargers, e bus depots, LFP battery storage (BESS), and solar microgrids aligned with NEV Policy 2025 to 2030.
             </p>
 
             <div className="flex flex-wrap items-center gap-2.5">

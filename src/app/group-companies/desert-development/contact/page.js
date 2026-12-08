@@ -34,7 +34,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 8:30 AM – 6:00 PM (Emergency Arid Support 24/7)",
+    timing: "Mon to Sat: 8:30 AM to 6:00 PM (Emergency Arid Support 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -43,7 +43,7 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "cholistan.station@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 5:00 PM",
+    timing: "Mon to Sat: 8:00 AM to 5:00 PM",
     tag: "Field Station",
   },
   {
@@ -52,7 +52,7 @@ const OFFICES = [
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "gwadar.arid@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Coastal Bureau",
   },
 ];
@@ -64,7 +64,7 @@ export default function DesertDevContactPage() {
     phone: "",
     organization: "",
     sector: "Government Authorities / Forest Dept",
-    serviceDivision: "Large-Scale Afforestation & Green Belts",
+    serviceDivision: "Large Scale Afforestation & Green Belts",
     areaScope: "500 to 2,500 Hectares Commercial Belt",
     region: "Thar Desert / Sindh",
     message: "",
@@ -112,7 +112,7 @@ export default function DesertDevContactPage() {
           phone: "",
           organization: "",
           sector: "Government Authorities / Forest Dept",
-          serviceDivision: "Large-Scale Afforestation & Green Belts",
+          serviceDivision: "Large Scale Afforestation & Green Belts",
           areaScope: "500 to 2,500 Hectares Commercial Belt",
           region: "Thar Desert / Sindh",
           message: "",
@@ -182,7 +182,7 @@ export default function DesertDevContactPage() {
                 <SectionLabel>Field Research &amp; Stations</SectionLabel>
                 <SectionHeading className="mb-4">Regional Ecological Hubs</SectionHeading>
                 <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  Our field research centers house mobile soil salinity testing laboratories, GIS satellite telemetry mapping desks, and automated drought-tolerant nursery facilities.
+                  Our field research centers house mobile soil salinity testing laboratories, GIS satellite telemetry mapping desks, and automated drought tolerant nursery facilities.
                 </p>
               </div>
 
@@ -240,7 +240,7 @@ export default function DesertDevContactPage() {
                     Submit Project Parameters
                   </h3>
                   <p className="text-xs sm:text-sm font-medium text-emerald-700 mt-1">
-                    Receive customized afforestation blueprints, satellite soil reports, and turn-key cost estimates.
+                    Receive customized afforestation blueprints, satellite soil reports, and turn key cost estimates.
                   </p>
                 </div>
 
@@ -356,7 +356,7 @@ export default function DesertDevContactPage() {
                         <option value="Arid Land Reclamation & Soil Regeneration">Soil Reclamation</option>
                         <option value="Sustainable Arid Infrastructure & Earthworks">Arid Infrastructure</option>
                         <option value="Deep Aquifer & Solar Drip Water Management">Water Hydrology</option>
-                        <option value="Large-Scale Afforestation & Green Belts">Afforestation</option>
+                        <option value="Large Scale Afforestation & Green Belts">Afforestation</option>
                         <option value="Desert Renewable Solar & Wind Development">Solar &amp; Wind Energy</option>
                       </select>
                     </div>

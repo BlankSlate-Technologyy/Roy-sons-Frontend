@@ -7,7 +7,7 @@ export const metadata = {
     template: "%s | Max Pak Corporation",
   },
   description:
-    "Max Pak Corporation — Premier industrial trading, heavy CNC machinery, ASTM structural steel rebar, earthmoving fleets, API pipeline valves, 11kV/132kV switchgear, and turnkey EPC procurement across Pakistan.",
+    "Max Pak Corporation, Premier industrial trading, heavy CNC machinery, ASTM structural steel rebar, earthmoving fleets, API pipeline valves, 11kV/132kV switchgear, and turnkey EPC procurement across Pakistan.",
   keywords: [
     "Max Pak Corporation",
     "industrial trading Pakistan",

@@ -38,22 +38,22 @@ const CORE_VALUES = [
   {
     icon: ShieldCheck,
     title: "Engineering Precision & Safety",
-    desc: "Adhering strictly to IEEE, IEC 61850, and NEPRA grid standards for high-voltage isolation, transformer thermal ratings, and fail-safe switchgear protection.",
+    desc: "Adhering strictly to IEEE, IEC 61850, and NEPRA grid standards for high voltage isolation, transformer thermal ratings, and fail safe switchgear protection.",
   },
   {
     icon: Sun,
     title: "Renewable Energy Transition",
-    desc: "Pioneering multi-megawatt solar photovoltaic parks, Gharo-Jhimpir wind evacuation, and hybrid microgrids that cut national fossil fuel imports.",
+    desc: "Pioneering multi megawatt solar photovoltaic parks, Gharo Jhimpir wind evacuation, and hybrid microgrids that cut national fossil fuel imports.",
   },
   {
     icon: Battery,
     title: "Grid Stabilization & BESS",
-    desc: "Deploying utility-scale liquid-cooled Battery Energy Storage Systems (BESS) and fast-response frequency regulation for Pakistan's modernizing grid.",
+    desc: "Deploying utility scale liquid cooled Battery Energy Storage Systems (BESS) and fast response frequency regulation for Pakistan's modernizing grid.",
   },
   {
     icon: Wrench,
     title: "Turnkey EPC & Mine Power",
-    desc: "Delivering end-to-end accountability—from geotechnical surveys and 132kV mine electrification lines to heavy switchgear commissioning and 24/7 O&M.",
+    desc: "Delivering end to end accountability, from geotechnical surveys and 132kV mine electrification lines to heavy switchgear commissioning and 24/7 O&M.",
   },
 ];
 
@@ -61,17 +61,17 @@ const PAKISTAN_FOOTPRINT = [
   {
     province: "Sindh & Thar Energy Corridor",
     scope:
-      "Thar Coalfield Block I & II 132kV mine electrification (60 MW Islamkot grid link), Gharo-Jhimpir 220kV wind corridor GIS substations, and Port Qasim industrial solar microgrids.",
+      "Thar Coalfield Block I & II 132kV mine electrification (60 MW Islamkot grid link), Gharo Jhimpir 220kV wind corridor GIS substations, and Port Qasim industrial solar microgrids.",
   },
   {
     province: "Balochistan Mineral Belt",
     scope:
-      "Off-grid hybrid Solar PV + Liquid-Cooled BESS + Captive Thermal generation engineered for remote Chagai copper-gold (Reko Diq & Saindak) and Muslim Bagh mining operations.",
+      "Off grid hybrid Solar PV + Liquid Cooled BESS + Captive Thermal generation engineered for remote Chagai copper gold (Reko Diq & Saindak) and Muslim Bagh mining operations.",
   },
   {
     province: "Punjab Grid & Salt Range",
     scope:
-      "Bahawalpur Quaid-e-Azam Solar Park EPC expansion, Sheikhupura 500kV grid BESS pilot, M-3 Faisalabad SEZ 132kV transmission lines, and Khewra/Chiniot mining & steel feeders.",
+      "Bahawalpur Quaid e Azam Solar Park EPC expansion, Sheikhupura 500kV grid BESS pilot, M-3 Faisalabad SEZ 132kV transmission lines, and Khewra/Chiniot mining & steel feeders.",
   },
   {
     province: "Islamabad, KP & Northern Grid",
@@ -108,7 +108,7 @@ export default function MaxPowerAboutPage() {
                 className="text-base sm:text-lg font-normal leading-relaxed mb-6 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Max Power Corporation (Pvt) Ltd—a flagship Roy &amp; Sons Group enterprise—delivers utility-scale solar and wind generation, 132kV–500kV NTDC transmission substations, industrial Battery Energy Storage Systems (BESS), and mission-critical electrification across Pakistan&apos;s industrial and mining belts.
+                Max Power Corporation (Pvt) Ltd, a flagship Roy &amp; Sons Group enterprise, delivers utility scale solar and wind generation, 132kV 500kV NTDC transmission substations, industrial Battery Energy Storage Systems (BESS), and mission critical electrification across Pakistan&apos;s industrial and mining belts.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -153,7 +153,7 @@ export default function MaxPowerAboutPage() {
                       className="text-xs font-black uppercase tracking-wider mb-1"
                       style={{ color: theme.teal }}
                     >
-                      PEC C-A No Limit Turnkey EPC
+                      PEC C A No Limit Turnkey EPC
                     </p>
                     <p className="text-sm sm:text-[15px] font-bold" style={{ color: theme.navy }}>
                       2,000+ MW Installed · 500kV Substations · Mine Grids
@@ -212,7 +212,7 @@ export default function MaxPowerAboutPage() {
             >
               <Image
                 src="/logos/Electrical & Power Systems.jpg.jpeg"
-                alt="Max Power High-Voltage Engineers Inspecting 220kV Power Transformer"
+                alt="Max Power High Voltage Engineers Inspecting 220kV Power Transformer"
                 fill
                 className="object-cover object-right group-hover:scale-105 transition-transform duration-700"
               />
@@ -222,7 +222,7 @@ export default function MaxPowerAboutPage() {
                     National Power Grid &amp; Mine EPC
                   </span>
                   <h4 className="text-base sm:text-lg font-bold">
-                    500+ Completed High-Voltage Substations, Solar Parks &amp; Industrial Feeders
+                    500+ Completed High Voltage Substations, Solar Parks &amp; Industrial Feeders
                   </h4>
                 </div>
               </div>
@@ -234,7 +234,7 @@ export default function MaxPowerAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-3">Mission Statement</SectionHeading>
                 <p className="text-base sm:text-[17px] font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-                  To deliver resilient, high-efficiency power generation, utility solar and wind farms, 132kV–500kV transmission networks, mine electrification infrastructure, and containerized BESS storage that power Pakistan&apos;s industrial growth and advance national energy self-reliance.
+                  To deliver resilient, high efficiency power generation, utility solar and wind farms, 132kV 500kV transmission networks, mine electrification infrastructure, and containerized BESS storage that power Pakistan&apos;s industrial growth and advance national energy self reliance.
                 </p>
               </div>
 
@@ -242,7 +242,7 @@ export default function MaxPowerAboutPage() {
                 <SectionLabel>Strategic Horizon</SectionLabel>
                 <SectionHeading className="mb-3">Our Vision</SectionHeading>
                 <p className="text-base sm:text-[17px] font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-                  To be South Asia&apos;s most trusted energy infrastructure powerhouse, accelerating Pakistan&apos;s transition from costly imported fuels toward an indigenous, digitized, BESS-stabilized, and carbon-resilient national grid.
+                  To be South Asia&apos;s most trusted energy infrastructure powerhouse, accelerating Pakistan&apos;s transition from costly imported fuels toward an indigenous, digitized, BESS stabilized, and carbon resilient national grid.
                 </p>
               </div>
             </div>
@@ -253,7 +253,7 @@ export default function MaxPowerAboutPage() {
       {/* Executive Leadership & Engineering Council (About Page — with Technical Disciplines Strip) */}
       <MaxPowerTeamSection
         title="Executive Leadership & Power Engineering Council"
-        subtitle="Guided by Roy & Sons Group's founding board and PEC-certified high-voltage directors overseeing Pakistan's solar parks, 500kV grid substations, and Thar/Chagai mineral-belt power deployments."
+        subtitle="Guided by Roy & Sons Group's founding board and PEC certified high voltage directors overseeing Pakistan's solar parks, 500kV grid substations, and Thar/Chagai mineral belt power deployments."
         bgClass="bg-white"
         showDisciplines={true}
       />
@@ -265,7 +265,7 @@ export default function MaxPowerAboutPage() {
             <SectionLabel center>Nationwide Operational Footprint</SectionLabel>
             <SectionHeading center className="mb-3">Energizing Pakistan&apos;s Industrial &amp; Mineral Belts</SectionHeading>
             <p className="text-base sm:text-[17px] font-normal" style={{ color: theme.textMuted }}>
-              Delivering reliable high-voltage transmission, renewable integration, and captive hybrid microgrids across all four provinces.
+              Delivering reliable high voltage transmission, renewable integration, and captive hybrid microgrids across all four provinces.
             </p>
           </div>
 
@@ -362,7 +362,7 @@ export default function MaxPowerAboutPage() {
                 Schedule An Energy Engineering Consultation
               </h2>
               <p className="text-sm sm:text-base font-normal max-w-2xl" style={{ color: theme.textMuted }}>
-                Connect with our principal electrical and transmission engineers to review single-line diagrams, NTDC interconnection feasibility, and turnkey EPC pricing.
+                Connect with our principal electrical and transmission engineers to review single line diagrams, NTDC interconnection feasibility, and turnkey EPC pricing.
               </p>
             </div>
 

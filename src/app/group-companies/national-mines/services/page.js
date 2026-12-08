@@ -31,22 +31,22 @@ const MINING_SERVICES = [
   {
     id: "operations",
     title: "Mining Operations",
-    subtitle: "High-Tonnage Open-Pit & Underground Extraction",
-    desc: "Deploying 100-ton haul truck fleets, electric hydraulic excavators, and rotary blast drill rigs for continuous ore extraction under ISO 45001 safety.",
+    subtitle: "High Tonnage Open Pit & Underground Extraction",
+    desc: "Deploying 100 ton haul truck fleets, electric hydraulic excavators, and rotary blast drill rigs for continuous ore extraction under ISO 45001 safety.",
     image: "/services/mining-1.jpg",
     tag: "Extraction",
     icon: Drill,
     deliverables: [
       "Precision electronic blasting minimizing ore dilution and ground vibration",
-      "High-capacity 100-ton haulage fleets operating 24/7 rotational shifts",
-      "Real-time GPS dispatch telemetry optimizing pit shovel-and-truck cycles",
+      "High capacity 100 ton haulage fleets operating 24/7 rotational shifts",
+      "Real time GPS dispatch telemetry optimizing pit shovel and truck cycles",
     ],
   },
   {
     id: "exploration",
     title: "Mineral Exploration",
     subtitle: "Drone GIS Surveys & Diamond Core Drilling",
-    desc: "Locating high-grade ore deposits across Pakistan's prospective belts through drone LiDAR, airborne geophysics, geochemical assays, and deep diamond core drilling.",
+    desc: "Locating high grade ore deposits across Pakistan's prospective belts through drone LiDAR, airborne geophysics, geochemical assays, and deep diamond core drilling.",
     image: "/images/tdrc/research_gis.jpg",
     tag: "Exploration",
     icon: Mountain,
@@ -60,14 +60,14 @@ const MINING_SERVICES = [
     id: "development",
     title: "Mine Development",
     subtitle: "Pit Optimization & Bankable Feasibility Design",
-    desc: "End-to-end engineering from pit shell optimization and slope stability analysis to heavy haul road grading, dewatering networks, and bankable feasibility studies.",
+    desc: "End to end engineering from pit shell optimization and slope stability analysis to heavy haul road grading, dewatering networks, and bankable feasibility studies.",
     image: "/images/walton/hero_engineering_team.jpg",
     tag: "Engineering",
     icon: HardHat,
     deliverables: [
-      "Lerchs-Grossmann open-pit optimization and underground decline engineering",
-      "Geotechnical numerical rock mass modeling (RMR/Q-system) analysis",
-      "Bankable feasibility studies compliant with JORC and NI 43-101 codes",
+      "Lerchs Grossmann open pit optimization and underground decline engineering",
+      "Geotechnical numerical rock mass modeling (RMR/Q system) analysis",
+      "Bankable feasibility studies compliant with JORC and NI 43 to 101 codes",
     ],
   },
   {
@@ -81,7 +81,7 @@ const MINING_SERVICES = [
     deliverables: [
       "Geostatistical kriging and 3D variography block reserve modeling",
       "Strategic ore blending meeting exact international smelter tolerances",
-      "Annual Competent Person resource reconciliation and life-of-mine audits",
+      "Annual Competent Person resource reconciliation and life of mine audits",
     ],
   },
   {
@@ -94,21 +94,21 @@ const MINING_SERVICES = [
     icon: Layers,
     deliverables: [
       "Certified pyrometallurgical fire assays for gold, silver, and base metals",
-      "High-precision X-Ray Fluorescence (XRF) and XRD mineralogical testing",
+      "High precision X Ray Fluorescence (XRF) and XRD mineralogical testing",
       "Provincial mining concession licensing and compliance due diligence",
     ],
   },
   {
     id: "infrastructure",
     title: "Mining Infrastructure",
-    subtitle: "Rail Freight Loadouts, Dry-Stack Tailings & Microgrids",
-    desc: "Turnkey mining site infrastructure including heavy vehicle workshops, high-voltage substations, dry-stack tailings filtration, and bulk rail freight sidings.",
+    subtitle: "Rail Freight Loadouts, Dry Stack Tailings & Microgrids",
+    desc: "Turnkey mining site infrastructure including heavy vehicle workshops, high voltage substations, dry stack tailings filtration, and bulk rail freight sidings.",
     image: "/project-industrial-plant.jpg",
     tag: "Site Infrastructure",
     icon: Building2,
     deliverables: [
-      "Direct bulk rail siding integration with 2,000-ton automated loadout silos",
-      "Engineered dry-stack tailings filtration eliminating tailings dam risk",
+      "Direct bulk rail siding integration with 2,000 ton automated loadout silos",
+      "Engineered dry stack tailings filtration eliminating tailings dam risk",
       "Bifacial solar hybrid microgrids powering remote desert mine complexes",
     ],
   },
@@ -116,7 +116,7 @@ const MINING_SERVICES = [
     id: "equipment",
     title: "Equipment & Operations",
     subtitle: "Heavy Fleet Telemetry & Predictive Maintenance",
-    desc: "Managing high-horsepower CAT, Komatsu, and Volvo mining equipment fleets with IoT diagnostics, oil tribology analysis, and certified operator training.",
+    desc: "Managing high horsepower CAT, Komatsu, and Volvo mining equipment fleets with IoT diagnostics, oil tribology analysis, and certified operator training.",
     image: "/maxpak/earthmoving_excavators.jpg",
     tag: "Heavy Fleet",
     icon: Truck,
@@ -130,14 +130,14 @@ const MINING_SERVICES = [
     id: "processing",
     title: "Mineral Processing",
     subtitle: "Crushing, SAG Milling, Flotation & Smelting",
-    desc: "Engineering high-recovery beneficiation complexes with primary gyratory crushers, SAG ball mills, selective froth flotation cells, and induction smelting.",
+    desc: "Engineering high recovery beneficiation complexes with primary gyratory crushers, SAG ball mills, selective froth flotation cells, and induction smelting.",
     image: "/maxpak/epc_plant.jpg",
     tag: "Beneficiation",
     icon: FlaskConical,
     deliverables: [
-      "Automated froth flotation cells yielding 28–32% export copper concentrates",
+      "Automated froth flotation cells yielding 28 to 32% export copper concentrates",
       "Knelson gravity concentration and induction smelting for 99.4% gold doré",
-      "Closed-loop SCADA slurry monitoring and 92% process water recovery",
+      "Closed loop SCADA slurry monitoring and 92% process water recovery",
     ],
   },
 ];
@@ -168,14 +168,14 @@ export default function NationalMinesServicesPage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7">
-              <SectionLabel>Full-Spectrum Capabilities</SectionLabel>
+              <SectionLabel>Full Spectrum Capabilities</SectionLabel>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.14] mb-5" style={{ color: theme.navy }}>
                 Specialized Services for <span style={{ color: theme.gold }}>Modern Mining</span>
               </h1>
 
               <p className="text-base sm:text-lg font-normal leading-relaxed mb-7 max-w-2xl" style={{ color: theme.textMuted }}>
-                From grassroots hyperspectral exploration and diamond core drilling to high-tonnage open-pit extraction, automated froth flotation, and bulk rail infrastructure, National Mines Corporation delivers turnkey engineering across Pakistan&apos;s mineral value chain.
+                From grassroots hyperspectral exploration and diamond core drilling to high tonnage open pit extraction, automated froth flotation, and bulk rail infrastructure, National Mines Corporation delivers turnkey engineering across Pakistan&apos;s mineral value chain.
               </p>
 
               <div className="flex flex-wrap items-center gap-4">
@@ -203,7 +203,7 @@ export default function NationalMinesServicesPage() {
               <div className="relative w-full max-w-[500px] h-[330px] sm:h-[390px] rounded-2xl overflow-hidden shadow-md border mine-card bg-white" style={{ borderColor: theme.border }}>
                 <Image
                   src="/maxpak/industrial_valves_piping.jpg"
-                  alt="High-Pressure Mineral Processing & Beneficiation Plant Piping"
+                  alt="High Pressure Mineral Processing & Beneficiation Plant Piping"
                   fill
                   className="object-cover"
                   priority
@@ -211,7 +211,7 @@ export default function NationalMinesServicesPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#07111C]/85 via-transparent to-transparent flex items-end p-5">
                   <div className="bg-white/95 backdrop-blur-md rounded-xl p-4 border shadow-sm w-full" style={{ borderColor: theme.border }}>
                     <p className="text-xs font-bold uppercase tracking-wider mb-0.5" style={{ color: theme.gold }}>
-                      End-to-End Mining Engineering
+                      End to End Mining Engineering
                     </p>
                     <p className="text-sm font-semibold" style={{ color: theme.navy }}>
                       Exploration · Heavy Extraction · Certified Beneficiation
@@ -258,7 +258,7 @@ export default function NationalMinesServicesPage() {
             <SectionLabel center>Comprehensive Portfolio</SectionLabel>
             <SectionHeading center className="mb-3">Our 8 Mining &amp; Mineral Services</SectionHeading>
             <p className="text-base sm:text-[17px] font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-              Engineered solutions covering the complete mineral value chain from exploration geophysics to export-ready refining.
+              Engineered solutions covering the complete mineral value chain from exploration geophysics to export ready refining.
             </p>
 
             {/* Live Search */}

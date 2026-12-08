@@ -37,7 +37,7 @@ const SERVICES_LIST = [
     tag: "Physical Security",
     icon: UserCheck,
     features: [
-      "Ex-military and civilian trained armed / unarmed guards",
+      "Ex military and civilian trained armed / unarmed guards",
       "Visitor registration, vehicle inspection & baggage screening",
       "Perimeter access control and turnstile management",
       "NADRA verified background with police clearance certificates",
@@ -53,7 +53,7 @@ const SERVICES_LIST = [
     icon: Radio,
     features: [
       "Marked patrol vehicles and armed quick response teams (QRT)",
-      "Automated GPS checkpoint tag-ins ensuring complete route coverage",
+      "Automated GPS checkpoint tag ins ensuring complete route coverage",
       "Lockup, alarm verification, and premises integrity checks",
       "Emergency backup dispatch within minutes of alarm triggers",
     ],
@@ -62,13 +62,13 @@ const SERVICES_LIST = [
     id: "cctv-monitoring",
     title: "CCTV & Central Monitoring",
     subtitle: "24/7 Remote Video Surveillance & Alarm Verification",
-    desc: "Centralized control room operations monitoring high-definition video feeds, perimeter motion tripwires, and panic alarms in real time for proactive threat identification and immediate dispatch.",
+    desc: "Centralized control room operations monitoring high definition video feeds, perimeter motion tripwires, and panic alarms in real time for proactive threat identification and immediate dispatch.",
     image: "/national-guard-hero-bg.png",
     tag: "Digital Surveillance",
     icon: Camera,
     features: [
-      "Round-the-clock video feed supervision by certified controllers",
-      "AI-driven motion analytics & unauthorized intrusion alerts",
+      "Round the clock video feed supervision by certified controllers",
+      "AI driven motion analytics & unauthorized intrusion alerts",
       "Remote panic button monitoring with instant field alerts",
       "Incident video backup, footage auditing & evidence logging",
     ],
@@ -82,7 +82,7 @@ const SERVICES_LIST = [
     tag: "Security Consulting",
     icon: ClipboardCheck,
     features: [
-      "Complete on-site perimeter, access point, and lighting audit",
+      "Complete on site perimeter, access point, and lighting audit",
       "Emergency evacuation and disaster response protocol design",
       "Standard Operating Procedure (SOP) formulation & review",
       "Regulatory compliance verification with provincial security laws",
@@ -91,22 +91,22 @@ const SERVICES_LIST = [
   {
     id: "event-security",
     title: "Event Security & Crowd Control",
-    subtitle: "VIP Protection & High-Density Event Management",
-    desc: "Specialized protection for corporate summits, exhibitions, public festivals, and VIP dignitaries. Our officers manage high-volume queues, operate metal screening gates, and maintain seamless order.",
+    subtitle: "VIP Protection & High Density Event Management",
+    desc: "Specialized protection for corporate summits, exhibitions, public festivals, and VIP dignitaries. Our officers manage high volume queues, operate metal screening gates, and maintain seamless order.",
     image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80",
     tag: "VIP & Events",
     icon: Users,
     features: [
-      "Walk-through metal detectors and under-vehicle search mirrors",
+      "Walk through metal detectors and under vehicle search mirrors",
       "Close protection officers (CPO) and executive escorts",
-      "Controlled entry badging and anti-tailgating enforcement",
+      "Controlled entry badging and anti tailgating enforcement",
       "Medical first responder coordination and emergency exit clearance",
     ],
   },
   {
     id: "facility-protection",
     title: "Facility & Corporate Protection",
-    subtitle: "Multi-Tiered Security for Enterprise Campuses",
+    subtitle: "Multi Tiered Security for Enterprise Campuses",
     desc: "Integrated security architecture combining executive concierge guards, visitor management systems, loading dock oversight, and night lockup patrols for corporate towers and large commercial estates.",
     image: "/bright-corporate-skyscraper.jpg",
     tag: "Corporate Security",
@@ -115,7 +115,7 @@ const SERVICES_LIST = [
       "Loading dock inventory and commercial truck seal inspection",
       "Employee ID card verification and contractor access badges",
       "Warehouse night surveillance and fire hazard monitoring",
-      "Dedicated on-site Chief Security Officer (CSO) management",
+      "Dedicated on site Chief Security Officer (CSO) management",
     ],
   },
 ];
@@ -124,7 +124,7 @@ const SERVICE_STATS = [
   { value: "500+", label: "Active Guards On Duty", icon: UserCheck },
   { value: "25+", label: "Patrol & QRT Vehicles", icon: Radio },
   { value: "99.9%", label: "System Uptime", icon: ShieldCheck },
-  { value: "2-Hour", label: "Emergency Mobilization", icon: Clock },
+  { value: "2 Hour", label: "Emergency Mobilization", icon: Clock },
   { value: "100%", label: "Licensed Firearms", icon: Award },
 ];
 
@@ -132,7 +132,7 @@ const DEPLOYMENT_STEPS = [
   {
     step: "01",
     title: "Vulnerability Survey",
-    desc: "Our senior security consultants inspect your premises to identify entry vulnerabilities, lighting gaps, and high-risk zones.",
+    desc: "Our senior security consultants inspect your premises to identify entry vulnerabilities, lighting gaps, and high risk zones.",
   },
   {
     step: "02",
@@ -142,7 +142,7 @@ const DEPLOYMENT_STEPS = [
   {
     step: "03",
     title: "Guard Selection & Briefing",
-    desc: "Officers matching your facility type are selected, NADRA-verified, and thoroughly briefed on your site's specific SOPs.",
+    desc: "Officers matching your facility type are selected, NADRA verified, and thoroughly briefed on your site's specific SOPs.",
   },
   {
     step: "04",
@@ -192,8 +192,8 @@ export default function NationalGuardServicesPage() {
                 style={{ color: theme.textMuted }}
               >
                 From uniformed armed static guards to advanced digital CCTV surveillance and rapid
-                mobile patrols, National Guard delivers 360-degree protection engineered around your
-                facility&apos;s exact risk profile.
+ mobile patrols, National Guard delivers 360 degree protection engineered around your
+ facility&apos;s exact risk profile.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -450,11 +450,11 @@ export default function NationalGuardServicesPage() {
           <div className="text-center max-w-3xl mx-auto mb-9">
             <SectionLabel center>Disciplined Process</SectionLabel>
             <SectionHeading center className="mb-3">
-              Our 4-Stage Security Pathway
+              Our 4 Stage Security Pathway
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
-              From the initial threat analysis to day-to-day supervisory visits, we ensure seamless
-              security execution.
+              From the initial threat analysis to day to day supervisory visits, we ensure seamless
+ security execution.
             </p>
           </div>
 

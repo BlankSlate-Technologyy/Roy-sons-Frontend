@@ -64,11 +64,11 @@ export const FOOTER_SERVICES = [
     href: "/group-companies/neom-city/services#urban-infrastructure",
   },
   {
-    label: "Financial Districts & Grade-A Towers",
+    label: "Financial Districts & Grade A Towers",
     href: "/group-companies/neom-city/services#commercial-development",
   },
   {
-    label: "Zero-Carbon Eco-Communities & Housing",
+    label: "Zero Carbon Eco Communities & Housing",
     href: "/group-companies/neom-city/services#eco-residential",
   },
   {
@@ -182,7 +182,7 @@ export function NeomCityLeadershipSection({ showProfileLink = false }) {
               Leadership &amp; Master Planning Directorate
             </SectionHeading>
             <p className="text-[15px] sm:text-base text-slate-200 font-medium leading-relaxed mt-3">
-              Neom City Corporation is steered by ROYSONS Group&apos;s executive leadership alongside specialist master planners, smart-grid directors, and LEED urban sustainability leaders.
+              Neom City Corporation is steered by ROYSONS Group&apos;s executive leadership alongside specialist master planners, smart grid directors, and LEED urban sustainability leaders.
             </p>
           </div>
           {showProfileLink && (
@@ -207,7 +207,7 @@ export function NeomCityLeadershipSection({ showProfileLink = false }) {
                 <div className="relative w-full h-64 bg-[#05172A] overflow-hidden">
                   <Image
                     src={member.image}
-                    alt={`${member.name} — ${member.role}`}
+                    alt={`${member.name} · ${member.role}`}
                     fill
                     className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -436,7 +436,7 @@ function DevelopmentDetailModalContent({
     email: "",
     phone: "",
     inquiryType: "Commercial Land Parcel Concession",
-    estimatedInvestment: "$50M - $200M USD",
+    estimatedInvestment: "$50M to $200M USD",
     notes: "",
   });
 
@@ -822,8 +822,8 @@ function DevelopmentDetailModalContent({
                     <option value="Industrial SEZ Manufacturing Plot">
                       Industrial SEZ Manufacturing Plot
                     </option>
-                    <option value="Public-Private Partnership (PPP) JV">
-                      Public-Private Partnership (PPP) JV
+                    <option value="Public Private Partnership (PPP) JV">
+                      Public Private Partnership (PPP) JV
                     </option>
                     <option value="Subterranean Utility Tunnel Hookup">
                       Subterranean Utility Tunnel Hookup
@@ -845,9 +845,9 @@ function DevelopmentDetailModalContent({
                     className="w-full px-3.5 py-2.5 rounded-xl border text-[15px] text-slate-900 bg-white focus:outline-none focus:border-[#008080]"
                     style={{ borderColor: theme.border }}
                   >
-                    <option value="$5M - $10M USD">$5M - $10M USD</option>
-                    <option value="$10M - $50M USD">$10M - $50M USD</option>
-                    <option value="$50M - $200M USD">$50M - $200M USD</option>
+                    <option value="$5M to $10M USD">$5M to $10M USD</option>
+                    <option value="$10M to $50M USD">$10M to $50M USD</option>
+                    <option value="$50M to $200M USD">$50M to $200M USD</option>
                     <option value="$200M+ Sovereign / Institutional">
                       $200M+ Sovereign / Institutional
                     </option>
@@ -943,7 +943,7 @@ function MasterplanInquiryModalContent({ development = null, onClose }) {
     email: "",
     phone: "",
     scope: "Smart City Master Planning",
-    areaHectares: "1,000 - 5,000 Hectares",
+    areaHectares: "1,000 to 5,000 Hectares",
     description: "",
   });
 
@@ -1016,7 +1016,7 @@ function MasterplanInquiryModalContent({ development = null, onClose }) {
               style={{ color: theme.navyDark }}
             >
               {development
-                ? `RFP Inquiry — ${development.name}`
+                ? `RFP Inquiry · ${development.name}`
                 : "Masterplan RFP & Urban Advisory"}
             </h3>
           </div>
@@ -1187,8 +1187,8 @@ function MasterplanInquiryModalContent({ development = null, onClose }) {
                     style={{ borderColor: theme.border }}
                   >
                     <option value="Under 500 Hectares">Under 500 Hectares</option>
-                    <option value="500 - 2,000 Hectares">500 - 2,000 Hectares</option>
-                    <option value="1,000 - 5,000 Hectares">1,000 - 5,000 Hectares</option>
+                    <option value="500 to 2,000 Hectares">500 to 2,000 Hectares</option>
+                    <option value="1,000 to 5,000 Hectares">1,000 to 5,000 Hectares</option>
                     <option value="10,000+ Hectares Megacity">
                       10,000+ Hectares Megacity
                     </option>
@@ -1269,7 +1269,7 @@ export function NeomCityFooter() {
             </Link>
 
             <p className="text-[14.5px] font-medium leading-relaxed mb-5 text-slate-300">
-              Pioneering sustainable metropolises, high-density financial districts, zero-carbon eco-communities, and smart multi-modal transit networks across 35,000+ zoned hectares under LEED Platinum standards.
+              Pioneering sustainable metropolises, high density financial districts, zero carbon eco communities, and smart multi modal transit networks across 35,000+ zoned hectares under LEED Platinum standards.
             </p>
 
             <div className="flex flex-wrap items-center gap-2">

@@ -102,13 +102,13 @@ const CORE_SERVICES = [
   {
     icon: Utensils,
     title: "Food Processing",
-    description: "State-of-the-art agricultural food safety, packaging, and processing.",
+    description: "State of the art agricultural food safety, packaging, and processing.",
     href: "/sector/food-processing",
   },
   {
     icon: Globe,
     title: "International Trade & Exports",
-    description: "Global import-export trade processes and supply chain logistics.",
+    description: "Global import export trade processes and supply chain logistics.",
     href: "/sector/international-trade-exports",
   },
   {

@@ -49,7 +49,7 @@ export default function PrivacyPolicyPage() {
           <div data-aos="fade-up" data-aos-delay="200" className="p-6 sm:p-7 rounded-2xl bg-[#f8fafc] border border-slate-200">
             <h3 className="text-lg sm:text-xl font-bold text-[#0f2b48] mb-2">2. Confidentiality &amp; Institutional Data</h3>
             <p>
-              All proprietary project BOQs, architectural layouts, and healthcare equipment tender documentations are protected under strict non-disclosure terms and never shared with unauthorized third parties.
+              All proprietary project BOQs, architectural layouts, and healthcare equipment tender documentations are protected under strict non disclosure terms and never shared with unauthorized third parties.
             </p>
           </div>
 

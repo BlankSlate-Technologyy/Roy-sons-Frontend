@@ -38,7 +38,7 @@ import {
 
 const CATEGORIES = [
   "All",
-  "Construction & Mega-Infrastructure",
+  "Construction & Mega Infrastructure",
   "Healthcare & Medical",
   "Oil, Gas & Petrochemical",
   "IT, AI & Software",
@@ -48,10 +48,10 @@ const CATEGORIES = [
 
 const TALENT_PACKAGES = [
   {
-    name: "Mega-Infrastructure & Smart City Engineering Suite",
-    category: "Construction & Mega-Infrastructure",
-    specs: ["Roles: Project Directors, Chartered Civil/Structural Engineers, BIM Leads", "Trade Testing: Certified Hydraulic, Earthmoving & High-Voltage Electricians", "Mobilization: Fast-Track 30-Day Visa Clearance for KSA / NEOM Giga-Projects"],
-    desc: "Complete turnkey workforce deployment for international giga-projects, high-speed rail, smart city construction, and port infrastructure.",
+    name: "Mega Infrastructure & Smart City Engineering Suite",
+    category: "Construction & Mega Infrastructure",
+    specs: ["Roles: Project Directors, Chartered Civil/Structural Engineers, BIM Leads", "Trade Testing: Certified Hydraulic, Earthmoving & High Voltage Electricians", "Mobilization: Fast Track 30 Day Visa Clearance for KSA / NEOM Giga Projects"],
+    desc: "Complete turnkey workforce deployment for international giga projects, high speed rail, smart city construction, and port infrastructure.",
     image: "/neomrecruitment/hero_mega_infra.jpg",
     tag: "Civil Engineering",
   },
@@ -66,7 +66,7 @@ const TALENT_PACKAGES = [
   {
     name: "Oil, Gas & Energy Technical Specialist Package",
     category: "Oil, Gas & Petrochemical",
-    specs: ["Disciplines: Drilling Superintendents, API 510/570 Inspectors, HSE Directors", "Certifications: BOSIET, OPITO, NEBOSH & NDT Level-III Certified Specialists", "Deployment: Onshore Refineries, Offshore Rigs & LNG Processing Facilities"],
+    specs: ["Disciplines: Drilling Superintendents, API 510/570 Inspectors, HSE Directors", "Certifications: BOSIET, OPITO, NEBOSH & NDT Level III Certified Specialists", "Deployment: Onshore Refineries, Offshore Rigs & LNG Processing Facilities"],
     desc: "Highly specialized technical manpower for upstream exploration, downstream refining, petrochemical pipelines, and power utility grids.",
     image: "/neomrecruitment/card_oilfield.jpg",
     tag: "Oil & Gas Manpower",
@@ -74,23 +74,23 @@ const TALENT_PACKAGES = [
   {
     name: "Enterprise IT, AI & Software Engineering Team",
     category: "IT, AI & Software",
-    specs: ["Talent: Principal Cloud DevOps, Full-Stack Architects & Cyber Security Leads", "Assessment: Automated Live Coding Challenges & System Architecture Audits", "Model: Dedicated Offshore Tech Centers (GCC/EU) or On-Site Relocation"],
-    desc: "Building high-velocity software engineering and artificial intelligence teams for fintech unicorns, digital banking platforms, and enterprise SaaS firms.",
+    specs: ["Talent: Principal Cloud DevOps, Full Stack Architects & Cyber Security Leads", "Assessment: Automated Live Coding Challenges & System Architecture Audits", "Model: Dedicated Offshore Tech Centers (GCC/EU) or On Site Relocation"],
+    desc: "Building high velocity software engineering and artificial intelligence teams for fintech unicorns, digital banking platforms, and enterprise SaaS firms.",
     image: "/neomrecruitment/card_tech.jpg",
     tag: "Tech & AI Hiring",
   },
   {
-    name: "5-Star Luxury Hospitality Pre-Opening Staffing Suite",
+    name: "5 Star Luxury Hospitality Pre Opening Staffing Suite",
     category: "Hospitality & Tourism",
-    specs: ["Executive: Executive Head Chefs, F&B Directors, Luxury Hotel GMs", "Operations: Guest Relations, Front Office, Sommeliers & Butler Teams", "Training: Pre-Departure International Hospitality Etiquette & Grooming"],
-    desc: "Turnkey recruitment and pre-opening hotel staff mobilization for 5-star luxury resorts, private royal residences, and fine-dining restaurants.",
+    specs: ["Executive: Executive Head Chefs, F&B Directors, Luxury Hotel GMs", "Operations: Guest Relations, Front Office, Sommeliers & Butler Teams", "Training: Pre Departure International Hospitality Etiquette & Grooming"],
+    desc: "Turnkey recruitment and pre opening hotel staff mobilization for 5 star luxury resorts, private royal residences, and fine dining restaurants.",
     image: "/neomrecruitment/card_hospitality.jpg",
     tag: "Hospitality Staffing",
   },
   {
     name: "Aviation, Port & Global Supply Chain Operations",
     category: "Aviation & Logistics",
-    specs: ["Aviation: EASA/FAA Licensed Aircraft Maintenance Engineers (LAME)", "Ports: Ship-to-Shore (STS) Crane Operators & Terminal Logistics Planners", "Compliance: IATA, Dangerous Goods Regulations (DGR) & Customs Clearance"],
+    specs: ["Aviation: EASA/FAA Licensed Aircraft Maintenance Engineers (LAME)", "Ports: Ship to Shore (STS) Crane Operators & Terminal Logistics Planners", "Compliance: IATA, Dangerous Goods Regulations (DGR) & Customs Clearance"],
     desc: "Supplying certified aviation maintenance technicians, commercial pilots, port logistics directors, and warehouse fleet controllers globally.",
     image: "/neomrecruitment/card_mobilize.jpg",
     tag: "Aviation Logistics",
@@ -125,7 +125,7 @@ export default function NeomRecruitmentSolutionsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Explore our turnkey talent deployment packages for mega-infrastructure giga-projects, tertiary hospital networks, oil &amp; gas energy corridors, enterprise IT platforms, and 5-star luxury hospitality resorts.
+              Explore our turnkey talent deployment packages for mega infrastructure giga projects, tertiary hospital networks, oil &amp; gas energy corridors, enterprise IT platforms, and 5 star luxury hospitality resorts.
             </p>
 
             {/* Live Search */}
@@ -244,13 +244,13 @@ export default function NeomRecruitmentSolutionsPage() {
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#0072CE]">
-                ENTERPRISE HIRING DIRECTORS &amp; MEGA-PROJECT PLANNERS
+                ENTERPRISE HIRING DIRECTORS &amp; MEGA PROJECT PLANNERS
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.navyDark }}>
                 Custom Human Resources Contingents For Your Exact Requirements
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                We provide complete pre-screening, technical trade workshops, background vetting, embassy visa processing, and overseas mobilization.
+                We provide complete pre screening, technical trade workshops, background vetting, embassy visa processing, and overseas mobilization.
               </p>
             </div>
 

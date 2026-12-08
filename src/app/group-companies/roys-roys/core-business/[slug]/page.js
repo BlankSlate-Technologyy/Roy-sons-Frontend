@@ -193,7 +193,7 @@ export default function CoreBusinessDetailPage({ params }) {
               <div className="grid sm:grid-cols-2 gap-3 pt-1">
                 {[
                   "100% International Code & Safety Compliance",
-                  "Turnkey Single-Source Accountability",
+                  "Turnkey Single Source Accountability",
                   "Certified Biomedical & Clinical Engineers",
                   "Seamless Multilateral & Government Execution",
                 ].map((item, idx) => (
@@ -231,7 +231,7 @@ export default function CoreBusinessDetailPage({ params }) {
                 </div>
 
                 <p className="text-sm sm:text-[15px] text-slate-200 leading-relaxed mb-5">
-                  With three decades of proven industrial leadership, Roys &amp; Roys combines international procurement muscle, multidisciplinary engineering depth, and on-ground execution capabilities across South Asia and MENA corridors.
+                  With three decades of proven industrial leadership, Roys &amp; Roys combines international procurement muscle, multidisciplinary engineering depth, and on ground execution capabilities across South Asia and MENA corridors.
                 </p>
 
                 <div className="space-y-3 border-t border-white/15 pt-4 mb-6 text-sm">
@@ -273,7 +273,7 @@ export default function CoreBusinessDetailPage({ params }) {
               Core Pillars of {area.title}
             </h2>
             <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed">
-              Every system and solution is engineered to deliver zero failure tolerance, clinical safety, and long-term operating efficiency.
+              Every system and solution is engineered to deliver zero failure tolerance, clinical safety, and long term operating efficiency.
             </p>
           </div>
 
@@ -352,7 +352,7 @@ export default function CoreBusinessDetailPage({ params }) {
               How We Deliver {area.shortTitle}
             </h2>
             <p className="text-[15px] sm:text-base text-slate-600">
-              Structured quality gates from preliminary assessment to final clinical sign-off.
+              Structured quality gates from preliminary assessment to final clinical sign off.
             </p>
           </div>
 

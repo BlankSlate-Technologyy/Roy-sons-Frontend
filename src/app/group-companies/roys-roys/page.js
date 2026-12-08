@@ -128,9 +128,9 @@ const CONFIGURATOR_ACCORDIONS = [
     id: 2,
     title: "2. MEP & Utility Infrastructure",
     featuredTitle: "CENTRAL MEDICAL GAS & CLEANROOM HVAC",
-    featuredDesc: "Complete HTM 02-01 compliant medical gas distribution, HEPA filtration air handling units, and positive pressure airflow containment.",
+    featuredDesc: "Complete HTM 02 to 01 compliant medical gas distribution, HEPA filtration air handling units, and positive pressure airflow containment.",
     points: [
-      "HTM 02-01 & NFPA 99 Compliance",
+      "HTM 02 to 01 & NFPA 99 Compliance",
       "Class 100 HEPA Filtration",
       "Continuous Monitoring Panels",
     ],
@@ -140,10 +140,10 @@ const CONFIGURATOR_ACCORDIONS = [
     id: 3,
     title: "3. Equipment Supply & Integration",
     featuredTitle: "DIAGNOSTIC RADIOLOGY & CLINICAL SYSTEMS",
-    featuredDesc: "Turnkey diagnostic imaging suites including 1.5T MRI, 128-slice CT, ceiling digital X-ray, and PACS network integration.",
+    featuredDesc: "Turnkey diagnostic imaging suites including 1.5T MRI, 128 slice CT, ceiling digital X ray, and PACS network integration.",
     points: [
       "Direct OEM Global Sourcing",
-      "Lead-Lined Radiation Shielding",
+      "Lead Lined Radiation Shielding",
       "Biomedical SAT Calibration",
     ],
     img: "/images/roys/hospital_diagnostic_suite.jpg",
@@ -175,13 +175,13 @@ const INDUSTRIES_8 = [
 
 const WHY_CHOOSE_8 = [
   { title: "Global Experience",    desc: "Serving clients in 30+ countries.",            icon: Globe },
-  { title: "End-to-End Solutions", desc: "From concept to commissioning.",               icon: FileCheck },
+  { title: "End to End Solutions", desc: "From concept to commissioning.",               icon: FileCheck },
   { title: "Quality & Compliance", desc: "International standards assured.",             icon: ShieldCheck },
-  { title: "Innovation-Driven",    desc: "Cutting-edge technology for better outcomes.", icon: Lightbulb },
+  { title: "Innovation Driven",    desc: "Cutting edge technology for better outcomes.", icon: Lightbulb },
   { title: "Experienced Team",     desc: "1000+ professionals & experts.",               icon: Users },
   { title: "Timely Delivery",      desc: "On time, every time.",                         icon: Clock },
-  { title: "Customer-Centric",     desc: "Tailored solutions for every client.",         icon: HeartPulse },
-  { title: "Sustainable Approach", desc: "Eco-friendly & future-ready solutions.",       icon: Leaf },
+  { title: "Customer Centric",     desc: "Tailored solutions for every client.",         icon: HeartPulse },
+  { title: "Sustainable Approach", desc: "Eco friendly & future ready solutions.",       icon: Leaf },
 ];
 
 const VALUES_5 = [
@@ -198,7 +198,7 @@ const BUSINESS_VERTICALS = [
   { title: "Medical Devices",                icon: Activity,         desc: "Advanced medical devices including diagnostic and monitoring systems." },
   { title: "Laboratory & Research",          icon: FlaskConical,     desc: "Analytical, research, and quality control laboratory equipment and glassware." },
   { title: "Pharmaceutical & Vaccines",      icon: Pill,             desc: "Vaccine production solutions, oil adjuvants, and pharmaceutical support systems." },
-  { title: "Healthcare Infrastructure",      icon: Building2,        desc: "End-to-end healthcare facility planning, design, and development." },
+  { title: "Healthcare Infrastructure",      icon: Building2,        desc: "End to end healthcare facility planning, design, and development." },
   { title: "Hospital Engineering",           icon: Wrench,           desc: "MEP, utilities, biomedical and hospital engineering solutions." },
   { title: "Clean Room & HVAC",              icon: Layers,           desc: "ISO-classified clean rooms, HEPA filtration and HVAC systems for healthcare." },
   { title: "Institutional Supply",           icon: Package,          desc: "Disposables, consumables, and general healthcare institutional procurement." },
@@ -364,19 +364,19 @@ export default function RoysRoysPage() {
 
         <style>{`
           @keyframes roysLogoSlide {
-            0% {
-              transform: translateX(0);
-            }
-            100% {
-              transform: translateX(-50%);
-            }
-          }
-          .roys-logo-track {
-            animation: roysLogoSlide 25s linear infinite;
-          }
-          .roys-logo-track:hover {
-            animation-play-state: paused;
-          }
+ 0% {
+ transform: translateX(0);
+ }
+ 100% {
+ transform: translateX( 50%);
+ }
+ }
+ .roys logo track {
+ animation: roysLogoSlide 25s linear infinite;
+ }
+ .roys logo track:hover {
+ animation play state: paused;
+ }
         `}</style>
       </section>
 
@@ -395,7 +395,7 @@ export default function RoysRoysPage() {
               </h2>
 
               <p className="text-[15px] sm:text-base text-slate-600 leading-relaxed mb-5 font-normal">
-                Roys &amp; Roys International is a diversified healthcare company operating across medical equipment supply, laboratory solutions, pharmaceutical products, healthcare infrastructure, hospital engineering and institutional procurement. We combine strategic supplier relationships with end-to-end project execution to deliver complete solutions for hospitals, laboratories, and healthcare institutions.
+                Roys &amp; Roys International is a diversified healthcare company operating across medical equipment supply, laboratory solutions, pharmaceutical products, healthcare infrastructure, hospital engineering and institutional procurement. We combine strategic supplier relationships with end to end project execution to deliver complete solutions for hospitals, laboratories, and healthcare institutions.
               </p>
 
               <div className="space-y-3 mb-6">
@@ -675,7 +675,7 @@ export default function RoysRoysPage() {
                 Configure Your Healthcare &amp; Institutional Solution
               </h2>
               <p className="text-[15px] sm:text-base text-slate-200 leading-relaxed font-normal">
-                We offer tailor-made solutions to meet the unique demands of your healthcare facility. From design to deployment, we&apos;ve got you covered.
+                We offer tailor made solutions to meet the unique demands of your healthcare facility. From design to deployment, we&apos;ve got you covered.
               </p>
 
               {/* Accordions */}
@@ -711,7 +711,7 @@ export default function RoysRoysPage() {
                   href="/group-companies/roys-roys/contact"
                   className="roys-quote-btn inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#B49438] hover:bg-[#9a7d2d] text-white font-bold text-sm uppercase tracking-wider transition-colors shadow-sm"
                 >
-                  <span>Tailor-Made Proposal</span>
+                  <span>Tailor Made Proposal</span>
                   <ArrowRight size={15} />
                 </Link>
               </div>

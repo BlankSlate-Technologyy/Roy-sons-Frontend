@@ -70,10 +70,10 @@ const PRODUCT_CATEGORIES = [
     eyebrow: "CATEGORY 01",
     tagline: "Advanced equipment designed for routine laboratory operations, research, testing, and analysis.",
     image: "/biomax_lab_equipment_ai.jpg",
-    imageAlt: "Advanced modern laboratory equipment — centrifuges, microscopes, incubators",
+    imageAlt: "Advanced modern laboratory equipment, centrifuges, microscopes, incubators",
     accentColor: COLORS.primary,
     badge: "CORE EQUIPMENT",
-    description: "BioMax provides robust, high-performance laboratory equipment engineered for universities, commercial testing facilities, and industrial research laboratories. Designed for continuous operation, precision control, and long-term durability.",
+    description: "BioMax provides robust, high performance laboratory equipment engineered for universities, commercial testing facilities, and industrial research laboratories. Designed for continuous operation, precision control, and long term durability.",
     items: [
       "Laboratory Instruments",
       "Analytical Equipment",
@@ -86,8 +86,8 @@ const PRODUCT_CATEGORIES = [
     ],
     features: [
       "Digital microprocessor temperature & speed regulation",
-      "Low noise, maintenance-free brushless induction motors",
-      "Anti-vibration damping for sensitive analytical procedures",
+      "Low noise, maintenance free brushless induction motors",
+      "Anti vibration damping for sensitive analytical procedures",
       "Intuitive digital control panels with programmable protocols",
     ],
   },
@@ -114,7 +114,7 @@ const PRODUCT_CATEGORIES = [
     ],
     features: [
       "Automated robotic sample handling & barcode tracking",
-      "Multi-parameter clinical testing with high reproducibility",
+      "Multi parameter clinical testing with high reproducibility",
       "Seamless laboratory information system (LIS) integration",
       "Compliance with international diagnostic safety benchmarks",
     ],
@@ -126,10 +126,10 @@ const PRODUCT_CATEGORIES = [
     eyebrow: "CATEGORY 03",
     tagline: "Specialized technologies supporting biotechnology research and laboratory workflows.",
     image: "/biomax_biotech_solutions_ai.jpg",
-    imageAlt: "Biotechnology research systems — PCR, DNA analysis, cell culture",
+    imageAlt: "Biotechnology research systems, PCR, DNA analysis, cell culture",
     accentColor: COLORS.primary,
     badge: "GENOMICS & BIOTECH",
-    description: "Cutting-edge tools and instrumentation supporting life sciences, molecular genetics, nucleic acid amplification, and cell culture workflows in academic and commercial biotech facilities.",
+    description: "Cutting edge tools and instrumentation supporting life sciences, molecular genetics, nucleic acid amplification, and cell culture workflows in academic and commercial biotech facilities.",
     items: [
       "Molecular Biology Equipment",
       "DNA & RNA Analysis Solutions",
@@ -141,8 +141,8 @@ const PRODUCT_CATEGORIES = [
       "Research Laboratory Systems",
     ],
     features: [
-      "High-precision thermal cyclers for qualitative & quantitative PCR",
-      "High-resolution UV/Blue LED transillumination for gel imaging",
+      "High precision thermal cyclers for qualitative & quantitative PCR",
+      "High resolution UV/Blue LED transillumination for gel imaging",
       "Sterile laminar flow & biosafety cell culture environments",
       "Optimized reagents and consumables for molecular extraction",
     ],
@@ -154,10 +154,10 @@ const PRODUCT_CATEGORIES = [
     eyebrow: "CATEGORY 04",
     tagline: "A range of essential laboratory consumables designed for routine and specialized applications.",
     image: "/biomax_consumables_ai.jpg",
-    imageAlt: "Laboratory consumables — glassware, plasticware, pipettes, tubes",
+    imageAlt: "Laboratory consumables, glassware, plasticware, pipettes, tubes",
     accentColor: COLORS.accent,
     badge: "ESSENTIAL SUPPLIES",
-    description: "A comprehensive catalog of premium laboratory consumables manufactured to stringent purity standards, ensuring sample integrity, zero cross-contamination, and accurate fluid handling.",
+    description: "A comprehensive catalog of premium laboratory consumables manufactured to stringent purity standards, ensuring sample integrity, zero cross contamination, and accurate fluid handling.",
     items: [
       "Laboratory Plasticware",
       "Borosilicate Glassware",
@@ -169,10 +169,10 @@ const PRODUCT_CATEGORIES = [
       "General Laboratory Supplies",
     ],
     features: [
-      "Certified DNase, RNase, Pyrogen & Endotoxin-free options",
-      "High-purity virgin medical-grade polypropylene (PP)",
+      "Certified DNase, RNase, Pyrogen & Endotoxin free options",
+      "High purity virgin medical grade polypropylene (PP)",
       "Borosilicate 3.3 laboratory glass with superior thermal shock resistance",
-      "Ultra-low retention filter pipette tips for precision dispensing",
+      "Ultra low retention filter pipette tips for precision dispensing",
     ],
   },
   {
@@ -180,7 +180,7 @@ const PRODUCT_CATEGORIES = [
     icon: Target,
     title: "Scientific Instruments",
     eyebrow: "CATEGORY 05",
-    tagline: "Precision-focused instruments for measurement, analysis, research, and quality control.",
+    tagline: "Precision focused instruments for measurement, analysis, research, and quality control.",
     image: "/biomax_scientific_instruments_ai.jpg",
     imageAlt: "Scientific precision instruments for measurement, HPLC, spectrophotometry and analytical weighing",
     accentColor: COLORS.primary,
@@ -188,7 +188,7 @@ const PRODUCT_CATEGORIES = [
     description: "Advanced analytical and measurement instruments engineered for chemical characterization, quality assurance testing, environmental monitoring, and scientific discovery.",
     items: [
       "Precision Measurement Instruments",
-      "UV-Vis Spectrophotometers",
+      "UV Vis Spectrophotometers",
       "Chromatography Systems (HPLC)",
       "Analytical Microbalances",
       "Digital pH & Conductivity Meters",
@@ -197,8 +197,8 @@ const PRODUCT_CATEGORIES = [
       "Quality Control & Calibration Tools",
     ],
     features: [
-      "Sub-milligram analytical weighing accuracy with internal calibration",
-      "Multi-wavelength spectral scanning with high photometric linearity",
+      "Sub milligram analytical weighing accuracy with internal calibration",
+      "Multi wavelength spectral scanning with high photometric linearity",
       "GLP / GMP compliant data recording and audit trails",
       "Robust sensor technology for harsh chemical environments",
     ],
@@ -841,7 +841,7 @@ export default function BiomaxSolutionsPage() {
             {
               icon: Activity,
               title: "Warranty & Maintenance",
-              desc: "Comprehensive warranty protection and prompt on-site maintenance services.",
+              desc: "Comprehensive warranty protection and prompt on site maintenance services.",
             },
           ].map(({ icon: Icon, title, desc }) => (
             <div
@@ -968,7 +968,7 @@ export default function BiomaxSolutionsPage() {
                     {[
                       "Official manufacturer authorization & warranty coverage",
                       "Standard IQ/OQ installation & validation support",
-                      "Turnkey delivery, calibration & on-site staff training",
+                      "Turnkey delivery, calibration & on site staff training",
                     ].map((feat) => (
                       <div key={feat} className="flex items-center gap-3.5">
                         <CheckCircle2 size={24} className="flex-shrink-0" style={{ color: COLORS.accent }} />

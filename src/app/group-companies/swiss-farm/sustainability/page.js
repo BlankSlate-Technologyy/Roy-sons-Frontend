@@ -33,37 +33,37 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: HeartPulse,
     title: "Compassionate Animal Welfare & The 5 Freedoms",
-    desc: "We adhere strictly to international animal welfare guidelines. Our cattle enjoy spacious sand-bedded free-stall barns, constant fresh water troughs, robotic grooming brushes, and stress-free handling protocols.",
+    desc: "We adhere strictly to international animal welfare guidelines. Our cattle enjoy spacious sand bedded free stall barns, constant fresh water troughs, robotic grooming brushes, and stress free handling protocols.",
     features: [
       "Deep organic sand bedding mitigating lameness and bacterial infection",
-      "High-Volume Low-Speed (HVLS) cooling fans keeping sheds below 26°C",
+      "High Volume Low Speed (HVLS) cooling fans keeping sheds below 26°C",
       "Automated robotic rotary brushes providing herd relaxation and grooming",
     ],
   },
   {
     icon: Zap,
     title: "Manure Biogas & Circular Renewable Energy",
-    desc: "We transform thousands of tons of daily bovine manure into renewable methane gas through industrial anaerobic digesters, powering farm electricity generators and generating zero-fossil-fuel emissions.",
+    desc: "We transform thousands of tons of daily bovine manure into renewable methane gas through industrial anaerobic digesters, powering farm electricity generators and generating zero fossil fuel emissions.",
     features: [
-      "Continuous bio-digesters producing green electricity for chillers and lights",
+      "Continuous bio digesters producing green electricity for chillers and lights",
       "Elimination of methane greenhouse gas emissions into the atmosphere",
       "Thermal heat recovery heating parlor water sanitization systems",
     ],
   },
   {
     icon: Droplets,
-    title: "Closed-Loop Water Conservation",
-    desc: "Milk chilling creates clean heated cooling water, which we recycle immediately into cattle drinking troughs and parlor cleaning wash-downs, conserving millions of gallons of fresh groundwater.",
+    title: "Closed Loop Water Conservation",
+    desc: "Milk chilling creates clean heated cooling water, which we recycle immediately into cattle drinking troughs and parlor cleaning wash downs, conserving millions of gallons of fresh groundwater.",
     features: [
-      "Plate cooler heat-exchange water routed directly to cow drinking troughs",
+      "Plate cooler heat exchange water routed directly to cow drinking troughs",
       "Advanced sedimentation and filtration ponds cleaning wash water",
       "Zero contaminated liquid runoff into local aquifers or surrounding canals",
     ],
   },
   {
     icon: Leaf,
-    title: "Organic Soil Regeneration & Bio-Compost",
-    desc: "After biogas extraction, solid digestate is aerated and matured into rich, nitrogen-balanced bio-compost that replaces chemical synthetic fertilizers on alfalfa and corn silage crop fields.",
+    title: "Organic Soil Regeneration & Bio Compost",
+    desc: "After biogas extraction, solid digestate is aerated and matured into rich, nitrogen balanced bio compost that replaces chemical synthetic fertilizers on alfalfa and corn silage crop fields.",
     features: [
       "Restoration of soil microbial biodiversity and organic carbon levels",
       "100% natural organic fertilizer eliminating synthetic chemical inputs",
@@ -100,7 +100,7 @@ export default function SwissFarmSustainabilityPage() {
                 className="text-[16px] sm:text-[17.5px] font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                At Swiss Farms, happy, healthy cows produce pure, wholesome milk. Through circular bio-energy generation, compassionate housing, closed-loop water recycling, and organic soil enrichment, we set the benchmark for ethical dairy agriculture in Pakistan.
+                At Swiss Farms, happy, healthy cows produce pure, wholesome milk. Through circular bio energy generation, compassionate housing, closed loop water recycling, and organic soil enrichment, we set the benchmark for ethical dairy agriculture in Pakistan.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -131,7 +131,7 @@ export default function SwissFarmSustainabilityPage() {
               >
                 <Image
                   src="/swiss-card2.png"
-                  alt="Swiss Farms Solar-Powered Eco Dairy Complex and Pastures"
+                  alt="Swiss Farms Solar Powered Eco Dairy Complex and Pastures"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -146,10 +146,10 @@ export default function SwissFarmSustainabilityPage() {
                       className="text-[13px] font-black uppercase tracking-wider mb-1"
                       style={{ color: theme.accentGold }}
                     >
-                      Zero-Waste Dairy Model
+                      Zero Waste Dairy Model
                     </p>
                     <p className="text-[15px] font-extrabold" style={{ color: theme.primary }}>
-                      100% Animal Welfare · Biogas Power · Bio-Compost
+                      100% Animal Welfare · Biogas Power · Bio Compost
                     </p>
                   </div>
                 </div>
@@ -212,7 +212,7 @@ export default function SwissFarmSustainabilityPage() {
               Our 4 Pillars of Sustainable Dairy Farming
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[16.5px] font-medium" style={{ color: theme.textMuted }}>
-              Proven ethical husbandry and bio-energy systems creating positive environmental and social impact.
+              Proven ethical husbandry and bio energy systems creating positive environmental and social impact.
             </p>
           </div>
 
@@ -289,7 +289,7 @@ export default function SwissFarmSustainabilityPage() {
                 Require Our Sustainability &amp; Quality Audit Reports?
               </h2>
               <p className="text-[15.5px] font-medium max-w-xl text-[#D8E8DC]">
-                We provide complete third-party laboratory microbiological assays, biosecurity certifications, and animal welfare audit documentation.
+                We provide complete third party laboratory microbiological assays, biosecurity certifications, and animal welfare audit documentation.
               </p>
             </div>
 

@@ -103,7 +103,7 @@ const STRATEGIC_DIVISIONS = [
 ];
 
 const WHY_ROYS_GROUP = [
-  "Multi-Domain Expertise",
+  "Multi Domain Expertise",
   "Government Procurement Experience",
   "International Supply Chain",
   "Technical Consultancy Capability",
@@ -112,7 +112,7 @@ const WHY_ROYS_GROUP = [
   "Regulatory Compliance",
   "Strong Industry Relationships",
   "Innovative Solutions",
-  "Long-Term Sustainability"
+  "Long Term Sustainability"
 ];
 
 function SectorsServedCard({ category, icon: Icon, items }) {
@@ -219,10 +219,10 @@ export default function AboutPage() {
                ROYSONS Pvt. Ltd.
               </h2>
               <p className="text-[16.5px] sm:text-[18px] lg:text-[19px] text-neutral-700 leading-[1.8] font-normal mb-5">
-                ROYSONS Pvt. Ltd. is a diversified multi-sector enterprise built with a vision to establish a dynamic organization capable of delivering world-class solutions across multiple industries. With a growing portfolio of specialized companies and business divisions, ROYSONS operates across healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, international trade, manufacturing, real estate, food, and consultancy.
+                ROYSONS Pvt. Ltd. is a diversified multi sector enterprise built with a vision to establish a dynamic organization capable of delivering world class solutions across multiple industries. With a growing portfolio of specialized companies and business divisions, ROYSONS operates across healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, international trade, manufacturing, real estate, food, and consultancy.
               </p>
               <p className="text-[17px] sm:text-[18.5px] lg:text-[19.5px] text-neutral-950 font-bold leading-[1.8] border-l-4 border-[#0a7a8c] pl-5">
-                Our strength lies in bringing diverse expertise together under one corporate platform. Through our specialized companies, strategic partnerships, and industry-focused teams, we deliver products, services, and integrated solutions designed to meet the evolving needs of governments, institutions, businesses, and communities.
+                Our strength lies in bringing diverse expertise together under one corporate platform. Through our specialized companies, strategic partnerships, and industry focused teams, we deliver products, services, and integrated solutions designed to meet the evolving needs of governments, institutions, businesses, and communities.
               </p>
             </div>
             <div className="flex-1 w-full relative min-h-[320px] sm:min-h-[380px] lg:min-h-[420px]" data-aos="fade-left" data-aos-delay="150">
@@ -257,7 +257,7 @@ export default function AboutPage() {
             <div className="relative w-[260px] sm:w-[320px] md:w-[360px] aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl border-2 border-[#0a7a8c]/30 bg-neutral-900 group">
               <Image
                 src="/logos/ijaz.jpeg"
-                alt="Zeba Ijaz - Chairperson, ROYSONS Trust"
+                alt="Zeba Ijaz · Chairperson, ROYSONS Trust"
                 fill
                 sizes="(max-width: 768px) 320px, 360px"
                 className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -276,7 +276,7 @@ export default function AboutPage() {
             </span>
           </div>
           <p data-aos="fade-up" data-aos-delay="250" className="text-[17px] sm:text-[19px] lg:text-[21px] text-[#042E3A]/85 leading-[1.85] font-normal max-w-4xl text-center">
-            Zeba Ijaz leads ROYSONS Trust with a vision to establish a purpose-driven institution committed to creating lasting social and economic value for future generations. Under her leadership, the Trust aims to support initiatives across education, healthcare, community development, research, skills development, sustainability, and social welfare. With a strong commitment to responsible stewardship, compassion, and long-term development, ROYSONS Trust seeks to strengthen the foundation behind the ROYSONS enterprise while contributing to meaningful progress in society. Through strategic leadership and a people-centered vision, Zeba Ijaz is committed to building an institution that creates opportunities, supports communities, and leaves a lasting positive legacy.
+            Zeba Ijaz leads ROYSONS Trust with a vision to establish a purpose driven institution committed to creating lasting social and economic value for future generations. Under her leadership, the Trust aims to support initiatives across education, healthcare, community development, research, skills development, sustainability, and social welfare. With a strong commitment to responsible stewardship, compassion, and long term development, ROYSONS Trust seeks to strengthen the foundation behind the ROYSONS enterprise while contributing to meaningful progress in society. Through strategic leadership and a people centered vision, Zeba Ijaz is committed to building an institution that creates opportunities, supports communities, and leaves a lasting positive legacy.
           </p>
 
           {/* Visit Trust CTA Button */}
@@ -306,7 +306,7 @@ export default function AboutPage() {
             <div className="relative w-[260px] sm:w-[320px] md:w-[360px] aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl border-2 border-[#0a7a8c]/30 bg-neutral-900 group">
               <Image
                 src="/logos/chairman.jpeg"
-                alt="Ijaz Naseer - President, ROYSONS Pvt. Ltd."
+                alt="Ijaz Naseer · President, ROYSONS Pvt. Ltd."
                 fill
                 sizes="(max-width: 768px) 320px, 360px"
                 className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -330,7 +330,7 @@ export default function AboutPage() {
 
           {/* Centered Bio Description - Big & Readable */}
           <p data-aos="fade-up" data-aos-delay="250" className="text-[17px] sm:text-[19px] lg:text-[21px] text-[#042E3A]/85 leading-[1.85] font-normal max-w-4xl text-center">
-            Ijaz Naseer founded ROYSONS Pvt. Ltd. with a vision to establish a diversified organization capable of delivering world-class solutions across multiple industries. Today, ROYSONS stands as a multi-sector enterprise operating in healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, and international trade. With a strong commitment to innovation, quality, and sustainable growth, the company continues to expand its capabilities and build strategic partnerships both locally and internationally. Through its diverse portfolio and professional expertise, ROYSONS aims to create lasting value for its clients, partners, and communities while contributing to economic and industrial development.
+            Ijaz Naseer founded ROYSONS Pvt. Ltd. with a vision to establish a diversified organization capable of delivering world class solutions across multiple industries. Today, ROYSONS stands as a multi sector enterprise operating in healthcare, engineering, technology, defense, agriculture, mining, energy, infrastructure, and international trade. With a strong commitment to innovation, quality, and sustainable growth, the company continues to expand its capabilities and build strategic partnerships both locally and internationally. Through its diverse portfolio and professional expertise, ROYSONS aims to create lasting value for its clients, partners, and communities while contributing to economic and industrial development.
           </p>
 
           {/* Premium Corporate Section Separator */}
@@ -358,7 +358,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center mb-14" data-aos="fade-up" data-aos-delay="100">
             <span className="text-[13.5px] sm:text-[15px] font-black tracking-[0.25em] text-[#0a7a8c] uppercase mb-3 block">
-             ROYSONS holding is a Diverse group of INDUSTRY-LEADING BUSINESSES
+             ROYSONS holding is a Diverse group of INDUSTRY LEADING BUSINESSES
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-[40px] font-black uppercase tracking-[0.12em] text-[#042E3A]">
               Government Sector
@@ -673,7 +673,7 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-[17px] sm:text-[18.5px] lg:text-[20px] text-neutral-800 leading-[1.85] font-normal">
                   To become a globally recognized diversified business group delivering innovative, 
-                  sustainable and technology-driven solutions across multiple industries.
+ sustainable and technology driven solutions across multiple industries.
                 </p>
               </div>
               <div className="mt-8 sm:mt-12 h-1.5 w-24 bg-gradient-to-r from-[#0077b6] via-[#009688] to-[#02b875] rounded-full shadow-sm" />
@@ -689,9 +689,9 @@ export default function AboutPage() {
                   Mission Statement
                 </h3>
                 <p className="text-[17px] sm:text-[18.5px] lg:text-[20px] text-neutral-800 leading-[1.85] font-normal">
-                  To provide world-class products and services through innovation, quality, integrity 
-                  and strategic partnerships while creating value for customers, employees, 
-                  shareholders and society.
+                  To provide world class products and services through innovation, quality, integrity 
+ and strategic partnerships while creating value for customers, employees, 
+ shareholders and society.
                 </p>
               </div>
               <div className="mt-8 sm:mt-12 h-1.5 w-24 bg-gradient-to-r from-[#0077b6] via-[#009688] to-[#02b875] rounded-full shadow-sm" />
@@ -758,8 +758,8 @@ export default function AboutPage() {
               </h2>
               <div className="h-[4px] w-20 bg-gradient-to-r from-[#0284c7] via-[#0891b2] to-[#10b981] mb-6 mx-auto rounded-full shadow-sm" />
               <p className="text-[16px] sm:text-[17.5px] text-[#042E3A]/85 leading-relaxed font-medium">
-                Our operations are founded on <strong className="text-[#042E3A] font-black">trust</strong>, <strong className="text-[#042E3A] font-black">domain expertise</strong>, and a <strong className="text-[#042E3A] font-black">multi-tiered supply network</strong>. 
-                We combine government-certified credentials with structured global partnerships to deliver turnkey performance.
+                Our operations are founded on <strong className="text-[#042E3A] font-black">trust</strong>, <strong className="text-[#042E3A] font-black">domain expertise</strong>, and a <strong className="text-[#042E3A] font-black">multi tiered supply network</strong>. 
+ We combine government certified credentials with structured global partnerships to deliver turnkey performance.
               </p>
             </div>
 

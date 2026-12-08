@@ -68,7 +68,7 @@ export default function WaltonProjectsPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed mb-8">
-                Over 350 completed projects across Pakistan. Our portfolio spans arterial highway interchanges, prestressed river bridges, high-rise commercial towers, turnkey industrial factories, and sustainable utility works.
+                Over 350 completed projects across Pakistan. Our portfolio spans arterial highway interchanges, prestressed river bridges, high rise commercial towers, turnkey industrial factories, and sustainable utility works.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -357,7 +357,7 @@ export default function WaltonProjectsPage() {
                 Have an Infrastructure or Construction Tender?
               </h2>
               <p className="text-sm text-slate-300 font-normal leading-relaxed">
-                Our estimation and civil engineering teams prepare competitive, fully compliant EPC proposals backed by PEC C-A No Limit licensing.
+                Our estimation and civil engineering teams prepare competitive, fully compliant EPC proposals backed by PEC C A No Limit licensing.
               </p>
             </div>
 

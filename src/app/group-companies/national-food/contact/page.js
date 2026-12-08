@@ -35,7 +35,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 6:00 PM (Kitchen Operations 24/7)",
+    timing: "Mon to Sat: 8:00 AM to 6:00 PM (Kitchen Operations 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -44,7 +44,7 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.catering@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 8:00 AM to 6:00 PM",
     tag: "Campus & Hospital Hub",
   },
   {
@@ -53,7 +53,7 @@ const OFFICES = [
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.catering@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 8:00 AM to 6:00 PM",
     tag: "Industrial Desk",
   },
 ];
@@ -149,7 +149,7 @@ export default function NFSContactPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Whether you require large-scale industrial cafeteria operations, executive hospital dietary management, remote camp mess facilities, or large banquet services, our culinary and nutrition directors are ready to assist.
+              Whether you require large scale industrial cafeteria operations, executive hospital dietary management, remote camp mess facilities, or large banquet services, our culinary and nutrition directors are ready to assist.
             </p>
 
             <div className="inline-flex flex-wrap items-center justify-center gap-4 p-4 rounded-2xl border bg-rose-50/50 shadow-xs" style={{ borderColor: theme.border }}>
@@ -241,7 +241,7 @@ export default function NFSContactPage() {
                     Submit Catering Requirements
                   </h3>
                   <p className="text-xs sm:text-sm font-medium text-rose-900 mt-1">
-                    Receive 4-week rotating seasonal menus, calorie/nutritional breakdowns, and kitchen layout blueprints.
+                    Receive 4 week rotating seasonal menus, calorie/nutritional breakdowns, and kitchen layout blueprints.
                   </p>
                 </div>
 
@@ -356,7 +356,7 @@ export default function NFSContactPage() {
                         <option value="Hospital Clinical & Patient Nutrition">Hospital Nutrition</option>
                         <option value="University Campus Dining & Food Court">Campus Dining</option>
                         <option value="Industrial 24/7 Shift Worker Meals">Industrial Shift Meals</option>
-                        <option value="Remote Site Camp Full-Board Catering">Remote Camp Catering</option>
+                        <option value="Remote Site Camp Full Board Catering">Remote Camp Catering</option>
                         <option value="Bulk Raw Food Ingredient Supply">Bulk Ingredient Supply</option>
                       </select>
                     </div>
@@ -371,10 +371,10 @@ export default function NFSContactPage() {
                         className="w-full px-3 py-3 rounded-xl border text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#6B0F24] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="200 to 500 Meals Daily">200 – 500 Meals/Day</option>
-                        <option value="500 to 2,000 Meals Daily">500 – 2,000 Meals/Day</option>
-                        <option value="2,000 to 10,000+ Meals Daily">2,000 – 10,000+ Meals/Day</option>
-                        <option value="Multi-Campus Mega Network (10,000+ Meals)">Mega Network (10K+)</option>
+                        <option value="200 to 500 Meals Daily">200 to 500 Meals/Day</option>
+                        <option value="500 to 2,000 Meals Daily">500 to 2,000 Meals/Day</option>
+                        <option value="2,000 to 10,000+ Meals Daily">2,000 to 10,000+ Meals/Day</option>
+                        <option value="Multi Campus Mega Network (10,000+ Meals)">Mega Network (10K+)</option>
                       </select>
                     </div>
                   </div>
@@ -387,7 +387,7 @@ export default function NFSContactPage() {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Please specify meal types (breakfast/lunch/dinner), dietary preferences, existing on-site kitchen facilities, and target commencement date..."
+                      placeholder="Please specify meal types (breakfast/lunch/dinner), dietary preferences, existing on site kitchen facilities, and target commencement date..."
                       className="w-full px-4 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#6B0F24] bg-white"
                       style={{ borderColor: theme.border }}
                     />

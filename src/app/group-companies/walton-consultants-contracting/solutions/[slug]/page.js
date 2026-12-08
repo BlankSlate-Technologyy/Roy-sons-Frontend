@@ -340,7 +340,7 @@ export default function WaltonSolutionDetailPage({ params }) {
                   Key Scope Deliverables
                 </SectionHeading>
                 <p className="text-xs sm:text-sm font-medium" style={{ color: theme.textMuted }}>
-                  Every solution includes certified on-site quality testing, Primavera P6 scheduling, and statutory clearance support.
+                  Every solution includes certified on site quality testing, Primavera P6 scheduling, and statutory clearance support.
                 </p>
               </div>
 

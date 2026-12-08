@@ -30,12 +30,12 @@ const SUSTAINABILITY_STATS = [
   },
   {
     value: "1.2M+",
-    label: "Indigenous Drought-Hardy\nTrees Planted",
+    label: "Indigenous Drought Hardy\nTrees Planted",
     icon: Sprout,
   },
   {
     value: "65%",
-    label: "Agricultural Water Saved\nVia Solar Micro-Drip",
+    label: "Agricultural Water Saved\nVia Solar Micro Drip",
     icon: Droplets,
   },
   {
@@ -60,33 +60,33 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Droplets,
     title: "Groundwater Aquifer Replenishment & Water Security (UN SDG 6)",
-    desc: "Deploying high-density telemetric piezometers and constructing managed aquifer recharge (MAR) filtration pits that capture seasonal monsoon floods to replenish deep freshwater aquifers.",
+    desc: "Deploying high density telemetric piezometers and constructing managed aquifer recharge (MAR) filtration pits that capture seasonal monsoon floods to replenish deep freshwater aquifers.",
     image: "/images/tdrc/sust_aquifer_water.jpg",
     features: [
-      "Continuous telemetric monitoring of Indus-Jhelum Doab water table depths",
-      "Eliminating destructive flood irrigation in favor of solar micro-drip networks",
-      "Preventing agricultural aquifer over-extraction and deep salinity intrusion",
+      "Continuous telemetric monitoring of Indus Jhelum Doab water table depths",
+      "Eliminating destructive flood irrigation in favor of solar micro drip networks",
+      "Preventing agricultural aquifer over extraction and deep salinity intrusion",
     ],
   },
   {
     icon: Wind,
     title: "Climate Adaptation & Drought Early Warnings (UN SDG 13)",
-    desc: "Combining high-resolution satellite remote sensing with predictive artificial intelligence models to deliver actionable climate vulnerability assessments and early drought alerts to agrarian communities.",
+    desc: "Combining high resolution satellite remote sensing with predictive artificial intelligence models to deliver actionable climate vulnerability assessments and early drought alerts to agrarian communities.",
     image: "/images/tdrc/sustainability_climate.jpg",
     features: [
       "Seasonal rainfall and temperature anomaly forecasting for farming clusters",
-      "Screening climate-resilient crop cultivars tolerant to extreme heat and drought",
-      "100% clean solar-powered agricultural pumping reducing fossil diesel emissions",
+      "Screening climate resilient crop cultivars tolerant to extreme heat and drought",
+      "100% clean solar powered agricultural pumping reducing fossil diesel emissions",
     ],
   },
   {
     icon: Users2,
     title: "Inclusive Rural Livelihoods & Gender Equality (UN SDG 1 & 5)",
-    desc: "Ensuring that scientific innovations deliver tangible economic prosperity to marginalized rural communities through women-led agro-enterprises, fair trade packaging, and vocational capacity building.",
+    desc: "Ensuring that scientific innovations deliver tangible economic prosperity to marginalized rural communities through women led agro enterprises, fair trade packaging, and vocational capacity building.",
     image: "/images/tdrc/sust_rural_livelihoods.jpg",
     features: [
-      "Establishing community-managed organic moringa and date-palm processing hubs",
-      "Equipping over 3,500 rural women with technical post-harvest processing skills",
+      "Establishing community managed organic moringa and date palm processing hubs",
+      "Equipping over 3,500 rural women with technical post harvest processing skills",
       "Creating localized value chains that keep economic value within farming villages",
     ],
   },
@@ -125,10 +125,10 @@ export default function TDRCSustainabilityPage() {
                 style={{ color: theme.textMuted }}
               >
                 At Thal Development &amp; Research Centre (TDRC), sustainability
-                is woven into our scientific mandate. We translate ecological
-                research into concrete actions—planting millions of trees,
-                securing groundwater reserves, and fortifying rural communities
-                against climate change.
+ is woven into our scientific mandate. We translate ecological
+ research into concrete actions, planting millions of trees,
+ securing groundwater reserves, and fortifying rural communities
+ against climate change.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -322,7 +322,7 @@ export default function TDRCSustainabilityPage() {
       {/* 4. Executive CTA Banner */}
       <TDRCCTABanner
         eyebrow="CLIMATE ACTION & DONOR CO-FINANCING"
-        title="Co-Design Climate Resilience Programs"
+        title="Co Design Climate Resilience Programs"
         description="Partner with TDRC to implement verified carbon offset forestry, watershed management, and community sustainable development projects."
         primaryLabel="Request ESG Collaboration"
         primaryHref="/group-companies/TDRC/contact?service=Climate%20Adaptation%20%26%20Desert%20Greening&topic=ESG%20Co-Financing%20Collaboration"

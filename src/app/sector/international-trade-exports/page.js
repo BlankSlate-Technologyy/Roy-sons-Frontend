@@ -35,7 +35,7 @@ const HERO_SLIDES = [
   },
   {
     src: "/services/trade-2.jpg",
-    alt: "Cross-Border Commercial Trade and Commodity Distribution",
+    alt: "Cross Border Commercial Trade and Commodity Distribution",
     tag: "Commercial Distribution",
     title: "Bilateral Trade Representation, Export Documentation & Global Commodity Supply",
   },
@@ -122,18 +122,18 @@ function AnimatedStatValue({ value }) {
 
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
-  { icon: Ship,        title: "Import & Export",             description: "Comprehensive multi-modal freight handling, customs clearance, and global distribution." },
-  { icon: ShoppingCart,title: "International Procurement",   description: "Strategic purchasing and contract negotiation for high-volume corporate buyers." },
+  { icon: Ship,        title: "Import & Export",             description: "Comprehensive multi modal freight handling, customs clearance, and global distribution." },
+  { icon: ShoppingCart,title: "International Procurement",   description: "Strategic purchasing and contract negotiation for high volume corporate buyers." },
   { icon: Search,      title: "Global Sourcing",             description: "Identifying and vetting reliable international manufacturers and suppliers." },
   { icon: Truck,       title: "Product Distribution",        description: "B2B wholesale network expansion and channel management across borders." },
-  { icon: Network,     title: "Supply Chain Management",     description: "End-to-end optimization from raw material sourcing to final delivery." },
+  { icon: Network,     title: "Supply Chain Management",     description: "End to end optimization from raw material sourcing to final delivery." },
   { icon: FileText,    title: "Trade Consultancy",           description: "Advisory on international trade regulations, tariffs, and market entry strategies." },
   { icon: Plane,       title: "Logistics Coordination",      description: "Air, sea, and land freight forwarding tailored to project timelines." },
   { icon: Users,       title: "Vendor Management",           description: "Quality assurance, audit scheduling, and relationship management for suppliers." },
   { icon: Building2,   title: "Government Procurement",      description: "Supporting public sector sourcing requirements and international tenders." },
   { icon: Handshake,   title: "International Partnerships",  description: "Facilitating joint ventures and exclusive distribution agreements." },
-  { icon: ShieldCheck, title: "Customs & Tariff Advisory",   description: "Full-service bonded handling, HS code classification, and expedited customs clearance." },
-  { icon: Briefcase,   title: "Trade Finance & L/C Solutions", description: "Documentary letters of credit, escrow coordination, and cross-border trade risk management." },
+  { icon: ShieldCheck, title: "Customs & Tariff Advisory",   description: "Full service bonded handling, HS code classification, and expedited customs clearance." },
+  { icon: Briefcase,   title: "Trade Finance & L/C Solutions", description: "Documentary letters of credit, escrow coordination, and cross border trade risk management." },
 ];
 
 /* ─── Page ──────────────────────────────────────────────────────── */
@@ -240,14 +240,14 @@ export default function InternationalTradeExportsPage() {
                 <CheckCircle2 size={16} className="text-[#0a7a8c] flex-shrink-0" />
                 Vetted Supplier Network
               </h4>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Direct relationships with Tier-1 manufacturers across 50+ countries guaranteeing quality and price stability.</p>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Direct relationships with Tier 1 manufacturers across 50+ countries guaranteeing quality and price stability.</p>
             </div>
             <div className="bg-white border border-neutral-200 p-5 rounded-[2px] hover:border-[#009688] transition-all duration-300">
               <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-950 mb-1.5 flex items-center gap-2">
                 <CheckCircle2 size={16} className="text-[#0a7a8c] flex-shrink-0" />
                 Intermodal Logistics
               </h4>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Coordinated ocean freight, air cargo, and cross-border road transit with real-time shipment visibility.</p>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">Coordinated ocean freight, air cargo, and cross border road transit with real time shipment visibility.</p>
             </div>
             <div className="bg-white border border-neutral-200 p-5 rounded-[2px] hover:border-[#009688] transition-all duration-300">
               <h4 className="text-sm font-bold uppercase tracking-wider text-neutral-950 mb-1.5 flex items-center gap-2">

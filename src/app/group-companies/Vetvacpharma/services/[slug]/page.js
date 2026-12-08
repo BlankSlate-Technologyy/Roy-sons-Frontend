@@ -244,7 +244,7 @@ export default function VetvacServiceDetailPage({ params }) {
                     <Award size={18} />
                   </div>
                   <div>
-                    <p className="text-xs font-black text-[#0B2745]">Field-Validated</p>
+                    <p className="text-xs font-black text-[#0B2745]">Field Validated</p>
                     <p className="text-[10.5px] text-[#4B6178]">Proven Yield Performance</p>
                   </div>
                 </div>
@@ -300,7 +300,7 @@ export default function VetvacServiceDetailPage({ params }) {
               Specialized Capabilities in {service.shortTitle}
             </h2>
             <p className="text-xs sm:text-sm text-[#4B6178]">
-              Targeted healthcare, cold-chain assurance, and clinical biosecurity protocols designed for peak operational stability.
+              Targeted healthcare, cold chain assurance, and clinical biosecurity protocols designed for peak operational stability.
             </p>
           </div>
 
@@ -347,7 +347,7 @@ export default function VetvacServiceDetailPage({ params }) {
               Featured Healthcare & Therapeutic Range
             </h2>
             <p className="text-xs sm:text-sm text-[#4B6178]">
-              Manufactured with pharmaceutical-grade excipients and verified stability in diverse environmental conditions.
+              Manufactured with pharmaceutical grade excipients and verified stability in diverse environmental conditions.
             </p>
           </div>
 
@@ -394,10 +394,10 @@ export default function VetvacServiceDetailPage({ params }) {
               VETERINARY PROTOCOL EXECUTION
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-              4-Stage Delivery Framework
+              4 Stage Delivery Framework
             </h2>
             <p className="text-xs sm:text-sm text-slate-300">
-              From initial epidemiological assessment to supervised administration and post-vaccine serological audits.
+              From initial epidemiological assessment to supervised administration and post vaccine serological audits.
             </p>
           </div>
 
@@ -546,7 +546,7 @@ export default function VetvacServiceDetailPage({ params }) {
         <div className="relative mx-auto max-w-screen-xl flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
           <div className="space-y-2 max-w-2xl">
             <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#6EE7B7]">
-              EVIDENCE-BASED ANIMAL HEALTHCARE
+              EVIDENCE BASED ANIMAL HEALTHCARE
             </span>
             <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
               Ready to Upgrade Your {service.shortTitle} Health Program?

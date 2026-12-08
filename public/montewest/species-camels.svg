@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Cholistan & Thal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#123456"/>
+      <stop offset="100%" stop-color="#1D5E63"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="68%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#70B544" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#70B544" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hexGrid" width="44" height="38" patternUnits="userSpaceOnUse">
+      <path d="M22 0 L44 12 L44 26 L22 38 L0 26 L0 12 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <rect width="800" height="540" fill="url(#hexGrid)"/>
+  <rect width="800" height="540" fill="url(#glow)"/>
+  <!-- Molecular nodes top-right -->
+  <g stroke="#EAF4F8" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <line x1="620" y1="70" x2="685" y2="105"/>
+    <line x1="685" y1="105" x2="740" y2="68"/>
+    <line x1="685" y1="105" x2="670" y2="175"/>
+    <line x1="670" y1="175" x2="748" y2="195"/>
+    <circle cx="620" cy="70" r="6" fill="#70B544" fill-opacity="0.7" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <circle cx="685" cy="105" r="8" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-opacity="0.6"/>
+    <circle cx="740" cy="68" r="5" fill="#70B544" fill-opacity="0.8"/>
+    <circle cx="670" cy="175" r="5" fill="#EAF4F8" fill-opacity="0.5"/>
+    <circle cx="748" cy="195" r="6" fill="#70B544" fill-opacity="0.6"/>
+  </g>
+  <!-- Soft terrain silhouette -->
+  <path d="M0 392 Q 200 345 430 390 T 800 368 L 800 540 L 0 540 Z" fill="#081F36" fill-opacity="0.32"/>
+  <path d="M0 445 Q 240 410 490 438 T 800 422 L 800 540 L 0 540 Z" fill="#071C31" fill-opacity="0.48"/>
+  <!-- Clinical shield ring behind specimen -->
+  <circle cx="400" cy="272" r="158" fill="#FFFFFF" fill-opacity="0.06" stroke="#EAF4F8" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="272" r="126" fill="#FFFFFF" fill-opacity="0.08"/>
+  <!-- Main Zoological Silhouette -->
+  <g transform="translate(0, 6)">
+    
+      <g fill="#FFFFFF" fill-opacity="0.96">
+        <!-- Dromedary camel hump, curved neck & long legs -->
+        <path d="M286 258 C298 228, 336 176, 378 176 C420 176, 444 226, 468 248 C488 264, 512 256, 524 224 C532 202, 540 178, 554 172 C568 166, 586 174, 594 186 C598 194, 590 202, 578 202 C566 202, 556 200, 548 212 C538 232, 534 268, 512 284 C492 298, 466 298, 456 304 L452 396 L438 396 L438 308 L418 308 L414 396 L400 396 L400 302 C372 306, 344 304, 322 296 L318 396 L304 396 L304 302 L286 306 L282 396 L268 396 L274 284 C274 272, 278 264, 286 258 Z"/>
+        <path d="M276 266 C262 280, 258 306, 260 326" stroke="#EAF4F8" stroke-width="5" stroke-linecap="round" fill="none"/>
+      </g>
+  </g>
+  <!-- Subtle clinical metadata corner -->
+  <g transform="translate(34, 34)">
+    <rect x="0" y="0" width="230" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="19" cy="17" r="5" fill="#70B544"/>
+    <text x="34" y="21.5" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#EAF4F8">CHOLISTAN & THAL</text>
+  </g>
+  <g transform="translate(34, 488)">
+    <text x="0" y="0" font-family="Montserrat, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4" fill="#EAF4F8" fill-opacity="0.78">CAMELPOX, ANTHRAX, TETANUS & BLOOD PARASITE CARE</text>
+  </g>
+</svg>

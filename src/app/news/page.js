@@ -82,7 +82,7 @@ export default function NewsIndexPage() {
               Insights &amp; Strategic Intelligence
             </h1>
             <p className="text-[14.5px] sm:text-[16px] text-white/90 leading-relaxed max-w-2xl font-normal drop-shadow-sm">
-              Explore in-depth analyses, industry trends, and strategic perspectives across healthcare, infrastructure, international trade, and diversified global business models.
+              Explore in depth analyses, industry trends, and strategic perspectives across healthcare, infrastructure, international trade, and diversified global business models.
             </p>
           </div>
 
@@ -165,7 +165,7 @@ export default function NewsIndexPage() {
                   </h2>
 
                   <p className="text-[14px] text-neutral-600 leading-relaxed font-normal mb-6 line-clamp-3">
-                    {featuredPost.excerpt || "Explore in-depth analyses, industry trends, and strategic perspectives across healthcare, infrastructure, and international business."}
+                    {featuredPost.excerpt || "Explore in depth analyses, industry trends, and strategic perspectives across healthcare, infrastructure, and international business."}
                   </p>
                 </div>
 

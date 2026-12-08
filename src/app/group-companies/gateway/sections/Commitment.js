@@ -45,9 +45,9 @@ export default function Commitment() {
             style={{ color: COLORS.textGray }}
           >
             We believe that strong regulatory compliance is the cornerstone of a successful
-            pharmaceutical business. Our team goes beyond paperwork — we become your partner
-            in navigating regulatory challenges, reducing risks, and accelerating market access,
-            all while upholding the highest standards of integrity.
+ pharmaceutical business. Our team goes beyond paperwork, we become your partner
+ in navigating regulatory challenges, reducing risks, and accelerating market access,
+ all while upholding the highest standards of integrity.
           </p>
           <p
             className="text-base font-medium leading-relaxed mb-8"

@@ -22,7 +22,7 @@ export default function ProjectLifecycleTimeline() {
           </h2>
           <div className="mx-auto h-[3px] w-16 bg-[#042E3A] mb-5" />
           <p className="text-[17px] sm:text-[18px] text-slate-700 leading-relaxed font-normal">
-            From initial architectural planning through mechanical calculations, clean-room erection, and certified DQ/IQ/OQ/PQ validation, our turnkey execution ensures seamless project handover.
+            From initial architectural planning through mechanical calculations, clean room erection, and certified DQ/IQ/OQ/PQ validation, our turnkey execution ensures seamless project handover.
           </p>
         </div>
 

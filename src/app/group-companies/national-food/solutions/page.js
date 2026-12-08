@@ -38,7 +38,7 @@ const CATERING_PACKAGES = [
   {
     name: "NFS Corporate Executive & Employee Dining Suite",
     category: "Corporate Dining",
-    specs: ["Capacity: 200 to 5,000+ Daily Corporate Meals", "Menu: Multi-Cuisine Rotating Daily Hot Buffet & Salad Bar", "Features: Cashless POS & Executive Boardroom Service"],
+    specs: ["Capacity: 200 to 5,000+ Daily Corporate Meals", "Menu: Multi Cuisine Rotating Daily Hot Buffet & Salad Bar", "Features: Cashless POS & Executive Boardroom Service"],
     desc: "Turnkey cafeteria management, fresh gourmet daily lunch buffets, and executive dining room service tailored for corporate headquarters.",
     image: "/nationalfood/pkg_corporate_dining.jpg",
     tag: "Corporate Dining Suite",
@@ -54,32 +54,32 @@ const CATERING_PACKAGES = [
   {
     name: "NFS University Food Court & Campus Dining Plan",
     category: "University Campus",
-    specs: ["Scale: 1,000 to 25,000+ Students Daily", "Nutrition: High-Protein & Balanced Student Fuel Menus", "Operations: Smart Student RFID Card & Mobile App Ordering"],
-    desc: "Fast-throughput campus food courts, boarding school mess management, and nutritious snacks supporting student cognitive vitality.",
+    specs: ["Scale: 1,000 to 25,000+ Students Daily", "Nutrition: High Protein & Balanced Student Fuel Menus", "Operations: Smart Student RFID Card & Mobile App Ordering"],
+    desc: "Fast throughput campus food courts, boarding school mess management, and nutritious snacks supporting student cognitive vitality.",
     image: "/nationalfood/pkg_campus_dining.jpg",
     tag: "Campus Dining Suite",
   },
   {
     name: "NFS Industrial Factory 24/7 Shift Worker Meal Package",
     category: "Industrial Shift",
-    specs: ["Shifts: 3 Continuous 8-Hour Shift Coverage (24/7)", "Nutrition: Calorie-Dense (3,500+ kcal) Heavy Labor Fuel", "Logistics: Insulated Food Transporters to Factory Floor"],
-    desc: "Robust catering solutions for textile mills, chemical manufacturing, and heavy industrial plants ensuring on-time workforce feeding.",
+    specs: ["Shifts: 3 Continuous 8 Hour Shift Coverage (24/7)", "Nutrition: Calorie Dense (3,500+ kcal) Heavy Labor Fuel", "Logistics: Insulated Food Transporters to Factory Floor"],
+    desc: "Robust catering solutions for textile mills, chemical manufacturing, and heavy industrial plants ensuring on time workforce feeding.",
     image: "/nationalfood/about_institutional_kitchen.jpg",
     tag: "Industrial Shift Catering",
   },
   {
     name: "NFS Remote Site & Construction Camp Catering",
     category: "Remote Site Camp",
-    specs: ["Environment: Desert, Dam, Mining & Remote Pipeline Camps", "Facilities: Self-Contained Containerized Kitchens & Cold Stores", "Coverage: 3 Daily Meals + Midnight Snack Packs for Labor"],
-    desc: "End-to-end camp management, bulk water filtration, and continuous food supply chain for large infrastructure and energy project sites.",
+    specs: ["Environment: Desert, Dam, Mining & Remote Pipeline Camps", "Facilities: Self Contained Containerized Kitchens & Cold Stores", "Coverage: 3 Daily Meals + Midnight Snack Packs for Labor"],
+    desc: "End to end camp management, bulk water filtration, and continuous food supply chain for large infrastructure and energy project sites.",
     image: "/nationalfood/hero_cold_chain.jpg",
     tag: "Remote Camp Suite",
   },
   {
     name: "NFS Corporate Banqueting & Milestone Event Catering",
     category: "Executive Banquets",
-    specs: ["Occasions: Annual Galas, AGMs, Product Launches & VIP Summits", "Capacity: 100 to 3,000+ Seated Guests", "Service: Silver Platter, Multi-Course Gourmet & Live Grills"],
-    desc: "High-end banquet catering, VIP protocol dining, live barbecue carving stations, and customized dessert displays for corporate gatherings.",
+    specs: ["Occasions: Annual Galas, AGMs, Product Launches & VIP Summits", "Capacity: 100 to 3,000+ Seated Guests", "Service: Silver Platter, Multi Course Gourmet & Live Grills"],
+    desc: "High end banquet catering, VIP protocol dining, live barbecue carving stations, and customized dessert displays for corporate gatherings.",
     image: "/nationalfood/hero_institutional_catering.jpg",
     tag: "Banqueting Suite",
   },
@@ -238,7 +238,7 @@ export default function NFSSolutionsPage() {
                 Need A Customized Meal Program For Your Facility?
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                We provide complete on-site kitchen operations, food tasting sessions, and flexible meal pricing per head.
+                We provide complete on site kitchen operations, food tasting sessions, and flexible meal pricing per head.
               </p>
             </div>
 

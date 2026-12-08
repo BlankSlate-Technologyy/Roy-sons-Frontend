@@ -37,20 +37,20 @@ export const VETVAC_SERVICES = [
       subtitle: "PRECISION AVIAN BIOMEDICINE",
       heading: "Optimizing Flock Health, Viability & Farm Performance",
       paragraph1:
-        "Commercial poultry production demands rigorous disease prevention and strict flock immunity. VET VAC PHARMA provides poultry producers with industry-leading veterinary biologics, live and inactivated vaccines, and precision nutritional supplements designed to counter Newcastle Disease, Infectious Bronchitis, Gumboro (IBD), and avian influenza.",
+        "Commercial poultry production demands rigorous disease prevention and strict flock immunity. VET VAC PHARMA provides poultry producers with industry leading veterinary biologics, live and inactivated vaccines, and precision nutritional supplements designed to counter Newcastle Disease, Infectious Bronchitis, Gumboro (IBD), and avian influenza.",
       paragraph2:
-        "Our avian health specialists work directly with poultry farm operators and hatchery managers to implement customized vaccination schedules, water-sanitation protocols, and serological titer monitoring that maximize flock uniformity, reduce chick mortality, and elevate overall profitability.",
+        "Our avian health specialists work directly with poultry farm operators and hatchery managers to implement customized vaccination schedules, water sanitation protocols, and serological titer monitoring that maximize flock uniformity, reduce chick mortality, and elevate overall profitability.",
     },
     pillars: [
       {
         icon: ShieldCheck,
         title: "Live & Inactivated Vaccines",
-        desc: "State-of-the-art antigenic strains providing high antibody titers against viral and bacterial avian pathogens.",
+        desc: "State of the art antigenic strains providing high antibody titers against viral and bacterial avian pathogens.",
       },
       {
         icon: ThermometerSnowflake,
-        title: "Cold-Chain Integrity",
-        desc: "Strict 2°C–8°C temperature-monitored logistics ensuring peak vaccine potency from lab to hatchery.",
+        title: "Cold Chain Integrity",
+        desc: "Strict 2°C to 8°C temperature monitored logistics ensuring peak vaccine potency from lab to hatchery.",
       },
       {
         icon: Activity,
@@ -66,22 +66,22 @@ export const VETVAC_SERVICES = [
     products: [
       {
         title: "Avian Viral Immunization Regimens",
-        desc: "High-titer multi-strain vaccines protecting day-old chicks and layers against ND, IB, and IBD.",
+        desc: "High titer multi strain vaccines protecting day old chicks and layers against ND, IB, and IBD.",
         badge: "Biologics",
       },
       {
-        title: "Gut Health & Anti-Coccidials",
+        title: "Gut Health & Anti Coccidials",
         desc: "Therapeutic and preventive solutions ensuring optimal nutrient absorption and intestinal integrity.",
         badge: "Therapeutics",
       },
       {
         title: "Hatchery Sanitation Sprays",
-        desc: "High-grade virucidal and bactericidal formulations for incubators, setters, and chick processing rooms.",
+        desc: "High grade virucidal and bactericidal formulations for incubators, setters, and chick processing rooms.",
         badge: "Biosecurity",
       },
       {
-        title: "Immuno-Nutritional Tonics",
-        desc: "Liquid amino-acid and electrolyte formulations administered via drinking water during stress periods.",
+        title: "Immuno Nutritional Tonics",
+        desc: "Liquid amino acid and electrolyte formulations administered via drinking water during stress periods.",
         badge: "Nutrition",
       },
     ],
@@ -94,24 +94,24 @@ export const VETVAC_SERVICES = [
       {
         step: "02",
         title: "Custom Vaccine Schedule Design",
-        desc: "Formulation of age-specific hatchery and farm immunization timelines tailored to flock genetics.",
+        desc: "Formulation of age specific hatchery and farm immunization timelines tailored to flock genetics.",
       },
       {
         step: "03",
         title: "Supervised Administration",
-        desc: "Technical guidance on automated spray cabinets, eye-drop administration, and drinking water dosing.",
+        desc: "Technical guidance on automated spray cabinets, eye drop administration, and drinking water dosing.",
       },
       {
         step: "04",
-        title: "Post-Vaccination Serology",
+        title: "Post Vaccination Serology",
         desc: "Laboratory titer analysis and continuous flock health tracking to ensure sustained commercial yield.",
       },
     ],
     benefits: [
       "Substantial reduction in chick and flock mortality rates",
       "Improved Feed Conversion Ratio (FCR) and faster weight gain",
-      "Robust immunity against high-consequence viral outbreaks",
-      "Compliance with international antibiotic-reduction mandates",
+      "Robust immunity against high consequence viral outbreaks",
+      "Compliance with international antibiotic reduction mandates",
       "Uniform flock growth and enhanced egg production in layers",
     ],
     targetSectors: [
@@ -124,19 +124,19 @@ export const VETVAC_SERVICES = [
     faqs: [
       {
         q: "What storage conditions are required for VetVac poultry vaccines?",
-        a: "All live and inactivated poultry vaccines must be stored in continuous cold-chain conditions between 2°C and 8°C. Do not freeze live vaccines, and protect them from direct sunlight.",
+        a: "All live and inactivated poultry vaccines must be stored in continuous cold chain conditions between 2°C and 8°C. Do not freeze live vaccines, and protect them from direct sunlight.",
       },
       {
         q: "How does VetVac assist with drinking water vaccine administration?",
-        a: "We provide chlorine-neutralizing dye stabilizers and dosage calculation charts to ensure the vaccine strain remains viable and evenly consumed by every bird in the flock.",
+        a: "We provide chlorine neutralizing dye stabilizers and dosage calculation charts to ensure the vaccine strain remains viable and evenly consumed by every bird in the flock.",
       },
       {
         q: "Can vaccination schedules be customized for specific farm genetics?",
         a: "Yes. Our veterinary team analyzes maternal antibody levels and local epidemiological risks to formulate tailored vaccination schedules for Cobb, Ross, and layer lines.",
       },
       {
-        q: "How do you verify vaccine efficacy post-administration?",
-        a: "We conduct periodic serological blood sampling (ELISA) 2 to 3 weeks post-vaccination to measure mean antibody titers and coefficient of variation (%CV).",
+        q: "How do you verify vaccine efficacy post administration?",
+        a: "We conduct periodic serological blood sampling (ELISA) 2 to 3 weeks post vaccination to measure mean antibody titers and coefficient of variation (%CV).",
       },
     ],
   },
@@ -160,20 +160,20 @@ export const VETVAC_SERVICES = [
       subtitle: "ADVANCED RUMINANT MEDICINE",
       heading: "Safeguarding Herd Wellbeing & Sustainable Pastoral Yields",
       paragraph1:
-        "Modern livestock producers face complex challenges including Foot-and-Mouth Disease (FMD), Blackleg, Haemorrhagic Septicaemia, parasitic burdens, and respiratory infections. VET VAC PHARMA delivers high-efficacy vaccines, broad-spectrum anti-parasitics, and targeted injectable antibiotics that keep herds resilient and thriving.",
+        "Modern livestock producers face complex challenges including Foot and Mouth Disease (FMD), Blackleg, Haemorrhagic Septicaemia, parasitic burdens, and respiratory infections. VET VAC PHARMA delivers high efficacy vaccines, broad spectrum anti parasitics, and targeted injectable antibiotics that keep herds resilient and thriving.",
       paragraph2:
-        "Whether managing commercial feedlots, extensive pastoral ranches, or small ruminant flocks, our dedicated veterinary team provides evidence-based herd health schedules, strategic deworming programs, and vital trace mineral formulations to accelerate weight gain and improve meat quality.",
+        "Whether managing commercial feedlots, extensive pastoral ranches, or small ruminant flocks, our dedicated veterinary team provides evidence based herd health schedules, strategic deworming programs, and vital trace mineral formulations to accelerate weight gain and improve meat quality.",
     },
     pillars: [
       {
         icon: ShieldCheck,
         title: "Multivalent Herd Immunization",
-        desc: "Broad-spectrum coverage against clostridial diseases, FMD, anthrax, and bovine respiratory pathogens.",
+        desc: "Broad spectrum coverage against clostridial diseases, FMD, anthrax, and bovine respiratory pathogens.",
       },
       {
         icon: HeartPulse,
         title: "Parasite Control & Deworming",
-        desc: "Strategic pour-on, oral, and injectable antiparasitics controlling internal helminths and external ectoparasites.",
+        desc: "Strategic pour on, oral, and injectable antiparasitics controlling internal helminths and external ectoparasites.",
       },
       {
         icon: FlaskConical,
@@ -183,18 +183,18 @@ export const VETVAC_SERVICES = [
       {
         icon: Layers,
         title: "Reproductive & Calving Health",
-        desc: "Comprehensive maternal healthcare reducing dystocia, retained placenta, and post-calving infections.",
+        desc: "Comprehensive maternal healthcare reducing dystocia, retained placenta, and post calving infections.",
       },
     ],
     products: [
       {
         title: "Clostridial & FMD Multivalent Vaccines",
-        desc: "High-potency oil-adjuvanted vaccines giving long-lasting active immunity to cattle, sheep, and goats.",
+        desc: "High potency oil adjuvanted vaccines giving long lasting active immunity to cattle, sheep, and goats.",
         badge: "Biologics",
       },
       {
-        title: "Long-Acting Antibiotic Injectables",
-        desc: "Extended-release oxytetracyclines and florfenicol for respiratory and systemic bacterial infections.",
+        title: "Long Acting Antibiotic Injectables",
+        desc: "Extended release oxytetracyclines and florfenicol for respiratory and systemic bacterial infections.",
         badge: "Therapeutics",
       },
       {
@@ -217,7 +217,7 @@ export const VETVAC_SERVICES = [
       {
         step: "02",
         title: "Seasonal Vaccine & Dosing Calendar",
-        desc: "Customizing annual pre-monsoon and pre-winter immunization and drenching timelines.",
+        desc: "Customizing annual pre monsoon and pre winter immunization and drenching timelines.",
       },
       {
         step: "03",
@@ -247,7 +247,7 @@ export const VETVAC_SERVICES = [
     faqs: [
       {
         q: "When is the best time to administer FMD and Clostridial vaccines?",
-        a: "We recommend initial vaccination at 3–4 months of age with a booster 3–4 weeks later, followed by annual or bi-annual boosters prior to high-risk seasonal windows.",
+        a: "We recommend initial vaccination at 3 to 4 months of age with a booster 3 to 4 weeks later, followed by annual or bi annual boosters prior to high risk seasonal windows.",
       },
       {
         q: "How does VetVac address liver fluke in marshy pastoral zones?",
@@ -258,8 +258,8 @@ export const VETVAC_SERVICES = [
         a: "Each VetVac product has clearly specified meat and milk withdrawal periods ranging from 7 to 28 days depending on the active molecule to ensure food safety.",
       },
       {
-        q: "Do you offer on-farm veterinary herd consultations?",
-        a: "Yes. Our field veterinary teams conduct on-site herd diagnostics, post-mortem examinations, and custom health program design.",
+        q: "Do you offer on farm veterinary herd consultations?",
+        a: "Yes. Our field veterinary teams conduct on site herd diagnostics, post mortem examinations, and custom health program design.",
       },
     ],
   },
@@ -272,7 +272,7 @@ export const VETVAC_SERVICES = [
     badge: "Bovine Lactation & Mastitis Defense",
     heroImage: "/vetvac_dairy_service.jpg",
     icon: Sprout,
-    desc: "Targeted clinical solutions for high-yielding dairy herds, focusing on mastitis prevention, lactation longevity, reproductive wellness, and calf survival.",
+    desc: "Targeted clinical solutions for high yielding dairy herds, focusing on mastitis prevention, lactation longevity, reproductive wellness, and calf survival.",
     stats: [
       { label: "Mastitis Incidence Drop", value: "-65%" },
       { label: "Peak Milk Yield Boost", value: "+14%" },
@@ -283,25 +283,25 @@ export const VETVAC_SERVICES = [
       subtitle: "DAIRY HEALTH & MILK PURITY",
       heading: "Maximizing Milk Quality, Cow Longevity & Lactation Cycles",
       paragraph1:
-        "High-producing dairy cows require specialized veterinary care to maintain peak lactation while safeguarding udder health. Mastitis, metritis, milk fever, and subclinical ketosis represent the greatest economic drains on dairy operations. VET VAC PHARMA provides targeted preventive and therapeutic solutions engineered specifically for modern dairy animals.",
+        "High producing dairy cows require specialized veterinary care to maintain peak lactation while safeguarding udder health. Mastitis, metritis, milk fever, and subclinical ketosis represent the greatest economic drains on dairy operations. VET VAC PHARMA provides targeted preventive and therapeutic solutions engineered specifically for modern dairy animals.",
       paragraph2:
-        "From pre-milking antiseptic barrier dips and dry-cow intramammary infusions to high-potency calcium gels and calf immunity boosters, our comprehensive dairy solutions empower farm managers to sustain superior milk quality, reduce Somatic Cell Counts (SCC), and prolong productive cow life.",
+        "From pre milking antiseptic barrier dips and dry cow intramammary infusions to high potency calcium gels and calf immunity boosters, our comprehensive dairy solutions empower farm managers to sustain superior milk quality, reduce Somatic Cell Counts (SCC), and prolong productive cow life.",
     },
     pillars: [
       {
         icon: ShieldCheck,
         title: "Intensive Mastitis Control",
-        desc: "Pre/post-milking teat sanitizers, rapid California Mastitis Test (CMT) kits, and dry-cow therapy tubes.",
+        desc: "Pre/post milking teat sanitizers, rapid California Mastitis Test (CMT) kits, and dry cow therapy tubes.",
       },
       {
         icon: Zap,
         title: "Transition Cow Metabolic Care",
-        desc: "Fast-absorbing oral calcium formulations and propylene glycol energy supplements preventing ketosis.",
+        desc: "Fast absorbing oral calcium formulations and propylene glycol energy supplements preventing ketosis.",
       },
       {
         icon: HeartPulse,
         title: "Reproductive & Uterine Health",
-        desc: "Post-partum uterine infusions, hormone protocols, and estrus synchronization support.",
+        desc: "Post partum uterine infusions, hormone protocols, and estrus synchronization support.",
       },
       {
         icon: ThermometerSnowflake,
@@ -311,23 +311,23 @@ export const VETVAC_SERVICES = [
     ],
     products: [
       {
-        title: "Dry-Cow Intramammary Infusions",
-        desc: "Extended-release broad-spectrum cephalosporin and cloxacillin tubes protecting teats through the dry period.",
+        title: "Dry Cow Intramammary Infusions",
+        desc: "Extended release broad spectrum cephalosporin and cloxacillin tubes protecting teats through the dry period.",
         badge: "Udder Health",
       },
       {
         title: "Barrier Teat Dip Formulations",
-        desc: "Iodine and chlorhexidine-based film-forming dips protecting the teat canal against environmental bacteria.",
+        desc: "Iodine and chlorhexidine based film forming dips protecting the teat canal against environmental bacteria.",
         badge: "Hygiene",
       },
       {
         title: "Calcium & Energy Gels",
-        desc: "High-bioavailability calcium chloride/propionate paste preventing hypocalcemia (milk fever) at calving.",
+        desc: "High bioavailability calcium chloride/propionate paste preventing hypocalcemia (milk fever) at calving.",
         badge: "Metabolic",
       },
       {
         title: "Calf Electrolytes & Probiotics",
-        desc: "Fast-acting oral rehydration salts and gut probiotics curing neonatal calf scours rapidly.",
+        desc: "Fast acting oral rehydration salts and gut probiotics curing neonatal calf scours rapidly.",
         badge: "Calf Care",
       },
     ],
@@ -339,13 +339,13 @@ export const VETVAC_SERVICES = [
       },
       {
         step: "02",
-        title: "Dry-Cow & Lactation Protocol Setup",
-        desc: "Standardizing dry-off infusions, barrier dips, and transition cow metabolic supplementation.",
+        title: "Dry Cow & Lactation Protocol Setup",
+        desc: "Standardizing dry off infusions, barrier dips, and transition cow metabolic supplementation.",
       },
       {
         step: "03",
         title: "Milking Hygiene Implementation",
-        desc: "Staff training on proper pre-dipping, strip-testing, post-dipping, and cluster disinfection.",
+        desc: "Staff training on proper pre dipping, strip testing, post dipping, and cluster disinfection.",
       },
       {
         step: "04",
@@ -369,20 +369,20 @@ export const VETVAC_SERVICES = [
     ],
     faqs: [
       {
-        q: "What is dry-cow therapy and why is it essential?",
-        a: "Dry-cow therapy involves infusing a long-acting intramammary antibiotic into each teat at the end of lactation. It eliminates existing subclinical infections and prevents new infections during the dry period.",
+        q: "What is dry cow therapy and why is it essential?",
+        a: "Dry cow therapy involves infusing a long acting intramammary antibiotic into each teat at the end of lactation. It eliminates existing subclinical infections and prevents new infections during the dry period.",
       },
       {
         q: "How quickly does VetVac Calcium Gel work for milk fever?",
-        a: "Our oral calcium gel begins absorbing within 15–30 minutes, delivering rapid ionized calcium into the bloodstream to support muscle tone and prevent recumbency.",
+        a: "Our oral calcium gel begins absorbing within 15 to 30 minutes, delivering rapid ionized calcium into the bloodstream to support muscle tone and prevent recumbency.",
       },
       {
         q: "How can we reduce high Somatic Cell Counts (SCC) on our farm?",
-        a: "We recommend a combination of pre-milking disinfection, post-milking barrier dips, routine CMT testing, and proper milking machine vacuum maintenance.",
+        a: "We recommend a combination of pre milking disinfection, post milking barrier dips, routine CMT testing, and proper milking machine vacuum maintenance.",
       },
       {
         q: "What is the recommended protocol for newborn dairy calves?",
-        a: "Newborn calves must receive high-quality colostrum within the first 2 hours of life, followed by VetVac neonatal electrolytes and intranasal respiratory vaccines.",
+        a: "Newborn calves must receive high quality colostrum within the first 2 hours of life, followed by VetVac neonatal electrolytes and intranasal respiratory vaccines.",
       },
     ],
   },
@@ -395,7 +395,7 @@ export const VETVAC_SERVICES = [
     badge: "Clinical Pharmacology & Diagnostics",
     heroImage: "/vetvac_rd_lab_ai.jpg",
     icon: Stethoscope,
-    desc: "Supplying practicing veterinarians, veterinary colleges, and animal hospitals with hospital-grade therapeutics, clinical diagnostics, dosing charts, and direct scientific consultation.",
+    desc: "Supplying practicing veterinarians, veterinary colleges, and animal hospitals with hospital grade therapeutics, clinical diagnostics, dosing charts, and direct scientific consultation.",
     stats: [
       { label: "Partner Veterinarians", value: "2,400+" },
       { label: "Clinical Molecules", value: "60+" },
@@ -406,19 +406,19 @@ export const VETVAC_SERVICES = [
       subtitle: "SCIENTIFIC CLINICAL PARTNERSHIP",
       heading: "Empowering Animal Doctors with Precision Medicines & Diagnostics",
       paragraph1:
-        "Veterinary surgeons, clinicians, and field doctors require dependable, high-purity pharmaceutical compounds, rapid diagnostic test kits, and accurate pharmacokinetics. VET VAC PHARMA stands as a trusted clinical ally, offering pharmaceutical formulations manufactured under strict cGMP standards with verified bioequivalence.",
+        "Veterinary surgeons, clinicians, and field doctors require dependable, high purity pharmaceutical compounds, rapid diagnostic test kits, and accurate pharmacokinetics. VET VAC PHARMA stands as a trusted clinical ally, offering pharmaceutical formulations manufactured under strict cGMP standards with verified bioequivalence.",
       paragraph2:
-        "In addition to hospital-grade injectables, surgical anesthetics, and targeted antimicrobial agents, we provide continuous professional development webinars, clinical diagnostic handbooks, and direct access to our pharmaceutical research scientists for complex case consultations.",
+        "In addition to hospital grade injectables, surgical anesthetics, and targeted antimicrobial agents, we provide continuous professional development webinars, clinical diagnostic handbooks, and direct access to our pharmaceutical research scientists for complex case consultations.",
     },
     pillars: [
       {
         icon: FlaskConical,
-        title: "Hospital-Grade Formulations",
-        desc: "High-purity sterile injectables, anesthetics, analgesics, and antibiotics with precise therapeutic indices.",
+        title: "Hospital Grade Formulations",
+        desc: "High purity sterile injectables, anesthetics, analgesics, and antibiotics with precise therapeutic indices.",
       },
       {
         icon: Microscope,
-        title: "Point-of-Care Diagnostics",
+        title: "Point of Care Diagnostics",
         desc: "Rapid lateral flow antigen/antibody test cassettes delivering accurate field results within 10 minutes.",
       },
       {
@@ -429,7 +429,7 @@ export const VETVAC_SERVICES = [
       {
         icon: Zap,
         title: "24/7 Clinical Advisory Desk",
-        desc: "Direct telephone and digital support connecting field clinicians with our board-certified veterinary consultants.",
+        desc: "Direct telephone and digital support connecting field clinicians with our board certified veterinary consultants.",
       },
     ],
     products: [
@@ -439,8 +439,8 @@ export const VETVAC_SERVICES = [
         badge: "Surgical",
       },
       {
-        title: "Targeted Broad-Spectrum Antibiotics",
-        desc: "Ceftiofur, enrofloxacin, and amoxicillin-clavulanate sterile vials for severe systemic infections.",
+        title: "Targeted Broad Spectrum Antibiotics",
+        desc: "Ceftiofur, enrofloxacin, and amoxicillin clavulanate sterile vials for severe systemic infections.",
         badge: "Antibiotics",
       },
       {
@@ -462,23 +462,23 @@ export const VETVAC_SERVICES = [
       },
       {
         step: "02",
-        title: "Direct Cold-Chain Delivery",
-        desc: "Direct pharmaceutical supply with batch-certified potency and verified temperature logs.",
+        title: "Direct Cold Chain Delivery",
+        desc: "Direct pharmaceutical supply with batch certified potency and verified temperature logs.",
       },
       {
         step: "03",
         title: "Diagnostic & Dosage Handbooks",
-        desc: "Providing attending clinicians with reference guides, pharmacokinetic tables, and drug-interaction charts.",
+        desc: "Providing attending clinicians with reference guides, pharmacokinetic tables, and drug interaction charts.",
       },
       {
         step: "04",
         title: "Pharmacovigilance & Case Feedback",
-        desc: "Continuous post-market monitoring and dedicated scientific support for challenging clinical cases.",
+        desc: "Continuous post market monitoring and dedicated scientific support for challenging clinical cases.",
       },
     ],
     benefits: [
-      "Guaranteed batch-to-batch chemical purity and biological efficacy",
-      "Fast, accurate point-of-care diagnostics for rapid clinical decision making",
+      "Guaranteed batch to batch chemical purity and biological efficacy",
+      "Fast, accurate point of care diagnostics for rapid clinical decision making",
       "Direct technical consultation with pharmaceutical research scientists",
       "Compliant with international pharmacovigilance and cGMP standards",
       "Access to specialized veterinary dosage literature and seminars",
@@ -501,11 +501,11 @@ export const VETVAC_SERVICES = [
       },
       {
         q: "What rapid diagnostic kits are currently available for clinical practice?",
-        a: "We offer rapid lateral-flow test cassettes for Brucella, FMD antibody, Canine Parvo/Corona, Feline Leukemia/FIV, and Avian ND/IB with results in 10 minutes.",
+        a: "We offer rapid lateral flow test cassettes for Brucella, FMD antibody, Canine Parvo/Corona, Feline Leukemia/FIV, and Avian ND/IB with results in 10 minutes.",
       },
       {
         q: "Does VetVac provide pharmacokinetic and compatibility charts?",
-        a: "Yes. We supply comprehensive prescribing monographs, intravenous fluid compatibility charts, and species-specific dosing guidelines.",
+        a: "Yes. We supply comprehensive prescribing monographs, intravenous fluid compatibility charts, and species specific dosing guidelines.",
       },
     ],
   },
@@ -518,7 +518,7 @@ export const VETVAC_SERVICES = [
     badge: "Industrial Biosecurity & Scale Operations",
     heroImage: "/vetvac_vaccines_ai.jpg",
     icon: Factory,
-    desc: "Industrial-scale preventive healthcare architectures, high-density biosecurity perimeters, automated mass immunization, and integrated farm yield analytics.",
+    desc: "Industrial scale preventive healthcare architectures, high density biosecurity perimeters, automated mass immunization, and integrated farm yield analytics.",
     stats: [
       { label: "Industrial Complexes", value: "450+" },
       { label: "Biosecurity Efficacy", value: "99.8%" },
@@ -527,17 +527,17 @@ export const VETVAC_SERVICES = [
     ],
     overview: {
       subtitle: "ENTERPRISE BIOSECURITY & AUTOMATION",
-      heading: "Engineering High-Density Animal Production with Zero Outbreak Risk",
+      heading: "Engineering High Density Animal Production with Zero Outbreak Risk",
       paragraph1:
-        "As commercial agriculture transitions to high-density, automated production systems, biosecurity risks multiply exponentially. A single pathogen breach can jeopardize millions of dollars in livestock assets. VET VAC PHARMA delivers enterprise-level biosecurity systems, automated mass-medication setups, and predictive pathogen monitoring designed for modern agro-industrial complexes.",
+        "As commercial agriculture transitions to high density, automated production systems, biosecurity risks multiply exponentially. A single pathogen breach can jeopardize millions of dollars in livestock assets. VET VAC PHARMA delivers enterprise level biosecurity systems, automated mass medication setups, and predictive pathogen monitoring designed for modern agro industrial complexes.",
       paragraph2:
-        "Our industrial veterinary engineers integrate automated aerosol vaccination, water sanitation grids, vehicle disinfection arches, and real-time disease surveillance software, safeguarding animal welfare, ensuring regulatory compliance, and driving maximum return on investment.",
+        "Our industrial veterinary engineers integrate automated aerosol vaccination, water sanitation grids, vehicle disinfection arches, and real time disease surveillance software, safeguarding animal welfare, ensuring regulatory compliance, and driving maximum return on investment.",
     },
     pillars: [
       {
         icon: ShieldCheck,
         title: "Perimeter Biosecurity Arches",
-        desc: "Automated high-pressure vehicle spray tunnels, footbath sanitizers, and air filtration disinfection.",
+        desc: "Automated high pressure vehicle spray tunnels, footbath sanitizers, and air filtration disinfection.",
       },
       {
         icon: Zap,
@@ -546,7 +546,7 @@ export const VETVAC_SERVICES = [
       },
       {
         icon: Activity,
-        title: "Pathogen Early-Warning Surveillance",
+        title: "Pathogen Early Warning Surveillance",
         desc: "Environmental PCR swabs and automated air sampling detecting viral shed before clinical outbreaks.",
       },
       {
@@ -563,17 +563,17 @@ export const VETVAC_SERVICES = [
       },
       {
         title: "Mass Aerosol Vaccines",
-        desc: "Ultra-pure lyophilized vaccine strains designed specifically for automated high-volume sprayers.",
+        desc: "Ultra pure lyophilized vaccine strains designed specifically for automated high volume sprayers.",
         badge: "Biologics",
       },
       {
-        title: "Water-Line Acidifiers & Sanitizers",
-        desc: "Organic acid blends that remove biofilm and maintain ideal gut pH throughout intensive grow-out cycles.",
+        title: "Water Line Acidifiers & Sanitizers",
+        desc: "Organic acid blends that remove biofilm and maintain ideal gut pH throughout intensive grow out cycles.",
         badge: "Water Tech",
       },
       {
         title: "Continuous Air Decontamination Units",
-        desc: "Vaporized dry-mist disinfection systems safe for operation in populated animal sheds.",
+        desc: "Vaporized dry mist disinfection systems safe for operation in populated animal sheds.",
         badge: "Equipment",
       },
     ],
@@ -600,23 +600,23 @@ export const VETVAC_SERVICES = [
       },
     ],
     benefits: [
-      "Total containment and exclusion of devastating high-consequence epidemics",
+      "Total containment and exclusion of devastating high consequence epidemics",
       "Substantial savings in farm labor through automated dosing and vaccination",
-      "Optimization of Feed Conversion Ratios across multi-million animal batches",
+      "Optimization of Feed Conversion Ratios across multi million animal batches",
       "Verified compliance with global food safety and meat export certifications",
       "Clear, traceable return on investment through reduced mortality and condemnation",
     ],
     targetSectors: [
-      "Large-Scale Integrated Poultry Complexes",
+      "Large Scale Integrated Poultry Complexes",
       "Industrial Swine & Porcine Production Units",
       "Mega Dairy & Feedlot Operations",
       "Commercial Grain & Livestock Aggregators",
-      "Export-Oriented Meat Processing Corporations",
+      "Export Oriented Meat Processing Corporations",
     ],
     faqs: [
       {
         q: "How effective are VetVac industrial disinfectants against airborne viruses?",
-        a: "Our glutaraldehyde/QAC formulations achieve a 99.999% (5-log) reduction of Avian Influenza, Newcastle Disease, and Foot-and-Mouth viruses within 10 minutes of contact time.",
+        a: "Our glutaraldehyde/QAC formulations achieve a 99.999% (5 log) reduction of Avian Influenza, Newcastle Disease, and Foot and Mouth viruses within 10 minutes of contact time.",
       },
       {
         q: "Can VetVac automated vaccination systems integrate with existing farm computers?",
@@ -624,11 +624,11 @@ export const VETVAC_SERVICES = [
       },
       {
         q: "How does water acidification benefit commercial broilers and livestock?",
-        a: "Acidifying drinking water to pH 5.5–6.0 inhibits Salmonella and E. coli multiplication in the crop and stomach, improving nutrient absorption and reducing wet litter.",
+        a: "Acidifying drinking water to pH 5.5 to 6.0 inhibits Salmonella and E. coli multiplication in the crop and stomach, improving nutrient absorption and reducing wet litter.",
       },
       {
         q: "What training is provided for farm operations staff?",
-        a: "Our technical specialists provide on-site biosecurity training, personal protective equipment protocols, and certified SOP manuals for all farm personnel.",
+        a: "Our technical specialists provide on site biosecurity training, personal protective equipment protocols, and certified SOP manuals for all farm personnel.",
       },
     ],
   },

@@ -8,7 +8,7 @@ export async function generateMetadata({ params }) {
   const company = COMPANY_LIST.find(
     (c) => c.href.split("/").pop() === slug
   );
-  return { title: company ? `${company.name} – ROYSONS` : "Company – ROYSONS" };
+  return { title: company ? `${company.name} · ROYSONS` : "Company · ROYSONS" };
 }
 
 export default async function CompanyPage({ params }) {

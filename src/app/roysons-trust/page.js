@@ -47,11 +47,11 @@ export default function RoysonsTrustPage() {
           </h1>
           
           <p className="text-lg sm:text-xl text-[#042E3A]/75 leading-relaxed mb-8 font-medium">
-            We're working on something extraordinary for ROYSONS Trust. Our comprehensive platform showcasing our vision for purpose-driven enterprise development, stewardship, and social impact will be launching very soon.
+            We're working on something extraordinary for ROYSONS Trust. Our comprehensive platform showcasing our vision for purpose driven enterprise development, stewardship, and social impact will be launching very soon.
           </p>
 
           <p className="text-[15px] sm:text-base text-[#042E3A]/65 mb-10 leading-relaxed">
-            Stay tuned for updates on our initiatives in education, healthcare, community development, sustainability, and long-term value creation for future generations.
+            Stay tuned for updates on our initiatives in education, healthcare, community development, sustainability, and long term value creation for future generations.
           </p>
 
           {/* CTA Buttons */}

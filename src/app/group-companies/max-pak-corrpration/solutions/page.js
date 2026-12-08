@@ -100,7 +100,7 @@ function SolutionsCatalogContent() {
               className="text-[16px] sm:text-[18px] font-medium leading-relaxed mb-7"
               style={{ color: theme.textMuted }}
             >
-              Explore our complete industrial portfolio: heavy 5-axis CNC centers, ASTM Grade 60 rebar, 50-ton excavators, 500-ton cranes, API pipeline valves, 11kV/132kV switchgear, and turnkey EPC packages.
+              Explore our complete industrial portfolio: heavy 5 axis CNC centers, ASTM Grade 60 rebar, 50 ton excavators, 500 ton cranes, API pipeline valves, 11kV/132kV switchgear, and turnkey EPC packages.
             </p>
 
             {/* Live Search */}
@@ -435,7 +435,7 @@ function SolutionsCatalogContent() {
                   className="mp-btn flex-1 py-3.5 rounded-xl text-[14.5px] font-extrabold uppercase tracking-wide text-white flex items-center justify-center gap-2 transition-all shadow-md hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.navy }}
                 >
-                  <span>Request Landed-Cost Quotation</span>
+                  <span>Request Landed Cost Quotation</span>
                   <ArrowRight size={16} />
                 </Link>
                 <button
@@ -469,8 +469,8 @@ export default function MaxPakSolutionsPage() {
       </Suspense>
       <MaxPakCTABanner
         eyebrow="NEED CUSTOM EQUIPMENT SPECIFICATIONS OR BULK PRICING?"
-        title="Request Itemized Landed-Cost BOQ Pricing"
-        description="Send us your technical datasheets or Bill of Quantities to receive direct factory quotes, EN 10204 3.1 certificates, and port-to-site logistics plans."
+        title="Request Itemized Landed Cost BOQ Pricing"
+        description="Send us your technical datasheets or Bill of Quantities to receive direct factory quotes, EN 10204 3.1 certificates, and port to site logistics plans."
       />
       <MaxPakFooter />
     </main>

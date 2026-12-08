@@ -54,7 +54,7 @@ export const NAV_LINKS = [
 export const FOOTER_SERVICES = [
   { label: "Modular Operation Theatres & Hospital Engineering", href: "/group-companies/pak-janitorial/services#hospital-engineering" },
   { label: "ISO 14644 & cGMP Pharmaceutical Clean Rooms", href: "/group-companies/pak-janitorial/services#clean-room-systems" },
-  { label: "Medical Gas Pipeline Systems (MGPS) HTM 02-01", href: "/group-companies/pak-janitorial/services#medical-gas-pipeline" },
+  { label: "Medical Gas Pipeline Systems (MGPS) HTM 02 to 01", href: "/group-companies/pak-janitorial/services#medical-gas-pipeline" },
   { label: "Hospital HVAC, Laminar Flow & HEPA Filtration", href: "/group-companies/pak-janitorial/services#hvac-engineering" },
   { label: "Turnkey Hospital Infrastructure & Biomedical MEP", href: "/group-companies/pak-janitorial/services#turnkey-projects" },
   { label: "Surgical Pendants, OT Lamps & ICU Equipment", href: "/group-companies/pak-janitorial/services#equipment-installation" },
@@ -66,7 +66,7 @@ export const PAK_MEDICAL_LEADERSHIP = [
     role: "Chairman & Chief Executive Officer",
     badge: "Founder · ROYSONS Group",
     credentials: "25+ Years Healthcare Infrastructure Vision",
-    bio: "Founder of ROYSONS Pvt. Ltd., directing strategic public-sector hospital EPC alliances, tertiary healthcare expansion, and international OEM medical partnerships across Pakistan.",
+    bio: "Founder of ROYSONS Pvt. Ltd., directing strategic public sector hospital EPC alliances, tertiary healthcare expansion, and international OEM medical partnerships across Pakistan.",
     image: "/national-agricultural/team-ijaz-naseer.jpg",
   },
   {
@@ -82,15 +82,15 @@ export const PAK_MEDICAL_LEADERSHIP = [
     role: "Director of Hospital MEP, HVAC & Clean Rooms",
     badge: "Principal Cleanroom Lead",
     credentials: "ISO 14644 & WHO cGMP Validation Lead",
-    bio: "Directing laminar airflow engineering, positive/negative pressure isolation cascades, AHU heat-recovery design, and DOP/PAO HEPA certification across 150+ hospital facilities.",
+    bio: "Directing laminar airflow engineering, positive/negative pressure isolation cascades, AHU heat recovery design, and DOP/PAO HEPA certification across 150+ hospital facilities.",
     image: "/team/project_engineer.jpg",
   },
   {
     name: "Dr. Bilal Qureshi",
     role: "Head of Biomedical Systems & MGPS Validation",
-    badge: "HTM 02-01 Specialist",
-    credentials: "HTM 02-01 & NFPA 99 Certified Engineer",
-    bio: "Overseeing fail-safe cryogenic oxygen networks, isolated surgical power systems, articulated ICU pendants, and 24/7 preventive biomedical maintenance across critical care wards.",
+    badge: "HTM 02 to 01 Specialist",
+    credentials: "HTM 02 to 01 & NFPA 99 Certified Engineer",
+    bio: "Overseeing fail safe cryogenic oxygen networks, isolated surgical power systems, articulated ICU pendants, and 24/7 preventive biomedical maintenance across critical care wards.",
     image: "/team/medical_equipment.jpg",
   },
 ];
@@ -187,7 +187,7 @@ export function AnimatedCounter({ targetValue, duration = 1500 }) {
 export function PakMedicalLeadershipSection({
   eyebrow = "Leadership & Biomedical Council",
   title = "Healthcare Engineering Leadership Team",
-  subtitle = "Led by ROYSONS Group executives, certified ISO 14644 cleanroom architects, and HTM 02-01 biomedical specialists delivering Pakistan's premier clinical infrastructure.",
+  subtitle = "Led by ROYSONS Group executives, certified ISO 14644 cleanroom architects, and HTM 02 to 01 biomedical specialists delivering Pakistan's premier clinical infrastructure.",
   showProfileLink = false,
 }) {
   return (
@@ -414,7 +414,7 @@ export function PakMedicalNavbar() {
               onClick={() => setMobileOpen(false)}
               className="w-full py-3 rounded-xl text-[14.5px] font-extrabold uppercase tracking-wider text-white bg-[#1A4FA0] flex items-center justify-center gap-2"
             >
-              <span>Consult Bio-Engineer</span>
+              <span>Consult Bio Engineer</span>
               <ArrowRight size={15} />
             </Link>
           </div>
@@ -463,7 +463,7 @@ export function PakMedicalFooter() {
             </Link>
 
             <p className="text-[14.5px] sm:text-[15px] font-medium leading-relaxed mb-5 text-[#D8E7F6]">
-              Pioneering turnkey hospital infrastructure, modular operation theatres (MOT), ISO Class 4–8 clean rooms, medical gas pipeline systems (MGPS), and pharmaceutical cGMP facilities across Pakistan.
+              Pioneering turnkey hospital infrastructure, modular operation theatres (MOT), ISO Class 4 to 8 clean rooms, medical gas pipeline systems (MGPS), and pharmaceutical cGMP facilities across Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-2.5">
@@ -476,7 +476,7 @@ export function PakMedicalFooter() {
                 }}
               >
                 <ShieldCheck size={15} style={{ color: theme.tealBright }} />
-                <span>ISO 14644 &amp; HTM 02-01</span>
+                <span>ISO 14644 &amp; HTM 02 to 01</span>
               </div>
               <div
                 className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border text-[12.5px] font-bold"
@@ -577,7 +577,7 @@ export function PakMedicalFooter() {
           <p>&copy; 2026 Pakistan Medical Supplies (Pvt) Ltd. A Roy &amp; Sons Group Company.</p>
           <div className="flex items-center gap-4">
             <Link href="/group-companies/pak-janitorial/contact" className="hover:underline text-[#E2EEF9] hover:text-[#38BDF8]">
-              HTM 02-01 MGPS Compliance
+              HTM 02 to 01 MGPS Compliance
             </Link>
             <span>•</span>
             <Link href="/group-companies/pak-janitorial/contact" className="hover:underline text-[#E2EEF9] hover:text-[#38BDF8]">

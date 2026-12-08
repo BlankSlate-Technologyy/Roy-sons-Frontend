@@ -189,7 +189,7 @@ export default function SwissFarmProductDetailPage({ params }) {
                         </div>
                         <div>
                           <p className="text-[12.5px] font-extrabold text-slate-500 uppercase tracking-wider">
-                            Certified Grade-A
+                            Certified Grade A
                           </p>
                           <p className="text-[15px] font-black uppercase" style={{ color: theme.primary }}>
                             {product.category || product.tag}
@@ -247,7 +247,7 @@ export default function SwissFarmProductDetailPage({ params }) {
               Strategic Production Pillars for {product.name}
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[16.5px] font-medium" style={{ color: theme.textMuted }}>
-              Strict laboratory assays, cold-chain integrity, and uncompromised food safety protocols.
+              Strict laboratory assays, cold chain integrity, and uncompromised food safety protocols.
             </p>
           </div>
 

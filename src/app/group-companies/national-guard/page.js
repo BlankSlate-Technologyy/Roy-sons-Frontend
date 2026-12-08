@@ -64,7 +64,7 @@ const SERVICES = [
     icon: Radio,
     title: "Mobile Patrol Services",
     tag: "Patrol & QRT",
-    desc: "Scheduled and random GPS-tracked patrols with rapid quick-response units to reinforce site security day and night.",
+    desc: "Scheduled and random GPS tracked patrols with rapid quick response units to reinforce site security day and night.",
     img: "/national-guard-mobile-patrol.png",
     href: "/group-companies/national-guard/services/mobile-patrol",
   },
@@ -72,7 +72,7 @@ const SERVICES = [
     icon: Camera,
     title: "CCTV Monitoring",
     tag: "24/7 Control Room",
-    desc: "Continuous surveillance through high-definition IP monitoring systems, AI alerts, and central operations control rooms.",
+    desc: "Continuous surveillance through high definition IP monitoring systems, AI alerts, and central operations control rooms.",
     img: "/national-guard-hero-bg.png",
     href: "/group-companies/national-guard/services/cctv-monitoring",
   },
@@ -88,7 +88,7 @@ const SERVICES = [
     icon: Users,
     title: "Event Security",
     tag: "VIP & Crowd Control",
-    desc: "Executive close protection, walk-through screening arches, and crowd management for high-profile summits and gatherings.",
+    desc: "Executive close protection, walk through screening arches, and crowd management for high profile summits and gatherings.",
     img: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80",
     href: "/group-companies/national-guard/services/event-security",
   },
@@ -119,7 +119,7 @@ const INDUSTRIES = [
 
 const WHY_CHOOSE_REASONS = [
   "Highly Trained Security Personnel",
-  "Licensed & NADRA-Verified Guards",
+  "Licensed & NADRA Verified Guards",
   "24/7 Monitoring & Operations Support",
   "Modern Surveillance Technology",
   "Customized Site Security Plans",
@@ -140,7 +140,7 @@ const PROCESS_STEPS = [
 const FAQS = [
   {
     q: "What types of security guards and services do you provide?",
-    a: "We provide armed (ex-military / trained civilian) and unarmed static guards, mobile patrol units, 24/7 CCTV surveillance, event security, and comprehensive facility risk audits.",
+    a: "We provide armed (ex military / trained civilian) and unarmed static guards, mobile patrol units, 24/7 CCTV surveillance, event security, and comprehensive facility risk audits.",
   },
   {
     q: "Are all National Guard security personnel licensed and verified?",
@@ -152,7 +152,7 @@ const FAQS = [
   },
   {
     q: "Do you offer 24/7 continuous operations supervision?",
-    a: "Yes. In addition to on-site guards, our area field supervisors conduct surprise mobile inspections day and night, connected to our 24/7 control center.",
+    a: "Yes. In addition to on site guards, our area field supervisors conduct surprise mobile inspections day and night, connected to our 24/7 control center.",
   },
 ];
 
@@ -355,9 +355,9 @@ export default function NationalGuardHomePage() {
                 style={{ color: theme.textMuted }}
               >
                 National Guard Security Services (Pvt) Ltd has established itself as one of the most
-                reliable and disciplined private security providers in Pakistan. Our strength lies
-                in rigorous recruit vetting, ex-military supervisory leadership, and modern
-                communication command systems.
+ reliable and disciplined private security providers in Pakistan. Our strength lies
+ in rigorous recruit vetting, ex military supervisory leadership, and modern
+ communication command systems.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
@@ -557,8 +557,8 @@ export default function NationalGuardHomePage() {
                 className="text-[15.5px] sm:text-[17px] font-medium leading-relaxed mb-6"
                 style={{ color: theme.textMuted }}
               >
-                We combine disciplined physical guarding and military-grade supervision with modern
-                digital reporting to deliver unmatched peace of mind.
+                We combine disciplined physical guarding and military grade supervision with modern
+ digital reporting to deliver unmatched peace of mind.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -617,7 +617,7 @@ export default function NationalGuardHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-9">
             <SectionLabel center>Our Protocol</SectionLabel>
             <SectionHeading center className="mb-3">
-              6-Step Guard Deployment Workflow
+              6 Step Guard Deployment Workflow
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
               From the initial site survey to continuous daily oversight, every deployment follows
@@ -720,8 +720,8 @@ export default function NationalGuardHomePage() {
                 Request A Free Security Consultation
               </h2>
               <p className="text-[15px] sm:text-[16px] font-medium max-w-xl text-slate-200 leading-relaxed">
-                Speak directly with our senior security officers to conduct an on-site survey and
-                receive tailored guard deployment proposals.
+                Speak directly with our senior security officers to conduct an on site survey and
+ receive tailored guard deployment proposals.
               </p>
             </div>
 

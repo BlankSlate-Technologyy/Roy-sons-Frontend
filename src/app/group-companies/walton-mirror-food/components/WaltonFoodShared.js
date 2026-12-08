@@ -73,7 +73,7 @@ export const FOOTER_SERVICES = [
   { label: "Automated Food Processing & Canning", href: "/group-companies/walton-mirror-food/services#modern-processing" },
   { label: "Cryogenic IQF Flash Freezing (-38°C)", href: "/group-companies/walton-mirror-food/services#frozen-production" },
   { label: "Packaged Consumer Goods (FMCG Manufacturing)", href: "/group-companies/walton-mirror-food/services#packaged-goods" },
-  { label: "Turnkey Private Label & OEM Co-Packing", href: "/group-companies/walton-mirror-food/services#private-label" },
+  { label: "Turnkey Private Label & OEM Co Packing", href: "/group-companies/walton-mirror-food/services#private-label" },
   { label: "Culinary R&D & Recipe Formulation Lab", href: "/group-companies/walton-mirror-food/services#food-rd" },
   { label: "HACCP & ISO 22000 Quality Assurance", href: "/group-companies/walton-mirror-food/services#quality-assurance" },
 ];
@@ -314,7 +314,7 @@ export function WaltonFoodFooter() {
             </Link>
 
             <p className="text-xs sm:text-sm font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Producing pure quality food, nourishing every generation. Walton &amp; Mirror Food specializes in industrial food processing, cryogenic IQF flash-freezing, shelf-stable retort gourmet meals, dairy UHT bottling, and private label co-packing for global supermarket chains.
+              Producing pure quality food, nourishing every generation. Walton &amp; Mirror Food specializes in industrial food processing, cryogenic IQF flash freezing, shelf stable retort gourmet meals, dairy UHT bottling, and private label co packing for global supermarket chains.
             </p>
 
             <div className="flex flex-wrap items-center gap-2">
@@ -701,7 +701,7 @@ export function WholesaleInquiryModal({ product, isOpen, onClose }) {
                   required
                   value={formData.company}
                   onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                  placeholder="e.g. Al-Madina Supermarkets LLC"
+                  placeholder="e.g. Al Madina Supermarkets LLC"
                   className="w-full px-3.5 py-2.5 rounded-xl border text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#1E6B43]"
                   style={{ borderColor: theme.border }}
                 />
@@ -744,7 +744,7 @@ export function WholesaleInquiryModal({ product, isOpen, onClose }) {
                   className="w-full px-3.5 py-2.5 rounded-xl border text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#1E6B43] bg-white"
                   style={{ borderColor: theme.border }}
                 >
-                  <option value="">-- Select Product Category --</option>
+                  <option value=""> Select Product Category </option>
                   {FOOD_LISTINGS.map((item) => (
                     <option key={item.id} value={item.name}>
                       [{item.category}] {item.name}
@@ -763,7 +763,7 @@ export function WholesaleInquiryModal({ product, isOpen, onClose }) {
                   style={{ borderColor: theme.border }}
                 >
                   <option value="Sample Pack / Trial Batch">Trial Batch / Evaluation Samples</option>
-                  <option value="500 - 1,000 Master Cartons">500 - 1,000 Master Cartons</option>
+                  <option value="500 to 1,000 Master Cartons">500 to 1,000 Master Cartons</option>
                   <option value="1 x 20ft FCL Container">1 x 20ft FCL Container (~14 MT)</option>
                   <option value="1 x 40ft High Cube Reefer (~25 MT)">1 x 40ft High Cube Reefer (~25 MT)</option>
                   <option value="Recurring Monthly Supply Contract">Recurring Monthly Supply Contract</option>
@@ -837,17 +837,17 @@ export const WALTON_FOOD_LEADERSHIP = [
     badge: "Executive Governance",
     credentials: "Founder, ROYSONS Group · 25+ Years Industrial Leadership",
     image: "/logos/chairman.jpeg",
-    bio: "Guiding the strategic vision, SIFC-aligned food security investments, automated agro-processing infrastructure, and international partnerships across Pakistan and overseas export corridors.",
-    tags: ["Food Security", "Executive Vision", "Agro-Industrial Scale"],
+    bio: "Guiding the strategic vision, SIFC aligned food security investments, automated agro processing infrastructure, and international partnerships across Pakistan and overseas export corridors.",
+    tags: ["Food Security", "Executive Vision", "Agro Industrial Scale"],
   },
   {
     name: "Hesham Sultan Ijaz",
     role: "Managing Director & Global Export Logistics",
-    badge: "Commercial & Off-Take",
+    badge: "Commercial & Off Take",
     credentials: "Global Supply Chain & Multimodal Freight Logistics",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    bio: "Spearheading global FMCG export expansion across GCC, UK, EU, and North American retail supermarket channels, port cold-chain operations, and multi-container private label contracts.",
-    tags: ["GCC & UK Off-Take", "Maritime Cold Chain", "OEM Brand Growth"],
+    bio: "Spearheading global FMCG export expansion across GCC, UK, EU, and North American retail supermarket channels, port cold chain operations, and multi container private label contracts.",
+    tags: ["GCC & UK Off Take", "Maritime Cold Chain", "OEM Brand Growth"],
   },
   {
     name: "Dr. Ahsan Sardar",
@@ -855,7 +855,7 @@ export const WALTON_FOOD_LEADERSHIP = [
     badge: "Board of Directors",
     credentials: "LCCI Executive · International Trade Chambers",
     image: "/logos/ashan sardar.jpeg",
-    bio: "Leading regulatory alignments with Pakistan Standards and Quality Control Authority (PSQCA), international Halal accreditation boards, and ESG sustainable agro-processing practices.",
+    bio: "Leading regulatory alignments with Pakistan Standards and Quality Control Authority (PSQCA), international Halal accreditation boards, and ESG sustainable agro processing practices.",
     tags: ["Regulatory Compliance", "Trade Chambers", "ESG Standards"],
   },
   {
@@ -864,7 +864,7 @@ export const WALTON_FOOD_LEADERSHIP = [
     badge: "Chief Technologist",
     credentials: "PhD Food Science & Technology · Lead Auditor ISO 22000",
     image: "/images/tdrc/team_dr_tariq_mahmood.jpg",
-    bio: "Pioneering cryogenic sub-zero -38°C IQF thermal freezing models, high-pressure counter-pressure retort recipes, nutrient retention optimization, and sensory test kitchen operations.",
+    bio: "Pioneering cryogenic sub zero -38°C IQF thermal freezing models, high pressure counter pressure retort recipes, nutrient retention optimization, and sensory test kitchen operations.",
     tags: ["IQF Flash Freezing", "Retort Autoclaving", "Food Chemistry"],
   },
   {
@@ -873,8 +873,8 @@ export const WALTON_FOOD_LEADERSHIP = [
     badge: "Engineering & MEP",
     credentials: "PE Industrial Automation · European Packaging Specialist",
     image: "/images/walton/team_02_farooq.jpg",
-    bio: "Managing high-speed European optical laser sorting machinery, continuous aseptic carton filling lines, industrial ammonia refrigeration chillers, and zero-defect packaging lines.",
-    tags: ["Laser Sorting", "Aseptic Tetra Pak", "Zero-Downtime Plants"],
+    bio: "Managing high speed European optical laser sorting machinery, continuous aseptic carton filling lines, industrial ammonia refrigeration chillers, and zero defect packaging lines.",
+    tags: ["Laser Sorting", "Aseptic Tetra Pak", "Zero Downtime Plants"],
   },
   {
     name: "Sara Khan",
@@ -882,7 +882,7 @@ export const WALTON_FOOD_LEADERSHIP = [
     badge: "HACCP & Halal Lead",
     credentials: "M.Sc. Microbiology · Lead Halal Compliance Auditor",
     image: "/images/walton/team_03_sara.jpg",
-    bio: "Directing in-house microbiology, spectrophotometry screening, mycotoxin testing, water purification reverse osmosis plants, and daily ISO 22000 hygiene barrier compliance.",
+    bio: "Directing in house microbiology, spectrophotometry screening, mycotoxin testing, water purification reverse osmosis plants, and daily ISO 22000 hygiene barrier compliance.",
     tags: ["Microbial Testing", "HACCP Verification", "100% Halal Audit"],
   },
 ];
@@ -891,7 +891,7 @@ const FOOD_DISCIPLINES = [
   { icon: FlaskConical, count: "30+", label: "Food Scientists & Quality Chemists" },
   { icon: Factory, count: "85+", label: "Plant Automation & Process Engineers" },
   { icon: ShieldCheck, count: "120+", label: "HACCP, ISO 22000 & Halal Auditors" },
-  { icon: Snowflake, count: "50+", label: "Sub-Zero IQF & Cold-Chain Technicians" },
+  { icon: Snowflake, count: "50+", label: "Sub Zero IQF & Cold Chain Technicians" },
 ];
 
 export function WaltonFoodTeamSection({

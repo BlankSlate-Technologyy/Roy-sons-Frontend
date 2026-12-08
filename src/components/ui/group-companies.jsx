@@ -79,7 +79,7 @@ export default function SubsidiariesHoldingsGrid({
           </h4>
           <h2 className="text-2xl sm:text-3xl lg:text-[40px] font-black tracking-[0.05em] uppercase text-[#042E3A] leading-snug md:leading-snug lg:leading-tight">
             ROYSONS HOLDING IS A DIVERSE GROUP <br className="hidden sm:block" />
-            OF INDUSTRY-LEADING BUSINESSES
+            OF INDUSTRY LEADING BUSINESSES
           </h2>
         </div>
 

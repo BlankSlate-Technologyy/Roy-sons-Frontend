@@ -53,21 +53,21 @@ const CORE_VALUES = [
   {
     icon: ShieldCheck,
     title: "Scientific Integrity & Rigor",
-    desc: "Every research finding, hydrological baseline, and environmental study is conducted using internationally peer-reviewed methodologies, laboratory controls, and GIS analytics.",
+    desc: "Every research finding, hydrological baseline, and environmental study is conducted using internationally peer reviewed methodologies, laboratory controls, and GIS analytics.",
   },
   {
     icon: Leaf,
     title: "Ecological Stewardship",
-    desc: "Committed to safeguarding arid ecosystems, restoring biodiversity corridors, and combatting desertification through sustainable agro-forestry and watershed protection.",
+    desc: "Committed to safeguarding arid ecosystems, restoring biodiversity corridors, and combatting desertification through sustainable agro forestry and watershed protection.",
   },
   {
     icon: Scale,
-    title: "Evidence-Based Policymaking",
+    title: "Evidence Based Policymaking",
     desc: "Delivering empirical data and actionable policy briefs to federal ministries, provincial authorities, and multilateral development banks to drive informed national decisions.",
   },
   {
     icon: Users2,
-    title: "Community-Centric Empowerment",
+    title: "Community Centric Empowerment",
     desc: "Bridging the gap between scientific innovation and rural communities through participatory field programs, agricultural extension, and women livelihood development.",
   },
 ];
@@ -105,10 +105,10 @@ export default function TDRCAboutPage() {
                 style={{ color: theme.textMuted }}
               >
                 Thal Development &amp; Research Centre (TDRC) is a premier
-                multidisciplinary research and development institution dedicated
-                to applied environmental sciences, climate change adaptation,
-                hydrological aquifer monitoring, socio-economic policy research,
-                and rural community empowerment across Pakistan.
+ multidisciplinary research and development institution dedicated
+ to applied environmental sciences, climate change adaptation,
+ hydrological aquifer monitoring, socio economic policy research,
+ and rural community empowerment across Pakistan.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -253,11 +253,11 @@ export default function TDRCAboutPage() {
                   className="text-[16px] sm:text-[17px] font-medium leading-relaxed"
                   style={{ color: theme.textMuted }}
                 >
-                  To generate high-impact scientific knowledge, empirical
-                  environmental assessments, and evidence-based policy solutions
-                  that protect natural ecosystems, build climate resilience, and
-                  advance socio-economic prosperity in arid and developing
-                  regions.
+                  To generate high impact scientific knowledge, empirical
+ environmental assessments, and evidence based policy solutions
+ that protect natural ecosystems, build climate resilience, and
+ advance socio economic prosperity in arid and developing
+ regions.
                 </p>
               </div>
 
@@ -272,9 +272,9 @@ export default function TDRCAboutPage() {
                   style={{ color: theme.textMuted }}
                 >
                   To be recognized globally as South Asia&apos;s center of
-                  excellence in arid land ecology, water resource
-                  sustainability, and evidence-based development policies that
-                  harmonize humanity with nature.
+ excellence in arid land ecology, water resource
+ sustainability, and evidence based development policies that
+ harmonize humanity with nature.
                 </p>
               </div>
             </div>

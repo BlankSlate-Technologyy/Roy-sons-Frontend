@@ -32,8 +32,8 @@ import {
 } from "../components/MaxWoodShared";
 
 const SUSTAINABILITY_STATS = [
-  { value: "1500+", label: "Eco-Friendly Interior\nProjects Delivered", icon: Home },
-  { value: "100%", label: "FSC Certified Legal\nTimber Chain-of-Custody", icon: TreePine },
+  { value: "1500+", label: "Eco Friendly Interior\nProjects Delivered", icon: Home },
+  { value: "100%", label: "FSC Certified Legal\nTimber Chain of Custody", icon: TreePine },
   { value: "0%", label: "Formaldehyde Emissions\nIndoor Air Quality Standard", icon: ShieldCheck },
   { value: "25+", label: "Years of Sustainable\nForestry Stewardship", icon: Award },
 ];
@@ -41,28 +41,28 @@ const SUSTAINABILITY_STATS = [
 const SUSTAINABILITY_PILLARS = [
   {
     icon: TreePine,
-    title: "100% FSC-Certified Chain-of-Custody Timber",
+    title: "100% FSC Certified Chain of Custody Timber",
     desc: "We exclusively procure solid hardwoods and natural veneers from responsibly managed forests certified by the Forest Stewardship Council (FSC), preventing illegal deforestation.",
     features: [
-      "Full digital chain-of-custody verification tracking logs from plantation to final furniture",
-      "Prioritizing fast-replenishing certified timber species including Sheesham and Oak",
+      "Full digital chain of custody verification tracking logs from plantation to final furniture",
+      "Prioritizing fast replenishing certified timber species including Sheesham and Oak",
       "Zero procurement of endangered tropical hardwoods from unmanaged rainforests",
     ],
   },
   {
     icon: Leaf,
-    title: "Low-VOC & Non-Toxic Italian Finishes",
-    desc: "Protecting indoor residential and corporate air quality by utilizing non-toxic water-borne polyurethane lacquers and natural organic beeswax and linseed oil coatings.",
+    title: "Low VOC & Non Toxic Italian Finishes",
+    desc: "Protecting indoor residential and corporate air quality by utilizing non toxic water borne polyurethane lacquers and natural organic beeswax and linseed oil coatings.",
     features: [
-      "Zero-formaldehyde (E0 grade) adhesives used in all panel and veneer lamination",
-      "Low-VOC and heavy-metal-free Italian polyurethane stains and clear coats",
+      "Zero formaldehyde (E0 grade) adhesives used in all panel and veneer lamination",
+      "Low VOC and heavy metal free Italian polyurethane stains and clear coats",
       "Safe, hypoallergenic living environments for residential bedrooms and children's nurseries",
     ],
   },
   {
     icon: Recycle,
-    title: "Zero-Waste CNC Nesting & Timber Upcycling",
-    desc: "Our automated 5-axis CNC routing systems utilize algorithmic nesting software that maximizes board yield and reduces raw timber cutting waste by up to 28%.",
+    title: "Zero Waste CNC Nesting & Timber Upcycling",
+    desc: "Our automated 5 axis CNC routing systems utilize algorithmic nesting software that maximizes board yield and reduces raw timber cutting waste by up to 28%.",
     features: [
       "Algorithmic digital part nesting minimizing solid hardwood board scrap",
       "Precision recovery of wood trimmings upcycled into artisanal parquet flooring and inlays",
@@ -74,7 +74,7 @@ const SUSTAINABILITY_PILLARS = [
     title: "Biomass Kiln Power & Clean Workshop Heating",
     desc: "Collected clean sawdust and hardwood shavings are briquetted to fuel our automated timber seasoning kilns, eliminating fossil gas consumption in manufacturing.",
     features: [
-      "Closed-loop biomass briquetting fueling lumber drying dehumidification chambers",
+      "Closed loop biomass briquetting fueling lumber drying dehumidification chambers",
       "Solar rooftop PV panels powering CNC workshop machines and dust extraction units",
       "Heirloom furniture design philosophy ensuring 50+ year product lifecycle durability",
     ],
@@ -92,14 +92,14 @@ export default function MaxWoodSustainabilityPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
-              <SectionLabel>Sustainable Timber &amp; Eco-Woodcraft</SectionLabel>
+              <SectionLabel>Sustainable Timber &amp; Eco Woodcraft</SectionLabel>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.darkWood }}>
                 Sustainable Woodcraft For A <span style={{ color: theme.primary }}>Greener Interior Future</span>
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                At Max Wood Corporation, respect for nature is woven into every joint. Through 100% FSC-certified timber procurement, non-toxic low-VOC Italian finishes, algorithmic CNC zero-waste nesting, and biomass kiln energy, we craft timeless interiors that protect both living spaces and global forests.
+                At Max Wood Corporation, respect for nature is woven into every joint. Through 100% FSC certified timber procurement, non toxic low VOC Italian finishes, algorithmic CNC zero waste nesting, and biomass kiln energy, we craft timeless interiors that protect both living spaces and global forests.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -108,7 +108,7 @@ export default function MaxWoodSustainabilityPage() {
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.primary }}
                 >
-                  <span>Request Eco-Timber Scoping</span>
+                  <span>Request Eco Timber Scoping</span>
                   <ArrowRight size={16} />
                 </Link>
 
@@ -138,7 +138,7 @@ export default function MaxWoodSustainabilityPage() {
                       FSC Certified Stewardship
                     </p>
                     <p className="text-sm font-bold" style={{ color: theme.darkWood }}>
-                      Zero-Formaldehyde E0 · Non-Toxic Finishes · Solar Powered
+                      Zero Formaldehyde E0 · Non Toxic Finishes · Solar Powered
                     </p>
                   </div>
                 </div>
@@ -183,7 +183,7 @@ export default function MaxWoodSustainabilityPage() {
             <SectionLabel center>Sustainable Craftsmanship Framework</SectionLabel>
             <SectionHeading center className="mb-4">Our 4 Pillars of Sustainable Woodcraft</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              Responsible timber harvesting, healthy non-toxic indoor air standards, and closed-loop workshop material reuse.
+              Responsible timber harvesting, healthy non toxic indoor air standards, and closed loop workshop material reuse.
             </p>
           </div>
 
@@ -234,10 +234,10 @@ export default function MaxWoodSustainabilityPage() {
                 CREATE HEALTHY &amp; SUSTAINABLE INTERIOR ENVIRONMENTS
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.darkWood }}>
-                Switch To Certified Eco-Hardwood Furniture
+                Switch To Certified Eco Hardwood Furniture
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                Receive full FSC timber certification documentation, zero-formaldehyde indoor air testing data, and plant-based finish options.
+                Receive full FSC timber certification documentation, zero formaldehyde indoor air testing data, and plant based finish options.
               </p>
             </div>
 

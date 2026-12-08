@@ -35,14 +35,14 @@ const HOSPITALITY_SERVICES = [
     id: "hotel-management",
     title: "Hotel & Resort Operations Management",
     subtitle: "Complete Property Management & Revenue Optimization",
-    desc: "Delivering end-to-end hotel operations, guest concierge services, AI-driven dynamic revenue management, and certified five-star housekeeping protocols for independent and branded hospitality properties.",
+    desc: "Delivering end to end hotel operations, guest concierge services, AI driven dynamic revenue management, and certified five star housekeeping protocols for independent and branded hospitality properties.",
     image: "/swissshuts/hero_boutique_hotel.jpg",
     tag: "Operations & Management",
     icon: Building2,
     deliverables: [
-      "24/7 front desk guest check-in, multilingual concierge, and valet parking",
+      "24/7 front desk guest check in, multilingual concierge, and valet parking",
       "Dynamic revenue optimization algorithms maximizing RevPAR and occupancy",
-      "Rigorous five-star housekeeping, laundry, and daily room sanitization",
+      "Rigorous five star housekeeping, laundry, and daily room sanitization",
       "Comprehensive food & beverage fine dining and room service management",
     ],
   },
@@ -50,15 +50,15 @@ const HOSPITALITY_SERVICES = [
     id: "resort-development",
     title: "Luxury Resort & Chalet Development",
     subtitle: "Turnkey Alpine Architecture & Leisure Facilities",
-    desc: "Developing iconic alpine mountain chalets, lakeside boutique resorts, and eco-lodges designed with sustainable timber construction, infinity thermal jacuzzis, and panoramic mountain vistas.",
+    desc: "Developing iconic alpine mountain chalets, lakeside boutique resorts, and eco lodges designed with sustainable timber construction, infinity thermal jacuzzis, and panoramic mountain vistas.",
     image: "/swissshuts/hero_alpine_chalet.jpg",
     tag: "Resort Development",
     icon: Waves,
     deliverables: [
-      "Custom Swiss-inspired A-frame wooden chalet and eco-lodge architecture",
+      "Custom Swiss inspired A frame wooden chalet and eco lodge architecture",
       "Heated indoor/outdoor infinity plunge pools, hydrotherapy spas, and saunas",
-      "Off-grid renewable solar energy, geothermal heating, and eco-insulation",
-      "Landscaped alpine gardens, outdoor fire-pits, and private viewing decks",
+      "Off grid renewable solar energy, geothermal heating, and eco insulation",
+      "Landscaped alpine gardens, outdoor fire pits, and private viewing decks",
     ],
   },
   {
@@ -70,15 +70,15 @@ const HOSPITALITY_SERVICES = [
     tag: "Luxury Stays",
     icon: BedDouble,
     deliverables: [
-      "Custom king-size orthopedic bedding, high-thread-count Egyptian linens",
-      "Fully equipped designer kitchenettes and executive work desks with fiber Wi-Fi",
-      "Floor-to-ceiling panoramic soundproof double-glazed mountain windows",
-      "Private stone-hearth fireplaces, rainfall showers, and organic bath amenities",
+      "Custom king size orthopedic bedding, high thread count Egyptian linens",
+      "Fully equipped designer kitchenettes and executive work desks with fiber WiFi",
+      "Floor to ceiling panoramic soundproof double glazed mountain windows",
+      "Private stone hearth fireplaces, rainfall showers, and organic bath amenities",
     ],
   },
   {
     id: "tourism",
-    title: "Tourism Destination & Eco-Planning",
+    title: "Tourism Destination & Eco Planning",
     subtitle: "Ecotourism Trails & Foreign Tourist Assistance",
     desc: "Crafting sustainable travel experiences, guided mountain expeditions, cultural heritage trails, and seamless VIP logistics for domestic and international travelers.",
     image: "/swissshuts/hero_mountain_resort.jpg",
@@ -87,8 +87,8 @@ const HOSPITALITY_SERVICES = [
     deliverables: [
       "Curated mountain trekking, trout fishing, and scenic jeep safari itineraries",
       "Official visa documentation assistance and airport VIP transfer fleets",
-      "Licensed multi-lingual cultural guides and mountain safety rescue teams",
-      "Zero-carbon footprint community ecotourism initiatives",
+      "Licensed multi lingual cultural guides and mountain safety rescue teams",
+      "Zero carbon footprint community ecotourism initiatives",
     ],
   },
   {
@@ -100,9 +100,9 @@ const HOSPITALITY_SERVICES = [
     tag: "MICE & Weddings",
     icon: PartyPopper,
     deliverables: [
-      "Pillarless convention halls equipped with ultra-HD LED video walls and audio",
+      "Pillarless convention halls equipped with ultra HD LED video walls and audio",
       "Scenic outdoor amphitheaters and marquee setups for wedding ceremonies",
-      "Customized multi-course banquet menus designed by master executive chefs",
+      "Customized multi course banquet menus designed by master executive chefs",
       "Dedicated corporate event planners coordinating lodging, AV, and team building",
     ],
   },
@@ -110,7 +110,7 @@ const HOSPITALITY_SERVICES = [
     id: "consultancy",
     title: "Hospitality Consultancy & Brand Advisory",
     subtitle: "Feasibility Studies & Luxury Staff Training Academies",
-    desc: "Advising property developers and hotel owners on project feasibility, architectural zoning, brand positioning, and conducting world-class hospitality staff training.",
+    desc: "Advising property developers and hotel owners on project feasibility, architectural zoning, brand positioning, and conducting world class hospitality staff training.",
     image: "/swissshuts/hero_resort_panoramic.jpg",
     tag: "Advisory & Training",
     icon: ClipboardList,
@@ -156,11 +156,11 @@ export default function SwissHutsServicesPage() {
               <SectionLabel>Hospitality &amp; Tourism Services</SectionLabel>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.slate }}>
-                World-Class Solutions For <span style={{ color: theme.accentGold }}>Hospitality &amp; Travel</span>
+                World Class Solutions For <span style={{ color: theme.accentGold }}>Hospitality &amp; Travel</span>
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                From luxury mountain chalet operations and turnkey resort development to corporate conference hosting and destination tourism management, Swiss Hut delivers five-star hospitality excellence.
+                From luxury mountain chalet operations and turnkey resort development to corporate conference hosting and destination tourism management, Swiss Hut delivers five star hospitality excellence.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -196,7 +196,7 @@ export default function SwissHutsServicesPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/85 via-transparent to-transparent flex items-end p-6">
                   <div className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full" style={{ borderColor: theme.border }}>
                     <p className="text-xs font-black uppercase tracking-wider mb-1 text-[#C5A059]">
-                      Five-Star Management
+                      Five Star Management
                     </p>
                     <p className="text-sm font-bold" style={{ color: theme.slate }}>
                       Chalets · Boutique Hotels · Conference Venues
@@ -244,7 +244,7 @@ export default function SwissHutsServicesPage() {
             <SectionLabel center>Our Core Capabilities</SectionLabel>
             <SectionHeading center className="mb-4">Specialized Hospitality Offerings</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              Engineered with Swiss precision, five-star guest services, and sustainable destination development.
+              Engineered with Swiss precision, five star guest services, and sustainable destination development.
             </p>
 
             {/* Live Search */}
@@ -355,7 +355,7 @@ export default function SwissHutsServicesPage() {
                 Looking To Partner With Swiss Hut?
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                We partner with hotel owners and property developers to transform resorts with our five-star management brand and global booking engines.
+                We partner with hotel owners and property developers to transform resorts with our five star management brand and global booking engines.
               </p>
             </div>
 

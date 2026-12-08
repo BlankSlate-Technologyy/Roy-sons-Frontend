@@ -27,39 +27,39 @@ import {
 } from "../components/SwissHutsShared";
 
 const SUSTAINABILITY_STATS = [
-  { value: "0%", label: "Single-Use Plastics in\nGuest Rooms & Dining", icon: Leaf },
-  { value: "100%", label: "Solar-Assisted Water\nHeating & Clean Power", icon: Sun },
+  { value: "0%", label: "Single Use Plastics in\nGuest Rooms & Dining", icon: Leaf },
+  { value: "100%", label: "Solar Assisted Water\nHeating & Clean Power", icon: Sun },
   { value: "80%+", label: "Locally Hired Mountain\nResort Personnel", icon: Users2 },
-  { value: "40%", label: "Water Savings via\nEco-Flow Fixtures", icon: Droplets },
+  { value: "40%", label: "Water Savings via\nEco Flow Fixtures", icon: Droplets },
 ];
 
 const SUSTAINABILITY_PILLARS = [
   {
     icon: Leaf,
-    title: "Zero Single-Use Plastics Policy",
-    desc: "Every Swiss Hut property operates an on-site glass-bottled mineral water filtration plant, replaces plastic toiletries with organic bamboo alternatives, and uses biodegradable packaging throughout all restaurant dining.",
+    title: "Zero Single Use Plastics Policy",
+    desc: "Every Swiss Hut property operates an on site glass bottled mineral water filtration plant, replaces plastic toiletries with organic bamboo alternatives, and uses biodegradable packaging throughout all restaurant dining.",
     features: [
-      "In-house sterilized glass water bottling systems in all suites",
+      "In house sterilized glass water bottling systems in all suites",
       "Organic stone ceramic refillable shampoo and lotion dispensers",
-      "100% compostable packaging for in-room dining and takeout",
+      "100% compostable packaging for in room dining and takeout",
     ],
   },
   {
     icon: Sun,
     title: "Renewable Alpine Energy & Thermal Efficiency",
-    desc: "Harnessing rooftop solar photovoltaic panels and solar water collectors to provide zero-emission domestic hot water and electricity, combined with double-glazed triple-cavity thermal insulation in all chalets.",
+    desc: "Harnessing rooftop solar photovoltaic panels and solar water collectors to provide zero emission domestic hot water and electricity, combined with double glazed triple cavity thermal insulation in all chalets.",
     features: [
       "Solar thermal collectors providing continuous heated water and spa heating",
-      "Double-glazed argon-filled low-E windows preventing heat loss",
+      "Double glazed argon filled low E windows preventing heat loss",
       "Automated smart room climate sensors reducing HVAC waste by 35%",
     ],
   },
   {
     icon: Trees,
-    title: "Farm-to-Table Organic Mountain Cuisine",
+    title: "Farm to Table Organic Mountain Cuisine",
     desc: "Partnering directly with local valleys, organic orchards, and our sister company Swiss Farms to procure fresh, unadulterated dairy, organic honey, and mountain trout with minimal carbon transit footprint.",
     features: [
-      "Daily fresh farm-fresh milk and cheese sourced from certified farms",
+      "Daily fresh farm fresh milk and cheese sourced from certified farms",
       "Organic seasonal produce grown by local highland farming cooperatives",
       "Minimizing food miles and supporting regenerative organic agriculture",
     ],
@@ -71,7 +71,7 @@ const SUSTAINABILITY_PILLARS = [
     features: [
       "Vocational hospitality scholarships and culinary apprenticeships for youth",
       "Dedicated artisan gift galleries promoting indigenous weavers and woodworkers",
-      "Preservation of traditional architectural stone-and-timber techniques",
+      "Preservation of traditional architectural stone and timber techniques",
     ],
   },
 ];
@@ -87,14 +87,14 @@ export default function SwissHutsSustainabilityPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7">
-              <SectionLabel>Eco-Hospitality &amp; Sustainable Tourism</SectionLabel>
+              <SectionLabel>Eco Hospitality &amp; Sustainable Tourism</SectionLabel>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-6" style={{ color: theme.slate }}>
-                Eco-Conscious Luxury &amp; <span style={{ color: theme.accentGold }}>Green Hospitality</span>
+                Eco Conscious Luxury &amp; <span style={{ color: theme.accentGold }}>Green Hospitality</span>
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                At Swiss Hut, we believe true luxury coexists in harmony with nature. Through zero single-use plastics, solar-assisted alpine heating, farm-to-table dining, and mountain community empowerment, we lead sustainable tourism development in Pakistan.
+                At Swiss Hut, we believe true luxury coexists in harmony with nature. Through zero single use plastics, solar assisted alpine heating, farm to table dining, and mountain community empowerment, we lead sustainable tourism development in Pakistan.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -103,7 +103,7 @@ export default function SwissHutsSustainabilityPage() {
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.slate }}
                 >
-                  <span>Book An Eco-Chalet</span>
+                  <span>Book An Eco Chalet</span>
                   <ArrowRight size={16} />
                 </Link>
 
@@ -112,7 +112,7 @@ export default function SwissHutsSustainabilityPage() {
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold border transition-all duration-300 hover:bg-slate-50 cursor-pointer"
                   style={{ borderColor: theme.slateBorder, color: theme.slate }}
                 >
-                  <span>View Eco-Resorts</span>
+                  <span>View Eco Resorts</span>
                 </Link>
               </div>
             </div>
@@ -130,7 +130,7 @@ export default function SwissHutsSustainabilityPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/85 via-transparent to-transparent flex items-end p-6">
                   <div className="bg-white/95 backdrop-blur-md rounded-2xl p-4 border shadow-lg w-full" style={{ borderColor: theme.border }}>
                     <p className="text-xs font-black uppercase tracking-wider mb-1 text-[#C5A059]">
-                      Eco-Certified Resort
+                      Eco Certified Resort
                     </p>
                     <p className="text-sm font-bold" style={{ color: theme.slate }}>
                       Zero Plastic · Solar Heated · Local Community Care
@@ -176,7 +176,7 @@ export default function SwissHutsSustainabilityPage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <SectionLabel center>Strategic Framework</SectionLabel>
-            <SectionHeading center className="mb-4">Our 4 Pillars of Eco-Hospitality</SectionHeading>
+            <SectionHeading center className="mb-4">Our 4 Pillars of Eco Hospitality</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
               Proven environmental and social responsibility protocols embedded in all our properties.
             </p>
@@ -226,7 +226,7 @@ export default function SwissHutsSustainabilityPage() {
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#C5A059]">
-                STAY IN AN ECO-CERTIFIED MOUNTAIN CHALET
+                STAY IN AN ECO CERTIFIED MOUNTAIN CHALET
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.slate }}>
                 Experience Responsible Travel Without Compromise
@@ -242,7 +242,7 @@ export default function SwissHutsSustainabilityPage() {
                 className="flex-1 lg:flex-none justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white flex items-center gap-2 transition-all duration-300 shadow-md hover:opacity-95 cursor-pointer"
                 style={{ backgroundColor: theme.slate }}
               >
-                <span>Reserve An Eco-Chalet</span>
+                <span>Reserve An Eco Chalet</span>
                 <ArrowRight size={15} />
               </Link>
               <a

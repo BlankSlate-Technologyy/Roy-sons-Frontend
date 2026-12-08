@@ -37,14 +37,14 @@ const VALUES_LIST = [
   {
     label: "Technical Accuracy",
     iconName: "BadgeCheck",
-    desc: "Zero-defect dossier preparation and rigorous peer-reviewed verification before submission to boards.",
-    tag: "Zero-Defect Quality",
+    desc: "Zero defect dossier preparation and rigorous peer reviewed verification before submission to boards.",
+    tag: "Zero Defect Quality",
   },
   {
     label: "Complete Transparency",
     iconName: "Eye",
     desc: "Unfiltered, proactive visibility into audit findings, filing milestones, and authority evaluations.",
-    tag: "Real-Time Tracking",
+    tag: "Real Time Tracking",
   },
 ];
 

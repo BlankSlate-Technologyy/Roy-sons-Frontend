@@ -36,16 +36,16 @@ const ACCREDITATIONS = [
   {
     code: "MoH",
     title: "Ministry of Health Clearances",
-    subtitle: "Cross-Border Commercial Trade",
+    subtitle: "Cross Border Commercial Trade",
     icon: Globe2,
     badge: "International",
   },
   {
     code: "GMP GAP",
-    title: "Facility Pre-Audit Checks",
+    title: "Facility Pre Audit Checks",
     subtitle: "Inspection Readiness Systems",
     icon: Building2,
-    badge: "Zero-Defect",
+    badge: "Zero Defect",
   },
 ];
 
@@ -64,7 +64,7 @@ export default function TrustedBy() {
           </div>
           <div className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>100% Audit-Ready Methodologies</span>
+            <span>100% Audit Ready Methodologies</span>
           </div>
         </div>
 

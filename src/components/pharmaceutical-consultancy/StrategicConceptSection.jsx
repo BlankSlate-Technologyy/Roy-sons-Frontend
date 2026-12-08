@@ -83,7 +83,7 @@ export default function StrategicConceptSection({ onConsultationClick }) {
             <span>INTEGRATED STRATEGIC PLATFORM</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight text-neutral-950 mb-4 font-serif">
-            End-to-End Pharmaceutical &amp; Regulatory Consultancy
+            End to End Pharmaceutical &amp; Regulatory Consultancy
           </h2>
           <p className="text-xl sm:text-2xl font-bold text-[#0a7a8c] uppercase tracking-wide mb-4 font-serif">
             From Concept to Compliance
@@ -148,7 +148,7 @@ export default function StrategicConceptSection({ onConsultationClick }) {
               Multidisciplinary Integration
             </span>
             <h3 className="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-2 font-serif">
-              Single-Source Coordination for Complex Life Sciences Projects
+              Single Source Coordination for Complex Life Sciences Projects
             </h3>
             <p className="text-sm sm:text-base text-neutral-200 leading-relaxed font-normal">
               Eliminate friction between separate architectural planners, HVAC contractors, quality consultants, and regulatory agents. ROYSONS aligns all technical streams under one cohesive roadmap.

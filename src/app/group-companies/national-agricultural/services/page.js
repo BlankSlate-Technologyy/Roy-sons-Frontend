@@ -59,7 +59,7 @@ export default function NationalAgriculturalServicesPage() {
               </h1>
 
               <p className="text-[15px] sm:text-lg font-normal leading-relaxed mb-6 max-w-2xl" style={{ color: theme.textMuted }}>
-                From precision farm mechanization and solar drip irrigation to high-yield dairy genetics, crop biotechnology, and corporate farm feasibility, National Agricultural Corporation provides end-to-end expertise across the value chain.
+                From precision farm mechanization and solar drip irrigation to high yield dairy genetics, crop biotechnology, and corporate farm feasibility, National Agricultural Corporation provides end to end expertise across the value chain.
               </p>
 
               <div className="flex flex-wrap items-center gap-3.5">
@@ -143,7 +143,7 @@ export default function NationalAgriculturalServicesPage() {
             <SectionLabel center>Comprehensive Portfolio</SectionLabel>
             <SectionHeading center className="mb-2.5">Our 6 Core Agribusiness Services</SectionHeading>
             <p className="text-[15px] sm:text-base font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-              High-performance farm technologies, crop genetics, smart irrigation, and livestock infrastructure engineered for commercial yields.
+              High performance farm technologies, crop genetics, smart irrigation, and livestock infrastructure engineered for commercial yields.
             </p>
 
             {/* Live Search */}

@@ -43,7 +43,7 @@ const HERO_SLIDES = [
     image: "/images/pakconsult/hero_1.jpg",
     tag: "Strategic Corporate & Public Policy",
     title: "Institutional Advisory & Strategic Governance",
-    desc: "Guiding sovereign programs, corporate boards, and capital sponsors with empirical analysis, financial engineering, and FIDIC-compliant project oversight across Pakistan.",
+    desc: "Guiding sovereign programs, corporate boards, and capital sponsors with empirical analysis, financial engineering, and FIDIC compliant project oversight across Pakistan.",
     href: "/group-companies/pakistan-consultancy/services",
     cta: "Explore Practice Areas",
   },
@@ -52,7 +52,7 @@ const HERO_SLIDES = [
     image: "/images/pakconsult/hero_2.jpg",
     tag: "National Infrastructure & Mobility",
     title: "Engineering Viability for Landmark Infrastructure",
-    desc: "From transport corridors and bridges to urban logistics—delivering end-to-end techno-economic feasibilities, master planning, and construction governance.",
+    desc: "From transport corridors and bridges to urban logistics, delivering end to end techno economic feasibilities, master planning, and construction governance.",
     href: "/group-companies/pakistan-consultancy/projects",
     cta: "View Infrastructure Projects",
   },
@@ -61,7 +61,7 @@ const HERO_SLIDES = [
     image: "/images/pakconsult/hero_3.jpg",
     tag: "Renewable Energy & Climate Transition",
     title: "Pioneering Sustainable Energy & Climate Resilience",
-    desc: "Empowering clean power transitions, hydrological risk modeling, and ESG-aligned infrastructure frameworks for enduring sustainability and economic viability.",
+    desc: "Empowering clean power transitions, hydrological risk modeling, and ESG aligned infrastructure frameworks for enduring sustainability and economic viability.",
     href: "/group-companies/pakistan-consultancy/sustainability",
     cta: "Discover Sustainability",
   },
@@ -79,7 +79,7 @@ const HERO_SLIDES = [
     image: "/images/pakconsult/hero_5.jpg",
     tag: "Industrial & Urban Development",
     title: "Transforming Industrial Ecosystems & Urban Hubs",
-    desc: "Master planning Special Economic Zones (SEZs), smart cities, and commercial complexes with 20-year viability forecasting and institutional PMO execution.",
+    desc: "Master planning Special Economic Zones (SEZs), smart cities, and commercial complexes with 20 year viability forecasting and institutional PMO execution.",
     href: "/group-companies/pakistan-consultancy/contact",
     cta: "Consult Senior Partner",
   },
@@ -104,8 +104,8 @@ const SERVICES = [
   },
   {
     icon: FileSearch,
-    title: "Techno-Economic Feasibility Studies",
-    desc: "Comprehensive market demand sizing, technical viability modeling, 20-year NPV/IRR evaluations, and PC-I / PC-II preparation.",
+    title: "Techno Economic Feasibility Studies",
+    desc: "Comprehensive market demand sizing, technical viability modeling, 20 year NPV/IRR evaluations, and PC I / PC II preparation.",
     href: "/group-companies/pakistan-consultancy/services#feasibility",
     img: "/images/pakconsult/service_feasibility.jpg",
     tag: "Bankable Feasibility",
@@ -121,7 +121,7 @@ const SERVICES = [
   {
     icon: PiggyBank,
     title: "Investment Structuring & PPP Advisory",
-    desc: "Structuring Build-Operate-Transfer (BOT) concessions, Viability Gap Funding (VGF), and bankable transaction models for sponsors.",
+    desc: "Structuring Build Operate Transfer (BOT) concessions, Viability Gap Funding (VGF), and bankable transaction models for sponsors.",
     href: "/group-companies/pakistan-consultancy/services#investment",
     img: "/images/pakconsult/service_investment.jpg",
     tag: "Transaction Advisory",
@@ -129,7 +129,7 @@ const SERVICES = [
   {
     icon: HardHat,
     title: "Infrastructure & Engineering Advisory",
-    desc: "Technical due diligence, civil master planning, design validation, contractor pre-qualification, and independent engineer supervision.",
+    desc: "Technical due diligence, civil master planning, design validation, contractor pre qualification, and independent engineer supervision.",
     href: "/group-companies/pakistan-consultancy/services#infrastructure",
     img: "/images/pakconsult/service_infrastructure.jpg",
     tag: "Civil & Transport",
@@ -153,7 +153,7 @@ const SERVICES = [
   {
     icon: Building2,
     title: "Industrial & Special Economic Zones (SEZ)",
-    desc: "Full-scale industrial estate master planning, utility demand forecasting, cluster competitiveness analysis, and SEZ regulatory approvals.",
+    desc: "Full scale industrial estate master planning, utility demand forecasting, cluster competitiveness analysis, and SEZ regulatory approvals.",
     href: "/group-companies/pakistan-consultancy/services#development",
     img: "/images/pakconsult/service_development_planning.jpg",
     tag: "SEZ & Industrial",
@@ -164,7 +164,7 @@ const SOLUTIONS_PREVIEW = [
   {
     name: "National Highway & Transport PPP Suite",
     tag: "Transport Concessions",
-    desc: "End-to-end BOT transaction structuring, traffic demand forecasting, toll elasticity analysis, and FIDIC contract drafting.",
+    desc: "End to end BOT transaction structuring, traffic demand forecasting, toll elasticity analysis, and FIDIC contract drafting.",
     img: "/images/pakconsult/project_transport.jpg",
   },
   {
@@ -184,24 +184,24 @@ const SOLUTIONS_PREVIEW = [
 const PROCESS_STEPS = [
   { num: "01", title: "Discovery & Scope Alignment", desc: "Aligning with institutional objectives, statutory PPRA/FIDIC mandates, and defining empirical baseline parameters." },
   { num: "02", title: "Field Surveys & Empirical Modeling", desc: "Executing site surveys, market demand regressions, geological testing, and financial DCF valuation matrices." },
-  { num: "03", title: "Feasibility & Bankable Structuring", desc: "Drafting bankable techno-economic feasibility reports, risk allocation frameworks, and investor-ready transaction models." },
+  { num: "03", title: "Feasibility & Bankable Structuring", desc: "Drafting bankable techno economic feasibility reports, risk allocation frameworks, and investor ready transaction models." },
   { num: "04", title: "Tender Governance & Procurement", desc: "Drafting transparent RFPs, evaluating contractor bids under PPRA rules, and negotiating EPC/FIDIC concession agreements." },
-  { num: "05", title: "PMO Oversight & Quality Control", desc: "Deploying independent supervisory engineers, monitoring real-time earned value telemetry, and eliminating milestone delays." },
-  { num: "06", title: "Commissioning & Impact Review", desc: "Conducting project close-out audits, post-commissioning performance reviews, and long-term asset management advisory." },
+  { num: "05", title: "PMO Oversight & Quality Control", desc: "Deploying independent supervisory engineers, monitoring real time earned value telemetry, and eliminating milestone delays." },
+  { num: "06", title: "Commissioning & Impact Review", desc: "Conducting project close out audits, post commissioning performance reviews, and long term asset management advisory." },
 ];
 
 const FAQS = [
   {
     q: "What international standards do Pakistan Consultancy Services studies adhere to?",
-    a: "Our techno-economic feasibilities and engineering advisory comply with guidelines set forth by the World Bank, Asian Development Bank (ADB), Planning Commission of Pakistan (PC-I and PC-II benchmarks), and FIDIC suite of contracts.",
+    a: "Our techno economic feasibilities and engineering advisory comply with guidelines set forth by the World Bank, Asian Development Bank (ADB), Planning Commission of Pakistan (PC I and PC II benchmarks), and FIDIC suite of contracts.",
   },
   {
     q: "Can you assist government agencies and private sponsors with PPP concessions?",
-    a: "Yes. We specialize in Public-Private Partnership (PPP) concessions including Build-Operate-Transfer (BOT), DBFOM, and Viability Gap Funding (VGF) structures with full financial modeling and investor documentation.",
+    a: "Yes. We specialize in Public Private Partnership (PPP) concessions including Build Operate Transfer (BOT), DBFOM, and Viability Gap Funding (VGF) structures with full financial modeling and investor documentation.",
   },
   {
     q: "How does Pakistan Consultancy Services ensure PPRA procurement compliance?",
-    a: "Our team drafts rigorous, audit-proof Request for Proposals (RFP), contractor pre-qualification criteria, and objective bid evaluation scoring systems in strict compliance with federal and provincial PPRA regulations.",
+    a: "Our team drafts rigorous, audit proof Request for Proposals (RFP), contractor pre qualification criteria, and objective bid evaluation scoring systems in strict compliance with federal and provincial PPRA regulations.",
   },
   {
     q: "What is your typical Project Management Office (PMO) engagement model?",
@@ -404,11 +404,11 @@ export default function PakConsultHomePage() {
             <div className="lg:col-span-6 flex flex-col justify-center">
               <SectionLabel>About Our Practice</SectionLabel>
               <SectionHeading className="mb-4">
-                Strategic Consulting Engineered for Real-World Execution
+                Strategic Consulting Engineered for Real World Execution
               </SectionHeading>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-6 font-normal">
-                Pakistan Consultancy Services delivers high-impact management consulting, techno-economic feasibility studies, PPP transaction structuring, and turnkey Project Management Office (PMO) governance. We bridge the gap between grand strategic vision and bankable, compliant execution across Pakistan&apos;s industrial and infrastructure landscape.
+                Pakistan Consultancy Services delivers high impact management consulting, techno economic feasibility studies, PPP transaction structuring, and turnkey Project Management Office (PMO) governance. We bridge the gap between grand strategic vision and bankable, compliant execution across Pakistan&apos;s industrial and infrastructure landscape.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8">
@@ -426,7 +426,7 @@ export default function PakConsultHomePage() {
                 </div>
                 <div className="flex items-center gap-3 p-3.5 rounded-lg border border-slate-200 bg-slate-50">
                   <CheckCircle2 size={18} className="text-[#0D7C85] flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-slate-800">Multi-City Senior Partner Access</span>
+                  <span className="text-xs sm:text-sm font-bold text-slate-800">Multi City Senior Partner Access</span>
                 </div>
               </div>
 
@@ -588,10 +588,10 @@ export default function PakConsultHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
             <SectionLabel center>Disciplined Methodology</SectionLabel>
             <SectionHeading center className="mb-3">
-              The 6-Stage Advisory Lifecycle
+              The 6 Stage Advisory Lifecycle
             </SectionHeading>
             <p className="text-sm sm:text-base text-slate-600 font-normal">
-              A structured, audit-proof delivery framework ensuring every study, transaction, and program conforms to international standards.
+              A structured, audit proof delivery framework ensuring every study, transaction, and program conforms to international standards.
             </p>
           </div>
 

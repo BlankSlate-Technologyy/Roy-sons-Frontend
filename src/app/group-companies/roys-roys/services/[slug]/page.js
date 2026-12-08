@@ -161,7 +161,7 @@ export default function ServiceDetailPage({ params }) {
 
                 <div className="absolute top-4 left-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-[#061426]/90 backdrop-blur-md border border-white/20 text-xs font-bold text-white shadow-lg">
                   <Award size={14} className="text-[#d4af37]" />
-                  <span>Grade-A Engineering Spec</span>
+                  <span>Grade A Engineering Spec</span>
                 </div>
 
                 <div className="absolute bottom-4 inset-x-4 p-4 rounded-xl sm:rounded-2xl bg-[#061426]/90 backdrop-blur-md border border-white/20 shadow-2xl">
@@ -305,7 +305,7 @@ export default function ServiceDetailPage({ params }) {
           <SectionHeading
             eyebrow="SPECIALIZED CAPABILITIES"
             title={`Core Pillars of ${service.title}`}
-            subtitle="Tailored engineering, state-of-the-art technologies, and international standard execution."
+            subtitle="Tailored engineering, state of the art technologies, and international standard execution."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -378,7 +378,7 @@ export default function ServiceDetailPage({ params }) {
         <div className="mx-auto max-w-screen-xl">
           <SectionHeading
             eyebrow="EXECUTION METHODOLOGY"
-            title="Structured 4-Step Project Delivery"
+            title="Structured 4 Step Project Delivery"
             subtitle="From initial clinical consultation and architectural planning to installation, calibration, and lifetime support."
           />
 

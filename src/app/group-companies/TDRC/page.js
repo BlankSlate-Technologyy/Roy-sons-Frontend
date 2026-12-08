@@ -34,15 +34,15 @@ import { TDRCTeamSection } from "./components/TDRCTeamSection";
 const HERO_SLIDES = [
   {
     image: "/images/tdrc/hero_thal_agroforestry.jpg",
-    tag: "Thal Desert Agro-Forestry",
-    title: "Agro-Forestry Shelterbelts & Sand Dune Stabilization",
-    desc: "Organized rows of drought-resistant acacia and moringa halting desertification across Punjab, Pakistan.",
+    tag: "Thal Desert Agro Forestry",
+    title: "Agro Forestry Shelterbelts & Sand Dune Stabilization",
+    desc: "Organized rows of drought resistant acacia and moringa halting desertification across Punjab, Pakistan.",
   },
   {
     image: "/images/tdrc/hero_field_sampling.jpg",
     tag: "Field Ecological Research",
     title: "Empirical Soil, Botanical & Environmental Sampling",
-    desc: "Multidisciplinary scientific teams conducting in-situ baseline surveys with GIS telemetry.",
+    desc: "Multidisciplinary scientific teams conducting in situ baseline surveys with GIS telemetry.",
   },
   {
     image: "/images/tdrc/hero_aquifer_telemetry.jpg",
@@ -53,7 +53,7 @@ const HERO_SLIDES = [
   {
     image: "/images/tdrc/hero_solar_drip.jpg",
     tag: "Climate Resilience",
-    title: "Solar-Powered Micro-Irrigation & Farmer Empowerment",
+    title: "Solar Powered Micro Irrigation & Farmer Empowerment",
     desc: "Sustainable development initiatives strengthening rural agrarian livelihoods against climate shocks.",
   },
 ];
@@ -84,13 +84,13 @@ const SERVICES = [
   {
     icon: Sprout,
     title: "Climate Adaptation & Greening",
-    desc: "Arid zone agro-forestry shelterbelts, sand dune stabilization, and solar-powered micro-drip irrigation programs.",
+    desc: "Arid zone agro forestry shelterbelts, sand dune stabilization, and solar powered micro drip irrigation programs.",
     href: "/group-companies/TDRC/services#sustainable-development",
     img: "/images/tdrc/home_svc_greening.jpg",
   },
   {
     icon: Scale,
-    title: "Evidence-Based Policy Research",
+    title: "Evidence Based Policy Research",
     desc: "Strategic policy analysis, governance frameworks, and econometric modeling for public ministries and donors.",
     href: "/group-companies/TDRC/services#policy-research",
     img: "/images/tdrc/home_svc_policy.jpg",
@@ -98,14 +98,14 @@ const SERVICES = [
   {
     icon: Users2,
     title: "Social Development & Livelihoods",
-    desc: "Participatory community development, rural women agro-processing cooperatives, and food security initiatives.",
+    desc: "Participatory community development, rural women agro processing cooperatives, and food security initiatives.",
     href: "/group-companies/TDRC/services#social-programs",
     img: "/images/tdrc/home_svc_social.jpg",
   },
   {
     icon: GraduationCap,
     title: "GIS & Remote Sensing Surveys",
-    desc: "Multispectral satellite spatial analysis, drone topographical modeling, and technical capacity-building masterclasses.",
+    desc: "Multispectral satellite spatial analysis, drone topographical modeling, and technical capacity building masterclasses.",
     href: "/group-companies/TDRC/services#capacity-building",
     img: "/images/tdrc/home_svc_gis.jpg",
   },
@@ -113,10 +113,10 @@ const SERVICES = [
 
 const PROGRAMS_PREVIEW = [
   {
-    name: "Thal Desert Agro-Forestry & Afforestation",
+    name: "Thal Desert Agro Forestry & Afforestation",
     tag: "Desert Greening",
     serviceParam: "Climate Adaptation & Desert Greening",
-    desc: "50,000+ restored acres planted with drought-hardy acacia and moringa shelterbelts mitigating sand migration.",
+    desc: "50,000+ restored acres planted with drought hardy acacia and moringa shelterbelts mitigating sand migration.",
     img: "/images/tdrc/home_prog_agroforestry.jpg",
   },
   {
@@ -149,7 +149,7 @@ const PROCESS_STEPS = [
   {
     num: "03",
     title: "Laboratory & Spatial Analysis",
-    desc: "Executing analytical soil chemistry testing, satellite multi-spectral indexing, and econometric modeling.",
+    desc: "Executing analytical soil chemistry testing, satellite multi spectral indexing, and econometric modeling.",
   },
   {
     num: "04",
@@ -164,18 +164,18 @@ const PROCESS_STEPS = [
   {
     num: "06",
     title: "Continuous Telemetry & Impact",
-    desc: "Long-term hydrological telemetry, carbon offset verification, and post-project ecological monitoring.",
+    desc: "Long term hydrological telemetry, carbon offset verification, and post project ecological monitoring.",
   },
 ];
 
 const FAQS = [
   {
     q: "What types of environmental studies does TDRC conduct?",
-    a: "TDRC conducts full-scope Environmental Impact Assessments (EIA), Initial Environmental Examinations (IEE), Environmental Management Plans (EMP), baseline ecological surveys, and social impact assessments certified under provincial EPA guidelines.",
+    a: "TDRC conducts full scope Environmental Impact Assessments (EIA), Initial Environmental Examinations (IEE), Environmental Management Plans (EMP), baseline ecological surveys, and social impact assessments certified under provincial EPA guidelines.",
   },
   {
     q: "Can TDRC provide GIS mapping and drone aerial surveys?",
-    a: "Yes. Our geospatial laboratory utilizes high-resolution multi-spectral satellite imagery, RTK-equipped aerial surveying drones, and GIS digital elevation models (DEM) for flood mapping, crop health indices, and urban planning.",
+    a: "Yes. Our geospatial laboratory utilizes high resolution multi spectral satellite imagery, RTK equipped aerial surveying drones, and GIS digital elevation models (DEM) for flood mapping, crop health indices, and urban planning.",
   },
   {
     q: "How does TDRC support government policymaking and international donors?",
@@ -233,7 +233,7 @@ export default function TDRCHomePage() {
               >
                 Thal Development &amp; Research.{" "}
                 <span style={{ color: theme.primaryDark }}>
-                  Evidence-Based Science.
+                  Evidence Based Science.
                 </span>
               </h1>
 
@@ -445,11 +445,11 @@ export default function TDRCHomePage() {
                 style={{ color: theme.textMuted }}
               >
                 Thal Development &amp; Research Centre (TDRC) generates
-                high-impact scientific research, ecological restoration
-                frameworks, and evidence-based policy solutions. Combining
-                advanced laboratory analytics, GIS mapping, and participatory
-                community action, we protect natural resources while uplifting
-                regional livelihoods.
+ high impact scientific research, ecological restoration
+ frameworks, and evidence based policy solutions. Combining
+ advanced laboratory analytics, GIS mapping, and participatory
+ community action, we protect natural resources while uplifting
+ regional livelihoods.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
@@ -668,7 +668,7 @@ export default function TDRCHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
             <SectionLabel center>Disciplined Protocol</SectionLabel>
             <SectionHeading center className="mb-3">
-              6-Stage Scientific Research Lifecycle
+              6 Stage Scientific Research Lifecycle
             </SectionHeading>
             <p
               className="text-[16px] sm:text-[17px] font-medium leading-relaxed"

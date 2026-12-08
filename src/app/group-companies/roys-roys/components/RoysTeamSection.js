@@ -23,7 +23,7 @@ export const ROYS_LEADERSHIP_TEAM = [
     badge: "Public Health & ESG",
     location: "Lahore & Nationwide",
     image: "/logos/ijaz.jpeg",
-    bio: "Directing philanthropic healthcare outreach, community hospital partnerships, ethical governance, and maternal-child public health initiatives across Pakistan.",
+    bio: "Directing philanthropic healthcare outreach, community hospital partnerships, ethical governance, and maternal child public health initiatives across Pakistan.",
     specialties: ["Public Health Impact", "Governance & ESG", "Trust Hospitals"],
   },
   {
@@ -33,7 +33,7 @@ export const ROYS_LEADERSHIP_TEAM = [
     badge: "Board of Directors",
     location: "Lahore · Islamabad · GCC",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    bio: "Overseeing international medical equipment procurement, turnkey hospital EPC delivery, global cold-chain logistics, and cross-border institutional expansion across MENA and South Asia.",
+    bio: "Overseeing international medical equipment procurement, turnkey hospital EPC delivery, global cold chain logistics, and cross border institutional expansion across MENA and South Asia.",
     specialties: ["Turnkey EPC Delivery", "Global Supply Chain", "Defense Healthcare"],
   },
   {

@@ -73,17 +73,17 @@ export const FOOTER_MINERALS = [
 ];
 
 export const MINERALS_LIST = [
-  { slug: "copper-cu", name: "Copper (Cu)", desc: "Porphyry copper concentrate & cathode sheets from the Chagai belt", grade: "28–32% Concentrate", img: "/mine copper.png", tag: "Industrial Base Metals" },
-  { slug: "gold-au", name: "Gold (Au)", desc: "High-purity raw ore & certified doré bullion from Tethyan veins", grade: "99.4% Purity", img: "/mine gold.png", tag: "Precious Metals" },
-  { slug: "himalayan-pink-salt-nacl", name: "Himalayan Pink Salt", desc: "World-renowned Khewra & Salt Range crystalline rock salt", grade: "98%+ NaCl Purity", img: "/national-mines/mineral-pink-salt.png", tag: "Evaporite Minerals" },
-  { slug: "iron-ore-fe", name: "Iron Ore (Fe)", desc: "Magnetite & hematite lumps from Chiniot & Kalabagh reserves", grade: "62–65% Fe Content", img: "/national-mines/mineral-iron-ore.png", tag: "Ferrous Minerals" },
+  { slug: "copper-cu", name: "Copper (Cu)", desc: "Porphyry copper concentrate & cathode sheets from the Chagai belt", grade: "28 to 32% Concentrate", img: "/mine copper.png", tag: "Industrial Base Metals" },
+  { slug: "gold-au", name: "Gold (Au)", desc: "High purity raw ore & certified doré bullion from Tethyan veins", grade: "99.4% Purity", img: "/mine gold.png", tag: "Precious Metals" },
+  { slug: "himalayan-pink-salt-nacl", name: "Himalayan Pink Salt", desc: "World renowned Khewra & Salt Range crystalline rock salt", grade: "98%+ NaCl Purity", img: "/national-mines/mineral-pink-salt.png", tag: "Evaporite Minerals" },
+  { slug: "iron-ore-fe", name: "Iron Ore (Fe)", desc: "Magnetite & hematite lumps from Chiniot & Kalabagh reserves", grade: "62 to 65% Fe Content", img: "/national-mines/mineral-iron-ore.png", tag: "Ferrous Minerals" },
   { slug: "coal-anthracite-bituminous", name: "Coal", desc: "Thar lignite, Salt Range bituminous & thermal steam coal", grade: "6,200+ kcal/kg", img: "/national-mines/mineral-coal.png", tag: "Energy Resources" },
-  { slug: "chromite-cr2o3", name: "Chromite (Cr2O3)", desc: "High Cr:Fe metallurgical ore from Muslim Bagh ophiolites", grade: "46–48% Cr2O3", img: "/national-mines/mineral-chromite.png", tag: "Strategic Minerals" },
-  { slug: "limestone-caco3", name: "Limestone (CaCO3)", desc: "High-calcium Margalla & Salt Range limestone for cement & flux", grade: "94%+ CaCO3", img: "/national-mines/mineral-limestone.png", tag: "Construction Materials" },
+  { slug: "chromite-cr2o3", name: "Chromite (Cr2O3)", desc: "High Cr:Fe metallurgical ore from Muslim Bagh ophiolites", grade: "46 to 48% Cr2O3", img: "/national-mines/mineral-chromite.png", tag: "Strategic Minerals" },
+  { slug: "limestone-caco3", name: "Limestone (CaCO3)", desc: "High calcium Margalla & Salt Range limestone for cement & flux", grade: "94%+ CaCO3", img: "/national-mines/mineral-limestone.png", tag: "Construction Materials" },
   { slug: "gypsum-caso4", name: "Gypsum (CaSO4)", desc: "Natural crystalline Daudkhel & Kohat gypsum for plaster & cement", grade: "92%+ Purity", img: "/national-mines/mineral-gypsum.png", tag: "Industrial Minerals" },
-  { slug: "marble-and-onyx", name: "Marble & Green Onyx", desc: "Translucent Chagai jade green onyx & Ziarat architectural stone", grade: "Grade-A Export", img: "/national-mines/mineral-marble-onyx.png", tag: "Architectural Stones" },
-  { slug: "granite-dimensional-stone", name: "Granite", desc: "Heavy-duty Nagar Parkar & Mansehra igneous granite blocks", grade: "Export Quality", img: "/national-mines/mineral-granite.png", tag: "Architectural Stones" },
-  { slug: "silica-sand-sio2", name: "Silica Sand (SiO2)", desc: "Low-iron double-washed Mianwali sand for solar glass & foundry", grade: "99.2% SiO2", img: "/national-mines/mineral-silica-sand.png", tag: "Industrial Minerals" },
+  { slug: "marble-and-onyx", name: "Marble & Green Onyx", desc: "Translucent Chagai jade green onyx & Ziarat architectural stone", grade: "Grade A Export", img: "/national-mines/mineral-marble-onyx.png", tag: "Architectural Stones" },
+  { slug: "granite-dimensional-stone", name: "Granite", desc: "Heavy duty Nagar Parkar & Mansehra igneous granite blocks", grade: "Export Quality", img: "/national-mines/mineral-granite.png", tag: "Architectural Stones" },
+  { slug: "silica-sand-sio2", name: "Silica Sand (SiO2)", desc: "Low iron double washed Mianwali sand for solar glass & foundry", grade: "99.2% SiO2", img: "/national-mines/mineral-silica-sand.png", tag: "Industrial Minerals" },
 ];
 
 export const MINING_LEADERSHIP_TEAM = [
@@ -93,17 +93,17 @@ export const MINING_LEADERSHIP_TEAM = [
     badge: "Executive Governance",
     credentials: "Founder, Roy & Sons Group",
     image: "/logos/chairman.jpeg",
-    bio: "Steering sovereign mineral concessions, international joint ventures, and SIFC-aligned mining investments across Balochistan, Punjab, and Sindh with over 25 years of industrial leadership.",
+    bio: "Steering sovereign mineral concessions, international joint ventures, and SIFC aligned mining investments across Balochistan, Punjab, and Sindh with over 25 years of industrial leadership.",
     tags: ["Sovereign Concessions", "SIFC Alliances", "Corporate Vision"],
   },
   {
     name: "Hesham Sultan Ijaz",
     role: "Executive Director, Concessions & Global Trade",
     badge: "Commercial & Export",
-    credentials: "Global Off-Take & Port Logistics",
+    credentials: "Global Off Take & Port Logistics",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    bio: "Directing commercial mineral off-take agreements, Gwadar and Karachi port export operations, institutional financing, and strategic partnerships with global metallurgical smelters.",
-    tags: ["FOB/CIF Off-Take", "Port Logistics", "Joint Ventures"],
+    bio: "Directing commercial mineral off take agreements, Gwadar and Karachi port export operations, institutional financing, and strategic partnerships with global metallurgical smelters.",
+    tags: ["FOB/CIF Off Take", "Port Logistics", "Joint Ventures"],
   },
   {
     name: "Dr. Ahsan Sardar",
@@ -111,7 +111,7 @@ export const MINING_LEADERSHIP_TEAM = [
     badge: "Board of Directors",
     credentials: "LCCI Executive · Strategic Alliances",
     image: "/logos/ashan sardar.jpeg",
-    bio: "Leading federal and provincial regulatory alignment, institutional chambers liaison, ESG governance compliance, and industrial supply-chain integration across Pakistan's mineral belts.",
+    bio: "Leading federal and provincial regulatory alignment, institutional chambers liaison, ESG governance compliance, and industrial supply chain integration across Pakistan's mineral belts.",
     tags: ["Regulatory Affairs", "ESG Governance", "Industrial Growth"],
   },
   {
@@ -120,8 +120,8 @@ export const MINING_LEADERSHIP_TEAM = [
     badge: "Chief Operations Lead",
     credentials: "PE Mining · ISO 45001 Lead",
     image: "/team/project_engineer.jpg",
-    bio: "Overseeing open-pit blast engineering, JORC-aligned geological core exploration, froth flotation metallurgy, dry-stack tailings, and 92% closed-loop process water conservation.",
-    tags: ["Open-Pit Engineering", "Beneficiation", "Zero-Harm Safety"],
+    bio: "Overseeing open pit blast engineering, JORC aligned geological core exploration, froth flotation metallurgy, dry stack tailings, and 92% closed loop process water conservation.",
+    tags: ["Open Pit Engineering", "Beneficiation", "Zero Harm Safety"],
   },
 ];
 
@@ -176,7 +176,7 @@ export function NationalMinesTeamSection({
                 <div className="mine-img-wrapper relative h-72 sm:h-[300px] w-full bg-slate-900">
                   <Image
                     src={member.image}
-                    alt={`${member.name} — ${member.role}`}
+                    alt={`${member.name} · ${member.role}`}
                     fill
                     className="object-cover object-top"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -527,7 +527,7 @@ export function NationalMinesFooter() {
               </div>
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-semibold bg-slate-50" style={{ borderColor: theme.border, color: theme.forestGreen }}>
                 <HardHat size={14} style={{ color: theme.forestGreen }} />
-                <span>ISO 45001 Zero-Harm</span>
+                <span>ISO 45001 Zero Harm</span>
               </div>
             </div>
           </div>

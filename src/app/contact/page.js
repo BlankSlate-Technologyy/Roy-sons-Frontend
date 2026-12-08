@@ -164,9 +164,9 @@ export default function ContactPage() {
                   Business Hours
                 </h4>
                 <div className="text-[15.5px] sm:text-[16.5px] text-neutral-700 leading-relaxed space-y-1">
-                  <p>Monday - Friday</p>
-                  <p className="font-bold text-[#042E3A]">9:00 AM - 6:00 PM</p>
-                  <p>Saturday - 9:00 AM - 1:00 PM</p>
+                  <p>Monday to Friday</p>
+                  <p className="font-bold text-[#042E3A]">9:00 AM to 6:00 PM</p>
+                  <p>Saturday · 9:00 AM to 1:00 PM</p>
                   <p className="text-neutral-400">(Sunday Closed)</p>
                 </div>
               </div>

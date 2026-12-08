@@ -36,7 +36,7 @@ import { FOOD_LISTINGS } from "../walton-food-data";
 const CATEGORIES = [
   "All",
   "IQF Frozen Foods",
-  "Ready-to-Eat Retort Meals",
+  "Ready to Eat Retort Meals",
   "Dairy & UHT Line",
   "Beverages & Purees",
   "Grains & Flours",
@@ -48,33 +48,33 @@ const CATEGORIES = [
 
 const PRODUCT_SUITES = [
   {
-    name: "Walton Gold Grade-A IQF Crispy French Fries & Frozen Produce",
+    name: "Walton Gold Grade A IQF Crispy French Fries & Frozen Produce",
     category: "IQF Frozen Foods",
     specs: ["Technology: -38°C Cryogenic Individual Quick Freezing (IQF)", "Range: Shoestring & Crinkle Fries, Sweet Peas, Corn & Parathas", "Packaging: 400g / 1kg Retail Barrier Pouches & 10kg Foodservice"],
-    desc: "Flash-frozen at peak harvest to preserve cellular crispness, vibrant natural color, and vitamins with zero added chemical preservatives.",
+    desc: "Flash frozen at peak harvest to preserve cellular crispness, vibrant natural color, and vitamins with zero added chemical preservatives.",
     image: "/waltonfood/listing_french_fries.jpg",
     tag: "IQF Frozen Suite",
   },
   {
-    name: "Walton Chef Gourmet Ready-to-Eat Retort Meals",
-    category: "Ready-to-Eat Retort Meals",
-    specs: ["Recipes: Authentic Biryani, Nihari, Chicken Karahi & Daal", "Shelf-Life: 12-Month Ambient Storage (No Refrigeration Required)", "Safety: Thermal Autoclave Retort Sterilization (F0 > 6.0)"],
-    desc: "Authentic chef-formulated traditional Pakistani and continental meals packaged in shelf-stable multi-barrier retort pouches.",
+    name: "Walton Chef Gourmet Ready to Eat Retort Meals",
+    category: "Ready to Eat Retort Meals",
+    specs: ["Recipes: Authentic Biryani, Nihari, Chicken Karahi & Daal", "Shelf Life: 12 Month Ambient Storage (No Refrigeration Required)", "Safety: Thermal Autoclave Retort Sterilization (F0 > 6.0)"],
+    desc: "Authentic chef formulated traditional Pakistani and continental meals packaged in shelf stable multi barrier retort pouches.",
     image: "/waltonfood/listing_retort_biryani.jpg",
     tag: "Retort Ready Meals",
   },
   {
     name: "Walton Dairy UHT Pasteurized Milk & Cultured Dairy Line",
     category: "Dairy & UHT Line",
-    specs: ["Processing: 142°C Direct Steam Injection UHT Pasteurization", "Portfolio: Full-Cream Milk, Cultured Butter, Desi Ghee & Mozzarella", "Packaging: 250ml & 1000ml Aseptic Tetra-Brik Cartons"],
-    desc: "Pure, wholesome dairy sourced from disease-free modern farms, processed under sterile conditions for long ambient shelf stability.",
+    specs: ["Processing: 142°C Direct Steam Injection UHT Pasteurization", "Portfolio: Full Cream Milk, Cultured Butter, Desi Ghee & Mozzarella", "Packaging: 250ml & 1000ml Aseptic Tetra Brik Cartons"],
+    desc: "Pure, wholesome dairy sourced from disease free modern farms, processed under sterile conditions for long ambient shelf stability.",
     image: "/waltonfood/listing_uht_milk.jpg",
     tag: "UHT Dairy Suite",
   },
   {
-    name: "Walton Heritage Artisan Bakery & High-Fiber Confectionery",
+    name: "Walton Heritage Artisan Bakery & High Fiber Confectionery",
     category: "Bakery & Snacks",
-    specs: ["Products: Whole-Wheat Digestive Biscuits, Honey Rusk & Wafers", "Standards: Non-Hydrogenated Vegetable Fats & Fortified Flour", "Export: Moisture-Proof OPP Flow Wrap & Protective Tins"],
+    specs: ["Products: Whole Wheat Digestive Biscuits, Honey Rusk & Wafers", "Standards: Non Hydrogenated Vegetable Fats & Fortified Flour", "Export: Moisture Proof OPP Flow Wrap & Protective Tins"],
     desc: "Artisanal biscuits, crunchy rusk, and confectionery produced on automated continuous tunnel oven baking lines.",
     image: "/waltonfood/listing_bakery_cookies.jpg",
     tag: "Bakery & Biscuits",
@@ -82,15 +82,15 @@ const PRODUCT_SUITES = [
   {
     name: "Walton Orchard 100% Natural Fruit Pulps, Juices & Purees",
     category: "Beverages & Purees",
-    specs: ["Varieties: Aseptic Chaunsa Mango Pulp, Kinnow Mandarin & Guava", "Purity: 100% Natural Real Fruit Pulp Sourced From Audited Orchards", "Bottling: 215kg Steel Aseptic Drums & Cold-Aseptic Retail Tetra"],
-    desc: "Refreshing, vitamin-rich fruit purees and natural nectars processed with gentle flash pasteurization preserving authentic aromas.",
+    specs: ["Varieties: Aseptic Chaunsa Mango Pulp, Kinnow Mandarin & Guava", "Purity: 100% Natural Real Fruit Pulp Sourced From Audited Orchards", "Bottling: 215kg Steel Aseptic Drums & Cold Aseptic Retail Tetra"],
+    desc: "Refreshing, vitamin rich fruit purees and natural nectars processed with gentle flash pasteurization preserving authentic aromas.",
     image: "/waltonfood/listing_fruit_juice.jpg",
     tag: "Orchard Juices & Purees",
   },
   {
     name: "Walton Spice Culinary Sauces, Tomato Pastes & Condiments",
     category: "Sauces & Condiments",
-    specs: ["Range: Rich Tomato Ketchup, Chili Garlic, Mustard & Pickles", "Quality: 28-30° Brix Cold-Break Paste with Zero Artificial Dyes", "Form: Ergonomic Squeeze PET Bottles & 4kg Foodservice Tubs"],
+    specs: ["Range: Rich Tomato Ketchup, Chili Garlic, Mustard & Pickles", "Quality: 28 to 30° Brix Cold Break Paste with Zero Artificial Dyes", "Form: Ergonomic Squeeze PET Bottles & 4kg Foodservice Tubs"],
     desc: "Gourmet condiments, dipping sauces, and seasonings formulated for retail consumers, restaurant chains, and institutional kitchens.",
     image: "/waltonfood/listing_culinary_sauces.jpg",
     tag: "Sauces & Condiments",
@@ -101,9 +101,9 @@ const PRODUCT_SUITES = [
     specs: [
       "Origin: Khewra Salt Range Concession, Punjab (SIFC Mining Corridor)",
       "Mineral Profile: 84+ Natural Trace Minerals, 99.2% Pure NaCl Unbleached",
-      "Packaging: Ceramic-Core Grinders, Standup Pouches & 25kg Foodservice Bags",
+      "Packaging: Ceramic Core Grinders, Standup Pouches & 25kg Foodservice Bags",
     ],
-    desc: "100% natural unrefined pink mineral rock salt harvested from Pakistan's Salt Range concessions. Optical sorted and triple de-dusted for global retail supermarkets and bulk food processors.",
+    desc: "100% natural unrefined pink mineral rock salt harvested from Pakistan's Salt Range concessions. Optical sorted and triple de dusted for global retail supermarkets and bulk food processors.",
     image: "/national-mines/mineral-pink-salt.png",
     tag: "Khewra Mineral Salt",
   },
@@ -141,7 +141,7 @@ export default function WaltonFoodSolutionsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Supplying export-grade IQF frozen vegetables, shelf-stable ready-to-eat retort meals, UHT dairy products, premium bakery biscuits, natural fruit juices, and culinary sauces across Pakistan and international export markets.
+              Supplying export grade IQF frozen vegetables, shelf stable ready to eat retort meals, UHT dairy products, premium bakery biscuits, natural fruit juices, and culinary sauces across Pakistan and international export markets.
             </p>
 
             {/* Live Search */}

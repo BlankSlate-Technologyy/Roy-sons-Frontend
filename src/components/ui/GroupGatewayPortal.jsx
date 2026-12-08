@@ -172,7 +172,7 @@ export default function GroupGatewayPortal({ forceOpen = false, onClose }) {
                     Roysons Pvt. Ltd.
                   </h2>
                   <p className="text-xs sm:text-[13px] font-bold uppercase tracking-wider text-cyan-400 mb-4">
-                    Multi-Sector Enterprise &amp; Operations
+                    Multi Sector Enterprise &amp; Operations
                   </p>
 
                   <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed font-normal mb-6">
@@ -304,7 +304,7 @@ export default function GroupGatewayPortal({ forceOpen = false, onClose }) {
                   </p>
 
                   <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed font-normal mb-6">
-                    Our dedicated non-profit philanthropic foundation advancing accessible healthcare, medical equipment grants, free surgical aid, educational development, and sustainable social impact.
+                    Our dedicated non profit philanthropic foundation advancing accessible healthcare, medical equipment grants, free surgical aid, educational development, and sustainable social impact.
                   </p>
 
                   {/* Key Highlights */}

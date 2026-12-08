@@ -33,7 +33,7 @@ const ABOUT_STATS = [
   { value: "15+", label: "Years of German\nEngineering Precision", icon: Award },
   { value: "500+", label: "DC Fast Chargers\nDeployed Nationwide", icon: PlugZap },
   { value: "200+", label: "Commercial & Fleet\nEV Projects Delivered", icon: Truck },
-  { value: "100+", label: "PEC-Certified EV &\nPower Engineers", icon: Users2 },
+  { value: "100+", label: "PEC Certified EV &\nPower Engineers", icon: Users2 },
   { value: "99.8%", label: "OCPP Grid Network\nUptime Reliability", icon: ShieldCheck },
 ];
 
@@ -46,20 +46,20 @@ const CORE_VALUES = [
   },
   {
     icon: Zap,
-    title: "Ultra-Fast Dual-Standard Speeds",
-    desc: "Pioneering 60kW–360kW liquid-cooled DC charging stations supporting both European CCS2 and Chinese GB/T connectors across highways and city centers.",
+    title: "Ultra Fast Dual Standard Speeds",
+    desc: "Pioneering 60kW to 360kW liquid cooled DC charging stations supporting both European CCS2 and Chinese GB/T connectors across highways and city centers.",
     badge: "CCS2 & GB/T Native",
   },
   {
     icon: Sun,
     title: "Solar & BESS Grid Resilience",
-    desc: "Direct coupling with bifacial photovoltaic carports and industrial LFP Battery Energy Storage Systems to shield sites from load-shedding and peak tariffs.",
+    desc: "Direct coupling with bifacial photovoltaic carports and industrial LFP Battery Energy Storage Systems to shield sites from load shedding and peak tariffs.",
     badge: "Autonomous Microgrids",
   },
   {
     icon: LineChart,
     title: "Cloud Telemetry & Smart EMS",
-    desc: "OCPP 2.0.1 compliant management software delivering real-time dynamic load balancing, local wallet billing, and predictive remote diagnostics.",
+    desc: "OCPP 2.0.1 compliant management software delivering real time dynamic load balancing, local wallet billing, and predictive remote diagnostics.",
     badge: "OCPP 2.0.1 Certified",
   },
 ];
@@ -68,30 +68,30 @@ const PAKISTAN_POLICY_PILLARS = [
   {
     icon: Landmark,
     region: "Federal Policy & NEECA",
-    title: "NEV Policy 2025–2030 Alignment",
+    title: "NEV Policy 2025 to 2030 Alignment",
     highlight: "30% NEVs by 2030 · 3,000 Public Chargers",
-    desc: "Engineering hardware and turnkey civil builds directly calibrated for Pakistan's National Electric Vehicle Policy targets across 2/3-wheelers, passenger EVs, and heavy transit.",
+    desc: "Engineering hardware and turnkey civil builds directly calibrated for Pakistan's National Electric Vehicle Policy targets across 2/3 wheelers, passenger EVs, and heavy transit.",
   },
   {
     icon: Compass,
     region: "NHA Motorway Corridors",
     title: "M-2, M-3, M-4, M-5 & N-5 Fast Hubs",
-    highlight: "40 Strategic Highway Sites (50–100 km)",
-    desc: "Delivering high-power 180kW–360kW highway forecourt chargers paired with BESS peak buffers at service areas including Bhera, Sukheke, Kallar Kahar, and Sial Mor.",
+    highlight: "40 Strategic Highway Sites (50 to 100 km)",
+    desc: "Delivering high power 180kW to 360kW highway forecourt chargers paired with BESS peak buffers at service areas including Bhera, Sukheke, Kallar Kahar, and Sial Mor.",
   },
   {
     icon: Truck,
     region: "Punjab & Sindh Provinces",
-    title: "E-Bus & Mass Transit Electrification",
-    highlight: "Rs. 40B Punjab EV Rollout · 1,900 E-Buses",
-    desc: "Specialized 240kW dual-gun GB/T bus depot systems serving metropolitan public transport upgrades in Lahore, Rawalpindi, Multan, Gujranwala, Sialkot, and Karachi.",
+    title: "E Bus & Mass Transit Electrification",
+    highlight: "Rs. 40B Punjab EV Rollout · 1,900 E Buses",
+    desc: "Specialized 240kW dual gun GB/T bus depot systems serving metropolitan public transport upgrades in Lahore, Rawalpindi, Multan, Gujranwala, Sialkot, and Karachi.",
   },
   {
     icon: Building2,
     region: "NEPRA & DISCO Integration",
     title: "Dedicated EVCS Tariff & Utility EPC",
     highlight: "Base Rate ~Rs. 23.57/kWh Framework",
-    desc: "End-to-end load sanctioning, 11kV transformer installations, and dedicated EVCS metering with LESCO, IESCO, MEPCO, FESCO, GEPCO, and K-Electric.",
+    desc: "End to end load sanctioning, 11kV transformer installations, and dedicated EVCS metering with LESCO, IESCO, MEPCO, FESCO, GEPCO, and K Electric.",
   },
 ];
 
@@ -123,7 +123,7 @@ export default function GTXAboutPage() {
                 className="text-base sm:text-lg font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                German Technology Xpert (GTX) (Pvt) Ltd—a flagship clean-tech subsidiary of Roy &amp; Sons Group—delivers turnkey EV charging infrastructure, 60kW–360kW DC fast chargers, megawatt LFP Battery Energy Storage Systems (BESS), and OCPP 2.0.1 cloud telemetry across Pakistan. We combine German engineering rigor with deep local utility expertise to decarbonize transport nationwide.
+                German Technology Xpert (GTX) (Pvt) Ltd, a flagship clean tech subsidiary of Roy &amp; Sons Group, delivers turnkey EV charging infrastructure, 60kW to 360kW DC fast chargers, megawatt LFP Battery Energy Storage Systems (BESS), and OCPP 2.0.1 cloud telemetry across Pakistan. We combine German engineering rigor with deep local utility expertise to decarbonize transport nationwide.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -172,7 +172,7 @@ export default function GTXAboutPage() {
                       German Precision · Local Execution
                     </p>
                     <p className="text-sm sm:text-[15px] font-bold" style={{ color: theme.charcoal }}>
-                      360kW DC Fast Corridors · E-Bus Depots · Solar BESS
+                      360kW DC Fast Corridors · E Bus Depots · Solar BESS
                     </p>
                   </div>
                 </div>
@@ -233,7 +233,7 @@ export default function GTXAboutPage() {
             >
               <Image
                 src="/neomcity/hero_smart_city.jpg"
-                alt="Zero-Emission Smart City Electric Transit Ecosystem"
+                alt="Zero Emission Smart City Electric Transit Ecosystem"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -243,7 +243,7 @@ export default function GTXAboutPage() {
                   <span className="text-xs sm:text-[13px] font-black uppercase tracking-widest text-[#4ADE80] block mb-1">
                     National Clean Mobility Backbone
                   </span>
-                  <h4 className="text-lg font-bold">Powering Zero-Emission Cities &amp; Corridors</h4>
+                  <h4 className="text-lg font-bold">Powering Zero Emission Cities &amp; Corridors</h4>
                 </div>
               </div>
             </div>
@@ -254,7 +254,7 @@ export default function GTXAboutPage() {
                 <SectionLabel>Our Core Purpose</SectionLabel>
                 <SectionHeading className="mb-3">Mission Statement</SectionHeading>
                 <p className="text-base sm:text-[17px] font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To accelerate Pakistan&apos;s transition to zero-emission electric transportation and resilient clean energy by engineering ultra-reliable, DIN/IEC-certified DC fast charging networks, provincial e-bus depots, and solar-coupled BESS storage that reduce imported fuel dependence and urban smog.
+                  To accelerate Pakistan&apos;s transition to zero emission electric transportation and resilient clean energy by engineering ultra reliable, DIN/IEC-certified DC fast charging networks, provincial e bus depots, and solar coupled BESS storage that reduce imported fuel dependence and urban smog.
                 </p>
               </div>
 
@@ -262,7 +262,7 @@ export default function GTXAboutPage() {
                 <SectionLabel>Strategic Horizon</SectionLabel>
                 <SectionHeading className="mb-3">Our Vision</SectionHeading>
                 <p className="text-base sm:text-[17px] font-medium leading-relaxed" style={{ color: theme.textMuted }}>
-                  To lead South Asia&apos;s clean-tech EV infrastructure sector—delivering global benchmarks in charging speed, dual CCS2/GB/T interoperability, grid stabilization, and smart cloud mobility intelligence across every highway and metropolitan corridor.
+                  To lead South Asia&apos;s clean tech EV infrastructure sector, delivering global benchmarks in charging speed, dual CCS2/GB/T interoperability, grid stabilization, and smart cloud mobility intelligence across every highway and metropolitan corridor.
                 </p>
               </div>
             </div>
@@ -328,7 +328,7 @@ export default function GTXAboutPage() {
             <SectionLabel center>Guiding Principles</SectionLabel>
             <SectionHeading center className="mb-3">Our Core Engineering Values</SectionHeading>
             <p className="text-base sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
-              The non-negotiable technical pillars that guide our power engineers, software architects, and field EPC teams.
+              The non negotiable technical pillars that guide our power engineers, software architects, and field EPC teams.
             </p>
           </div>
 

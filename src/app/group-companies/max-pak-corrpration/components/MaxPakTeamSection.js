@@ -11,7 +11,7 @@ export function MaxPakTeamSection({
   variant = "home",
   bgClass = "bg-[#F8FAFC]",
   title = "Executive Leadership & Procurement Specialists",
-  subtitle = "Led by chartered mechanical engineers, certified global procurement directors, maritime logistics experts, and ASME quality assurance inspectors delivering zero-defect industrial supply nationwide.",
+  subtitle = "Led by chartered mechanical engineers, certified global procurement directors, maritime logistics experts, and ASME quality assurance inspectors delivering zero defect industrial supply nationwide.",
 }) {
   return (
     <section
@@ -60,7 +60,7 @@ export function MaxPakTeamSection({
                   <div className="relative w-full h-72 bg-slate-100 overflow-hidden">
                     <Image
                       src={member.image}
-                      alt={`${member.name} — ${member.role}`}
+                      alt={`${member.name} · ${member.role}`}
                       fill
                       className="object-cover object-top mp-img-zoom"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"

@@ -36,31 +36,31 @@ const CATEGORIES = [
 
 const SIGNATURE_PROJECTS = [
   {
-    name: "Multi-Campus University Dining Network (25,000 Students)",
+    name: "Multi Campus University Dining Network (25,000 Students)",
     category: "University Campus",
     location: "Major Public & Private Universities, Lahore & Islamabad",
-    status: "Active Contract – 25,000 Meals Daily",
-    desc: "Managing central campus dining halls and multi-cuisine student food courts across 4 major campuses with smart cashless student ID cards.",
+    status: "Active Contract · 25,000 Meals Daily",
+    desc: "Managing central campus dining halls and multi cuisine student food courts across 4 major campuses with smart cashless student ID cards.",
     specs: ["Scale: 25,000+ Fresh Student Meals Prepared Daily", "Variety: 6 Live Food Stations & Hygienic Salad Bars", "Technology: Integrated RFID Student Meal Card System"],
     image: "/nationalfood/pkg_campus_dining.jpg",
     tag: "Campus Dining Network",
   },
   {
-    name: "National Healthcare Network In-Patient Clinical Nutrition",
+    name: "National Healthcare Network In Patient Clinical Nutrition",
     category: "Hospital Nutrition",
     location: "12 Major Tertiary Hospital Facilities, Punjab & Sindh",
-    status: "Active Contract – 3,500 Hospital Beds Daily",
-    desc: "Full-scale hospital patient dining preparing customized renal, diabetic, soft, and cardiac diets in sterile clinical kitchens with thermal bedside tray delivery.",
-    specs: ["Capacity: 3,500 In-Patient Thermal Trays Served Daily", "Supervision: 24 Full-Time Certified Clinical Dietitians", "Hygiene: 100% Zero-Defect HACCP Sterile Kitchen Protocols"],
+    status: "Active Contract · 3,500 Hospital Beds Daily",
+    desc: "Full scale hospital patient dining preparing customized renal, diabetic, soft, and cardiac diets in sterile clinical kitchens with thermal bedside tray delivery.",
+    specs: ["Capacity: 3,500 In Patient Thermal Trays Served Daily", "Supervision: 24 Full Time Certified Clinical Dietitians", "Hygiene: 100% Zero Defect HACCP Sterile Kitchen Protocols"],
     image: "/nationalfood/pkg_clinical_nutrition.jpg",
     tag: "Clinical Healthcare Dining",
   },
   {
-    name: "Mega-Textile Manufacturing Complex 24/7 Worker Dining",
+    name: "Mega Textile Manufacturing Complex 24/7 Worker Dining",
     category: "Industrial Shift",
     location: "Faisalabad Industrial Estate & Sundar Industrial Estate",
-    status: "Active Contract – 8,000 Meals Per Shift",
-    desc: "Round-the-clock 3-shift catering for industrial manufacturing personnel featuring high-protein, calorie-dense balanced meals and automated roti baking.",
+    status: "Active Contract · 8,000 Meals Per Shift",
+    desc: "Round the clock 3 shift catering for industrial manufacturing personnel featuring high protein, calorie dense balanced meals and automated roti baking.",
     specs: ["Throughput: 24,000 Meals Daily Across 3 Shifts", "Equipment: Automated 4,000 Roti/Hour Industrial Baking Lines", "Efficiency: 1,500 Workers Served Every 20 Minutes"],
     image: "/nationalfood/about_institutional_kitchen.jpg",
     tag: "Industrial Shift Dining",
@@ -69,8 +69,8 @@ const SIGNATURE_PROJECTS = [
     name: "Commercial Banking Group Executive Headquarters Cafeteria",
     category: "Corporate Dining",
     location: "Corporate Banking Head Office, I.I. Chundrigar Road, Karachi",
-    status: "Active Contract – 1,800 Corporate Staff",
-    desc: "Turnkey executive cafeteria management, artisanal barista coffee kiosks, daily multi-cuisine gourmet lunch buffets, and boardroom VIP dining.",
+    status: "Active Contract · 1,800 Corporate Staff",
+    desc: "Turnkey executive cafeteria management, artisanal barista coffee kiosks, daily multi cuisine gourmet lunch buffets, and boardroom VIP dining.",
     specs: ["Scale: 1,800 Corporate Bankers & Executives Daily", "Offerings: Live Gourmet Pasta & Charcoal Grill Station", "Service: VIP Executive Boardroom Silver Service"],
     image: "/nationalfood/pkg_corporate_dining.jpg",
     tag: "Executive Corporate Dining",
@@ -79,9 +79,9 @@ const SIGNATURE_PROJECTS = [
     name: "Hydroelectric Dam Remote Construction Camp Catering",
     category: "Remote Site Camp",
     location: "Northern Mountain Infrastructure Project Site, KPK",
-    status: "Active Contract – 3,200 Workforce Full-Board",
-    desc: "Full-board remote mountain camp catering with self-contained containerized commercial kitchens, backup water purification, and refrigerated cold stores.",
-    specs: ["Logistics: Continuous Cold-Chain Supply Convoys to Remote Site", "Facilities: Industrial Bakery, Butchery & 200-Ton Cold Stores", "Coverage: Breakfast, Lunch, Dinner & Midnight Shift Snacks"],
+    status: "Active Contract · 3,200 Workforce Full Board",
+    desc: "Full board remote mountain camp catering with self contained containerized commercial kitchens, backup water purification, and refrigerated cold stores.",
+    specs: ["Logistics: Continuous Cold Chain Supply Convoys to Remote Site", "Facilities: Industrial Bakery, Butchery & 200 Ton Cold Stores", "Coverage: Breakfast, Lunch, Dinner & Midnight Shift Snacks"],
     image: "/nationalfood/hero_cold_chain.jpg",
     tag: "Remote Camp Operations",
   },
@@ -89,9 +89,9 @@ const SIGNATURE_PROJECTS = [
     name: "Federal Disaster Relief Emergency Nutritious Food Supply",
     category: "Corporate Dining",
     location: "Emergency Response Depots Nationwide",
-    status: "Executed – 500,000 Ready Ration Packs",
-    desc: "Rapid procurement, hygienic preparation, and hermetic vacuum packaging of 500,000 emergency high-calorie nutrition ration kits for disaster relief.",
-    specs: ["Volume: 500,000 Hermetically Sealed Relief Meal Kits", "Shelf-Life: 12-Month Ambient Temperature Storage Stability", "Nutrition: WHO-Compliant Essential Macro & Micronutrient Profile"],
+    status: "Executed · 500,000 Ready Ration Packs",
+    desc: "Rapid procurement, hygienic preparation, and hermetic vacuum packaging of 500,000 emergency high calorie nutrition ration kits for disaster relief.",
+    specs: ["Volume: 500,000 Hermetically Sealed Relief Meal Kits", "Shelf Life: 12 Month Ambient Temperature Storage Stability", "Nutrition: WHO-Compliant Essential Macro & Micronutrient Profile"],
     image: "/nationalfood/svc_bulk_commodity_sourcing.jpg",
     tag: "Emergency Relief Logistics",
   },
@@ -125,7 +125,7 @@ export default function NFSProjectsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-              Explore our landmark institutional catering deployments across multi-campus universities, hospital clinical nutrition networks, 24/7 industrial factory dining halls, and remote construction camps.
+              Explore our landmark institutional catering deployments across multi campus universities, hospital clinical nutrition networks, 24/7 industrial factory dining halls, and remote construction camps.
             </p>
 
             {/* Live Search */}

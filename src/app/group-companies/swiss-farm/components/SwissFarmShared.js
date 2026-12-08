@@ -46,7 +46,7 @@ export const NAV_LINKS = [
 ];
 
 export const FOOTER_SERVICES = [
-  { label: "High-Volume Dairy Production", href: "/group-companies/swiss-farm/services/high-volume-dairy-production" },
+  { label: "High Volume Dairy Production", href: "/group-companies/swiss-farm/services/high-volume-dairy-production" },
   { label: "Livestock Management & Housing", href: "/group-companies/swiss-farm/services/livestock-management-housing" },
   { label: "Genetic Breeding & Reproduction", href: "/group-companies/swiss-farm/services/genetic-breeding-reproduction" },
   { label: "Veterinary Healthcare & Vaccines", href: "/group-companies/swiss-farm/services/veterinary-healthcare-disease-prevention" },
@@ -60,7 +60,7 @@ export const SWISS_FARM_LEADERSHIP = [
     role: "Chairman & Chief Executive Officer",
     badge: "Founder · ROYSONS Group",
     credentials: "30+ Years Agribusiness & Dairy Vision",
-    bio: "Founder of ROYSONS Pvt. Ltd., steering commercial dairy modernization, large-scale herd genetics expansion, and institutional milk supply partnerships nationwide.",
+    bio: "Founder of ROYSONS Pvt. Ltd., steering commercial dairy modernization, large scale herd genetics expansion, and institutional milk supply partnerships nationwide.",
     image: "/national-agricultural/team-ijaz-naseer.jpg",
     specialties: ["Dairy Strategy", "Food Security", "Corporate Governance"],
   },
@@ -68,17 +68,17 @@ export const SWISS_FARM_LEADERSHIP = [
     name: "Hesham Sultan Ijaz",
     role: "Executive Director, Operations & Growth",
     badge: "Board of Directors",
-    credentials: "Cold-Chain & Parlor Modernization",
+    credentials: "Cold Chain & Parlor Modernization",
     bio: "Leading rotary parlor automation, refrigerated milk tanker logistics, anaerobic biogas energy deployment, and strategic B2B supply contracts across Pakistan.",
     image: "/national-agricultural/team-hesham-sultan.jpg",
-    specialties: ["Cold-Chain Fleet", "Bio-Energy", "B2B Supply"],
+    specialties: ["Cold Chain Fleet", "Bio Energy", "B2B Supply"],
   },
   {
     name: "Dr. Ahsan Sardar",
     role: "Executive Director, Partnerships & Compliance",
     badge: "Board Director · LCCI Member",
     credentials: "ISO 22000 & Dairy Quality Governance",
-    bio: "Overseeing institutional buyer relations, zero-antibiotic milk verification standards, genomic breeding alliances, and regulatory compliance across dairy hubs.",
+    bio: "Overseeing institutional buyer relations, zero antibiotic milk verification standards, genomic breeding alliances, and regulatory compliance across dairy hubs.",
     image: "/national-agricultural/team-ahsan-sardar.jpg",
     specialties: ["ISO 22000 QA", "Dairy Trade", "Genomic Alliances"],
   },
@@ -87,7 +87,7 @@ export const SWISS_FARM_LEADERSHIP = [
     role: "Chairperson, Sustainability & Rural Outreach",
     badge: "ESG & Community Patron",
     credentials: "Animal Welfare & Circular Ecology",
-    bio: "Championing Five Freedoms livestock welfare standards, circular organic bio-compost farming, and rural dairy farmer training initiatives across Punjab.",
+    bio: "Championing Five Freedoms livestock welfare standards, circular organic bio compost farming, and rural dairy farmer training initiatives across Punjab.",
     image: "/national-agricultural/team-zeba-ijaz.jpg",
     specialties: ["Animal Welfare", "Circular Farming", "Rural Uplift"],
   },
@@ -474,7 +474,7 @@ export function SwissFarmFooter() {
             </Link>
 
             <p className="text-[14.5px] sm:text-[15px] font-medium leading-relaxed mb-5 text-[#D8E8DC]">
-              A pioneer in commercial dairy production, elite livestock genetics, computerized herd management, and cold-chain distribution producing over 120 Million liters of pure milk annually in Pakistan.
+              A pioneer in commercial dairy production, elite livestock genetics, computerized herd management, and cold chain distribution producing over 120 Million liters of pure milk annually in Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-2.5">
@@ -586,7 +586,7 @@ export function SwissFarmFooter() {
               <Headphones size={24} style={{ color: theme.goldBright }} className="shrink-0" />
               <div>
                 <p className="text-[13.5px] font-extrabold uppercase text-white">B2B Milk Procurement</p>
-                <p className="text-[13px] font-medium text-[#D8E8DC]">Direct bulk cold-chain supplies</p>
+                <p className="text-[13px] font-medium text-[#D8E8DC]">Direct bulk cold chain supplies</p>
               </div>
             </div>
           </div>

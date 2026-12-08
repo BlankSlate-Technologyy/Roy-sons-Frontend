@@ -20,8 +20,8 @@ export const WALTON_TEAM = [
     image: "/images/walton/team_01_tariq.jpg",
     specialty: "Mega Superstructures & Seismic Engineering",
     icon: Building2,
-    bio: "Pioneering high-rise ductile shear wall framing, deep bored pile foundations, and seismic-resilient commercial complexes in full compliance with ACI 318 and the Building Code of Pakistan.",
-    achievements: ["Supervised 120+ High-Rise Projects", "PEC Category C-A Principal Licensee"],
+    bio: "Pioneering high rise ductile shear wall framing, deep bored pile foundations, and seismic resilient commercial complexes in full compliance with ACI 318 and the Building Code of Pakistan.",
+    achievements: ["Supervised 120+ High Rise Projects", "PEC Category C A Principal Licensee"],
   },
   {
     id: "engr-farooq-alvi",
@@ -32,7 +32,7 @@ export const WALTON_TEAM = [
     image: "/images/walton/team_02_farooq.jpg",
     specialty: "Highways, Viaducts & River Bridges",
     icon: Compass,
-    bio: "Directing multi-tier cloverleaf interchanges, prestressed concrete box girder river bridges, and high-capacity expressway corridors designed to AASHTO LRFD heavy axle freight criteria.",
+    bio: "Directing multi tier cloverleaf interchanges, prestressed concrete box girder river bridges, and high capacity expressway corridors designed to AASHTO LRFD heavy axle freight criteria.",
     achievements: ["Over 650 km of Highways Delivered", "48 Major River Bridges Engineered"],
   },
   {
@@ -44,8 +44,8 @@ export const WALTON_TEAM = [
     image: "/images/walton/team_03_sara.jpg",
     specialty: "3D/4D BIM Modeling & Clash Detection",
     icon: Layers,
-    bio: "Championing Level-2 and Level-3 Building Information Modeling (BIM), multi-discipline structural and MEP clash resolution, and sustainable LEED Gold architectural envelopes.",
-    achievements: ["Zero Site Re-Work on 80+ BIM Builds", "LEED AP Certified Specialist"],
+    bio: "Championing Level 2 and Level 3 Building Information Modeling (BIM), multi discipline structural and MEP clash resolution, and sustainable LEED Gold architectural envelopes.",
+    achievements: ["Zero Site Re Work on 80+ BIM Builds", "LEED AP Certified Specialist"],
   },
   {
     id: "dr-bilal-raza",
@@ -56,7 +56,7 @@ export const WALTON_TEAM = [
     image: "/images/walton/team_04_bilal.jpg",
     specialty: "Deep Foundations, Soil Profiling & Piling",
     icon: HardHat,
-    bio: "Leading subsurface geotechnical core boring, dynamic pile load testing, liquefaction hazard mitigation, and rotary bored piling up to 48 meters deep for high-load structures.",
+    bio: "Leading subsurface geotechnical core boring, dynamic pile load testing, liquefaction hazard mitigation, and rotary bored piling up to 48 meters deep for high load structures.",
     achievements: ["Published Author on Seismic Soil Dynamics", "Over 200+ Subsurface Assays Led"],
   },
 ];

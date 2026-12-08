@@ -30,7 +30,7 @@ const HERO_SLIDES = [
     src: "/services/construction-1.jpg",
     alt: "Mega Infrastructure Construction and Cable Bridge Engineering",
     tag: "Civil & Infrastructure Engineering",
-    title: "Towering Cable Bridges, Urban Sky-Scrapers & Heavy Civil Engineering",
+    title: "Towering Cable Bridges, Urban Sky Scrapers & Heavy Civil Engineering",
   },
   {
     src: "/services/construction-2.jpg",
@@ -117,16 +117,16 @@ function AnimatedStatValue({ value }) {
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
   { icon: Wrench,       title: "Civil Engineering",            description: "Structural engineering, earthworks, foundations, and site preparation." },
-  { icon: Building2,    title: "Commercial Construction",      description: "High-rises, office complexes, retail centers, and hospitality venues." },
+  { icon: Building2,    title: "Commercial Construction",      description: "High rises, office complexes, retail centers, and hospitality venues." },
   { icon: Factory,      title: "Industrial Buildings",         description: "Warehouses, manufacturing plants, logistics hubs, and processing facilities." },
   { icon: Map,          title: "Roads & Highways",             description: "Road networks, bridges, interchanges, and transportation infrastructure." },
   { icon: Droplets,     title: "Water Infrastructure",         description: "Dams, canals, water treatment plants, and distribution networks." },
-  { icon: Building,     title: "Urban Development",            description: "Master-planned communities, residential estates, and municipal works." },
+  { icon: Building,     title: "Urban Development",            description: "Master planned communities, residential estates, and municipal works." },
   { icon: RefreshCcw,   title: "Infrastructure Rehabilitation",description: "Upgrades, restoration, and structural retrofitting of existing assets." },
-  { icon: ClipboardList,title: "Project Management",           description: "End-to-end planning, scheduling, budgeting, and resource coordination." },
+  { icon: ClipboardList,title: "Project Management",           description: "End to end planning, scheduling, budgeting, and resource coordination." },
   { icon: Layers,       title: "EPC Projects",                 description: "Turnkey Engineering, Procurement, and Construction delivery methods." },
   { icon: FileText,     title: "Engineering Consultancy",      description: "Feasibility studies, technical design, and architectural advisory." },
-  { icon: Settings,     title: "Construction Management",      description: "On-site supervision, quality control, HSE compliance, and execution." },
+  { icon: Settings,     title: "Construction Management",      description: "On site supervision, quality control, HSE compliance, and execution." },
 ];
 
 const LIFECYCLE_STEPS = [
@@ -214,7 +214,7 @@ export default function ConstructionInfrastructurePage() {
             </div>
             <div className="border-l-2 border-[#0a7a8c] pl-4 py-0.5">
               <AnimatedStatValue value="100%" />
-              <p className="text-xs font-bold uppercase tracking-wider text-neutral-500 mt-1.5">On-Time Execution</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-neutral-500 mt-1.5">On Time Execution</p>
             </div>
           </div>
         </div>

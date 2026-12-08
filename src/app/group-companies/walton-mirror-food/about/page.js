@@ -46,17 +46,17 @@ const CORE_VALUES = [
   {
     icon: Factory,
     title: "Advanced European Automation",
-    desc: "State-of-the-art automated processing, flash-freezing, and MAP (Modified Atmosphere Packaging) lines ensuring zero human contamination.",
+    desc: "State of the art automated processing, flash freezing, and MAP (Modified Atmosphere Packaging) lines ensuring zero human contamination.",
   },
   {
     icon: Snowflake,
     title: "Cryogenic IQF Freshness Preservation",
-    desc: "Utilizing sub-zero -38°C Individual Quick Freezing (IQF) technology to lock in peak farm freshness, natural vitamins, and vibrant flavor profiles.",
+    desc: "Utilizing sub zero -38°C Individual Quick Freezing (IQF) technology to lock in peak farm freshness, natural vitamins, and vibrant flavor profiles.",
   },
   {
     icon: Boxes,
     title: "Global Private Label Expertise",
-    desc: "Turnkey OEM co-packing and private label manufacturing for multinational retail supermarket chains and institutional food distributors across 35+ nations.",
+    desc: "Turnkey OEM co packing and private label manufacturing for multinational retail supermarket chains and institutional food distributors across 35+ nations.",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function WaltonFoodAboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-6 text-slate-700">
-                Walton &amp; Mirror Food (Pvt) Ltd is a flagship food processing and FMCG manufacturing corporation of ROYSONS Group. Operating high-throughput processing lines, cryogenic IQF freezing tunnels, retort canning suites, and certified cleanroom packaging facilities, we supply premium consumer packaged foods to leading national supermarkets and global export markets.
+                Walton &amp; Mirror Food (Pvt) Ltd is a flagship food processing and FMCG manufacturing corporation of ROYSONS Group. Operating high throughput processing lines, cryogenic IQF freezing tunnels, retort canning suites, and certified cleanroom packaging facilities, we supply premium consumer packaged foods to leading national supermarkets and global export markets.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -171,7 +171,7 @@ export default function WaltonFoodAboutPage() {
                     <span className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#1E6B43] text-white inline-block mb-2">
                       Certified Laboratories
                     </span>
-                    <h4 className="text-base sm:text-lg font-bold">In-House Microbiology &amp; Spectrometry Testing</h4>
+                    <h4 className="text-base sm:text-lg font-bold">In House Microbiology &amp; Spectrometry Testing</h4>
                   </div>
                 </div>
               </div>
@@ -183,7 +183,7 @@ export default function WaltonFoodAboutPage() {
               <SectionHeading className="mb-4 sm:mb-5">Pure Sourcing to Global Export</SectionHeading>
 
               <p className="text-sm sm:text-base font-medium leading-relaxed mb-6 text-slate-700">
-                Established with a vision to deliver world-standard packaged foods, Walton &amp; Mirror Food bridges direct contract farming with cutting-edge European processing technology. Our facilities transform raw agricultural crops, prime livestock, and farmstead dairy into shelf-stable delicacies and flash-frozen convenience foods.
+                Established with a vision to deliver world standard packaged foods, Walton &amp; Mirror Food bridges direct contract farming with cutting edge European processing technology. Our facilities transform raw agricultural crops, prime livestock, and farmstead dairy into shelf stable delicacies and flash frozen convenience foods.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
@@ -218,7 +218,7 @@ export default function WaltonFoodAboutPage() {
       {/* ─── Executive Leadership & Technical Food Science Team ─── */}
       <WaltonFoodTeamSection
         title="Executive Leadership & Technical Food Science Team"
-        subtitle="Directing Pakistan's premier automated food processing lines, cold-chain logistics, and export quality verification standards."
+        subtitle="Directing Pakistan's premier automated food processing lines, cold chain logistics, and export quality verification standards."
         bgClass="bg-white"
         showDisciplines={true}
       />

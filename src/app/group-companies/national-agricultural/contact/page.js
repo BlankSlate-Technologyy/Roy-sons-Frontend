@@ -27,7 +27,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Field Support 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Field Support 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -37,17 +37,17 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "punjab.agri@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 5:00 PM",
+    timing: "Mon to Sat: 8:00 AM to 5:00 PM",
     tag: "Regional Hub",
   },
   {
     city: "Sindh Extension",
     fullCity: "Sindh & Lower Indus Agricultural Extension (Hyderabad)",
-    address: "Agro-Industry Complex, Auto Bhan Road, Hyderabad, Sindh",
+    address: "Agro Industry Complex, Auto Bhan Road, Hyderabad, Sindh",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "sindh.agri@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Indus Extension",
   },
 ];
@@ -58,7 +58,7 @@ const INITIAL_FORM_STATE = {
   phone: "",
   company: "",
   serviceType: "Irrigation & Water Management",
-  acreage: "Medium Farm (25 - 100 Acres)",
+  acreage: "Medium Farm (25 to 100 Acres)",
   location: "Punjab",
   message: "",
 };
@@ -150,7 +150,7 @@ export default function NationalAgriculturalContactPage() {
             </h1>
 
             <p className="text-[15px] sm:text-lg font-normal leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-              Whether you are planning a modern dairy enterprise, high-efficiency solar drip irrigation, precision mechanization, or seeking certified seed supplies, our agribusiness engineers are ready to assist.
+              Whether you are planning a modern dairy enterprise, high efficiency solar drip irrigation, precision mechanization, or seeking certified seed supplies, our agribusiness engineers are ready to assist.
             </p>
 
             <div className="inline-flex flex-wrap items-center justify-center gap-4 p-3.5 px-6 rounded-xl border bg-white shadow-xs" style={{ borderColor: theme.border }}>
@@ -186,7 +186,7 @@ export default function NationalAgriculturalContactPage() {
                   Regional Agricultural Hubs
                 </h2>
                 <p className="text-[15px] font-normal leading-relaxed" style={{ color: theme.textMuted }}>
-                  Our agronomists, irrigation engineers, and livestock nutritionists are stationed across major agricultural corridors to deliver on-site farm assessments and support.
+                  Our agronomists, irrigation engineers, and livestock nutritionists are stationed across major agricultural corridors to deliver on site farm assessments and support.
                 </p>
               </div>
 
@@ -352,11 +352,11 @@ export default function NationalAgriculturalContactPage() {
                         className="w-full px-3 py-2.5 rounded-xl border text-sm font-normal focus:outline-none focus:ring-2 focus:ring-[#236B38]/30 focus:border-[#236B38] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="Smallholder (5 - 25 Acres)">5 – 25 Acres</option>
-                        <option value="Medium Farm (25 - 100 Acres)">25 – 100 Acres</option>
-                        <option value="Large Estate (100 - 500 Acres)">100 – 500 Acres</option>
+                        <option value="Smallholder (5 to 25 Acres)">5 · 25 Acres</option>
+                        <option value="Medium Farm (25 to 100 Acres)">25 · 100 Acres</option>
+                        <option value="Large Estate (100 to 500 Acres)">100 to 500 Acres</option>
                         <option value="Corporate Project (500+ Acres)">500+ Acres</option>
-                        <option value="Dairy (50 - 500+ Cattle)">50 – 500+ Cattle</option>
+                        <option value="Dairy (50 to 500+ Cattle)">50 · 500+ Cattle</option>
                       </select>
                     </div>
 
@@ -374,7 +374,7 @@ export default function NationalAgriculturalContactPage() {
                         <option value="Sindh">Sindh</option>
                         <option value="Khyber Pakhtunkhwa">Khyber Pakhtunkhwa</option>
                         <option value="Balochistan">Balochistan</option>
-                        <option value="Gilgit-Baltistan / AJK">Gilgit-Baltistan / AJK</option>
+                        <option value="Gilgit Baltistan / AJK">Gilgit Baltistan / AJK</option>
                       </select>
                     </div>
                   </div>
@@ -387,7 +387,7 @@ export default function NationalAgriculturalContactPage() {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Describe your crop plans, water sources, tube-well setup, or dairy objectives..."
+                      placeholder="Describe your crop plans, water sources, tube well setup, or dairy objectives..."
                       className="w-full px-3.5 py-2.5 rounded-xl border text-sm sm:text-[15px] font-normal focus:outline-none focus:ring-2 focus:ring-[#236B38]/30 focus:border-[#236B38] bg-white transition-all"
                       style={{ borderColor: theme.border }}
                     />

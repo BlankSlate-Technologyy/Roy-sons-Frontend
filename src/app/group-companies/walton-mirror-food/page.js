@@ -200,7 +200,7 @@ export default function WaltonFoodHomePage() {
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Snowflake size={16} className="text-[#38BDF8]" />
-                  <span>Sub-Zero -38°C Cryogenic IQF</span>
+                  <span>Sub Zero -38°C Cryogenic IQF</span>
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Globe size={16} className="text-[#34D399]" />
@@ -279,7 +279,7 @@ export default function WaltonFoodHomePage() {
               Master Product &amp; Food Production Catalog
             </SectionHeading>
             <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-3 leading-relaxed">
-              Explore our diverse range of export-grade IQF frozen produce, shelf-stable retort ready meals, pasteurized dairy, stone-ground flours, fruit purees, and turnkey private-label supermarket lines.
+              Explore our diverse range of export grade IQF frozen produce, shelf stable retort ready meals, pasteurized dairy, stone ground flours, fruit purees, and turnkey private label supermarket lines.
             </p>
           </div>
 
@@ -464,10 +464,10 @@ export default function WaltonFoodHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
             <SectionLabel center>Industrial Infrastructure</SectionLabel>
             <SectionHeading center>
-              High-Speed Manufacturing &amp; Processing Divisions
+              High Speed Manufacturing &amp; Processing Divisions
             </SectionHeading>
             <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-3 leading-relaxed">
-              Engineered with world-class automated machinery, optical laser sorters, cryogenic IQF tunnels, and counter-pressure retort autoclaves producing over 120,000 metric tons annually.
+              Engineered with world class automated machinery, optical laser sorters, cryogenic IQF tunnels, and counter pressure retort autoclaves producing over 120,000 metric tons annually.
             </p>
           </div>
 
@@ -534,9 +534,9 @@ export default function WaltonFoodHomePage() {
       <section className="py-12 sm:py-14 lg:py-16 px-4 sm:px-6 lg:px-8 bg-[#F8FAF8] border-b" style={{ borderColor: theme.border }}>
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
-            <SectionLabel center>End-to-End Quality Assurance</SectionLabel>
+            <SectionLabel center>End to End Quality Assurance</SectionLabel>
             <SectionHeading center>
-              6-Stage Farm-to-Fork Manufacturing Pathway
+              6 Stage Farm to Fork Manufacturing Pathway
             </SectionHeading>
             <p className="text-xs sm:text-sm md:text-base text-slate-700 font-medium mt-3 leading-relaxed">
               Every single batch is rigorously verified through our certified hygiene protocols, continuous optical scanning, and laboratory testing before global distribution.
@@ -663,7 +663,7 @@ export default function WaltonFoodHomePage() {
           </h2>
 
           <p className="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto mb-8 font-medium">
-            Whether you require high-capacity private-label co-packing, bulk IQF frozen vegetable containers, shelf-stable ambient retort meals, or dairy UHT supplies, our commercial team is ready to assist.
+            Whether you require high capacity private label co packing, bulk IQF frozen vegetable containers, shelf stable ambient retort meals, or dairy UHT supplies, our commercial team is ready to assist.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">

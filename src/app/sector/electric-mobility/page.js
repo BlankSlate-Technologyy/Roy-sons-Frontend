@@ -30,7 +30,7 @@ const HERO_SLIDES = [
     src: "/services/ev-1.jpg",
     alt: "Commercial EV Charging Hub and Fleet Systems",
     tag: "EV Charging Infrastructure",
-    title: "High-Power DC Charging Hubs, Fleet Electrification & Microgrid Integration",
+    title: "High Power DC Charging Hubs, Fleet Electrification & Microgrid Integration",
   },
   {
     src: "/services/ev-2.jpg",
@@ -121,15 +121,15 @@ function AnimatedStatValue({ value }) {
 
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
-  { icon: BatteryCharging, title: "EV Charging Stations",       description: "End-to-end design and deployment of robust EV charging hubs." },
-  { icon: Zap,             title: "AC & DC Charging",           description: "Fast and ultra-fast DC chargers alongside reliable AC destination charging." },
+  { icon: BatteryCharging, title: "EV Charging Stations",       description: "End to end design and deployment of robust EV charging hubs." },
+  { icon: Zap,             title: "AC & DC Charging",           description: "Fast and ultra fast DC chargers alongside reliable AC destination charging." },
   { icon: Building2,       title: "Commercial EV Infrastructure",description: "Charging solutions for office buildings, retail centers, and public parking." },
   { icon: Bus,             title: "Fleet Electrification",      description: "Comprehensive transition strategies and depot charging for corporate fleets." },
-  { icon: Car,             title: "Electric Transportation",    description: "Support for multi-modal electric transit and urban mobility networks." },
+  { icon: Car,             title: "Electric Transportation",    description: "Support for multi modal electric transit and urban mobility networks." },
   { icon: Network,         title: "Charging Network Solutions", description: "Scalable backend management and payment gateway integration for chargers." },
-  { icon: BarChart2,       title: "Energy Management",          description: "Smart load balancing and grid-friendly charging to optimize power usage." },
+  { icon: BarChart2,       title: "Energy Management",          description: "Smart load balancing and grid friendly charging to optimize power usage." },
   { icon: Lightbulb,       title: "EV Consultancy",             description: "Site feasibility, technology selection, and EV strategy advisory." },
-  { icon: Settings,        title: "Smart Mobility Systems",     description: "IoT integration, real-time monitoring, and connected vehicle solutions." },
+  { icon: Settings,        title: "Smart Mobility Systems",     description: "IoT integration, real time monitoring, and connected vehicle solutions." },
 ];
 
 /* ─── Page ──────────────────────────────────────────────────────── */
@@ -229,7 +229,7 @@ export default function ElectricMobilityPage() {
               <div className="h-[3px] w-16 bg-[#0a7a8c] mb-5" />
 
               <p className="text-sm sm:text-base text-neutral-600 leading-relaxed font-normal mb-6">
-                ROYSONS delivers comprehensive electric mobility ecosystems tailored for enterprise, municipal, and commercial scale. By combining high-power charging corridors, turnkey civil engineering, and intelligent energy management, we enable a seamless and cost-effective transition towards sustainable transit.
+                ROYSONS delivers comprehensive electric mobility ecosystems tailored for enterprise, municipal, and commercial scale. By combining high power charging corridors, turnkey civil engineering, and intelligent energy management, we enable a seamless and cost effective transition towards sustainable transit.
               </p>
 
               {/* Strategic Pillars List */}
@@ -239,7 +239,7 @@ export default function ElectricMobilityPage() {
                     <CheckCircle2 size={15} />
                   </div>
                   <p className="text-xs sm:text-sm text-neutral-700 leading-snug">
-                    <strong className="text-neutral-950 font-bold">Turnkey Hub Deployment:</strong> Site feasibility, civil engineering, high-voltage interconnects, and commissioning.
+                    <strong className="text-neutral-950 font-bold">Turnkey Hub Deployment:</strong> Site feasibility, civil engineering, high voltage interconnects, and commissioning.
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
@@ -247,7 +247,7 @@ export default function ElectricMobilityPage() {
                     <CheckCircle2 size={15} />
                   </div>
                   <p className="text-xs sm:text-sm text-neutral-700 leading-snug">
-                    <strong className="text-neutral-950 font-bold">Fleet Transition Advisory:</strong> Duty-cycle telemetry modeling, total cost of ownership (TCO), and depot setups.
+                    <strong className="text-neutral-950 font-bold">Fleet Transition Advisory:</strong> Duty cycle telemetry modeling, total cost of ownership (TCO), and depot setups.
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
@@ -255,7 +255,7 @@ export default function ElectricMobilityPage() {
                     <CheckCircle2 size={15} />
                   </div>
                   <p className="text-xs sm:text-sm text-neutral-700 leading-snug">
-                    <strong className="text-neutral-950 font-bold">BESS &amp; Renewable Pairing:</strong> Solar PV and battery storage integration to eliminate peak-tariff demand charges.
+                    <strong className="text-neutral-950 font-bold">BESS &amp; Renewable Pairing:</strong> Solar PV and battery storage integration to eliminate peak tariff demand charges.
                   </p>
                 </div>
               </div>
@@ -285,7 +285,7 @@ export default function ElectricMobilityPage() {
                 </div>
                 <h3 className="text-base sm:text-lg font-bold uppercase tracking-[0.05em] text-neutral-950 mb-2 group-hover:text-[#009688] transition-colors duration-300">EV Infrastructure</h3>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-normal">
-                  Planning, engineering, and turnkey installation of AC destination and ultra-fast DC charging networks for commercial hubs, highway corridors, and residential districts.
+                  Planning, engineering, and turnkey installation of AC destination and ultra fast DC charging networks for commercial hubs, highway corridors, and residential districts.
                 </p>
               </div>
 
@@ -305,7 +305,7 @@ export default function ElectricMobilityPage() {
                 </div>
                 <h3 className="text-base sm:text-lg font-bold uppercase tracking-[0.05em] text-neutral-950 mb-2 group-hover:text-[#009688] transition-colors duration-300">Smart Grid &amp; Storage</h3>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-normal">
-                  Integration of Battery Energy Storage Systems (BESS) and on-site solar to shave peak electrical loads, optimize utility tariffs, and ensure uninterrupted charging.
+                  Integration of Battery Energy Storage Systems (BESS) and on site solar to shave peak electrical loads, optimize utility tariffs, and ensure uninterrupted charging.
                 </p>
               </div>
 
@@ -315,7 +315,7 @@ export default function ElectricMobilityPage() {
                 </div>
                 <h3 className="text-base sm:text-lg font-bold uppercase tracking-[0.05em] text-neutral-950 mb-2 group-hover:text-[#009688] transition-colors duration-300">Charging Networks</h3>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-normal">
-                  OCPP 2.0.1 compliant cloud management platforms featuring automated billing, real-time charger diagnostics, mobile apps, and dynamic load balancing.
+                  OCPP 2.0.1 compliant cloud management platforms featuring automated billing, real time charger diagnostics, mobile apps, and dynamic load balancing.
                 </p>
               </div>
             </div>
@@ -329,7 +329,7 @@ export default function ElectricMobilityPage() {
               </div>
               <div>
                 <h4 className="text-sm font-bold uppercase tracking-wide text-neutral-950">Turnkey Execution</h4>
-                <p className="text-xs text-neutral-600 mt-1 leading-relaxed">End-to-end engineering from site feasibility and civil works to high-voltage commissioning.</p>
+                <p className="text-xs text-neutral-600 mt-1 leading-relaxed">End to end engineering from site feasibility and civil works to high voltage commissioning.</p>
               </div>
             </div>
             <div className="flex items-start gap-4">
@@ -337,8 +337,8 @@ export default function ElectricMobilityPage() {
                 <Zap size={20} className="text-[#0a7a8c]" />
               </div>
               <div>
-                <h4 className="text-sm font-bold uppercase tracking-wide text-neutral-950">High-Power Charging</h4>
-                <p className="text-xs text-neutral-600 mt-1 leading-relaxed">Scalable DC fast-charging up to 360kW with smart dynamic power sharing across dispensers.</p>
+                <h4 className="text-sm font-bold uppercase tracking-wide text-neutral-950">High Power Charging</h4>
+                <p className="text-xs text-neutral-600 mt-1 leading-relaxed">Scalable DC fast charging up to 360kW with smart dynamic power sharing across dispensers.</p>
               </div>
             </div>
             <div className="flex items-start gap-4">

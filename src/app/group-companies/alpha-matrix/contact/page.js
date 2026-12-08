@@ -74,7 +74,7 @@ export default function AlphaMatrixContactPage() {
                   Operational Headquarters
                 </h2>
                 <p className="text-base font-medium leading-relaxed" style={{ color: "#CBD5E1" }}>
-                  Our headquarters coordinates defense technology integration, hardware testing, and rapid on-site field deployment teams across national borders and strategic facilities.
+                  Our headquarters coordinates defense technology integration, hardware testing, and rapid on site field deployment teams across national borders and strategic facilities.
                 </p>
               </div>
 
@@ -123,7 +123,7 @@ export default function AlphaMatrixContactPage() {
                   </div>
                   <div>
                     <h4 className="text-xs sm:text-[13px] font-bold text-[#38BDF8] uppercase tracking-wider">Operational Availability</h4>
-                    <p className="text-sm sm:text-base text-slate-100 font-medium mt-1">Briefing Desk: Mon – Sat, 09:00 – 18:00 PKT</p>
+                    <p className="text-sm sm:text-base text-slate-100 font-medium mt-1">Briefing Desk: Mon to Sat, 09:00 to 18:00 PKT</p>
                     <p className="text-sm text-[#38BDF8] mt-1 font-bold">Emergency C4ISR Support: 24/7 / 365</p>
                   </div>
                 </div>
@@ -136,7 +136,7 @@ export default function AlphaMatrixContactPage() {
               >
                 <ShieldCheck size={22} className="text-[#38BDF8] shrink-0 mt-0.5" />
                 <p className="text-sm text-slate-200 font-medium leading-relaxed">
-                  All procurement inquiries, site coordinates, and technical project files submitted through this desk are handled under strict non-disclosure (NDA) and sovereign defense data security frameworks.
+                  All procurement inquiries, site coordinates, and technical project files submitted through this desk are handled under strict non disclosure (NDA) and sovereign defense data security frameworks.
                 </p>
               </div>
 

@@ -21,7 +21,7 @@ const LEADERS = [
     role: "Executive Director",
     company: "Gateway Pharmaceuticals Consultants",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    bio: "Spearheading regulatory operations, institutional licensing mandates, cross-border client relations, and modern corporate compliance systems.",
+    bio: "Spearheading regulatory operations, institutional licensing mandates, cross border client relations, and modern corporate compliance systems.",
     badge: "Operations Director",
     credentials: "Strategic Advisory",
   },

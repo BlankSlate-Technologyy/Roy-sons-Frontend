@@ -33,15 +33,15 @@ const RESEARCH_SERVICES = [
     title: "Applied Scientific & Ecological Research",
     subtitle: "Arid Land Ecology, Soil Chemistry & Flora Studies",
     serviceParam: "Applied Ecological & Botanical Research",
-    desc: "Conducting empirical field research on arid ecosystem resilience, sand dune stabilization, soil salinity reclamation, and indigenous drought-resistant botanicals.",
+    desc: "Conducting empirical field research on arid ecosystem resilience, sand dune stabilization, soil salinity reclamation, and indigenous drought resistant botanicals.",
     image: "/images/tdrc/svc_page_soil.jpg",
     tag: "Applied Science",
     icon: FileSearch,
     deliverables: [
-      "Soil physical-chemical profiling and micro-nutrient fertility analysis",
-      "Desert sand-dune movement tracking and biological crust stabilization trials",
+      "Soil physical chemical profiling and micro nutrient fertility analysis",
+      "Desert sand dune movement tracking and biological crust stabilization trials",
       "Indigenous arid medicinal plant screening and seed banking repositories",
-      "Peer-reviewed scientific reports and international journal publications",
+      "Peer reviewed scientific reports and international journal publications",
     ],
   },
   {
@@ -57,37 +57,37 @@ const RESEARCH_SERVICES = [
       "Baseline ambient air quality, surface/groundwater, and acoustic noise monitoring",
       "Flora, fauna, and endangered habitat ecological risk mitigation mapping",
       "Regulatory public hearing facilitation and EPA statutory clearance approvals",
-      "Quarterly post-construction environmental compliance auditing reports",
+      "Quarterly post construction environmental compliance auditing reports",
     ],
   },
   {
     id: "sustainable-development",
     title: "Climate Adaptation & Desert Greening",
-    subtitle: "Agro-Forestry Shelterbelts & Water Conservation",
+    subtitle: "Agro Forestry Shelterbelts & Water Conservation",
     serviceParam: "Climate Adaptation & Desert Greening",
-    desc: "Designing large-scale climate adaptation programs that integrate drought-hardy tree shelterbelts, solar-powered high-efficiency drip irrigation, and groundwater aquifer replenishment.",
+    desc: "Designing large scale climate adaptation programs that integrate drought hardy tree shelterbelts, solar powered high efficiency drip irrigation, and groundwater aquifer replenishment.",
     image: "/images/tdrc/project_agroforestry.jpg",
     tag: "Climate & Forestry",
     icon: Sprout,
     deliverables: [
       "Afforestation shelterbelt master planning protecting agricultural fields from desert encroachment",
-      "Solar-powered pressurized micro-drip and subsurface irrigation system design",
+      "Solar powered pressurized micro drip and subsurface irrigation system design",
       "Deep aquifer hydrological modeling and managed artificial aquifer recharge pits",
       "Carbon sequestration metrics and verified voluntary carbon credit accounting",
     ],
   },
   {
     id: "policy-research",
-    title: "Evidence-Based Policy Research & Governance",
+    title: "Evidence Based Policy Research & Governance",
     subtitle: "Strategic Policy Briefs & Institutional Roadmaps",
-    serviceParam: "Evidence-Based Policy Research",
-    desc: "Providing government ministries, international donors, and development agencies with actionable policy analysis, economic cost-benefit evaluations, and governance frameworks.",
+    serviceParam: "Evidence Based Policy Research",
+    desc: "Providing government ministries, international donors, and development agencies with actionable policy analysis, economic cost benefit evaluations, and governance frameworks.",
     image: "/images/tdrc/svc_page_policy.jpg",
     tag: "Policy & Strategy",
     icon: Scale,
     deliverables: [
       "Sectoral policy review, legislative gap analysis, and regulatory drafting",
-      "Socio-economic cost-benefit modeling and econometric impact forecasting",
+      "Socio economic cost benefit modeling and econometric impact forecasting",
       "Institutional governance restructuring and regulatory reform roadmaps",
       "Executive policy briefs and stakeholder consensus workshop moderation",
     ],
@@ -96,15 +96,15 @@ const RESEARCH_SERVICES = [
     id: "social-programs",
     title: "Social Development & Rural Livelihoods",
     subtitle: "Community Empowerment, Food Security & Skills",
-    serviceParam: "Evidence-Based Policy Research",
-    desc: "Executing participatory community development programs focusing on climate-resilient agriculture, rural women entrepreneurship, clean water access, and food security.",
+    serviceParam: "Evidence Based Policy Research",
+    desc: "Executing participatory community development programs focusing on climate resilient agriculture, rural women entrepreneurship, clean water access, and food security.",
     image: "/images/tdrc/svc_page_rural.jpg",
     tag: "Social Development",
     icon: Users2,
     deliverables: [
-      "Participatory rural appraisals (PRA) and household socio-economic baselines",
-      "Smallholder farmer climate-smart agricultural training and seed distribution",
-      "Community-managed solar water purification plants and hygiene campaigns",
+      "Participatory rural appraisals (PRA) and household socio economic baselines",
+      "Smallholder farmer climate smart agricultural training and seed distribution",
+      "Community managed solar water purification plants and hygiene campaigns",
       "Vocational skill training programs for youth and rural women cooperatives",
     ],
   },
@@ -113,13 +113,13 @@ const RESEARCH_SERVICES = [
     title: "GIS, Satellite Remote Sensing & Training",
     subtitle: "Spatial Mapping, Drone Surveys & Professional Academies",
     serviceParam: "GIS Mapping & Drone Surveys",
-    desc: "Utilizing advanced GIS mapping, satellite multi-spectral remote sensing, and drone aerial surveys alongside technical capacity-building workshops for public and private organizations.",
+    desc: "Utilizing advanced GIS mapping, satellite multi spectral remote sensing, and drone aerial surveys alongside technical capacity building workshops for public and private organizations.",
     image: "/images/tdrc/research_gis.jpg",
     tag: "GIS & Capacity Building",
     icon: GraduationCap,
     deliverables: [
-      "High-resolution multispectral satellite imagery analysis for land use and crop health",
-      "RTK-equipped drone topographical mapping and 3D digital elevation models (DEM)",
+      "High resolution multispectral satellite imagery analysis for land use and crop health",
+      "RTK equipped drone topographical mapping and 3D digital elevation models (DEM)",
       "Professional GIS and environmental compliance certification masterclasses",
       "Institutional research data infrastructure and digital portal development",
     ],
@@ -176,9 +176,9 @@ export default function TDRCServicesPage() {
                 style={{ color: theme.textMuted }}
               >
                 From statutory Environmental Impact Assessments (EIA) and
-                satellite GIS remote sensing to desert agro-forestry
-                afforestation and evidence-based policy formulation, TDRC
-                delivers multidisciplinary solutions.
+ satellite GIS remote sensing to desert agro forestry
+ afforestation and evidence based policy formulation, TDRC
+ delivers multidisciplinary solutions.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -295,7 +295,7 @@ export default function TDRCServicesPage() {
               style={{ color: theme.textMuted }}
             >
               Conducted in accordance with international ISO, EPA, and
-              peer-reviewed scientific methodologies.
+ peer reviewed scientific methodologies.
             </p>
 
             {/* Live Search */}

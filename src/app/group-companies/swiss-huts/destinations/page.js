@@ -38,7 +38,7 @@ const CATEGORIES = [
   "Alpine Chalets",
   "Mountain Resorts",
   "Boutique Hotels",
-  "Eco-Lodges",
+  "Eco Lodges",
   "Tourism Expeditions",
   "Culinary & Dining",
   "Corporate Retreats",
@@ -90,7 +90,7 @@ export default function SwissHutsDestinationsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-8 text-slate-600">
-              Browse our complete catalog of mountain timber chalets with heated jacuzzis, five-star boutique city suites, lakeside eco-villas, and wilderness glamping domes across Pakistan.
+              Browse our complete catalog of mountain timber chalets with heated jacuzzis, five star boutique city suites, lakeside eco villas, and wilderness glamping domes across Pakistan.
             </p>
 
             {/* Live Search */}
@@ -267,7 +267,7 @@ export default function SwissHutsDestinationsPage() {
                 Planning A Corporate Offsite Or Mountain Wedding?
               </h3>
               <p className="text-sm font-medium leading-relaxed text-slate-600 max-w-2xl">
-                Our bespoke event planning desk arranges private property buyouts, chartered high-altitude transport, banquet catering, and audiovisual stage setup.
+                Our bespoke event planning desk arranges private property buyouts, chartered high altitude transport, banquet catering, and audiovisual stage setup.
               </p>
             </div>
             <div className="flex flex-wrap gap-4 flex-shrink-0">

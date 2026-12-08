@@ -58,7 +58,7 @@ export default function StandardsMatrixSection() {
         <div className="mt-10 p-5 rounded-2xl bg-slate-100/80 border border-slate-200 flex items-start gap-3.5 max-w-4xl mx-auto">
           <Info className="w-5 h-5 text-[#0a7a8c] shrink-0 mt-0.5" />
           <p className="text-[14px] sm:text-[15px] text-slate-600 leading-relaxed font-normal">
-            <strong className="text-slate-900">Institutional Compliance Note:</strong> ROYSONS solutions are designed in accordance with and engineered capable of supporting the standards identified above. Formal certification of any completed facility is subject to project-specific environmental conditions, client operational protocols, and independent qualification by authorized regulatory bodies.
+            <strong className="text-slate-900">Institutional Compliance Note:</strong> ROYSONS solutions are designed in accordance with and engineered capable of supporting the standards identified above. Formal certification of any completed facility is subject to project specific environmental conditions, client operational protocols, and independent qualification by authorized regulatory bodies.
           </p>
         </div>
       </div>

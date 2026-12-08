@@ -49,7 +49,7 @@ const INDUSTRIES_LIST = [
     items: [
       "Poultry vaccines (live & inactivated)",
       "Preventive healthcare programs",
-      "Disease-management & outbreak support",
+      "Disease management & outbreak support",
       "Farm health & biosecurity programs",
     ],
     img: "/vetvac_poultry_service.jpg",
@@ -59,7 +59,7 @@ const INDUSTRIES_LIST = [
     id: "livestock",
     title: "Livestock",
     tagline: "Supporting Healthy & Productive Livestock",
-    desc: "Our livestock-focused solutions are designed to support cattle, dairy, and other commercial livestock operations. We focus on helping producers maintain animal health while supporting efficient and sustainable production.",
+    desc: "Our livestock focused solutions are designed to support cattle, dairy, and other commercial livestock operations. We focus on helping producers maintain animal health while supporting efficient and sustainable production.",
     items: [
       "Cattle health management",
       "Preventive immunization schedules",
@@ -87,7 +87,7 @@ const INDUSTRIES_LIST = [
     id: "veterinary-professionals",
     title: "Veterinary Professionals",
     tagline: "Supporting Veterinary Expertise",
-    desc: "We work to provide veterinarians and animal-health professionals with reliable products and technical information that can support informed healthcare decisions.",
+    desc: "We work to provide veterinarians and animal health professionals with reliable products and technical information that can support informed healthcare decisions.",
     items: [
       "Diagnostic support & clinical data",
       "Targeted pharmaceuticals & vaccines",
@@ -103,7 +103,7 @@ const INDUSTRIES_LIST = [
     tagline: "Solutions for Modern Animal Production",
     desc: "As farming systems become more intensive and technologically advanced, effective preventive healthcare becomes increasingly important. Our solutions are designed with the practical requirements of modern commercial farms in mind.",
     items: [
-      "High-density biosecurity protocols",
+      "High density biosecurity protocols",
       "Automated administration compatibility",
       "Epidemiological outbreak barriers",
       "Farm performance optimization",
@@ -119,7 +119,7 @@ const PARTNERS = [
   "Livestock producers",
   "Dairy farms",
   "Distributors",
-  "Animal-health organizations",
+  "Animal health organizations",
   "Agricultural businesses",
 ];
 
@@ -162,13 +162,13 @@ export default function IndustriesPage() {
               style={{ color: COLORS.green, borderColor: COLORS.border }}
             >
               <Globe size={13} />
-              <span>05 — Industries We Serve</span>
+              <span>05 · Industries We Serve</span>
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-3 leading-tight" style={{ color: COLORS.green }}>
               Supporting Every Stage of Animal Health
             </h1>
             <p className="text-[16px] leading-relaxed mb-6" style={{ color: COLORS.green }}>
-              VET VAC PHARMA develops its focus around the diverse requirements of the animal-health industry, helping healthcare professionals and producers manage animal health through preventive and supportive solutions.
+              VET VAC PHARMA develops its focus around the diverse requirements of the animal health industry, helping healthcare professionals and producers manage animal health through preventive and supportive solutions.
             </p>
             <div className="flex flex-wrap gap-4">
               <HeroPrimaryButton href="/group-companies/Vetvacpharma/contact">
@@ -361,13 +361,13 @@ export default function IndustriesPage() {
                 className="text-[11.5px] font-black uppercase tracking-wider block mb-1"
                 style={{ color: COLORS.green }}
               >
-                LONG-TERM RELATIONSHIPS
+                LONG TERM RELATIONSHIPS
               </span>
               <h3 className="text-2xl font-black mb-2" style={{ color: COLORS.green }}>
                 Animal Health Partners
               </h3>
               <p className="text-[14px] leading-relaxed" style={{ color: COLORS.green }}>
-                We aim to build long-term relationships across the entire veterinary and agricultural value chain:
+                We aim to build long term relationships across the entire veterinary and agricultural value chain:
               </p>
             </div>
 
@@ -404,7 +404,7 @@ export default function IndustriesPage() {
                   Partner With VET VAC PHARMA
                 </h3>
                 <p className="text-[13.5px] text-white/90 max-w-xl">
-                  Together, we can contribute to healthier animals, stronger farming operations, and a more sustainable future for the animal-health industry.
+                  Together, we can contribute to healthier animals, stronger farming operations, and a more sustainable future for the animal health industry.
                 </p>
               </div>
               <Link

@@ -42,7 +42,7 @@ export default function CapabilitiesSection({ onSelectCapability }) {
           </h2>
           <div className="mx-auto h-[3.5px] w-20 bg-[#0a7a8c] mb-5" />
           <p className="text-base sm:text-lg lg:text-xl text-neutral-700 leading-relaxed font-normal">
-            From initial greenfield feasibility and GMP architectural zoning to validation, QMS, clean room HVAC, and statutory licensing—explore our 12 integrated pharmaceutical consultancy practice areas.
+            From initial greenfield feasibility and GMP architectural zoning to validation, QMS, clean room HVAC, and statutory licensing, explore our 12 integrated pharmaceutical consultancy practice areas.
           </p>
         </div>
 
@@ -188,7 +188,7 @@ export default function CapabilitiesSection({ onSelectCapability }) {
               QUALIFICATION PROTOCOLS
             </span>
             <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase tracking-tight text-neutral-950 font-serif mb-2">
-              Four-Stage Pharmaceutical Qualification Framework
+              Four Stage Pharmaceutical Qualification Framework
             </h3>
             <p className="text-sm sm:text-base lg:text-lg text-neutral-700 leading-relaxed">
               ROYSONS structures qualification protocols compliant with WHO-GMP, FDA 21 CFR Part 211, and EU Annex 15 to demonstrate that equipment, utilities, and processes consistently perform as intended.
@@ -207,7 +207,7 @@ export default function CapabilitiesSection({ onSelectCapability }) {
                 code: "IQ",
                 title: "Installation Qualification",
                 desc: "Verification that equipment, piping, electrical, and ductwork have been installed in compliance with approved drawings and manufacturer manuals.",
-                focus: "As-Built & Calibrations",
+                focus: "As Built & Calibrations",
               },
               {
                 code: "OQ",

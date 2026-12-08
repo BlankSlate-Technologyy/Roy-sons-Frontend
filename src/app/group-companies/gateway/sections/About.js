@@ -9,13 +9,13 @@ import { Container } from "./Shared";
 export default function About() {
   const highlights = [
     {
-      title: "DRAP Liaison & Pre-Audit Verification",
+      title: "DRAP Liaison & Pre Audit Verification",
       desc: "Complete documentation and technical file verification aligned with Drug Regulatory Authority of Pakistan standards.",
       icon: ShieldCheck,
     },
     {
       title: "CTD / eCTD Dossier Architecture",
-      desc: "Rigorous structuring of Technical Dossier Modules 1 to 5 to eliminate review queries and fast-track approvals.",
+      desc: "Rigorous structuring of Technical Dossier Modules 1 to 5 to eliminate review queries and fast track approvals.",
       icon: FileCheck2,
     },
     {
@@ -127,7 +127,7 @@ export default function About() {
                     98%
                   </p>
                   <p className="text-xs sm:text-[13px] font-bold text-white/90 leading-tight">
-                    First-Time Approval Success Rate
+                    First Time Approval Success Rate
                   </p>
                 </div>
               </div>

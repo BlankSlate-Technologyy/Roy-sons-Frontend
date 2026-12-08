@@ -34,7 +34,7 @@ const STEPS = [
     step: "03",
     phase: "Phase 2: Execution",
     title: "ICH CTD / eCTD Dossier Assembly",
-    desc: "Rigorous structuring of Technical Modules 1 through 5 (Administrative, Quality, Non-Clinical, and Clinical) with zero documentation defects.",
+    desc: "Rigorous structuring of Technical Modules 1 through 5 (Administrative, Quality, Non Clinical, and Clinical) with zero documentation defects.",
     deliverable: "Complete Submission Dossier",
     icon: FileSpreadsheet,
   },
@@ -72,13 +72,13 @@ export default function Process() {
         <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-18">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#173F8A]/10 border border-[#173F8A]/20 text-[#173F8A] text-xs font-black uppercase tracking-widest mb-3">
             <GitBranch size={14} className="text-[#2E8B57]" />
-            <span>THE 6-STEP REGULATORY ROADMAP</span>
+            <span>THE 6 STEP REGULATORY ROADMAP</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-tight">
-            A Systematic Pathway to Fast-Track Market Authorization
+            A Systematic Pathway to Fast Track Market Authorization
           </h2>
           <p className="text-sm sm:text-base text-slate-600 font-medium mt-3 leading-relaxed">
-            Our structured 3-phase methodology ensures zero filing errors, rapid authority turnaround, and comprehensive post-approval protection.
+            Our structured 3 phase methodology ensures zero filing errors, rapid authority turnaround, and comprehensive post approval protection.
           </p>
         </div>
 

@@ -286,7 +286,7 @@ export default function WaltonProjectDetailPage({ params }) {
               Strategic Execution Pillars for {project.name}
             </SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              Delivering on-time milestone scheduling, certified structural integrity, and rigorous HSE standards.
+              Delivering on time milestone scheduling, certified structural integrity, and rigorous HSE standards.
             </p>
           </div>
 

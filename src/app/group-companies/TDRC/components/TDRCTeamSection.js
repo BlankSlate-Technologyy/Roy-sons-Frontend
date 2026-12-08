@@ -11,7 +11,7 @@ export function TDRCTeamSection({
   variant = "home",
   bgClass = "bg-[#F5F9F6]",
   title = "Scientific Directorate & Leadership Team",
-  subtitle = "Guided by Ph.D. ecologists, chartered hydrogeologists, geospatial modeling pioneers, and EPA-certified policy advisors dedicated to evidence-based national development.",
+  subtitle = "Guided by Ph.D. ecologists, chartered hydrogeologists, geospatial modeling pioneers, and EPA-certified policy advisors dedicated to evidence based national development.",
 }) {
   return (
     <section
@@ -60,7 +60,7 @@ export function TDRCTeamSection({
                   <div className="relative w-full h-72 bg-[#E9F2EC] overflow-hidden">
                     <Image
                       src={member.image}
-                      alt={`${member.name} — ${member.role}`}
+                      alt={`${member.name} · ${member.role}`}
                       fill
                       className="object-cover object-top tdrc-img-zoom"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"

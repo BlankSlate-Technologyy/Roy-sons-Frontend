@@ -231,7 +231,7 @@ export default function AlphaMatrixSolutionDetailPage({ params }) {
               Core Capabilities of {solution.title}
             </h2>
             <p className="text-sm sm:text-base text-slate-600 mt-3 font-normal">
-              Engineered to meet stringent military standards and deliver uninterrupted zero-fail mission execution.
+              Engineered to meet stringent military standards and deliver uninterrupted zero fail mission execution.
             </p>
           </div>
 

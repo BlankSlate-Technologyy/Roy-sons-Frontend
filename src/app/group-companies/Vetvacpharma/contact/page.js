@@ -52,7 +52,7 @@ const INQUIRY_CATEGORIES = [
   },
   {
     title: "Technical Support",
-    desc: "Connect with our team regarding product and animal-health requirements.",
+    desc: "Connect with our team regarding product and animal health requirements.",
     icon: Headphones,
   },
   {
@@ -167,7 +167,7 @@ export default function ContactPage() {
               style={{ color: COLORS.green, borderColor: COLORS.border }}
             >
               <Phone size={13} />
-              <span>06 — Contact Us</span>
+              <span>06 · Contact Us</span>
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-3 leading-tight" style={{ color: COLORS.green }}>
               Contact VET VAC PHARMA
@@ -176,7 +176,7 @@ export default function ContactPage() {
               Let&apos;s Work Together for Better Animal Health
             </p>
             <p className="text-[15.5px] leading-relaxed mb-6" style={{ color: COLORS.green }}>
-              Whether you are a veterinarian, farmer, distributor, agricultural organization, or animal-health professional, our team is ready to discuss your requirements.
+              Whether you are a veterinarian, farmer, distributor, agricultural organization, or animal health professional, our team is ready to discuss your requirements.
             </p>
             <div className="flex flex-wrap gap-4">
               <HeroPrimaryButton href="#form">

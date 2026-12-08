@@ -27,7 +27,7 @@ import {
 const SUSTAINABILITY_STATS = [
   { value: "1000000+", label: "Nutritious Meals\nPrepared Daily", icon: UtensilsCrossed },
   { value: "85%", label: "Reduction in Kitchen\nLandfill Food Waste", icon: Recycle },
-  { value: "100%", label: "Eco-Friendly Biodegradable\nPackaging Available", icon: Package },
+  { value: "100%", label: "Eco Friendly Biodegradable\nPackaging Available", icon: Package },
   { value: "25+", label: "Years of Responsible\nFood Stewardship", icon: Award },
 ];
 
@@ -35,7 +35,7 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Recycle,
     title: "Zero Food Waste & Organic Composting",
-    desc: "We deploy AI-driven kitchen portion planning and automated ingredient prep to eliminate food overproduction, converting unavoidable organic scraps into agricultural compost.",
+    desc: "We deploy AI driven kitchen portion planning and automated ingredient prep to eliminate food overproduction, converting unavoidable organic scraps into agricultural compost.",
     features: [
       "AI predictive ingredient batch sizing matching daily cafeteria footfall",
       "Organic food waste segregation and composting partnerships with organic farms",
@@ -44,32 +44,32 @@ const SUSTAINABILITY_PILLARS = [
   },
   {
     icon: Leaf,
-    title: "Farm-to-Fork Local Farmer Procurement",
-    desc: "We partner directly with over 300 Pakistani smallholder agricultural growers to source freshly harvested vegetables, grains, and dairy, minimizing carbon-heavy transit miles.",
+    title: "Farm to Fork Local Farmer Procurement",
+    desc: "We partner directly with over 300 Pakistani smallholder agricultural growers to source freshly harvested vegetables, grains, and dairy, minimizing carbon heavy transit miles.",
     features: [
-      "Fair-trade farm-gate pricing supporting rural farming families",
-      "Shortening cold-chain food miles from harvest field to client cafeteria",
-      "Chemical pesticide screening and non-GMO grain priority procurement",
+      "Fair trade farm gate pricing supporting rural farming families",
+      "Shortening cold chain food miles from harvest field to client cafeteria",
+      "Chemical pesticide screening and non GMO grain priority procurement",
     ],
   },
   {
     icon: Package,
     title: "100% Biodegradable Packaging Solutions",
-    desc: "We replace single-use plastic takeaway containers with sugarcane bagasse meal trays, unbleached kraft paper bags, and biodegradable cutlery.",
+    desc: "We replace single use plastic takeaway containers with sugarcane bagasse meal trays, unbleached kraft paper bags, and biodegradable cutlery.",
     features: [
       "100% compostable sugarcane bagasse thermal takeaway meal boxes",
-      "Non-toxic water-based printing inks on all food wrappers and cartons",
-      "Elimination of single-use plastic straws, cups, and styrofoam containers",
+      "Non toxic water based printing inks on all food wrappers and cartons",
+      "Elimination of single use plastic straws, cups, and styrofoam containers",
     ],
   },
   {
     icon: ShieldCheck,
-    title: "Energy & Water-Efficient Commercial Kitchens",
-    desc: "Our central kitchens are engineered with heat recovery ventilation, solar-assisted cold stores, and automated closed-loop dishwashing systems that cut water consumption by 50%.",
+    title: "Energy & Water Efficient Commercial Kitchens",
+    desc: "Our central kitchens are engineered with heat recovery ventilation, solar assisted cold stores, and automated closed loop dishwashing systems that cut water consumption by 50%.",
     features: [
-      "High-efficiency industrial steam kettles reducing gas and energy consumption",
-      "Closed-loop automated ware-washing sanitizing with 50% less fresh water",
-      "Transitioning urban delivery fleet to energy-efficient electric logistics vehicles",
+      "High efficiency industrial steam kettles reducing gas and energy consumption",
+      "Closed loop automated ware washing sanitizing with 50% less fresh water",
+      "Transitioning urban delivery fleet to energy efficient electric logistics vehicles",
     ],
   },
 ];
@@ -92,7 +92,7 @@ export default function NFSSustainabilityPage() {
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-8" style={{ color: theme.textMuted }}>
-                At National Food Services, sustainability is embedded across every kitchen station. From zero-waste food preparation and farm-to-table local sourcing to 100% biodegradable packaging and energy-efficient kitchens, we deliver nourishment with an eco-friendly footprint.
+                At National Food Services, sustainability is embedded across every kitchen station. From zero waste food preparation and farm to table local sourcing to 100% biodegradable packaging and energy efficient kitchens, we deliver nourishment with an eco friendly footprint.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -101,7 +101,7 @@ export default function NFSSustainabilityPage() {
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.maroon }}
                 >
-                  <span>Request Eco-Friendly Catering Scoping</span>
+                  <span>Request Eco Friendly Catering Scoping</span>
                   <ArrowRight size={16} />
                 </Link>
 
@@ -173,10 +173,10 @@ export default function NFSSustainabilityPage() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 border-b bg-white" style={{ borderColor: theme.border }}>
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <SectionLabel center>Eco-Friendly Governance</SectionLabel>
+            <SectionLabel center>Eco Friendly Governance</SectionLabel>
             <SectionHeading center className="mb-4">Our 4 Pillars of Sustainable Food Service</SectionHeading>
             <p className="text-sm sm:text-base font-medium" style={{ color: theme.textMuted }}>
-              Proven culinary practices designed to minimize food waste, eliminate non-biodegradable plastics, and empower local farming communities.
+              Proven culinary practices designed to minimize food waste, eliminate non biodegradable plastics, and empower local farming communities.
             </p>
           </div>
 
@@ -224,13 +224,13 @@ export default function NFSSustainabilityPage() {
           <div className="rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row gap-8 items-center justify-between shadow-md border bg-white" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs font-black uppercase tracking-widest block mb-2 text-[#A81E3D]">
-                MAKE YOUR CAFETERIA SUSTAINABLE &amp; ECO-FRIENDLY
+                MAKE YOUR CAFETERIA SUSTAINABLE &amp; ECO FRIENDLY
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.maroonDark }}>
                 Switch To Green Institutional Food Services
               </h2>
               <p className="text-sm font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                Receive full biodegradable packaging solutions, zero-waste meal planning, and farm-to-table fresh ingredient sourcing.
+                Receive full biodegradable packaging solutions, zero waste meal planning, and farm to table fresh ingredient sourcing.
               </p>
             </div>
 

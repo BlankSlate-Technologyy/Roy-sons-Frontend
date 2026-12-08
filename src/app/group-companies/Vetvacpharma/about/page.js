@@ -56,7 +56,7 @@ const COMMITMENTS = [
   {
     icon: Handshake,
     title: "Partnership & Support",
-    desc: "Working closely with veterinarians, farmers, distributors, and animal-health professionals.",
+    desc: "Working closely with veterinarians, farmers, distributors, and animal health professionals.",
   },
 ];
 
@@ -95,7 +95,7 @@ export default function AboutPage() {
               style={{ color: COLORS.green, borderColor: COLORS.border }}
             >
               <Sparkles size={13} />
-              <span>02 — About Us</span>
+              <span>02 · About Us</span>
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-3 leading-tight" style={{ color: COLORS.green }}>
               About VET VAC PHARMA
@@ -104,7 +104,7 @@ export default function AboutPage() {
               Advancing Veterinary Healthcare
             </p>
             <p className="text-[15.5px] leading-relaxed mb-4" style={{ color: COLORS.green }}>
-              VET VAC PHARMA is a veterinary healthcare company focused on supporting healthier animals through innovative vaccines, biological products, and animal-health solutions.
+              VET VAC PHARMA is a veterinary healthcare company focused on supporting healthier animals through innovative vaccines, biological products, and animal health solutions.
             </p>
             <p className="text-[15.5px] leading-relaxed mb-6" style={{ color: COLORS.green }}>
               We aim to serve the evolving needs of poultry and livestock industries by combining product quality, scientific knowledge, and practical industry understanding.
@@ -171,11 +171,11 @@ export default function AboutPage() {
                 </div>
                 <div className="flex items-center gap-2.5">
                   <CheckCircle2 size={16} style={{ color: COLORS.green }} />
-                  <span className="text-[13px] font-bold" style={{ color: COLORS.green }}>Evidence-based scientific formulations</span>
+                  <span className="text-[13px] font-bold" style={{ color: COLORS.green }}>Evidence based scientific formulations</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <CheckCircle2 size={16} style={{ color: COLORS.green }} />
-                  <span className="text-[13px] font-bold" style={{ color: COLORS.green }}>Practical farm-level technical support</span>
+                  <span className="text-[13px] font-bold" style={{ color: COLORS.green }}>Practical farm level technical support</span>
                 </div>
               </div>
             </div>
@@ -237,7 +237,7 @@ export default function AboutPage() {
                   Our Vision
                 </h3>
                 <p className="text-[14.5px] leading-relaxed" style={{ color: COLORS.green }}>
-                  To become a trusted name in veterinary healthcare by delivering innovative, quality-focused, and scientifically driven solutions for the evolving needs of the animal-health industry.
+                  To become a trusted name in veterinary healthcare by delivering innovative, quality focused, and scientifically driven solutions for the evolving needs of the animal health industry.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t text-[12px] font-bold" style={{ borderColor: COLORS.border, color: COLORS.green }}>
@@ -305,7 +305,7 @@ export default function AboutPage() {
                 Supporting Modern Agriculture
               </h3>
               <p className="text-[13.5px] leading-relaxed" style={{ color: COLORS.green }}>
-                Healthy animals are fundamental to productive livestock and poultry farming. VET VAC PHARMA works toward solutions that help farmers and animal-health professionals address changing disease challenges while improving animal wellbeing and farm performance.
+                Healthy animals are fundamental to productive livestock and poultry farming. VET VAC PHARMA works toward solutions that help farmers and animal health professionals address changing disease challenges while improving animal wellbeing and farm performance.
               </p>
             </div>
             <Link

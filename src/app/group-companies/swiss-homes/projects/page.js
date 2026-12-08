@@ -86,7 +86,7 @@ export default function SwissHomesProjectsPage() {
             </h1>
 
             <p className="text-base sm:text-lg font-medium leading-relaxed mb-6 text-slate-600">
-              Browse our master developments including luxury 10 Marla and 1 Kanal smart villas, skyline high-rise apartment towers, approved gated societies, countryside farmhouses, and prime commercial plots.
+              Browse our master developments including luxury 10 Marla and 1 Kanal smart villas, skyline high rise apartment towers, approved gated societies, countryside farmhouses, and prime commercial plots.
             </p>
 
             {/* Live Search */}
@@ -275,10 +275,10 @@ export default function SwissHomesProjectsPage() {
                 INVESTOR &amp; OVERSEAS LIAISON
               </span>
               <h3 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-[#1F2937] mb-2">
-                Seeking High-Yield Commercial Or Bulk Plot Portfolios?
+                Seeking High Yield Commercial Or Bulk Plot Portfolios?
               </h3>
               <p className="text-sm sm:text-base font-medium leading-relaxed text-slate-600 max-w-2xl">
-                Our Corporate Real Estate Division handles bulk institutional plot concessions, commercial pre-leased floors, and high-ROI joint ventures with guaranteed buyback agreements.
+                Our Corporate Real Estate Division handles bulk institutional plot concessions, commercial pre leased floors, and high ROI joint ventures with guaranteed buyback agreements.
               </p>
             </div>
             <div className="flex flex-wrap gap-3.5 flex-shrink-0">

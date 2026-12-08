@@ -229,7 +229,7 @@ export default function PrivateSectorDetailPage({ params }) {
                 Enterprise Reliability &amp; Warranty
               </h3>
               <p className="text-neutral-700 text-sm sm:text-base leading-relaxed mb-6">
-                Our commercial contracts provide corporate clients with guaranteed delivery milestones, pre-vetted OEM supply chains, rigorous QA inspection, and ongoing maintenance service levels.
+                Our commercial contracts provide corporate clients with guaranteed delivery milestones, pre vetted OEM supply chains, rigorous QA inspection, and ongoing maintenance service levels.
               </p>
               <div className="space-y-3 pt-4 border-t border-[#0a7a8c]/20">
                 <div className="flex items-center gap-3 text-xs sm:text-sm font-bold text-[#042E3A]">
@@ -339,7 +339,7 @@ export default function PrivateSectorDetailPage({ params }) {
             </h2>
             <div className="mx-auto mt-4 h-[3px] w-14 bg-gradient-to-r from-[#042E3A] via-[#0a7a8c] to-[#0d9488] rounded-full" />
             <p className="text-base sm:text-lg text-neutral-700 mt-4 max-w-xl mx-auto leading-relaxed">
-              From business requirements and architectural engineering to certified installation and post-warranty service.
+              From business requirements and architectural engineering to certified installation and post warranty service.
             </p>
           </div>
 

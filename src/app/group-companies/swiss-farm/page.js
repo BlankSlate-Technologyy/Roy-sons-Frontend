@@ -45,42 +45,42 @@ const PROCESS_STEPS = [
   {
     num: "02",
     title: "Automated Rotary Milking",
-    desc: "Milking in electronic rotary parlors with automated cup take-off and real-time milk yield sensors.",
+    desc: "Milking in electronic rotary parlors with automated cup take off and real time milk yield sensors.",
   },
   {
     num: "03",
     title: "Instant 4°C Rapid Chilling",
-    desc: "Plate-heat exchange cooling reducing milk temperature to 4°C within seconds to prevent bacterial growth.",
+    desc: "Plate heat exchange cooling reducing milk temperature to 4°C within seconds to prevent bacterial growth.",
   },
   {
     num: "04",
     title: "Laboratory Quality Assays",
-    desc: "Comprehensive on-site testing for butterfat, protein, somatic cell count, and zero antibiotic residues.",
+    desc: "Comprehensive on site testing for butterfat, protein, somatic cell count, and zero antibiotic residues.",
   },
   {
     num: "05",
     title: "Insulated Tanker Dispatch",
-    desc: "Loading into food-grade stainless steel refrigerated road tankers with continuous GPS temperature logging.",
+    desc: "Loading into food grade stainless steel refrigerated road tankers with continuous GPS temperature logging.",
   },
   {
     num: "06",
-    title: "Circular Bio-Recycling",
-    desc: "Routing organic waste to anaerobic digesters producing renewable biogas and farm bio-compost.",
+    title: "Circular Bio Recycling",
+    desc: "Routing organic waste to anaerobic digesters producing renewable biogas and farm bio compost.",
   },
 ];
 
 const FAQS = [
   {
     q: "What is Swiss Farms' annual milk production capacity?",
-    a: "Swiss Farms produces and distributes over 120 Million liters of certified Grade-A milk annually, supplying leading commercial dairy processors, cheese manufacturers, and institutions across Pakistan.",
+    a: "Swiss Farms produces and distributes over 120 Million liters of certified Grade A milk annually, supplying leading commercial dairy processors, cheese manufacturers, and institutions across Pakistan.",
   },
   {
     q: "How does Swiss Farms guarantee zero antibiotic residues in milk?",
-    a: "Every cow undergoing medical treatment is isolated in a separate recovery ward with electronic RFID milk diversion. Every dispatched road tanker undergoes multi-panel antibiotic testing before leaving the farm gate.",
+    a: "Every cow undergoing medical treatment is isolated in a separate recovery ward with electronic RFID milk diversion. Every dispatched road tanker undergoes multi panel antibiotic testing before leaving the farm gate.",
   },
   {
     q: "Do you supply live pedigree dairy heifers and breeding genetics?",
-    a: "Yes. We offer pregnant and maiden Holstein-Friesian heifers with certified genomic lineage, as well as cryopreserved sexed semen straws from top 1% TPI international sires.",
+    a: "Yes. We offer pregnant and maiden Holstein Friesian heifers with certified genomic lineage, as well as cryopreserved sexed semen straws from top 1% TPI international sires.",
   },
   {
     q: "How can commercial dairy processors partner with Swiss Farms?",
@@ -122,7 +122,7 @@ export default function SwissFarmHomePage() {
                 className="text-[16px] sm:text-[17.5px] font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Swiss Farms is a premier commercial dairy enterprise operating automated milking rotaries, scientifically formulated animal nutrition, and certified cold-chain logistics producing over 120 million liters of pure milk annually.
+                Swiss Farms is a premier commercial dairy enterprise operating automated milking rotaries, scientifically formulated animal nutrition, and certified cold chain logistics producing over 120 million liters of pure milk annually.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -254,7 +254,7 @@ export default function SwissFarmHomePage() {
                       Automated Milking &amp; Cold Chain
                     </p>
                     <h4 className="text-[17px] font-extrabold text-white">
-                      Untouched By Hand Direct-to-Chiller Pipeline Systems
+                      Untouched By Hand Direct to Chiller Pipeline Systems
                     </h4>
                   </div>
                 </div>
@@ -272,7 +272,7 @@ export default function SwissFarmHomePage() {
                 className="text-[15.5px] sm:text-[16.5px] font-medium leading-relaxed mb-6"
                 style={{ color: theme.textMuted }}
               >
-                Swiss Farms brings together seasoned veterinarians, dairy specialists, and animal nutritionists. We maintain pristine dairy housing, computerized herd monitoring, and rapid cold-chain transport to deliver unmatched quality to our partners.
+                Swiss Farms brings together seasoned veterinarians, dairy specialists, and animal nutritionists. We maintain pristine dairy housing, computerized herd monitoring, and rapid cold chain transport to deliver unmatched quality to our partners.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
@@ -291,7 +291,7 @@ export default function SwissFarmHomePage() {
                 >
                   <CheckCircle2 size={20} style={{ color: theme.accentGold }} className="flex-shrink-0" />
                   <span className="text-[14.5px] font-bold" style={{ color: theme.primary }}>
-                    100% Zero-Antibiotic Residue Guarantee
+                    100% Zero Antibiotic Residue Guarantee
                   </span>
                 </div>
               </div>
@@ -518,10 +518,10 @@ export default function SwissFarmHomePage() {
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-9">
             <SectionLabel center>Disciplined Protocol</SectionLabel>
             <SectionHeading center className="mb-3">
-              6-Stage Dairy Quality Lifecycle
+              6 Stage Dairy Quality Lifecycle
             </SectionHeading>
             <p className="text-[15.5px] sm:text-[16.5px] font-medium" style={{ color: theme.textMuted }}>
-              From precision total mixed ration feeding to rapid chilling and sterile cold-chain transport.
+              From precision total mixed ration feeding to rapid chilling and sterile cold chain transport.
             </p>
           </div>
 

@@ -58,9 +58,9 @@ export const NAV_LINKS = [
 ];
 
 export const FOOTER_SERVICES = [
-  { label: "Utility-Scale Solar & Wind Power Generation", href: "/group-companies/max-power/services#renewable-energy" },
+  { label: "Utility Scale Solar & Wind Power Generation", href: "/group-companies/max-power/services#renewable-energy" },
   { label: "Thar Coal, Thermal & Captive Gas Power Plants", href: "/group-companies/max-power/services#power-generation" },
-  { label: "High-Voltage Substations & Mine Feeders (132kV–500kV)", href: "/group-companies/max-power/services#transmission-distribution" },
+  { label: "High Voltage Substations & Mine Feeders (132kV 500kV)", href: "/group-companies/max-power/services#transmission-distribution" },
   { label: "Utility & Mining Battery Energy Storage (BESS)", href: "/group-companies/max-power/services#energy-storage" },
   { label: "Electrical Switchgear & SCADA Automation", href: "/group-companies/max-power/services#electrical-engineering" },
   { label: "24/7 Plant Operations & Maintenance (O&M)", href: "/group-companies/max-power/services#operations-maintenance" },
@@ -73,7 +73,7 @@ export const MAX_POWER_LEADERSHIP_TEAM = [
     badge: "Executive Leadership",
     credentials: "Founder, Roy & Sons Group",
     image: "/logos/chairman.jpeg",
-    bio: "Directing national energy EPC investments, sovereign utility partnerships, and strategic CPEC & SIFC-aligned power infrastructure across Pakistan for over 25 years.",
+    bio: "Directing national energy EPC investments, sovereign utility partnerships, and strategic CPEC & SIFC aligned power infrastructure across Pakistan for over 25 years.",
     tags: ["National Energy Strategy", "Turnkey EPC", "SIFC Alliances"],
   },
   {
@@ -82,7 +82,7 @@ export const MAX_POWER_LEADERSHIP_TEAM = [
     badge: "Projects & Finance",
     credentials: "IPP & Utility Consortium Lead",
     image: "/Hesham Sultan Ijaz.jpg.jpeg",
-    bio: "Leading multi-megawatt project financing, OEM equipment procurement, NTDC/DISCO institutional tenders, and power evacuation agreements for industrial and mining corridors.",
+    bio: "Leading multi megawatt project financing, OEM equipment procurement, NTDC/DISCO institutional tenders, and power evacuation agreements for industrial and mining corridors.",
     tags: ["IPP Development", "OEM Procurement", "Commercial PPA"],
   },
   {
@@ -98,15 +98,15 @@ export const MAX_POWER_LEADERSHIP_TEAM = [
     name: "Engr. Kamran Siddiqui",
     role: "Chief Technical Director, Power Systems & Grid EPC",
     badge: "Chief Power Engineer",
-    credentials: "PEC C-A Registered · 500kV Lead",
+    credentials: "PEC C A Registered · 500kV Lead",
     image: "/team/project_engineer.jpg",
-    bio: "Overseeing 132kV–500kV AIS/GIS substation design, Thar mine grid electrification, Chagai hybrid solar+BESS microgrids, ETAP fault coordination, and 24/7 SCADA dispatch.",
+    bio: "Overseeing 132kV 500kV AIS/GIS substation design, Thar mine grid electrification, Chagai hybrid solar+BESS microgrids, ETAP fault coordination, and 24/7 SCADA dispatch.",
     tags: ["500kV Substations", "BESS Microgrids", "SCADA & Protection"],
   },
 ];
 
 const POWER_DISCIPLINES = [
-  { icon: Radio, count: "95+", label: "High-Voltage 132kV–500kV Grid Engineers" },
+  { icon: Radio, count: "95+", label: "High Voltage 132kV 500kV Grid Engineers" },
   { icon: Sun, count: "80+", label: "Utility Solar, Wind & Hybrid EPC Specialists" },
   { icon: Battery, count: "55+", label: "BESS, Switchgear & IEC 61850 SCADA Experts" },
   { icon: HardHat, count: "70+", label: "Mine Electrification & 24/7 Plant O&M Crews" },
@@ -114,7 +114,7 @@ const POWER_DISCIPLINES = [
 
 export function MaxPowerTeamSection({
   title = "Executive Leadership & Power Engineering Council",
-  subtitle = "Led by visionary industrial leaders and PEC-registered high-voltage engineers delivering utility solar parks, 500kV NTDC substations, and dedicated mine-corridor electrification across Pakistan.",
+  subtitle = "Led by visionary industrial leaders and PEC registered high voltage engineers delivering utility solar parks, 500kV NTDC substations, and dedicated mine corridor electrification across Pakistan.",
   bgClass = "bg-[#F8FAFC]",
   showDisciplines = false,
 }) {
@@ -156,7 +156,7 @@ export function MaxPowerTeamSection({
                 <div className="mp-img-wrapper relative h-72 sm:h-[296px] w-full bg-slate-900">
                   <Image
                     src={member.image}
-                    alt={`${member.name} — ${member.role}`}
+                    alt={`${member.name} · ${member.role}`}
                     fill
                     className="object-cover object-top"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -488,13 +488,13 @@ export function MaxPowerFooter() {
             </Link>
 
             <p className="text-sm sm:text-[15px] font-normal leading-relaxed mb-5" style={{ color: theme.textMuted }}>
-              Delivering turnkey utility-scale solar and wind power generation, Thar coal &amp; mining corridor grid electrification, 132kV–500kV substations, and industrial Battery Energy Storage Systems (BESS) across Pakistan.
+              Delivering turnkey utility scale solar and wind power generation, Thar coal &amp; mining corridor grid electrification, 132kV 500kV substations, and industrial Battery Energy Storage Systems (BESS) across Pakistan.
             </p>
 
             <div className="flex flex-wrap items-center gap-2.5">
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-bold bg-[#F8FAFC]" style={{ borderColor: theme.border, color: theme.navy }}>
                 <ShieldCheck size={14} style={{ color: theme.green }} />
-                <span>PEC C-A No Limit EPC</span>
+                <span>PEC C A No Limit EPC</span>
               </div>
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-bold bg-[#F8FAFC]" style={{ borderColor: theme.border, color: theme.navy }}>
                 <Zap size={14} style={{ color: theme.teal }} />
@@ -588,7 +588,7 @@ export function MaxPowerFooter() {
             </Link>
             <span>•</span>
             <Link href="/group-companies/max-power/contact" className="hover:underline" style={{ color: theme.teal }}>
-              High-Voltage Safety Standards
+              High Voltage Safety Standards
             </Link>
           </div>
         </div>

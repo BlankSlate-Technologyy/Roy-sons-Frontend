@@ -49,15 +49,15 @@ import {
 
 const SIGNATURE_DEPLOYMENTS = [
   {
-    name: "NEOM Smart City Mega-Infrastructure Engineering Contingent",
-    category: "Mega-Infrastructure & Civil",
+    name: "NEOM Smart City Mega Infrastructure Engineering Contingent",
+    category: "Mega Infrastructure & Civil",
     location: "Tabuk Province, NEOM & The Line, Saudi Arabia",
-    status: "Completed – 2,500 Technical Personnel Mobilized",
-    desc: "Full-cycle overseas recruitment and rapid mobilization of 2,500 chartered civil engineers, BIM managers, tunneling specialists, high-voltage technicians, and heavy earthmoving plant operators for NEOM giga-projects.",
+    status: "Completed · 2,500 Technical Personnel Mobilized",
+    desc: "Full cycle overseas recruitment and rapid mobilization of 2,500 chartered civil engineers, BIM managers, tunneling specialists, high voltage technicians, and heavy earthmoving plant operators for NEOM giga projects.",
     specs: [
       "Headcount: 2,500 Chartered Engineers & Technical Specialists",
       "Trade Testing: 100% Practical Field Trade Tested in Vocational Bay",
-      "Mobilization: Zero Visa Rejections Under Saudi Fast-Track Protocols",
+      "Mobilization: Zero Visa Rejections Under Saudi Fast Track Protocols",
     ],
     image: "/neomrecruitment/hero_mega_infra.jpg",
     tag: "NEOM Infrastructure",
@@ -66,26 +66,26 @@ const SIGNATURE_DEPLOYMENTS = [
     name: "Gulf National Health Authority Specialist Hospital Staffing",
     category: "Healthcare & Medical",
     location: "Riyadh & Jeddah Tertiary Medical Cities, Saudi Arabia",
-    status: "Completed – 450 Medical Doctors & ICU Nurses",
-    desc: "Targeted international executive search and overseas deployment of 450 board-certified consultant physicians, pediatric surgeons, intensive care nurses, and biomedical clinical engineers.",
+    status: "Completed · 450 Medical Doctors & ICU Nurses",
+    desc: "Targeted international executive search and overseas deployment of 450 board certified consultant physicians, pediatric surgeons, intensive care nurses, and biomedical clinical engineers.",
     specs: [
       "Talent: 120 Consultant Doctors & 330 Specialized ICU/OT Nurses",
       "Verification: DataFlow Primary Source Verification (PSV) Passed",
-      "Retention: 99.1% First-Year Candidate Retention Benchmark",
+      "Retention: 99.1% First Year Candidate Retention Benchmark",
     ],
     image: "/neomrecruitment/hero_healthcare.jpg",
     tag: "Hospital Staffing",
   },
   {
-    name: "Red Sea Luxury Island Resort Pre-Opening Staffing",
+    name: "Red Sea Luxury Island Resort Pre Opening Staffing",
     category: "Hospitality & Tourism",
     location: "Red Sea Coast Luxury Resort Cluster, Saudi Arabia",
-    status: "Completed – 1,200 Luxury Hospitality Staff",
-    desc: "Turnkey pre-opening recruitment for ultra-luxury 5-star island resorts, sourcing executive chefs, front office management, private villa butlers, and guest experience curators.",
+    status: "Completed · 1,200 Luxury Hospitality Staff",
+    desc: "Turnkey pre opening recruitment for ultra luxury 5 star island resorts, sourcing executive chefs, front office management, private villa butlers, and guest experience curators.",
     specs: [
       "Scope: 1,200 Hospitality Professionals Sourced & Mobilized",
-      "Training: Pre-Departure 5-Star International Hospitality Academy",
-      "Languages: Multi-Lingual Proficiency (English, Arabic & French)",
+      "Training: Pre Departure 5 Star International Hospitality Academy",
+      "Languages: Multi Lingual Proficiency (English, Arabic & French)",
     ],
     image: "/neomrecruitment/card_hospitality.jpg",
     tag: "Luxury Hospitality",
@@ -94,10 +94,10 @@ const SIGNATURE_DEPLOYMENTS = [
     name: "Yanbu Petrochemical Complex Turnaround Squad",
     category: "Oil, Gas & Petrochemical",
     location: "Yanbu Industrial City, Saudi Arabia",
-    status: "Completed – 600 Certified Turnaround Specialists",
+    status: "Completed · 600 Certified Turnaround Specialists",
     desc: "Mobilization of certified 6G TIG pipe welders, instrumentation engineers, chemical process operators, and NEBOSH safety supervisors for scheduled refinery shutdown.",
     specs: [
-      "Team: 600 Radiography-Passed 6G Welders & Millwright Mechanics",
+      "Team: 600 Radiography Passed 6G Welders & Millwright Mechanics",
       "Turnaround: Rapid Deployment Within 14 Days Under Emergency Visa",
       "Safety: Zero Lost Time Incidents (LTI) Recorded Over 180,000 Hours",
     ],
@@ -108,10 +108,10 @@ const SIGNATURE_DEPLOYMENTS = [
     name: "Enterprise Digital Innovation & Cloud Architecture Team",
     category: "IT, Cloud & AI",
     location: "Dubai Internet City & Riyadh Digital City",
-    status: "Completed – 180 Senior Software & Cloud Engineers",
-    desc: "Executive search and placement of 180 cloud architects, cyber defense threat hunters, full-stack engineers, and machine learning leads for Gulf enterprise banking clients.",
+    status: "Completed · 180 Senior Software & Cloud Engineers",
+    desc: "Executive search and placement of 180 cloud architects, cyber defense threat hunters, full stack engineers, and machine learning leads for Gulf enterprise banking clients.",
     specs: [
-      "Engineers: 180 Senior Full-Stack & Cyber Security Engineers",
+      "Engineers: 180 Senior Full Stack & Cyber Security Engineers",
       "Vetting: Automated Coding Algorithms & System Architecture Reviews",
       "Model: Permanent Regional Placements with Full Relocation Support",
     ],
@@ -122,12 +122,12 @@ const SIGNATURE_DEPLOYMENTS = [
     name: "Regional Airport Ground Handling & Air Cargo Crew",
     category: "Aviation & Logistics",
     location: "Hamad International Airport & Dubai World Central",
-    status: "Completed – 850 Aviation Logistics Personnel",
+    status: "Completed · 850 Aviation Logistics Personnel",
     desc: "Recruiting licensed aircraft pushback operators, dangerous goods air cargo specialists, customs logistics coordinators, and apron marshals for regional air hubs.",
     specs: [
       "Personnel: 850 IATA Certified Ground & Cargo Specialists",
       "Security: Full International Civil Aviation Security Clearances",
-      "Onboarding: 100% On-Schedule Deployment Over 6 Waves",
+      "Onboarding: 100% On Schedule Deployment Over 6 Waves",
     ],
     image: "/neomrecruitment/card_mobilize.jpg",
     tag: "Aviation Operations",
@@ -179,7 +179,7 @@ export default function NeomRecruitmentProjectsPage() {
             Live Job Openings &amp; Global Workforce Deployments
           </SectionHeading>
           <p className="text-xs sm:text-sm md:text-base text-slate-600 max-w-2xl mx-auto mt-4 leading-relaxed">
-            Browse verified vacancies across Saudi Arabia, UAE, Qatar, and the GCC, or explore our proven track record of mobilizing thousands of technical and executive personnel for world-leading projects.
+            Browse verified vacancies across Saudi Arabia, UAE, Qatar, and the GCC, or explore our proven track record of mobilizing thousands of technical and executive personnel for world leading projects.
           </p>
 
           {/* Dual Portal Switcher */}

@@ -28,8 +28,8 @@ const HERO_SLIDES = [
   {
     src: "/services/food-1.jpg",
     alt: "Automated Food Processing & Packaging Facility",
-    tag: "Agro-Industrial Food Processing",
-    title: "High-Volume Automated Processing, Food Grade Packaging & Cold Chain",
+    tag: "Agro Industrial Food Processing",
+    title: "High Volume Automated Processing, Food Grade Packaging & Cold Chain",
   },
   {
     src: "/services/food-2.jpg",
@@ -121,14 +121,14 @@ function AnimatedStatValue({ value }) {
 /* ─── Data ──────────────────────────────────────────────────────── */
 const CAPABILITIES = [
   { icon: Factory,        title: "Food Processing",             description: "Advanced processing lines for raw agricultural products into consumer goods." },
-  { icon: Package,        title: "Packaging Solutions",         description: "Automated filling, sealing, labeling, and shelf-life extension technologies." },
-  { icon: Snowflake,      title: "Cold Storage",                description: "Temperature-controlled warehousing, blast freezers, and cold chain logistics." },
+  { icon: Package,        title: "Packaging Solutions",         description: "Automated filling, sealing, labeling, and shelf life extension technologies." },
+  { icon: Snowflake,      title: "Cold Storage",                description: "Temperature controlled warehousing, blast freezers, and cold chain logistics." },
   { icon: ShieldCheck,    title: "Food Safety Systems",         description: "Implementation of HACCP, ISO, and rigorous contamination control measures." },
   { icon: Leaf,           title: "Agricultural Processing",     description: "Sorting, grading, cleaning, and primary processing of crops and grains." },
   { icon: ClipboardCheck, title: "Quality Control",             description: "Laboratory testing, traceability protocols, and product consistency." },
   { icon: Truck,          title: "Supply Chain Management",     description: "Optimized logistics, inventory control, and raw material procurement." },
-  { icon: Box,            title: "Commodity Sourcing",          description: "Direct sourcing of high-quality agricultural commodities from growers." },
-  { icon: Utensils,       title: "Food Manufacturing",          description: "Turnkey plant development for ready-to-eat and processed foods." },
+  { icon: Box,            title: "Commodity Sourcing",          description: "Direct sourcing of high quality agricultural commodities from growers." },
+  { icon: Utensils,       title: "Food Manufacturing",          description: "Turnkey plant development for ready to eat and processed foods." },
   { icon: Globe,          title: "Export Solutions",            description: "Regulatory compliance, packaging, and logistics for international food trade." },
   { icon: Warehouse,      title: "Grain Silos & Bulk Storage",  description: "Automated grain handling, aeration silos, and bulk commodity warehousing." },
   { icon: Droplets,       title: "Beverage & Liquid Processing",description: "Hygienic bottling, pasteurization, aseptic filling lines, and CIP sanitation." },
@@ -180,11 +180,11 @@ export default function FoodProcessingPage() {
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight text-white leading-tight mb-4 drop-shadow-sm">
-                Food Processing &amp; Agro-Industry
+                Food Processing &amp; Agro Industry
               </h1>
 
               <p className="text-lg sm:text-xl lg:text-2xl font-extrabold text-cyan-400 uppercase tracking-wide mb-4 drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">
-                From Agricultural Resources to High-Quality Food Products
+                From Agricultural Resources to High Quality Food Products
               </p>
 
               <div className="h-[3px] w-20 bg-gradient-to-r from-cyan-400 to-[#0a7a8c] mb-6" />

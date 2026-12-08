@@ -42,7 +42,7 @@ const SERVICE_TAGS = [
   "Master Planning",
   "Civil Infrastructure",
   "Commercial Districts",
-  "Eco-Residential",
+  "Eco Residential",
   "SEZ & Industrial",
   "Urban Digital Twin",
 ];
@@ -96,7 +96,7 @@ export default function NeomCityServicesPage() {
               </h1>
 
               <p className="text-[15.5px] sm:text-lg font-medium leading-relaxed mb-6 text-slate-600">
-                From GIS master planning and subterranean civil corridors to Grade-A commercial districts, zero-carbon communities, industrial SEZs, and municipal digital twins, Neom City delivers turnkey urban excellence.
+                From GIS master planning and subterranean civil corridors to Grade A commercial districts, zero carbon communities, industrial SEZs, and municipal digital twins, Neom City delivers turnkey urban excellence.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -403,7 +403,7 @@ export default function NeomCityServicesPage() {
           <div className="rounded-3xl p-7 sm:p-10 flex flex-col lg:flex-row gap-6 items-center justify-between shadow-lg bg-[#0A2540] text-white">
             <div>
               <span className="text-[12.5px] font-black uppercase tracking-widest block mb-2 text-[#2DD4BF]">
-                PUBLIC-PRIVATE PARTNERSHIPS &amp; CONCESSIONS
+                PUBLIC PRIVATE PARTNERSHIPS &amp; CONCESSIONS
               </span>
               <h2 className="text-2xl sm:text-3xl font-black mb-2 text-white">
                 Transform Your Urban Development Project

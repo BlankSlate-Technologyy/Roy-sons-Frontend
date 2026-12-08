@@ -60,7 +60,7 @@ export default function ChairmanMessagePage() {
               <div className="relative w-full aspect-[3/4] overflow-hidden rounded-[2px] border border-neutral-200 shadow-sm bg-neutral-900">
                 <Image
                   src="/chairman.jpeg"
-                  alt="Ijaz Naseer – Chairman & CEO, Roys Group"
+                  alt="Ijaz Naseer · Chairman & CEO, Roys Group"
                   fill
                   sizes="(max-width: 768px) 340px, 340px"
                   className="object-contain object-top"
@@ -92,12 +92,12 @@ export default function ChairmanMessagePage() {
               {/* Intro paragraphs */}
               <p className="text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-[1.8] mb-5">
                 Ijaz Naseer founded Roysons Pvt. Ltd. with a vision to establish a diversified
-                organization capable of delivering world-class solutions across multiple industries.
+ organization capable of delivering world class solutions across multiple industries.
               </p>
               <p className="text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-[1.8] mb-8">
-                Today, Roysons Pvt. Ltd. stands as a multi-sector enterprise operating in healthcare,
-                engineering, technology, defense, agriculture, mining, energy, infrastructure,
-                and international trade.
+                Today, Roysons Pvt. Ltd. stands as a multi sector enterprise operating in healthcare,
+ engineering, technology, defense, agriculture, mining, energy, infrastructure,
+ and international trade.
               </p>
 
               {/* Commitment heading */}
@@ -122,8 +122,8 @@ export default function ChairmanMessagePage() {
 
               {/* Mid paragraph */}
               <p className="text-[16.5px] sm:text-[17.5px] text-neutral-700 leading-[1.8] mb-8">
-                We strive to build long-term relationships with our clients and partners while
-                contributing positively to Pakistan&apos;s economic growth and technological advancement.
+                We strive to build long term relationships with our clients and partners while
+ contributing positively to Pakistan&apos;s economic growth and technological advancement.
               </p>
 
               <div className="h-px w-full bg-neutral-200 mb-8" />

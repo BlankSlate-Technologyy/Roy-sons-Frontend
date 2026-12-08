@@ -31,7 +31,7 @@ const ABOUT_STATS = [
   { value: "10000+", label: "Industrial Products\nSupplied Nationwide", icon: Package },
   { value: "2500+", label: "Completed Engineering\n& Sourcing Projects", icon: ClipboardList },
   { value: "800+", label: "Corporate Industrial\n& EPC Clients", icon: Building2 },
-  { value: "99%", label: "On-Time Supply Chain\nDelivery Reliability", icon: ShieldCheck },
+  { value: "99%", label: "On Time Supply Chain\nDelivery Reliability", icon: ShieldCheck },
 ];
 
 const CORE_VALUES = [
@@ -48,12 +48,12 @@ const CORE_VALUES = [
   {
     icon: Settings,
     title: "Turnkey EPC Procurement",
-    desc: "End-to-end technical sourcing, global vendor negotiations, import clearance, and site delivery for complex megawatt and heavy civil projects.",
+    desc: "End to end technical sourcing, global vendor negotiations, import clearance, and site delivery for complex megawatt and heavy civil projects.",
   },
   {
     icon: Factory,
-    title: "Long-Term Industrial Partnerships",
-    desc: "Providing dedicated technical consultation, installation supervision, and round-the-clock spare parts support across 12+ industry sectors.",
+    title: "Long Term Industrial Partnerships",
+    desc: "Providing dedicated technical consultation, installation supervision, and round the clock spare parts support across 12+ industry sectors.",
   },
 ];
 
@@ -210,7 +210,7 @@ export default function MaxPakAboutPage() {
                     Industrial Supply Leadership
                   </span>
                   <h4 className="text-[19px] font-black">
-                    30+ Years of Zero-Defect Procurement Dependability
+                    30+ Years of Zero Defect Procurement Dependability
                   </h4>
                 </div>
               </div>
@@ -224,7 +224,7 @@ export default function MaxPakAboutPage() {
                   className="text-[15.5px] sm:text-[17px] font-medium leading-relaxed"
                   style={{ color: theme.textMuted }}
                 >
-                  To deliver highest-quality industrial equipment, certified construction materials, and turnkey procurement solutions that drive manufacturing productivity, enhance infrastructure longevity, and eliminate supply chain bottlenecks.
+                  To deliver highest quality industrial equipment, certified construction materials, and turnkey procurement solutions that drive manufacturing productivity, enhance infrastructure longevity, and eliminate supply chain bottlenecks.
                 </p>
               </div>
 
@@ -235,7 +235,7 @@ export default function MaxPakAboutPage() {
                   className="text-[15.5px] sm:text-[17px] font-medium leading-relaxed"
                   style={{ color: theme.textMuted }}
                 >
-                  To be South Asia&apos;s most dependable and technologically integrated industrial trading partner, recognized for global sourcing excellence, zero-defect quality control, and rapid multi-modal logistics.
+                  To be South Asia&apos;s most dependable and technologically integrated industrial trading partner, recognized for global sourcing excellence, zero defect quality control, and rapid multi modal logistics.
                 </p>
               </div>
             </div>

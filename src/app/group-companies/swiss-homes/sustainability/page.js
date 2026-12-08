@@ -25,7 +25,7 @@ import {
 const SUSTAINABILITY_STATS = [
   { value: "40%", label: "Dedicated Green &\nParkland Coverage", icon: Trees },
   { value: "35%", label: "Energy Consumption\nReduction via Smart Design", icon: Sun },
-  { value: "100%", label: "Solar-Powered LED\nBoulevard Streetlights", icon: Sparkles },
+  { value: "100%", label: "Solar Powered LED\nBoulevard Streetlights", icon: Sparkles },
   { value: "50K+", label: "Indigenous Trees\nPlanted in Enclaves", icon: Leaf },
 ];
 
@@ -33,10 +33,10 @@ const SUSTAINABILITY_PILLARS = [
   {
     icon: Sun,
     title: "Solar Integration & Smart Energy Grids",
-    desc: "Every Swiss Homes villa and commercial tower is pre-wired for solar net-metering systems, smart inverter battery storage, and central solar microgrids that power streetlights and water pumps with zero carbon footprint.",
+    desc: "Every Swiss Homes villa and commercial tower is pre wired for solar net metering systems, smart inverter battery storage, and central solar microgrids that power streetlights and water pumps with zero carbon footprint.",
     features: [
-      "Rooftop solar photovoltaic pre-installation on all residential units",
-      "Net-metering integration supplying surplus power back to national grids",
+      "Rooftop solar photovoltaic pre installation on all residential units",
+      "Net metering integration supplying surplus power back to national grids",
       "Automated solar LED streetlighting on all arterial boulevards",
     ],
   },
@@ -45,17 +45,17 @@ const SUSTAINABILITY_PILLARS = [
     title: "Water Conservation & Rainwater Harvesting",
     desc: "Integrating retention lakes, permeable interlocking road pavers, and greywater filtration systems to recharge subterranean water tables and irrigate community botanical gardens.",
     features: [
-      "Central eco-lake water storage absorbing monsoon runoff",
+      "Central eco lake water storage absorbing monsoon runoff",
       "Greywater filtration plants recycling water for community landscapes",
-      "Smart low-flow sanitary fixtures installed across all developments",
+      "Smart low flow sanitary fixtures installed across all developments",
     ],
   },
   {
     icon: Leaf,
     title: "Thermal Insulation & Passive Climate Design",
-    desc: "Utilizing double-glazed low-E argon-filled windows, cavity wall insulation, and optimized natural cross-ventilation corridors that lower indoor summer temperatures by 4–6°C and cut air conditioning expenses.",
+    desc: "Utilizing double glazed low E argon filled windows, cavity wall insulation, and optimized natural cross ventilation corridors that lower indoor summer temperatures by 4 to 6°C and cut air conditioning expenses.",
     features: [
-      "European standard double-glazed sound and heat insulated glass",
+      "European standard double glazed sound and heat insulated glass",
       "Autoclaved Aerated Concrete (AAC) blocks with high thermal resistance",
       "Reflective rooftop solar coatings preventing solar heat absorption",
     ],
@@ -67,7 +67,7 @@ const SUSTAINABILITY_PILLARS = [
     features: [
       "Extensive tree shelterbelts reducing urban dust and wind speeds",
       "Dedicated organic fruit and olive orchards for residents",
-      "Pedestrian-only green walkways promoting walking and cycling",
+      "Pedestrian only green walkways promoting walking and cycling",
     ],
   },
 ];
@@ -86,11 +86,11 @@ export default function SwissHomesSustainabilityPage() {
               <SectionLabel>Sustainable Living &amp; ESG</SectionLabel>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight uppercase mb-4" style={{ color: theme.charcoal }}>
-                Eco-Smart Living &amp; <span style={{ color: theme.red }}>Green Community Design</span>
+                Eco Smart Living &amp; <span style={{ color: theme.red }}>Green Community Design</span>
               </h1>
 
               <p className="text-base sm:text-lg font-medium leading-relaxed mb-6" style={{ color: theme.textMuted }}>
-                At Swiss Homes, sustainable construction is not an afterthought—it is the foundation of our master plans. Through solar energy integration, water recycling, passive thermal insulation, and extensive urban forestation, we create healthier living spaces.
+                At Swiss Homes, sustainable construction is not an afterthought, it is the foundation of our master plans. Through solar energy integration, water recycling, passive thermal insulation, and extensive urban forestation, we create healthier living spaces.
               </p>
 
               <div className="flex flex-wrap gap-3.5">
@@ -99,7 +99,7 @@ export default function SwissHomesSustainabilityPage() {
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm sm:text-[15px] font-bold text-white shadow-md transition-all duration-300 hover:opacity-95 cursor-pointer"
                   style={{ backgroundColor: theme.red }}
                 >
-                  <span>Inquire About Eco-Smart Villas</span>
+                  <span>Inquire About Eco Smart Villas</span>
                   <ArrowRight size={17} />
                 </Link>
 
@@ -118,7 +118,7 @@ export default function SwissHomesSustainabilityPage() {
               <div className="relative w-full max-w-[500px] h-[340px] sm:h-[390px] rounded-3xl overflow-hidden shadow-xl border group bg-slate-50" style={{ borderColor: theme.border }}>
                 <Image
                   src="/images/walton/hero_sustainable_infra.jpg"
-                  alt="Swiss Homes Eco-Smart Solar Community and Green Architecture"
+                  alt="Swiss Homes Eco Smart Solar Community and Green Architecture"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   priority
@@ -222,13 +222,13 @@ export default function SwissHomesSustainabilityPage() {
           <div className="rounded-3xl p-7 sm:p-10 flex flex-col lg:flex-row gap-6 items-center justify-between shadow-md border bg-slate-50/70" style={{ borderColor: theme.border }}>
             <div>
               <span className="text-xs sm:text-sm font-black uppercase tracking-widest block mb-2 text-[#B01B2E]">
-                LIVE IN A CERTIFIED ECO-FRIENDLY COMMUNITY
+                LIVE IN A CERTIFIED ECO FRIENDLY COMMUNITY
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold mb-2" style={{ color: theme.charcoal }}>
                 Choose A Healthier Future For Your Family
               </h2>
               <p className="text-sm sm:text-base font-medium max-w-xl" style={{ color: theme.textMuted }}>
-                Discover our solar-equipped villas and residential plots with expansive botanical parks and clean air.
+                Discover our solar equipped villas and residential plots with expansive botanical parks and clean air.
               </p>
             </div>
 

@@ -36,29 +36,29 @@ const STATS = [
   { icon: Award, value: "15+", label: "Years of German\nEngineering Precision" },
   { icon: PlugZap, value: "500+", label: "DC Fast Chargers\nDeployed Nationwide" },
   { icon: Truck, value: "200+", label: "Commercial & Fleet\nEV Projects Delivered" },
-  { icon: Users2, value: "100+", label: "PEC-Certified EV &\nPower Engineers" },
+  { icon: Users2, value: "100+", label: "PEC Certified EV &\nPower Engineers" },
   { icon: ShieldCheck, value: "99.8%", label: "OCPP Charging Grid\nUptime Reliability" },
 ];
 
 const PAKISTAN_EV_LANDSCAPE = [
   {
-    badge: "Federal NEV Policy 2025–2030",
+    badge: "Federal NEV Policy 2025 to 2030",
     metric: "30% NEV Target",
     title: "National Electric Vehicle Transition",
-    desc: "Aligned with Pakistan's Ministry of Industries & Production roadmap targeting 30% NEV sales by 2030, $1B+ annual fuel-import savings, and cleaner urban air.",
+    desc: "Aligned with Pakistan's Ministry of Industries & Production roadmap targeting 30% NEV sales by 2030, $1B+ annual fuel import savings, and cleaner urban air.",
     icon: Globe,
   },
   {
     badge: "NHA & National Highways",
     metric: "3,000 Stations by 2030",
-    title: "Motorway DC Fast-Charging Corridors",
-    desc: "Supporting Phase-1 deployment across 40 strategic motorway hubs (M-2, M-3, M-4, M-5 & N-5) spaced every 50–100 km with 180kW–360kW fast dispensers.",
+    title: "Motorway DC Fast Charging Corridors",
+    desc: "Supporting Phase-1 deployment across 40 strategic motorway hubs (M-2, M-3, M-4, M-5 & N-5) spaced every 50 to 100 km with 180kW to 360kW fast dispensers.",
     icon: Compass,
   },
   {
     badge: "Punjab & Sindh Mass Transit",
     metric: "1,900+ Electric Buses",
-    title: "Provincial E-Bus Depot Infrastructure",
+    title: "Provincial E Bus Depot Infrastructure",
     desc: "Engineered for Punjab's Rs. 40B EV infrastructure expansion (Lahore, Multan, Rawalpindi, Gujranwala, Sialkot) and Karachi's growing electric BRT corridors.",
     icon: Truck,
   },
@@ -66,7 +66,7 @@ const PAKISTAN_EV_LANDSCAPE = [
     badge: "NEPRA Tariff & Standards",
     metric: "CCS2 + GB/T Dual Ready",
     title: "Rationalized EVCS Tariffs & Universal Plugs",
-    desc: "Built for NEPRA's promotional EVCS base tariff framework and Pakistan's dual-connector fleet—serving European CCS2 passenger EVs and Chinese GB/T e-buses seamlessly.",
+    desc: "Built for NEPRA's promotional EVCS base tariff framework and Pakistan's dual connector fleet, serving European CCS2 passenger EVs and Chinese GB/T e buses seamlessly.",
     icon: Gauge,
   },
 ];
@@ -74,29 +74,29 @@ const PAKISTAN_EV_LANDSCAPE = [
 const SERVICES = [
   {
     icon: Zap,
-    title: "DC Ultra-Fast EV Charging",
-    desc: "Modular liquid-cooled power cabinets scalable from 60kW to 360kW delivering 200–300 km of driving range in 10–12 minutes.",
+    title: "DC Ultra Fast EV Charging",
+    desc: "Modular liquid cooled power cabinets scalable from 60kW to 360kW delivering 200 to 300 km of driving range in 10 to 12 minutes.",
     href: "/group-companies/GTX/services#dc-fast-charging",
     img: "/GTX-card1.png",
   },
   {
     icon: Truck,
-    title: "E-Bus & Fleet Electrification Depots",
-    desc: "Turnkey heavy-duty charging depots with dual CCS2 & GB/T dispensers, staggered overnight scheduling, and battery telemetry.",
+    title: "E Bus & Fleet Electrification Depots",
+    desc: "Turnkey heavy duty charging depots with dual CCS2 & GB/T dispensers, staggered overnight scheduling, and battery telemetry.",
     href: "/group-companies/GTX/services#fleet-electrification",
     img: "/services/ev-1.jpg",
   },
   {
     icon: Battery,
     title: "Battery Energy Storage (BESS)",
-    desc: "Containerized utility-scale LFP battery storage systems (0.5 MWh–10 MWh) for peak shaving, buffer charging, and outage immunity.",
+    desc: "Containerized utility scale LFP battery storage systems (0.5 MWh 10 MWh) for peak shaving, buffer charging, and outage immunity.",
     href: "/group-companies/GTX/services#battery-storage",
     img: "/maxpower/hero_energy_storage.jpg",
   },
   {
     icon: Sun,
     title: "Solar EV Canopy Integration",
-    desc: "Architectural bifacial solar PV carports generating low-cost clean electricity directly for motorway and commercial charging bays.",
+    desc: "Architectural bifacial solar PV carports generating low cost clean electricity directly for motorway and commercial charging bays.",
     href: "/group-companies/GTX/services#solar-charging",
     img: "/GTX-card3.png",
   },
@@ -119,20 +119,20 @@ const SERVICES = [
 const PRODUCTS_PREVIEW = [
   {
     name: "GTX HyperCharge 360kW DC Station",
-    tag: "Ultra-Fast Highway Charging",
-    desc: "Dual liquid-cooled 500A CCS2 dispensers engineered for M-2/M-3 motorway service areas, fuel OMCs, and high-throughput commercial hubs.",
+    tag: "Ultra Fast Highway Charging",
+    desc: "Dual liquid cooled 500A CCS2 dispensers engineered for M-2/M 3 motorway service areas, fuel OMCs, and high throughput commercial hubs.",
     img: "/GTX-card2.png",
   },
   {
     name: "GTX PowerVault 2MWh LFP BESS",
     tag: "Grid Energy Storage",
-    desc: "Tier-1 Lithium Iron Phosphate (LFP) liquid-cooled containerized storage reducing peak demand charges and eliminating grid voltage dips.",
+    desc: "Tier 1 Lithium Iron Phosphate (LFP) liquid cooled containerized storage reducing peak demand charges and eliminating grid voltage dips.",
     img: "/maxpower/sol_maxstorage_bess.jpg",
   },
   {
     name: "GTX BusDepot 240kW GB/T Hub",
-    tag: "Public Transit & E-Bus",
-    desc: "High-voltage 1000V DC fleet charging architecture engineered for Pakistan's expanding provincial electric bus fleets and logistics depots.",
+    tag: "Public Transit & E Bus",
+    desc: "High voltage 1000V DC fleet charging architecture engineered for Pakistan's expanding provincial electric bus fleets and logistics depots.",
     img: "/neomcity/hero_transit_infrastructure.jpg",
   },
 ];
@@ -145,7 +145,7 @@ const PROCESS_STEPS = [
   },
   {
     num: "02",
-    title: "Single-Line System Design",
+    title: "Single Line System Design",
     desc: "Engineering CAD electrical layouts, armored cable routing, protective earthing, and dynamic load management schemes.",
   },
   {
@@ -156,7 +156,7 @@ const PROCESS_STEPS = [
   {
     num: "04",
     title: "Hardware Rigging & Cabling",
-    desc: "Installing modular 60kW–360kW DC cabinets, dual CCS2/GB/T dispensers, containerized LFP BESS units, and PV canopies.",
+    desc: "Installing modular 60kW to 360kW DC cabinets, dual CCS2/GB/T dispensers, containerized LFP BESS units, and PV canopies.",
   },
   {
     num: "05",
@@ -166,25 +166,25 @@ const PROCESS_STEPS = [
   {
     num: "06",
     title: "24/7 NOC Telemetry & SLA",
-    desc: "Delivering round-the-clock remote fault diagnostics, firmware updates, preventive thermal checks, and rapid field technician dispatch.",
+    desc: "Delivering round the clock remote fault diagnostics, firmware updates, preventive thermal checks, and rapid field technician dispatch.",
   },
 ];
 
 const FAQS = [
   {
     q: "What charging speeds do GTX DC fast chargers support?",
-    a: "GTX DC fast chargers range from 60kW, 120kW, and 240kW fleet units up to 360kW liquid-cooled ultra-fast stations delivering 200–300 km of driving range in approximately 10 to 12 minutes.",
+    a: "GTX DC fast chargers range from 60kW, 120kW, and 240kW fleet units up to 360kW liquid cooled ultra fast stations delivering 200 to 300 km of driving range in approximately 10 to 12 minutes.",
   },
   {
     q: "Are GTX chargers compatible with both CCS2 and GB/T EVs in Pakistan?",
-    a: "Yes. Pakistan operates a dual-standard EV ecosystem. Our chargers support European CCS2 (Audi e-tron, Porsche Taycan, MG, Hyundai, Kia), Chinese GB/T (BYD, Deepal, Skywell, Yutong e-buses), and Type-2 AC destination charging.",
+    a: "Yes. Pakistan operates a dual standard EV ecosystem. Our chargers support European CCS2 (Audi e tron, Porsche Taycan, MG, Hyundai, Kia), Chinese GB/T (BYD, Deepal, Skywell, Yutong e buses), and Type 2 AC destination charging.",
   },
   {
     q: "How does NEPRA's EVCS tariff policy impact commercial station ROI?",
-    a: "NEPRA's rationalized EV Charging Station (EVCS) base electricity tariff—paired with GTX solar carports and BESS off-peak buffering—dramatically lowers per-kWh operating cost and accelerates payback for OMC forecourts, malls, and motorway hosts.",
+    a: "NEPRA's rationalized EV Charging Station (EVCS) base electricity tariff, paired with GTX solar carports and BESS off peak buffering, dramatically lowers per kWh operating cost and accelerates payback for OMC forecourts, malls, and motorway hosts.",
   },
   {
-    q: "Can GTX stations operate during grid load-shedding or low-voltage events?",
+    q: "Can GTX stations operate during grid load shedding or low voltage events?",
     a: "Yes. Our hybrid microgrid architecture pairs bifacial solar canopies with containerized Lithium Iron Phosphate (LFP) Battery Energy Storage Systems (BESS) to maintain uninterrupted fast charging independent of local grid fluctuations.",
   },
 ];
@@ -219,7 +219,7 @@ export default function GTXHomePage() {
                 className="text-base sm:text-lg font-medium leading-relaxed mb-7 max-w-2xl"
                 style={{ color: theme.textMuted }}
               >
-                Engineering Pakistan&apos;s next-generation electric mobility grid with 60kW–360kW dual CCS2 &amp; GB/T fast chargers, provincial e-bus charging depots, megawatt LFP battery storage (BESS), and solar microgrids aligned with Pakistan&apos;s NEV Policy 2025–2030.
+                Engineering Pakistan&apos;s next generation electric mobility grid with 60kW to 360kW dual CCS2 &amp; GB/T fast chargers, provincial e bus charging depots, megawatt LFP battery storage (BESS), and solar microgrids aligned with Pakistan&apos;s NEV Policy 2025 to 2030.
               </p>
 
               <div className="flex flex-wrap gap-3.5 mb-7">
@@ -283,7 +283,7 @@ export default function GTXHomePage() {
                       <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                     </div>
                     <p className="text-sm sm:text-[15px] font-bold" style={{ color: theme.charcoal }}>
-                      360kW DC Ultra-Fast · E-Bus Depots · LFP BESS
+                      360kW DC Ultra Fast · E Bus Depots · LFP BESS
                     </p>
                   </div>
                 </div>
@@ -355,7 +355,7 @@ export default function GTXHomePage() {
                     <p className="text-xs sm:text-[13px] font-black uppercase tracking-widest text-[#4ADE80] mb-1">
                       German Engineering Rigor
                     </p>
-                    <h4 className="text-lg font-bold">Liquid-Cooled 500A Ultra-Fast Power Architecture</h4>
+                    <h4 className="text-lg font-bold">Liquid Cooled 500A Ultra Fast Power Architecture</h4>
                   </div>
                 </div>
               </div>
@@ -372,7 +372,7 @@ export default function GTXHomePage() {
                 className="text-base sm:text-[17px] font-medium leading-relaxed mb-6"
                 style={{ color: theme.textMuted }}
               >
-                German Technology Xpert (GTX) delivers high-reliability electric vehicle charging infrastructure, containerized battery energy storage (BESS), and smart grid automation. Combining German DIN/IEC engineering rigor with local turnkey DISCO EPC execution, we empower fuel retailers, provincial e-bus transit authorities, fleet operators, and smart cities to electrify without grid bottlenecks.
+                German Technology Xpert (GTX) delivers high reliability electric vehicle charging infrastructure, containerized battery energy storage (BESS), and smart grid automation. Combining German DIN/IEC engineering rigor with local turnkey DISCO EPC execution, we empower fuel retailers, provincial e bus transit authorities, fleet operators, and smart cities to electrify without grid bottlenecks.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-7">
@@ -412,7 +412,7 @@ export default function GTXHomePage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9 sm:mb-11">
             <div className="max-w-3xl">
-              <SectionLabel dark>Pakistan EV Sector Outlook (2025–2030)</SectionLabel>
+              <SectionLabel dark>Pakistan EV Sector Outlook (2025 to 2030)</SectionLabel>
               <SectionHeading dark className="mb-3">
                 Engineered For Pakistan&apos;s National Electric Vehicle Policy
               </SectionHeading>
@@ -618,9 +618,9 @@ export default function GTXHomePage() {
         <div className="mx-auto max-w-screen-xl">
           <div className="text-center max-w-3xl mx-auto mb-9 sm:mb-11">
             <SectionLabel center>Disciplined Turnkey Protocol</SectionLabel>
-            <SectionHeading center className="mb-3">6-Stage EV EPC Lifecycle</SectionHeading>
+            <SectionHeading center className="mb-3">6 Stage EV EPC Lifecycle</SectionHeading>
             <p className="text-base sm:text-[17px] font-medium" style={{ color: theme.textMuted }}>
-              From DISCO grid load-flow analysis and NEPRA EVCS compliance to certified installation and 24/7 cloud telemetry.
+              From DISCO grid load flow analysis and NEPRA EVCS compliance to certified installation and 24/7 cloud telemetry.
             </p>
           </div>
 
@@ -720,7 +720,7 @@ export default function GTXHomePage() {
                 Schedule An EV Engineering Feasibility Study
               </h2>
               <p className="text-sm sm:text-base font-medium max-w-xl text-slate-300">
-                Connect with our PEC-certified power engineers to review dual CCS2/GB/T hardware specs, DISCO capacity, NEPRA EVCS tariffs, and deployment timelines.
+                Connect with our PEC certified power engineers to review dual CCS2/GB/T hardware specs, DISCO capacity, NEPRA EVCS tariffs, and deployment timelines.
               </p>
             </div>
 

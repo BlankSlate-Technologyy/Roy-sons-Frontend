@@ -26,7 +26,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (Operations 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (Operations 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -35,7 +35,7 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "dairy.ops@roysons.org",
-    timing: "Mon – Sat: 8:00 AM – 5:00 PM (Milk Dispatch 24/7)",
+    timing: "Mon to Sat: 8:00 AM to 5:00 PM (Milk Dispatch 24/7)",
     tag: "Primary Dairy Complex",
   },
   {
@@ -44,18 +44,18 @@ const OFFICES = [
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "livestock@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Feed & Silage Hub",
   },
 ];
 
 const QUICK_PRODUCTS = [
-  "Grade-A Bulk Raw Chilled Milk",
+  "Grade A Bulk Raw Chilled Milk",
   "HTST Pasteurized Institutional Milk",
-  "Pedigree Holstein-Friesian Heifers",
+  "Pedigree Holstein Friesian Heifers",
   "Sexed Bovine Semen Straws",
-  "High-Energy Whole-Crop Corn Silage",
-  "Matured Bovine Bio-Compost",
+  "High Energy Whole Crop Corn Silage",
+  "Matured Bovine Bio Compost",
 ];
 
 const DELIVERY_REGIONS = [
@@ -64,7 +64,7 @@ const DELIVERY_REGIONS = [
   "Sindh (Karachi / Hyderabad)",
   "Khyber Pakhtunkhwa (Peshawar / Hazara)",
   "Balochistan & Quetta",
-  "Ex-Farm Gate Self Collection",
+  "Ex Farm Gate Self Collection",
 ];
 
 export default function SwissFarmContactPage() {
@@ -73,8 +73,8 @@ export default function SwissFarmContactPage() {
     email: "",
     phone: "",
     company: "",
-    product: "Grade-A Bulk Raw Chilled Milk",
-    volume: "5,000 - 20,000 Liters / Day",
+    product: "Grade A Bulk Raw Chilled Milk",
+    volume: "5,000 to 20,000 Liters / Day",
     deliveryFrequency: "Daily Refrigerated Tanker",
     destination: "Punjab (Lahore / Okara / Sahiwal / Multan)",
     message: "",
@@ -123,8 +123,8 @@ export default function SwissFarmContactPage() {
           email: "",
           phone: "",
           company: "",
-          product: "Grade-A Bulk Raw Chilled Milk",
-          volume: "5,000 - 20,000 Liters / Day",
+          product: "Grade A Bulk Raw Chilled Milk",
+          volume: "5,000 to 20,000 Liters / Day",
           deliveryFrequency: "Daily Refrigerated Tanker",
           destination: "Punjab (Lahore / Okara / Sahiwal / Multan)",
           message: "",
@@ -172,7 +172,7 @@ export default function SwissFarmContactPage() {
               className="text-[16px] sm:text-[17.5px] font-medium leading-relaxed mb-7"
               style={{ color: theme.textMuted }}
             >
-              Whether you require reliable daily deliveries of certified raw chilled milk, pregnant Holstein-Friesian heifers, pedigree sexed semen straws, or high-energy corn silage, our commercial logistics team delivers direct farm-to-processing supply chains.
+              Whether you require reliable daily deliveries of certified raw chilled milk, pregnant Holstein Friesian heifers, pedigree sexed semen straws, or high energy corn silage, our commercial logistics team delivers direct farm to processing supply chains.
             </p>
 
             <div
@@ -223,7 +223,7 @@ export default function SwissFarmContactPage() {
                   className="text-[15.5px] font-medium leading-relaxed"
                   style={{ color: theme.textMuted }}
                 >
-                  Our dairy farm complexes in Central &amp; Southern Punjab and regional chill terminals maintain 3,000L to 30,000L refrigerated milk silos, automated milking parlors, and food-grade insulated tankers.
+                  Our dairy farm complexes in Central &amp; Southern Punjab and regional chill terminals maintain 3,000L to 30,000L refrigerated milk silos, automated milking parlors, and food grade insulated tankers.
                 </p>
               </div>
 
@@ -431,12 +431,12 @@ export default function SwissFarmContactPage() {
                         className="w-full px-4 py-3.5 rounded-xl border text-[15px] font-semibold focus:outline-none focus:ring-2 focus:ring-[#1C522A] bg-white text-[#1C522A] cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="Grade-A Bulk Raw Chilled Milk">Bulk Raw Milk (Tanker)</option>
+                        <option value="Grade A Bulk Raw Chilled Milk">Bulk Raw Milk (Tanker)</option>
                         <option value="HTST Pasteurized Institutional Milk">Pasteurized Milk (Drums)</option>
-                        <option value="Pedigree Holstein-Friesian Heifers">Pedigree Dairy Heifers</option>
+                        <option value="Pedigree Holstein Friesian Heifers">Pedigree Dairy Heifers</option>
                         <option value="Sexed Bovine Semen Straws">Sexed Semen Straws</option>
-                        <option value="High-Energy Whole-Crop Corn Silage">Corn Silage Bales</option>
-                        <option value="Matured Bovine Bio-Compost">Organic Bio-Compost</option>
+                        <option value="High Energy Whole Crop Corn Silage">Corn Silage Bales</option>
+                        <option value="Matured Bovine Bio Compost">Organic Bio Compost</option>
                       </select>
                     </div>
 
@@ -453,11 +453,11 @@ export default function SwissFarmContactPage() {
                         className="w-full px-4 py-3.5 rounded-xl border text-[15px] font-semibold focus:outline-none focus:ring-2 focus:ring-[#1C522A] bg-white text-[#1C522A] cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="Trial Batch (1,000 - 5,000 Liters)">1,000 – 5,000 Liters</option>
-                        <option value="5,000 - 20,000 Liters / Day">5,000 – 20,000 Liters/Day</option>
-                        <option value="20,000 - 50,000 Liters / Day">20,000 – 50,000 Liters/Day</option>
+                        <option value="Trial Batch (1,000 to 5,000 Liters)">1,000 to 5,000 Liters</option>
+                        <option value="5,000 to 20,000 Liters / Day">5,000 to 20,000 Liters/Day</option>
+                        <option value="20,000 to 50,000 Liters / Day">20,000 to 50,000 Liters/Day</option>
                         <option value="50,000+ Liters / Day (Annual Contract)">50,000+ Liters/Day (Annual Contract)</option>
-                        <option value="10 - 50 Cattle Head">10 – 50 Cattle Head</option>
+                        <option value="10 to 50 Cattle Head">10 · 50 Cattle Head</option>
                         <option value="100+ Tons Silage / Compost">100+ Tons Silage / Compost</option>
                       </select>
                     </div>
@@ -478,7 +478,7 @@ export default function SwissFarmContactPage() {
                         style={{ borderColor: theme.border }}
                       >
                         <option value="Daily Refrigerated Tanker">Daily Refrigerated Tanker</option>
-                        <option value="Ex-Farm Gate Collection">Ex-Farm Gate Collection</option>
+                        <option value="Ex Farm Gate Collection">Ex Farm Gate Collection</option>
                         <option value="Weekly Scheduled Dispatch">Weekly Scheduled Dispatch</option>
                         <option value="Custom Delivery Contract">Custom Delivery Contract</option>
                       </select>

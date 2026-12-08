@@ -47,7 +47,7 @@ export default function HospitalEngineeringTrustCTA() {
           style={{ color: "#e2e8f0" }}
           className="mt-5 text-[16px] sm:text-[18px] !text-slate-200 max-w-3xl mx-auto leading-relaxed font-normal"
         >
-          We unify hospital architecture, precision HVAC design, modular clean-room technology, medical gas pipeline networks, and validation into a single accountable delivery framework.
+          We unify hospital architecture, precision HVAC design, modular clean room technology, medical gas pipeline networks, and validation into a single accountable delivery framework.
         </p>
 
         {/* CTA Buttons */}

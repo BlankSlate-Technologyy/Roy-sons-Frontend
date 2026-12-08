@@ -22,7 +22,7 @@ export default function WhyChooseSection() {
           </h2>
           <div className="mx-auto h-[3.5px] w-20 bg-[#0a7a8c] mb-5" />
           <p className="text-base sm:text-lg lg:text-xl text-neutral-700 leading-relaxed font-normal">
-            Strategic clarity, technical rigor, and hands-on execution for regulated pharmaceutical excellence.
+            Strategic clarity, technical rigor, and hands on execution for regulated pharmaceutical excellence.
           </p>
         </div>
 

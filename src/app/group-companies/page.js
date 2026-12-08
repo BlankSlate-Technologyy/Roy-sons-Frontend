@@ -9,7 +9,7 @@ import CorporateFooter from "@/components/ui/footer";
 import CompanyLogosGrid from "@/components/ui/CompanyLogosGrid";
 
 const REGIONAL_OFFICES = [
-  { city: "Lahore", detail: "Corporate Headquarters - 123 Business Avenue" },
+  { city: "Lahore", detail: "Corporate Headquarters · 123 Business Avenue" },
   { city: "Karachi", detail: "Southern Port Operations & Customs Desk" },
   { city: "Islamabad", detail: "Government Liaison & Diplomatic Desk" },
 ];
@@ -45,7 +45,7 @@ export default function GroupCompaniesPage() {
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-[#042E3A] mb-5 leading-tight tracking-tight uppercase">
               ROYSONS HOLDING IS A DIVERSE GROUP<br />
-              OF INDUSTRY-LEADING BUSINESSES
+              OF INDUSTRY LEADING BUSINESSES
             </h1>
             <p className="text-base sm:text-lg lg:text-[19px] text-neutral-700 leading-relaxed font-normal max-w-3xl">
               ROYSONS Pvt.Ltd comprises 26 specialized corporate entities and divisions working in tandem.

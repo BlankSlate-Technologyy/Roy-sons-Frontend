@@ -34,7 +34,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 8:30 AM – 6:00 PM (Showroom Appointments 7 Days)",
+    timing: "Mon to Sat: 8:30 AM to 6:00 PM (Showroom Appointments 7 Days)",
     tag: "Principal HQ",
   },
   {
@@ -43,7 +43,7 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.design@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Design Studio",
   },
   {
@@ -52,7 +52,7 @@ const OFFICES = [
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.fitout@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Commercial Bureau",
   },
 ];
@@ -335,8 +335,8 @@ export default function MaxWoodContactPage() {
                       >
                         <option value="Luxury Residential Villa / Penthouse">Residential Villa</option>
                         <option value="Corporate Office / Executive Headquarters">Corporate Office</option>
-                        <option value="5-Star Hotel / Luxury Hospitality Resort">Hospitality / Hotel</option>
-                        <option value="Restaurant / Fine-Dining Lounge">Restaurant / Dining</option>
+                        <option value="5 Star Hotel / Luxury Hospitality Resort">Hospitality / Hotel</option>
+                        <option value="Restaurant / Fine Dining Lounge">Restaurant / Dining</option>
                         <option value="Commercial Retail / Flagship Store">Commercial Retail</option>
                       </select>
                     </div>
@@ -354,7 +354,7 @@ export default function MaxWoodContactPage() {
                         <option value="Bespoke Luxury Residential Furniture">Residential Furniture</option>
                         <option value="Corporate Executive Office Fitouts">Corporate Fitouts</option>
                         <option value="Turnkey Luxury Interior Architecture">Turnkey Interior Design</option>
-                        <option value="Hospitality & 5-Star Hotel Furniture">Hospitality Furniture</option>
+                        <option value="Hospitality & 5 Star Hotel Furniture">Hospitality Furniture</option>
                         <option value="Architectural Wood Paneling & Ceilings">Architectural Paneling</option>
                         <option value="Modular Kitchens & Smart Wardrobes">Kitchens &amp; Wardrobes</option>
                       </select>
@@ -371,9 +371,9 @@ export default function MaxWoodContactPage() {
                         style={{ borderColor: theme.border }}
                       >
                         <option value="Under PKR 5 Million Private Suite">Under PKR 5M</option>
-                        <option value="PKR 5M to 25M Commercial Fitout">PKR 5M – 25M</option>
-                        <option value="PKR 25M to 100M+ Mega-Development">PKR 25M – 100M+</option>
-                        <option value="Multi-Suite Hospitality">Hospitality Multi-Suite</option>
+                        <option value="PKR 5M to 25M Commercial Fitout">PKR 5M to 25M</option>
+                        <option value="PKR 25M to 100M+ Mega Development">PKR 25M to 100M+</option>
+                        <option value="Multi Suite Hospitality">Hospitality Multi Suite</option>
                       </select>
                     </div>
                   </div>

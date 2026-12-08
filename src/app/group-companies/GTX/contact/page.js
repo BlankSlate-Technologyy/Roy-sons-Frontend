@@ -27,7 +27,7 @@ const OFFICES = [
     phone: "0092-42-38924737 / 0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "info@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM (NOC Telemetry 24/7)",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM (NOC Telemetry 24/7)",
     tag: "Principal HQ",
   },
   {
@@ -36,16 +36,16 @@ const OFFICES = [
     phone: "0092-321-8431665",
     whatsapp: "0092-304-7527498",
     email: "islamabad.ev@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "Capital Hub",
   },
   {
     city: "Karachi Coastal & Logistics Power Desk",
-    address: "Financial Trade Center, Shahrah-e-Faisal / Port Qasim Industrial, Karachi",
+    address: "Financial Trade Center, Shahrah e Faisal / Port Qasim Industrial, Karachi",
     phone: "0092-42-38924737",
     whatsapp: "0092-304-7527498",
     email: "karachi.ev@roysons.org",
-    timing: "Mon – Sat: 9:00 AM – 6:00 PM",
+    timing: "Mon to Sat: 9:00 AM to 6:00 PM",
     tag: "South Region",
   },
 ];
@@ -56,9 +56,9 @@ const INITIAL_FORM_STATE = {
   phone: "",
   organization: "",
   sector: "Fuel Retail & Highway Service Station",
-  hardware: "360kW HyperCharge DC Ultra-Fast Dispenser",
-  bays: "2 - 4 EV Charging Bays",
-  gridPower: "100 kW - 500 kW Substation Available",
+  hardware: "360kW HyperCharge DC Ultra Fast Dispenser",
+  bays: "2 to 4 EV Charging Bays",
+  gridPower: "100 kW to 500 kW Substation Available",
   city: "Lahore",
   message: "",
 };
@@ -211,7 +211,7 @@ export default function GTXContactPage() {
               >
                 <Image
                   src="/images/walton/contact_hero.jpg"
-                  alt="Roy & Sons Group — GTX Engineering Headquarters Lahore"
+                  alt="Roy & Sons Group, GTX Engineering Headquarters Lahore"
                   fill
                   sizes="(max-width: 1024px) 100vw, 45vw"
                   className="object-cover"
@@ -426,7 +426,7 @@ export default function GTXContactPage() {
                         style={{ borderColor: theme.border }}
                       >
                         <option value="Fuel Retail & Highway Service Station">Fuel Retail / Motorway Forecourt</option>
-                        <option value="Provincial E-Bus / Mass Transit Authority">E-Bus / Mass Transit Authority</option>
+                        <option value="Provincial E Bus / Mass Transit Authority">E Bus / Mass Transit Authority</option>
                         <option value="Commercial Real Estate & Shopping Mall">Commercial Mall / Plaza</option>
                         <option value="Commercial Fleet / Logistics Depot">Commercial Fleet / Logistics Depot</option>
                         <option value="Smart City / Gated Housing Society">Smart City / Housing Society</option>
@@ -447,8 +447,8 @@ export default function GTXContactPage() {
                         className="w-full px-3.5 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#16A34A] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="360kW HyperCharge DC Ultra-Fast Dispenser">360kW DC Ultra-Fast (CCS2)</option>
-                        <option value="240kW BusDepot Dual GB/T Heavy Fleet Charger">240kW Dual GB/T E-Bus Charger</option>
+                        <option value="360kW HyperCharge DC Ultra Fast Dispenser">360kW DC Ultra Fast (CCS2)</option>
+                        <option value="240kW BusDepot Dual GB/T Heavy Fleet Charger">240kW Dual GB/T E Bus Charger</option>
                         <option value="180kW DualSpeed CCS2 & GB/T Fast Charger">180kW Dual CCS2 + GB/T Fast Charger</option>
                         <option value="22kW ProWallbox AC Commercial Charger">22kW AC Destination Wallbox</option>
                         <option value="2MWh PowerVault Industrial LFP BESS">2MWh Industrial LFP BESS</option>
@@ -472,10 +472,10 @@ export default function GTXContactPage() {
                         className="w-full px-3.5 py-3 rounded-xl border text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#16A34A] bg-white cursor-pointer"
                         style={{ borderColor: theme.border }}
                       >
-                        <option value="1 - 2 EV Charging Bays">1 – 2 Bays (Pilot)</option>
-                        <option value="2 - 4 EV Charging Bays">2 – 4 Bays (Standard)</option>
-                        <option value="5 - 10 EV Charging Bays">5 – 10 Bays (High-Traffic)</option>
-                        <option value="10+ Bays (Fleet Depot / Mega Hub)">10+ Bays (E-Bus / Fleet)</option>
+                        <option value="1 to 2 EV Charging Bays">1 · 2 Bays (Pilot)</option>
+                        <option value="2 to 4 EV Charging Bays">2 · 4 Bays (Standard)</option>
+                        <option value="5 to 10 EV Charging Bays">5 · 10 Bays (High Traffic)</option>
+                        <option value="10+ Bays (Fleet Depot / Mega Hub)">10+ Bays (E Bus / Fleet)</option>
                       </select>
                     </div>
 
@@ -493,9 +493,9 @@ export default function GTXContactPage() {
                         style={{ borderColor: theme.border }}
                       >
                         <option value="Under 100 kW (Upgrade Needed)">Under 100 kW (Upgrade Needed)</option>
-                        <option value="100 kW - 500 kW Substation Available">100 – 500 kW Substation</option>
-                        <option value="500 kW - 2 MW Dedicated 11kV Feeder">500 kW – 2 MW (11kV Feeder)</option>
-                        <option value="Off-Grid / Solar + BESS Hybrid Required">Off-Grid Solar + BESS Hybrid</option>
+                        <option value="100 kW to 500 kW Substation Available">100 to 500 kW Substation</option>
+                        <option value="500 kW to 2 MW Dedicated 11kV Feeder">500 kW to 2 MW (11kV Feeder)</option>
+                        <option value="Off Grid / Solar + BESS Hybrid Required">Off Grid Solar + BESS Hybrid</option>
                       </select>
                     </div>
 
